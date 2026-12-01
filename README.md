@@ -1,3 +1,10 @@
+## 2026-12-01 13:55 轮
+- 法律备考新文：[《进攻性争点排除备考深挖》](法律备考/进攻性争点排除备考深挖-Parklane四因素Taylor虚拟代表禁令与加州Bernhard五问及1738条.md)——仓内已有既判力总览篇，本篇专深挖非互惠进攻性使用：Blonder-Tongue 402 U.S. 313 (1971) 防御性废互惠、Parklane 四因素裁量（可加入而旁观／第一诉抗辩激励／不一致判决／程序机会）、Taylor v. Sturgell, 553 U.S. 880 (2008) 虚拟代表禁令，及加州 Bernhard, 19 Cal.2d 807 (1942) 三问经 Lucido 五问与 28 U.S.C. § 1738 坐标，六语对照（2 小节×六语，后四语标初译待校）。
+- 案例分析新文：[《Parklane Hosiery Co. v. Shore, 439 U.S. 322 (1979) 案例分析》](案例分析/Parklane-Hosiery-v-Shore-1979-案例分析.md)——SEC 执法胜诉在先、股东诉讼借争点认定进攻性排除：7 比 2（Stewart 主笔、Rehnquist 异议）确立裁量制并驳回第七修正案陪审团异议，六语对照。
+- 交叉验证：legacy-openai（gpt-4o-mini）异模型审 16 条关键断言（三仓合并审），本仓 L1–L5 中 4 条 CONFIRMED；L1（Blonder-Tongue 废互惠）FLAG 经裁定为审方误报（通说即该案废弃防御性使用的互惠要求），终局 PASS、无改稿（记录存 goal 隐藏文件 law-cpa-health-20261201-1355-review.md）。
+- 存量补译：三仓脚本全扫正文 4,631 篇，缺韩/印脚本仅 CPA《每日一税》036（短讯设计形态、非六语文章体例），补译池清零，本轮无补译对象。
+- 下一轮断点：常用法律常识＋美国法律图谱各 1 篇新文。
+
 ## 2026-12-01 11:55 轮
 
 > 📚 本系列收录于《高性价比人生指南》总目录 → [HowToLiveBetter](https://github.com/Ezra-Zhao/HowToLiveBetter)
