@@ -48,5 +48,35 @@ Tòa Tối cao hủy và trả lại với tỷ lệ 5–4. Theo Erie và Hanna,
 
 सर्वोच्च न्यायालय ने 5–4 से निर्णय रद्द कर वापस भेजा। Erie और Hanna के तहत संघीय ज़िला न्यायालय निर्णय की समीक्षा में CPLR 5501(c) का राज्य मानक लागू कर सकता है, क्योंकि वह राज्य की मूल नीति से जुड़ा है। किंतु पुनःपरीक्षण खंड संघीय अपील न्यायालय को सीमित करता है: वह केवल विवेक-दुरुपयोग मानक से समीक्षा कर सकता है, राज्य अपील न्यायालय जैसी तुलनात्मक समीक्षा नहीं कर सकता। परीक्षा बिंदु: विचारण स्तर पर राज्य मानक, अपील स्तर पर संघीय मानक।
 
+---
+
+## 补译增量（2026-12-04 01:55 轮）
+
+本节为存量补译：上文西、韩、越、印四语为节译，本节按中文主文一、二逐句补全译，四语均为初译待校；原有中英文内容未改动。
+
+### Español (初译待校）
+
+Sección 1 completa: Gasperini v. Center for Humanities, 518 U.S. 415 (1996), con opinión de la jueza Ginsburg, es el caso clave de la línea Erie sobre el choque entre un estándar estatal de daños y la Cláusula de Reexamen de la Séptima Enmienda. El demandante, fotoperiodista destinado en Centroamérica, prestó al demandado 300 diapositivas originales para producir un vídeo educativo; cuando se perdieron, demandó en un tribunal federal por diversidad invocando el derecho de Nueva York, y el jurado le otorgó 450.000 dólares. El demandado pidió un nuevo juicio al amparo del CPLR 5501(c) de Nueva York, que, tras su reforma de 1986, ordena revisar si el veredicto «se desvía materialmente de lo que sería una compensación razonable». El Segundo Circuito, aplicando su propia revisión comparativa, anuló el veredicto, y el caso llegó a la Corte Suprema.
+
+Sección 2 completa: La Corte Suprema, por 5 a 4, anuló y devolvió el caso, trazando una vía que salva ambas cosas. Conforme a Erie y Hanna, el tribunal federal de distrito (el juez de primera instancia) sí puede aplicar el estándar estatal del 5501(c) para revisar el veredicto, porque ese estándar está entrelazado con los derechos sustantivos y la política estatal, y no aplicarlo produciría la selección de fuero y la administración desigual que Erie prohíbe. Pero la revisión del tribunal federal de apelaciones está limitada por la Cláusula de Reexamen de la Séptima Enmienda: solo puede revisar la decisión del juez de primera instancia bajo el estándar de abuso de discreción, y no puede hacer su propia revisión comparativa como haría un tribunal estatal de apelación. Clave de examen: el caso es la solución por niveles — estándar estatal en primera instancia, estándar federal en apelación — y cierra, junto con el balance de Byrd y los fines gemelos de Hanna, el trío de Erie.
+
+### 한국어 (初译待校）
+
+1절 전역: Gasperini v. Center for Humanities, 518 U.S. 415 (1996), Ginsburg 대법관 집필 판결은 주의 손해배상 기준과 수정헌법 제7조 재심사 조항의 충돌을 다룬 Erie 계열의 핵심 판결입니다. 중미에 주재하던 사진기자인 원고는 교육용 비디오 제작을 위해 원본 슬라이드 300장을 피고에게 빌려주었고, 상대가 이를 분실하자 뉴욕법을 근거로 연방 다양성 소송을 제기해 배심으로부터 45만 달러의 평결을 받았습니다. 피고는 뉴욕 민사소송법 및 규칙(CPLR) 제5501(c)조에 따라 재심을 청구했습니다. 1986년 개정된 이 조항은 법원에 평결이 「합리적 배상에서 실질적으로 벗어나는지」를 심사하도록 요구합니다. 제2순회법원은 자체 비교 심사를 적용해 평결을 뒤집었고, 사건은 연방대법원까지 올라갔습니다.
+
+2절 전역: 연방대법원은 5대 4로 파기환송하며 양쪽을 살리는 길을 냈습니다. Erie와 Hanna에 따르면, 연방지방법원(1심 판사)은 평결 심사에 제5501(c)조의 주 기준을 적용할 수 있습니다. 그 기준은 주의 실체적 권리와 얽힌 주 정책이고, 적용하지 않으면 Erie가 금지하는 법정지 쇼핑과 불공평한 재판이 생기기 때문입니다. 그러나 연방항소법원의 심사는 제7조 재심사 조항의 제약을 받습니다. 항소법원은 1심 판사의 결정을 재량 남용 기준으로만 심사할 수 있고, 주 항소법원처럼 자체 비교 심사를 할 수는 없습니다. 시험 포인트: 본 판결은 「1심은 주 기준, 항소심은 연방 기준」이라는 분층 해법이며, Byrd의 형량, Hanna의 이중 목표와 함께 Erie 삼종 세트의 마무리 문제입니다.
+
+### Tiếng Việt (初译待校）
+
+Phần 1 đầy đủ: Gasperini v. Center for Humanities, 518 U.S. 415 (1996), do Thẩm phán Ginsburg viết, là vụ án then chốt của dòng Erie về xung đột giữa tiêu chuẩn bồi thường của bang và Điều khoản Tái thẩm của Tu chính án thứ bảy. Nguyên đơn là phóng viên ảnh thường trú tại Trung Mỹ, đã cho bị đơn mượn 300 slide gốc để sản xuất một video giáo dục; khi chúng bị mất, ông kiện tại tòa liên bang theo thẩm quyền đa dạng dựa trên luật New York, và bồi thẩm đoàn tuyên bồi thường 450.000 đô la. Bị đơn xin xét xử lại theo CPLR 5501(c) của New York — điều luật, sau sửa đổi năm 1986, yêu cầu tòa xem phán quyết có «lệch vật chất khỏi mức bồi thường hợp lý» hay không. Tòa Phúc thẩm Khu vực 2 đã áp dụng cách rà soát so sánh của riêng mình và hủy phán quyết, và vụ việc lên tới Tòa Tối cao.
+
+Phần 2 đầy đủ: Tòa Tối cao, với tỷ lệ 5–4, đã hủy và trả lại vụ án, vạch ra con đường dung hòa cả hai. Theo Erie và Hanna, tòa quận liên bang (thẩm phán sơ thẩm) có thể áp dụng tiêu chuẩn bang của điều 5501(c) để xét phán quyết bồi thẩm — tiêu chuẩn đó gắn chặt với quyền thực chất và chính sách của bang, và việc không áp dụng nó sẽ gây ra tình trạng chọn tòa và xét xử không công bằng mà Erie cấm. Nhưng việc xét lại của tòa phúc thẩm liên bang bị Điều khoản Tái thẩm giới hạn: tòa chỉ được xét quyết định của thẩm phán sơ thẩm theo chuẩn lạm dụng quyền tùy nghi, không thể tự mình rà soát so sánh như tòa phúc thẩm bang. Điểm thi: vụ án là giải pháp phân tầng «sơ thẩm dùng chuẩn bang, phúc thẩm dùng chuẩn liên bang», và cùng với cân bằng Byrd và mục tiêu kép của Hanna tạo thành bộ ba Erie hoàn chỉnh.
+
+### हिन्दी (初译待校）
+
+भाग 1 पूर्ण: Gasperini v. Center for Humanities, 518 U.S. 415 (1996), न्यायमूर्ति Ginsburg द्वारा लिखित, राज्य क्षति-मानक और सातवें संशोधन के पुनःपरीक्षण खंड के टकराव पर Erie-शृंखला का प्रमुख मामला है। वादी, मध्य अमेरिका में तैनात एक फोटोपत्रकार, ने प्रतिवादी को शैक्षिक वीडियो बनाने के लिए 300 मूल स्लाइडें उधार दीं; उनके खो जाने पर उन्होंने न्यूयॉर्क विधि के आधार पर संघीय न्यायालय में विविधता-वाद दायर किया, और जूरी ने $450,000 का निर्णय दिया। प्रतिवादी ने न्यूयॉर्क CPLR 5501(c) के तहत नया परीक्षण माँगा — यह धारा, 1986 के संशोधन के बाद, न्यायालय से यह जाँचने को कहती है कि निर्णय «उचित मुआवज़े से भौतिक रूप से विचलित» तो नहीं है। द्वितीय सर्किट ने अपनी तुलनात्मक समीक्षा लागू करके निर्णय रद्द कर दिया, और मामला सर्वोच्च न्यायालय पहुँचा।
+
+भाग 2 पूर्ण: सर्वोच्च न्यायालय ने 5–4 से निर्णय रद्द कर मामला वापस भेजा और दोनों पक्षों को बचाने वाला रास्ता बनाया। Erie और Hanna के अनुसार, संघीय ज़िला न्यायालय (विचारण न्यायाधीश) निर्णय की समीक्षा में 5501(c) का राज्य मानक लागू कर सकता है — वह मानक राज्य के मूल अधिकारों और नीति से बुना हुआ है, और उसे न लागू करने से Erie द्वारा वर्जित फोरम-शॉपिंग और असमान न्याय होगा। किंतु संघीय अपील न्यायालय की समीक्षा पुनःपरीक्षण खंड से सीमित है: वह विचारण न्यायाधीश के निर्णय की समीक्षा केवल विवेक-दुरुपयोग मानक से कर सकता है, राज्य अपील न्यायालय की भाँति स्वयं तुलनात्मक समीक्षा नहीं कर सकता। परीक्षा बिंदु: यह मामला «विचारण स्तर पर राज्य मानक, अपील स्तर पर संघीय मानक» वाला स्तरीय समाधान है, और Byrd के संतुलन तथा Hanna के युग्म उद्देश्यों के साथ Erie त्रयी को पूरा करता है।
+
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 > Note: Personal study notes only; not legal, tax, or medical advice.
