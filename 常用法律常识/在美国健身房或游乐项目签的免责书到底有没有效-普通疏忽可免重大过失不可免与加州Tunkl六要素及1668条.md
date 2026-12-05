@@ -73,3 +73,39 @@ Tuyên bố: Đây là ghi chú học tập cá nhân, không phải tư vấn p
 साधारण लापरवाही में भी हस्ताक्षर अपने आप जीत नहीं है। Tunkl v. Regents of University of California (1963) ने जनहित से जुड़े लेन-देन को पहचानने के छह कारक दिए: व्यवसाय सार्वजनिक नियमन के योग्य प्रकार का है; सेवा चाहने वाले हर व्यक्ति को दी जाती है; प्रदाता के पास निर्णायक सौदेबाज़ी लाभ है; अनुबंध मानकीकृत आसंजन अनुबंध है जिसमें कीमत के सिवा बातचीत की गुंजाइश नहीं; ख़रीदार प्रदाता के नियंत्रण में आ जाता है; और सेवा का बड़ा सार्वजनिक महत्व है। ये कारक स्कोरकार्ड नहीं हैं — प्रश्न समग्र है: क्या यह ऐसा परिवेश है जिसे जनता टाल नहीं सकती और व्यक्ति सौदा नहीं कर सकता? Tunkl का अस्पताल स्वयं प्रतिमान है (उसकी छूट रद्द हुई); विशुद्ध वैकल्पिक मनोरंजन दूसरे सिरे पर है। चेन जिम की सदस्यता बीच में आती है और पाठ व स्थानीय नज़ीर पर निर्भर है; बच्चों की गतिविधियों में नाबालिगों की क्षमता और माता-पिता के हस्ताक्षर की अलग समस्याएँ जुड़ती हैं। व्यावहारिक कदम सरल हैं: हस्ताक्षर से पहले छूट की तस्वीर लेकर रखें, पढ़ें कि यह किसके आचरण को कवर करती है, और चोट के बाद दस्तावेज़ व घटना का रिकॉर्ड सुरक्षित रखें, क्योंकि प्रवर्तनीयता की लड़ाई लगभग हमेशा कागज़ से शुरू होती है। (初译待校)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं और कानूनी सलाह नहीं हैं। (初译待校)
+
+## 三、补记：固有风险与未成年人两条岔路，及签前签后清单
+
+补译补记一节，把前两节没展开的两条岔路补齐。第一条是固有风险（inherent risk）：Knight v. Jewett, 3 Cal.4th 296 (1992) 确立主要风险自担（primary assumption of risk）——运动本身固有的风险（打球被球碰到、滑雪摔倒）即使没签免责书，经营者本来也不负注意义务，免责书之争只针对固有风险之外的疏忽。第二条是未成年人：父母代签的免责书在许多州对孩子的索赔不生拘束，加州也对未成年人索赔的处分格外谨慎，未成年人的和解往往须经法院批准，儿童项目不能照搬成人免责逻辑。清单收尾：签前逐字看清免除对象与行为范围、留存副本；出事后保全免责书原件、现场照片、监控与医疗记录，先按「重大过失或违法→§1668 与 Santa Barbara 案硬线→Tunkl 公共利益→固有风险」的顺序逐层核对，再决定谈判还是诉讼。
+
+声明：本文为个人学习笔记，不构成法律建议。
+
+## 3. Supplement: Inherent Risk, Minors, and a Before-and-After Checklist
+
+Two side roads complete the picture. First, inherent risk: Knight v. Jewett, 3 Cal.4th 296 (1992), established primary assumption of risk — for risks inherent in a sport itself (being hit by a ball, falling while skiing), the operator owes no duty of care even without any waiver, so release litigation only concerns negligence beyond those inherent risks. Second, minors: a parent-signed release does not bind a child's claim in many states, California is notably cautious about dispositions of minors' claims, and settlements for minors commonly require court approval, so children's programs cannot borrow the adult waiver logic. Checklist: before signing, read exactly whose conduct and what scope are released and keep a copy; after an injury, preserve the original release, scene photos, surveillance footage, and medical records, then work through the layers in order — gross negligence or illegality, the §1668 and Santa Barbara hard lines, Tunkl public interest, inherent risk — before choosing negotiation or suit.
+
+Disclaimer: These are personal study notes, not legal advice.
+
+## 3. Suplemento: riesgo inherente, menores y una lista antes y después (Español)（初译待校）
+
+Dos desvíos completan el cuadro. Primero, el riesgo inherente: Knight v. Jewett, 3 Cal.4th 296 (1992), estableció la asunción primaria del riesgo — para los riesgos propios del deporte (recibir un pelotazo, caerse esquiando), el operador no tiene deber de cuidado aun sin exención alguna, así que el litigio sobre liberaciones solo trata de la negligencia más allá de esos riesgos. Segundo, los menores: la liberación firmada por un padre no vincula la reclamación del hijo en muchos estados, California es especialmente cautelosa con la disposición de reclamaciones de menores y sus acuerdos suelen requerir aprobación judicial, por lo que los programas infantiles no pueden copiar la lógica adulta. Lista: antes de firmar, lea exactamente la conducta y el alcance liberados y guarde copia; tras una lesión, conserve el original, fotos, grabaciones y registros médicos, y revise por capas — negligencia grave o ilegalidad, las líneas duras del §1668 y Santa Barbara, el interés público de Tunkl, el riesgo inherente — antes de negociar o demandar. (初译待校)
+
+Aviso: Estas son notas personales de estudio y no constituyen asesoría legal. (初译待校)
+
+## 3. 보충: 고유 위험, 미성년자, 서명 전후 체크리스트 (한국어)（初译待校）
+
+두 갈래길을 보충합니다. 첫째, 고유 위험입니다. Knight v. Jewett, 3 Cal.4th 296 (1992)는 1차적 위험 인수를 확립했습니다. 스포츠 자체에 내재한 위험(공에 맞거나 스키를 타다 넘어지는 경우)에 대해서는 면책서가 없어도 운영자에게 주의의무가 없으므로, 면책 소송은 그 고유 위험을 넘는 과실만을 다룹니다. 둘째, 미성년자입니다. 부모가 대신 서명한 면책서는 많은 주에서 아이의 청구를 구속하지 않고, 캘리포니아는 미성년자 청구의 처분에 특히 신중하며 미성년자의 합의는 흔히 법원 승인이 필요하므로, 아동 프로그램에 성인 면책 논리를 그대로 쓸 수 없습니다. 체크리스트: 서명 전에 정확히 누구의 어떤 행위까지 면책되는지 읽고 사본을 보관하십시오. 사고 후에는 면책서 원본, 현장 사진, CCTV, 진료 기록을 보존하고, 중과실·위법 → §1668과 Santa Barbara의 경계선 → Tunkl 공공 이익 → 고유 위험 순으로 층층이 대조한 뒤 협상할지 소송할지 정하십시오. (初译待校)
+
+고지: 본 글은 개인 학습 노트이며 법률 자문이 아닙니다. (初译待校)
+
+## 3. Bổ sung: rủi ro cố hữu, trẻ vị thành niên và danh sách kiểm tra trước–sau (Tiếng Việt)（初译待校）
+
+Hai nhánh rẽ hoàn thiện bức tranh. Thứ nhất, rủi ro cố hữu: Knight v. Jewett, 3 Cal.4th 296 (1992) xác lập nguyên tắc tự chịu rủi ro chính — với những rủi ro vốn có của môn thể thao (bị bóng đập, ngã khi trượt tuyết), bên vận hành không có nghĩa vụ cẩn trọng ngay cả khi không có giấy miễn trừ, nên tranh chấp về miễn trừ chỉ liên quan đến sơ suất vượt quá các rủi ro cố hữu đó. Thứ hai, trẻ vị thành niên: giấy miễn trừ do cha mẹ ký thay không ràng buộc khiếu nại của trẻ ở nhiều bang, California đặc biệt thận trọng với việc xử lý khiếu nại của trẻ vị thành niên và các thỏa thuận dàn xếp cho trẻ thường cần tòa phê chuẩn, nên chương trình trẻ em không thể sao chép logic miễn trừ của người lớn. Danh sách kiểm tra: trước khi ký, đọc kỹ hành vi của ai và phạm vi nào được miễn, giữ một bản sao; sau chấn thương, giữ bản gốc, ảnh hiện trường, video giám sát và hồ sơ y tế, rồi đối chiếu theo từng lớp — sơ suất nghiêm trọng hay vi phạm pháp luật, các ranh giới cứng của Điều 1668 và vụ Santa Barbara, lợi ích công cộng Tunkl, rủi ro cố hữu — trước khi chọn thương lượng hay khởi kiện. (初译待校)
+
+Tuyên bố: Đây là ghi chú học tập cá nhân, không phải tư vấn pháp lý. (初译待校)
+
+## 3. पूरक: अंतर्निहित जोखिम, नाबालिग और पहले-बाद की जाँच सूची (हिन्दी)（初译待校）
+
+दो पार्श्व मार्ग तस्वीर पूरी करते हैं। पहला, अंतर्निहित जोखिम: Knight v. Jewett, 3 Cal.4th 296 (1992) ने प्राथमिक जोखिम-स्वीकृति स्थापित की — खेल में ही निहित जोखिमों (गेंद लगना, स्कीइंग में गिरना) के लिए संचालक पर कोई सावधानी कर्तव्य नहीं होता, चाहे कोई छूट-पत्र हो या न हो; इसलिए छूट का विवाद केवल उन जोखिमों से परे की लापरवाही पर होता है। दूसरा, नाबालिग: माता-पिता द्वारा हस्ताक्षरित छूट कई राज्यों में बच्चे के दावे को बाँधती नहीं, कैलिफ़ोर्निया नाबालिगों के दावों के निपटान में विशेष सतर्क है और नाबालिगों के समझौतों को प्रायः न्यायालय की स्वीकृति चाहिए, इसलिए बच्चों के कार्यक्रम वयस्क तर्क की नकल नहीं कर सकते। जाँच सूची: हस्ताक्षर से पहले ठीक-ठीक पढ़ें कि किसका आचरण और कितना दायरा छूटा है और एक प्रति रखें; चोट के बाद मूल छूट-पत्र, घटना की तस्वीरें, निगरानी रिकॉर्ड और चिकित्सा रिकॉर्ड सुरक्षित रखें, फिर परत-दर-परत जाँचें — घोर लापरवाही या अवैधता, §1668 व Santa Barbara की कठोर रेखाएँ, Tunkl जनहित, अंतर्निहित जोखिम — और तब बातचीत या मुकदमा चुनें। (初译待校)
+
+अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं और कानूनी सलाह नहीं हैं। (初译待校)

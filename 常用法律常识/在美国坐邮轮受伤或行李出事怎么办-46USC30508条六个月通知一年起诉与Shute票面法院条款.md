@@ -50,3 +50,39 @@ Vé thường in điều khoản chọn tòa án, ví dụ Florida là nơi xét
 
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 > Note: Personal study notes only; not legal, tax, or medical advice.
+
+## 中文主文三（补记）
+
+再补两块容易被漏掉的拼图。其一，票面没写清或没给合同时钟时，海商侵权还有联邦默认时效：46 U.S.C. § 30106 规定海商侵权之诉原则上须在诉因发生后 3 年内提起——但只要票面按 § 30508 写了 6 个月通知、1 年起诉，就以票面的短时钟为准，千万别拿 3 年默认期安慰自己。其二，行李与贵重物品：票面行李条款通常设每人或每件责任上限，珠宝、现金、相机等贵重物品未在登船时申报并付费保管的，丢失时常只能按上限赔；登船行李条、申报单与物品照片要和船票放在一起保存。收尾动作清单不变：就医留档、船上书面报告并索取副本、6 个月内按票面地址书面通知、1 年内在票面指定法院起诉；四步里任何一步的时间戳凭证都单独归档，因为邮轮案件输赢常常先输在时钟和地点上，而不是事实本身。
+
+声明：本文为个人学习笔记，不构成法律建议。
+
+## Section 3 (English): The default three-year clock and the baggage traps
+
+Two easily missed pieces complete the picture. First, where a ticket is silent or no valid ticket terms were delivered, federal maritime tort law supplies a default: 46 U.S.C. §30106 generally requires a maritime tort suit within three years of accrual — but where the ticket does set the §30508 six-month notice and one-year suit terms, that shorter ticket clock governs, so never comfort yourself with the three-year default. Second, baggage and valuables: ticket baggage terms usually cap liability per person or per item, and undeclared jewelry, cash, and cameras that were not declared and checked for a fee at embarkation are commonly compensated only up to the cap; keep the baggage claim checks, any declaration form, and photos of the items together with the ticket. The closing sequence stays the same: documented medical care, a written on-board report with a copy kept, written notice to the ticket address within six months, and suit within one year in the ticket's named forum — archive the timestamp proof for each step separately, because cruise cases are often lost on clock and forum before they are ever lost on the facts.
+
+Disclaimer: These are personal study notes, not legal advice.
+
+## Sección 3 (Traducción preliminar，初译待校）: El plazo supletorio de tres años y las trampas del equipaje
+
+Dos piezas fáciles de pasar por alto completan el cuadro. Primera: cuando el billete calla o no se entregaron condiciones válidas, el derecho marítimo federal da un plazo supletorio — 46 U.S.C. §30106 exige en general demandar por ilícitos marítimos en tres años — pero si el billete fija los plazos del §30508 (aviso en seis meses y demanda en un año), manda ese reloj más corto; no se consuele con los tres años. Segunda, equipaje y objetos de valor: las cláusulas de equipaje suelen limitar la responsabilidad por persona o por bulto, y joyas, efectivo o cámaras no declarados al embarcar suelen indemnizarse solo hasta el tope; guarde los talones de equipaje, la declaración y fotos junto con el billete. La secuencia final no cambia: atención médica documentada, reporte escrito a bordo con copia, aviso escrito en seis meses a la dirección del billete y demanda en un año en el foro indicado; archive la prueba de fecha de cada paso, porque los casos de cruceros suelen perderse primero en el reloj y el foro, no en los hechos. (初译待校)
+
+Aviso: Estas son notas personales de estudio y no constituyen asesoría legal. (初译待校)
+
+## 3절 (초역，初译待校）: 기본 3년 시효와 수하물의 함정
+
+놓치기 쉬운 두 조각을 보충합니다. 첫째, 티켓이 침묵하거나 유효한 약관이 교부되지 않은 경우 연방법의 기본값이 있습니다. 46 U.S.C. §30106은 해상 불법행위 소송을 원칙적으로 발생 후 3년 이내로 요구합니다. 그러나 티켓이 §30508의 6개월 통지·1년 제소를 정하고 있으면 그 짧은 시계가 우선하므로 3년을 믿고 안심하면 안 됩니다. 둘째, 수하물과 귀중품입니다. 티켓의 수하물 약관은 보통 1인당 또는 개당 책임 한도를 정하고, 승선 시 신고하고 유료로 맡기지 않은 보석·현금·카메라는 분실 시 한도까지만 배상되는 경우가 많습니다. 수하물표, 신고서, 물품 사진을 티켓과 함께 보관하십시오. 마무리 순서는 같습니다. 진료 기록 확보, 선상 서면 보고와 사본 보관, 6개월 내 티켓 주소로 서면 통지, 1년 내 지정 법원 제소. 각 단계의 날짜 증빙을 따로 보관하십시오. 크루즈 사건은 사실이 아니라 시계와 관할에서 먼저 지는 경우가 많기 때문입니다. (初译待校)
+
+고지: 본 글은 개인 학습 노트이며 법률 자문이 아닙니다. (初译待校)
+
+## Phần 3 (Bản dịch sơ bộ，初译待校）: Thời hạn mặc định ba năm và bẫy hành lý
+
+Hai mảnh dễ bị bỏ sót hoàn thiện bức tranh. Thứ nhất, khi vé im lặng hoặc điều kiện vé hợp lệ không được giao, luật hàng hải liên bang có mức mặc định: 46 U.S.C. §30106 thường yêu cầu khởi kiện về hành vi gây thiệt hại hàng hải trong ba năm kể từ khi phát sinh — nhưng nếu vé đã đặt thời hạn §30508 (thông báo sáu tháng, khởi kiện một năm) thì đồng hồ ngắn hơn của vé sẽ áp dụng, đừng tự an ủi bằng mức ba năm. Thứ hai, hành lý và đồ quý giá: điều khoản hành lý thường giới hạn trách nhiệm theo người hoặc theo kiện, và trang sức, tiền mặt, máy ảnh không khai báo khi lên tàu thường chỉ được bồi thường tới mức trần; hãy giữ cuống hành lý, tờ khai và ảnh chụp đồ vật cùng với vé. Trình tự kết thúc không đổi: điều trị có hồ sơ, báo cáo bằng văn bản trên tàu và giữ bản sao, thông báo bằng văn bản trong sáu tháng tới địa chỉ trên vé, khởi kiện trong một năm tại tòa được chỉ định; hãy lưu chứng cứ mốc thời gian của từng bước riêng biệt, vì các vụ du thuyền thường thua ở đồng hồ và nơi xét xử trước khi thua ở sự kiện. (初译待校)
+
+Tuyên bố: Đây là ghi chú học tập cá nhân, không phải tư vấn pháp lý. (初译待校)
+
+## भाग 3 (प्रारंभिक अनुवाद，初译待校）: डिफ़ॉल्ट तीन-वर्षीय घड़ी और सामान के जाल
+
+दो आसानी से छूट जाने वाले टुकड़े तस्वीर पूरी करते हैं। पहला, जहाँ टिकट मौन हो या वैध टिकट शर्तें दी ही न गई हों, वहाँ संघीय समुद्री अपकृत्य कानून एक डिफ़ॉल्ट देता है: 46 U.S.C. §30106 सामान्यतः समुद्री अपकृत्य का मुकदमा उत्पत्ति के तीन वर्ष के भीतर माँगता है — लेकिन जहाँ टिकट §30508 की छह-माह सूचना और एक-वर्ष मुकदमा अवधि तय करता है, वही छोटी घड़ी लागू होती है; तीन वर्ष के डिफ़ॉल्ट से स्वयं को सांत्वना न दें। दूसरा, सामान और मूल्यवान वस्तुएँ: टिकट की सामान शर्तें आमतौर पर प्रति व्यक्ति या प्रति वस्तु देयता सीमित करती हैं, और चढ़ते समय घोषित न किए गए आभूषण, नकदी व कैमरे खोने पर प्रायः सीमा तक ही मुआवज़ा मिलता है; सामान की पर्चियाँ, घोषणा-पत्र और वस्तुओं की तस्वीरें टिकट के साथ रखें। अंतिम क्रम वही रहता है: दस्तावेज़ित उपचार, जहाज़ पर लिखित रिपोर्ट और उसकी प्रति, छह महीने में टिकट के पते पर लिखित सूचना, और एक वर्ष में नामित फ़ोरम में मुकदमा; प्रत्येक चरण की तिथि का प्रमाण अलग से संग्रहित करें, क्योंकि क्रूज़ मामले अक्सर तथ्यों से पहले घड़ी और फ़ोरम पर हार जाते हैं। (初译待校)
+
+अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं और कानूनी सलाह नहीं हैं। (初译待校)
