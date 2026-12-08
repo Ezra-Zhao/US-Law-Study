@@ -321,3 +321,19 @@ Quy tắc này về sau bị kiểm nghiệm nhiều lần, và ranh giới đư
 Tiếng Việt: Đối chiếu lại các chi tiết theo bản chính tiếng Trung. Vụ án là bốn vụ gộp xét xử (ngoài Miranda còn có Vignera v. New York, Westover v. United States, California v. Stewart). Việc từ bỏ quyền phải được thực hiện trong tình trạng đã biết, tự nguyện và sáng suốt (knowing, voluntary, intelligent); ngay khi người bị thẩm vấn bày tỏ muốn giữ im lặng hoặc muốn có luật sư, việc thẩm vấn phải dừng lại. Chính Miranda, trong phiên xét xử lại, bị kết tội bằng chứng cứ khác chứ không phải lời thú tội, và bị tuyên 20 đến 30 năm — quy tắc loại trừ lời thú tội, chứ không loại trừ toàn bộ vụ án. Các mốc ranh giới cần nhớ cùng nhau: chuẩn «tương đương về chức năng với việc hỏi» của Rhode Island v. Innis (1980) mở rộng phạm vi thẩm vấn; việc dùng để bác bỏ độ tin cậy trong Harris v. New York (1971); xác nhận tính chất quy tắc hiến pháp trong Dickerson v. United States (2000); và định danh quy tắc phòng ngừa trong Vega v. Tekoh (2022).
 
 हिन्दी: चीनी मूल पाठ के अनुसार विवरण फिर से मिलाए जाते हैं। यह मामला चार मामलों का संयुक्त विचारण था (Miranda के अलावा Vignera v. New York, Westover v. United States, California v. Stewart)। अधिकारों का त्याग जानकर, स्वेच्छा से और समझदारी से (knowing, voluntary, intelligent) होना चाहिए; जैसे ही व्यक्ति मौन रहने या वकील रखने की इच्छा व्यक्त करे, पूछताछ रुकनी चाहिए। स्वयं Miranda को पुनः विचारण में इकबाल के बजाय अन्य साक्ष्यों से फिर दोषी ठहराया गया और 20 से 30 वर्ष की सज़ा हुई — नियम इकबाल को बाहर करता है, पूरे मामले को नहीं। सीमा-रेखाएँ साथ याद रखें: Rhode Island v. Innis (1980) का «प्रश्न के कार्यात्मक समतुल्य» मानदंड पूछताछ का दायरा बढ़ाता है; Harris v. New York (1971) में खंडन हेतु उपयोग; Dickerson v. United States (2000) में संवैधानिक नियम की पुष्टि; और Vega v. Tekoh (2022) में निवारक नियम के रूप में पहचान।
+
+---
+
+## 补译增量（2026-12-08 09:55轮）
+
+**中文核心摘要**：Miranda v. Arizona, 384 U.S. 436 (1966)，Warren 首席大法官执笔、5 比 4：羁押讯问前必须告知沉默权、供述可作呈堂证据、律师帮助权与无力聘请时由公家指派四项警告，无有效放弃则供述不得用作定罪证据；Dickerson v. United States, 530 U.S. 428 (2000) 确认其宪法规则地位，Vega v. Tekoh, 596 U.S. 134 (2022) 限定其为预防性规则、不生 §1983 诉权。
+
+**English core summary**: Miranda v. Arizona, 384 U.S. 436 (1966), 5–4 per Chief Justice Warren: the four warnings before custodial interrogation; Dickerson (2000) confirmed constitutional status; Vega v. Tekoh (2022) treats it as a prophylactic rule with no § 1983 claim.
+
+**Resumen en español**: Miranda v. Arizona, 384 U.S. 436 (1966), 5–4: las cuatro advertencias antes del interrogatorio bajo custodia; Dickerson (2000) confirmó su rango constitucional y Vega v. Tekoh (2022) la trata como regla profiláctica. (Traducción inicial, pendiente de revisión · 初译待校)
+
+**한국어 핵심 요약**: Miranda v. Arizona, 384 U.S. 436 (1966), 5대 4: 구금 심문 전 네 가지 고지; Dickerson (2000) 헌법적 지위 확인, Vega v. Tekoh (2022) 예방 규칙으로 한정. (초역, 교정 대기 중 · 初译待校)
+
+**Tóm tắt tiếng Việt**: Miranda v. Arizona, 384 U.S. 436 (1966), 5–4: bốn cảnh báo trước thẩm vấn khi bị giam giữ; Dickerson (2000) xác nhận địa vị hiến pháp; Vega v. Tekoh (2022) coi đây là quy tắc phòng ngừa. (Bản dịch sơ bộ, chờ hiệu đính · 初译待校)
+
+**हिन्दी 핵심 सारांश**: Miranda v. Arizona, 384 U.S. 436 (1966), 5–4: हिरासत में पूछताछ से पहले चार चेतावनियाँ; Dickerson (2000) ने संवैधानिक दर्जा पुष्ट किया; Vega v. Tekoh (2022) इसे निवारक नियम मानता है। (प्रारंभिक अनुवाद, समीक्षा लंबित · 初译待校)
