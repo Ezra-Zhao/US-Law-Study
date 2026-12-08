@@ -267,3 +267,17 @@ Gideon द्वारा खींची गई रेखा बाद मे�
 Tiếng Việt: Quyền trong Gideon đã lật ngược Betts v. Brady (1942) và áp dụng cho các bang qua Tu chính án 14. Các mốc mở rộng cần nhớ cùng nhau: Argersinger v. Hamlin (1972) mở rộng tới tội nhẹ có phạt tù thực tế; Scott v. Illinois (1979) giới hạn ở trường hợp thực sự bị giam; Strickland v. Washington (1984) đặt chuẩn xét hỗ trợ luật sư không hiệu quả.
 
 हिन्दी: Gideon के अधिकार ने Betts v. Brady (1942) को पलटा और 14वें संशोधन द्वारा राज्यों पर लागू हुआ। विस्तार-रेखा साथ याद रखें: Argersinger v. Hamlin (1972) वास्तविक कारावास वाले दुष्कर्म तक विस्तार करता है; Scott v. Illinois (1979) वास्तविक कारावास न होने पर सीमा खींचता है; Strickland v. Washington (1984) अप्रभावी सहायता की जाँच देता है।
+
+## 补译增量（2026-12-08 06:55轮）
+
+中文核心摘要：Gideon v. Wainwright, 372 U.S. 335 (1963) 一致推翻 Betts v. Brady (1942)，认定第六修正案经第十四修正案适用于各州，重罪案件中州必须为贫困被告提供律师，Black 大法官执笔。
+
+English: Gideon v. Wainwright, 372 U.S. 335 (1963), unanimously overruled Betts v. Brady (1942) and held that the Sixth Amendment, applied to the states through the Fourteenth, requires states to provide counsel to indigent defendants in felony cases; Justice Black wrote the opinion.
+
+Español（初译待校）：Gideon v. Wainwright, 372 U.S. 335 (1963), revocó por unanimidad Betts v. Brady (1942): la Sexta Enmienda, aplicable a los estados por la Decimocuarta, obliga a proporcionar abogado a los acusados indigentes en delitos graves.
+
+한국어（初译待校）: Gideon v. Wainwright, 372 U.S. 335 (1963)는 Betts v. Brady (1942)를 만장일치로 뒤집고, 수정헌법 제14조를 통해 주에 적용되는 제6조가 중범죄 빈곤 피고인에게 변호인 제공을 요구한다고 판시했습니다.
+
+Tiếng Việt（初译待校）: Gideon v. Wainwright, 372 U.S. 335 (1963) nhất trí lật lại Betts v. Brady (1942): Tu chính án thứ Sáu, áp dụng cho các bang qua Tu chính án thứ Mười bốn, buộc các bang cung cấp luật sư cho bị cáo nghèo trong các vụ trọng tội.
+
+हिन्दी（初译待校）: Gideon v. Wainwright, 372 U.S. 335 (1963) ने सर्वसम्मति से Betts v. Brady (1942) को पलट दिया: छठा संशोधन, चौदहवें के माध्यम से राज्यों पर लागू होकर, गंभीर अपराधों में निर्धन अभियुक्तों को वकील देना राज्यों के लिए अनिवार्य करता है।
