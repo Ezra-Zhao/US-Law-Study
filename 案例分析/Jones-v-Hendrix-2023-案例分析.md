@@ -73,3 +73,36 @@ Tuyên bố: Đây là ghi chú học tập cá nhân, không phải tư vấn p
 सर्वोच्च न्यायालय ने न्यायमूर्ति Thomas द्वारा लिखित बहुमत राय में 6–3 से Jones के विरुद्ध निर्णय दिया। तर्क का धुरी-बिंदु पाठ की संरचना है: धारा 2255(h) पहले से ही स्पष्ट रूप से वे परिस्थितियाँ निर्दिष्ट करती है जिनमें दूसरा या क्रमिक आवेदन लाया जा सकता है, और वह द्वार कितना खुलेगा, यह विधायिका ने तय कर रखा है। कोई दावा (h) को संतुष्ट न करे, इसका अर्थ यह नहीं कि धारा 2255 का उपाय इसलिए «निरोध की वैधता की जाँच के लिए अपर्याप्त या अप्रभावी» (inadequate or ineffective to test the legality of detention) हो गया। खंड (e) का अपवाद खंड यह जाँचता है कि उपचार-मार्ग स्वयं टूटा है या नहीं, यह नहीं कि आवेदक का दावा वही है जिसे (h) बाहर रखता है। यदि «(h) से न निकल पाना» को «धारा 2255 अपर्याप्त या अप्रभावी है» पढ़ा जाए, तो हर दूसरा दावा धारा 2241 से घुमाया जा सकेगा, (h) का प्रमाणन-द्वार थोक में चकमा खाएगा, और दोषसिद्धियों की अंतिमता (finality) के लिए AEDPA का डिज़ाइन खोखला हो जाएगा — बहुमत ने निर्वचन से कांग्रेस के बंद किए द्वार को खुलवाने नहीं दिया। पीछे रह जाने वाली उपचार की खाली जगह वास्तविक है: Jones जैसा व्यक्ति, जिसका आचरण नए पाठ के तहत अपराध न हो, के पास बाहर निकलने का कोई न्यायिक मार्ग ही न हो; किंतु बहुमत ने स्पष्ट कहा — वह खाली जगह कांग्रेस के विधायी चुनाव का परिणाम है, और उसे केवल कांग्रेस बदल सकती है। विश्लेषण की दृष्टि से यह मामला अंतिमता और त्रुटि-सुधार के पुराने तनाव का वैधानिक निर्वचन की त्रुटियों पर खेला गया नया अंक है: संवैधानिक नियमों के भूतलक्षी सुधार के पास अभी भी (h)(2) की दरार है, जबकि वैधानिक पाठ के सुधार के पास कोई दरार नहीं। असहमतियों ने ठीक यही बिंदु उठाया: न्यायमूर्ति Sotomayor और Kagan, तथा न्यायमूर्ति Jackson, अलग-अलग असहमत हुईं, जिनकी चिंता मार्ग-विहीन निर्दोष कैदी की थी — कोई व्यक्ति ऐसे आचरण के लिए जेल में रह सकता है जिसे विधि ने कभी प्रतिबंधित ही नहीं किया, केवल इसलिए कि सुधार एक कदम देर से आया और संवैधानिक विधि के बजाय निर्वचन के रूप में आया। परीक्षा का निष्कर्ष-बिंदु: यह मामला और धारा 2255 का परीक्षा-अध्ययन एक ही सिक्के के दो पहलू हैं — अध्ययन-भाग नियम दर्ज करता है (एक अवसर, (h) की दो श्रेणियाँ, अपवाद खंड का संकरा पाठ), और यह मामला नियमों की कीमत और सीमा दर्ज करता है (अपवाद खंड (h) को निगल नहीं सकता, और खाली जगह कांग्रेस की है)। (初译待校)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं और कानूनी सलाह नहीं हैं। (初译待校)
+
+
+## 补译增量（2026-12-08 00:55轮：五语补齐核心摘要，正文原有段落未改动）
+
+### English — Core Summary
+
+Jones v. Hendrix, 599 U.S. 465 (2023), decided by the U.S. Supreme Court 6–3 in an opinion by Justice Thomas, holds that a federal prisoner whose conviction rests on a statutory reading later displaced by Rehaif v. United States, 588 U.S. 225 (2019) — which added knowledge of felon status as an element — cannot use the savings clause of 28 U.S.C. § 2255(e) to file a § 2241 habeas petition, because a change in statutory interpretation fits neither door of § 2255(h) (newly discovered evidence under (h)(1), or a new retroactive constitutional rule under (h)(2)), and failing (h) does not make § 2255 "inadequate or ineffective to test the legality of detention"; the resulting gap for prisoners who may be innocent under the current reading is Congress's choice to change, a point pressed in the separate dissents of Justices Sotomayor, Kagan, and Jackson.
+
+Personal study notes, not legal advice.
+
+### Español — resumen central (初译待校)
+
+Jones v. Hendrix, 599 U.S. 465 (2023), resuelto por la Corte Suprema de EE. UU. por 6 votos contra 3 en opinión del juez Thomas, sostiene que un preso federal cuya condena descansa en una lectura legal luego desplazada por Rehaif v. United States, 588 U.S. 225 (2019) — que añadió el conocimiento de la condición de felon como elemento — no puede usar la cláusula de excepción del 28 U.S.C. § 2255(e) para pedir habeas bajo el § 2241, porque un cambio de interpretación legal no cabe en ninguna de las dos puertas del § 2255(h) (prueba recién descubierta en el inciso (h)(1), o nueva regla constitucional retroactiva en el (h)(2)), y no cumplir el (h) no vuelve al § 2255 «inadecuado o ineficaz para examinar la legalidad de la detención»; el vacío resultante para presos que quizá sean inocentes bajo la lectura vigente es una elección que solo el Congreso puede cambiar, punto subrayado en los votos disidentes separados de las juezas Sotomayor, Kagan y Jackson. (初译待校)
+
+Notas personales de estudio, no constituyen asesoría legal. (初译待校)
+
+### 한국어 — 핵심 요약 (初译待校)
+
+Jones v. Hendrix, 599 U.S. 465 (2023)은 연방대법원이 Thomas 대법관의 의견으로 6대 3으로 선고한 판결로, Rehaif v. United States, 588 U.S. 225 (2019) — 중죄인 신분에 대한 인식을 요건으로 추가한 판결 — 에 의해 뒤집힌 법률 해석에 기대는 유죄판결을 받은 연방 수형자는 28 U.S.C. § 2255(e)의 예외 조항을 이용해 § 2241 인신보호를 신청할 수 없다고 했다. 법률 해석의 변경은 § 2255(h)의 어느 문에도 들어가지 못하고((h)(1)의 새로 발견된 증거도, (h)(2)의 소급 적용되는 새 헌법 규칙도 아님), (h)를 충족하지 못한다고 § 2255가 '구금의 적법성을 심사하기에 부적절하거나 비효율적'이 되지도 않기 때문이다. 현행 해석 아래 무죄일지 모르는 수형자에게 남는 빈틈은 의회가 바꿀 선택이며, Sotomayor, Kagan, Jackson 대법관의 각 반대 의견이 이 점을 강조했다. (初译待校)
+
+개인 학습 노트이며 법률 자문이 아닙니다. (初译待校)
+
+### Tiếng Việt — tóm tắt cốt lõi (初译待校)
+
+Jones v. Hendrix, 599 U.S. 465 (2023), do Tòa Tối cao Hoa Kỳ quyết 6–3 trong ý kiến của Thẩm phán Thomas, phán rằng một tù nhân liên bang mà bản án kết tội dựa trên một cách đọc luật sau này bị thay thế bởi Rehaif v. United States, 588 U.S. 225 (2019) — phán quyết bổ sung việc biết tình trạng felon thành một yếu tố — không thể dùng điều khoản ngoại lệ của 28 U.S.C. § 2255(e) để xin habeas theo § 2241, vì thay đổi trong giải thích luật không lọt qua cửa nào của § 2255(h) (chứng cứ mới phát hiện theo (h)(1), hay quy tắc hiến định mới có hiệu lực hồi tố theo (h)(2)), và việc không thỏa mãn (h) không làm § 2255 thành «không đầy đủ hoặc không hiệu quả để kiểm tra tính hợp pháp của việc giam giữ»; khoảng trống còn lại cho những tù nhân có thể vô tội theo cách đọc hiện hành là lựa chọn chỉ Quốc hội mới thay đổi được, điểm được nhấn mạnh trong các ý kiến bất đồng riêng của các Thẩm phán Sotomayor, Kagan và Jackson. (初译待校)
+
+Ghi chú học tập cá nhân, không phải tư vấn pháp lý. (初译待校)
+
+### हिन्दी — मूल सारांश (初译待校)
+
+Jones v. Hendrix, 599 U.S. 465 (2023), जिसे अमेरिकी सर्वोच्च न्यायालय ने न्यायमूर्ति Thomas की राय में 6–3 से तय किया, यह कहता है कि कोई संघीय कैदी, जिसकी दोषसिद्धि बाद में Rehaif v. United States, 588 U.S. 225 (2019) — जिसने felon स्थिति के ज्ञान को एक तत्व बनाया — द्वारा बदले गए वैधानिक पाठ पर टिकी हो, 28 U.S.C. § 2255(e) के अपवाद खंड का उपयोग करके § 2241 habeas नहीं माँग सकता, क्योंकि वैधानिक निर्वचन में परिवर्तन § 2255(h) के किसी द्वार में नहीं आता ((h)(1) का नव-खोजा गया साक्ष्य भी नहीं, (h)(2) का भूतलक्षी नया संवैधानिक नियम भी नहीं), और (h) को संतुष्ट न करना § 2255 को «निरोध की वैधता की जाँच के लिए अपर्याप्त या अप्रभावी» नहीं बनाता; वर्तमान पाठ के तहत निर्दोष हो सकने वाले कैदियों के लिए रह जाने वाली खाली जगह कांग्रेस के बदलने का चुनाव है, जिस बिंदु को न्यायमूर्ति Sotomayor, Kagan और Jackson की अलग-अलग असहमतियों ने उठाया। (初译待校)
+
+ये व्यक्तिगत अध्ययन नोट्स हैं और कानूनी सलाह नहीं हैं। (初译待校)

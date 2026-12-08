@@ -73,3 +73,36 @@ Tuyên bố: Đây là ghi chú học tập cá nhân, không phải tư vấn p
 बहुमत का नियम एक वाक्य में सिमटता है: आवेदक का प्रारंभिक भार केवल इंगित करना (pointing out) है — यह पहचानना कि गैर-आवेदक के पास उस तत्व पर साक्ष्य की कमी है जिसका प्रमाण-भार उस पर है — और यह इंगित करना ही आवेदक के प्रस्तुति-भार को पूरा कर देता है, प्रतिपक्ष के दावे को नकारने वाला सकारात्मक साक्ष्य देने की आवश्यकता नहीं है। फिर भार स्थानांतरित होता है: गैर-आवेदक अपने वाद-पत्रों के आरोपों पर, या अटकलों और तात्त्विक संदेह पर, नहीं टिक सकता, उसे विशिष्ट तथ्यों का साक्ष्य रखना होगा जो विचारण योग्य वास्तविक प्रश्न दिखाए; यदि वह ऐसा न कर सके तो संक्षिप्त निर्णय दिया जाना चाहिए। यह नियम उस वर्ष के अन्य दो निर्णयों — Anderson उसी दिन तय हुआ और Matsushita उसी वर्ष पहले तय हुआ — के साथ मिलकर 1986 की संक्षिप्त-निर्णय त्रयी बनाता है: Celotex उत्तर देता है कि भार कैसे शुरू होता है, Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986) उत्तर देता है कि साक्ष्य कितना मजबूत होना चाहिए कि वह वास्तविक विवाद गिना जाए, और Matsushita Electric Industrial Co. v. Zenith Radio Corp., 475 U.S. 574 (1986) उत्तर देता है कि अनुमानों की जाँच में न्यायालय कितनी दूर जा सकता है। इनका संयुक्त व्यावहारिक प्रभाव यह हुआ कि वादी को विचारण तक पहुँचने के लिए जो साक्ष्य-दहलीज़ पार करनी पड़ती है वह सारभूत रूप से ऊँची हो गई: खोज के बाद, जो वादी किसी आवश्यक तत्व पर विशिष्ट साक्ष्य न दे सके, उसका मामला विचारण से पहले समाप्त हो सकता है, और प्रतिवादी को पहले कोई नकारात्मक बात सिद्ध करने की आवश्यकता नहीं है। नियम के साथ आलोचनात्मक स्वर भी याद रखना चाहिए: न्यायमूर्ति Brennan के असहमति-मत ने कहा कि बहुमत ने शब्दों में तो कहा कि वह प्रमाण-भार नहीं बदल रहा, किंतु सार में उसने वह भार चुपचाप वादी पर डाल दिया — प्रतिवादी को केवल एक कमी इंगित करके वादी को अपने सारे पत्ते पहले से दिखाने पर मजबूर करने देना, व्यवहार में विचारण से पहले प्रमाण-भार का पुनः आवंटन है; असहमति ने यह चेतावनी भी दी कि यह दृष्टिकोण उन मामलों को बहुत जल्दी समाप्त कर सकता है जिनका प्रमाण अभी पूर्ण नहीं था किंतु विचारण में मजबूत हो सकता था। परीक्षा के लिए मामला तभी पूरा पढ़ा जाता है जब बहुमत और असहमति साथ रखे जाएँ: बहुमत एक कार्यशील भार-नियम देता है, और असहमति उस नियम की लागत की याद दिलाती है। प्रतिप्रेषण के बाद मामला निचले न्यायालय में आगे बढ़ा, और यह नोट उसके बाद के विवरणों को विस्तार नहीं देता। (初译待校)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं और कानूनी सलाह नहीं हैं। (初译待校)
+
+
+## 补译增量（2026-12-08 00:55轮：五语补齐核心摘要，正文原有段落未改动）
+
+### English — Core Summary
+
+Celotex Corp. v. Catrett, 477 U.S. 317 (1986), decided by the U.S. Supreme Court 5–3 in an opinion by Justice Rehnquist, holds that a summary-judgment movant under Federal Rule of Civil Procedure 56 satisfies its initial burden simply by pointing out that the nonmovant lacks evidence on an element it must prove — here, a widow's asbestos wrongful-death claim with no evidence of exposure to a Celotex product — without submitting affirmative evidence negating the claim; the nonmovant must then produce specific facts showing a genuine issue for trial. Together with Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986) and Matsushita Electric Industrial Co. v. Zenith Radio Corp., 475 U.S. 574 (1986), it forms the 1986 summary-judgment trilogy; Justice Brennan dissented, warning that the rule in substance shifts the burden of proof to plaintiffs before trial.
+
+Personal study notes, not legal advice.
+
+### Español — resumen central (初译待校)
+
+Celotex Corp. v. Catrett, 477 U.S. 317 (1986), resuelto por la Corte Suprema de EE. UU. por 5 votos contra 3 en opinión del juez Rehnquist, sostiene que quien solicita juicio sumario bajo la Regla Federal de Procedimiento Civil 56 cumple su carga inicial con solo señalar que la parte contraria carece de prueba sobre un elemento que debe probar — aquí, la demanda por muerte ilícita por asbesto de una viuda sin prueba de exposición a un producto de Celotex — sin presentar prueba afirmativa en contrario; la parte contraria debe entonces aportar hechos concretos que muestren una controversia genuina digna de juicio. Junto con Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986) y Matsushita Electric Industrial Co. v. Zenith Radio Corp., 475 U.S. 574 (1986), forma la trilogía del juicio sumario de 1986; el juez Brennan disintió advirtiendo que la regla en sustancia traslada la carga de la prueba al demandante antes del juicio. (初译待校)
+
+Notas personales de estudio, no constituyen asesoría legal. (初译待校)
+
+### 한국어 — 핵심 요약 (初译待校)
+
+Celotex Corp. v. Catrett, 477 U.S. 317 (1986)은 연방대법원이 Rehnquist 대법관의 의견으로 5대 3으로 선고한 판결로, 연방민사소송규칙 제56조의 약식판결 신청인은 상대방이 입증책임을 지는 요건 — 여기서는 Celotex 제품에 대한 노출 증거가 없는 미망인의 석면 불법사망 청구 — 에 대해 증거가 부족하다는 점을 지적하는 것만으로 초기 부담을 다하며, 주장을 부정하는 적극적 증거를 낼 필요가 없고, 그러면 상대방이 심리가 가능한 진정한 쟁점을 보이는 구체적 사실을 제시해야 한다고 했다. Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986), Matsushita Electric Industrial Co. v. Zenith Radio Corp., 475 U.S. 574 (1986)와 함께 1986년 약식판결 삼부작을 이루며, Brennan 대법관은 이 규칙이 실질적으로 재판 전에 입증책임을 원고에게 옮긴다고 반대했다. (初译待校)
+
+개인 학습 노트이며 법률 자문이 아닙니다. (初译待校)
+
+### Tiếng Việt — tóm tắt cốt lõi (初译待校)
+
+Celotex Corp. v. Catrett, 477 U.S. 317 (1986), do Tòa Tối cao Hoa Kỳ quyết 5–3 trong ý kiến của Thẩm phán Rehnquist, phán rằng bên xin phán quyết tóm tắt theo Quy tắc Tố tụng Dân sự Liên bang 56 hoàn tất gánh nặng ban đầu chỉ bằng việc chỉ ra rằng bên đối phương thiếu chứng cứ về một yếu tố mà bên đó phải chứng minh — ở đây là yêu cầu chết oan do amiăng của một góa phụ không có chứng cứ về việc tiếp xúc với sản phẩm của Celotex — mà không cần nộp chứng cứ khẳng định phủ nhận; bên đối phương sau đó phải đưa ra các sự kiện cụ thể cho thấy tồn tại vấn đề thực sự cần xét xử. Cùng với Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986) và Matsushita Electric Industrial Co. v. Zenith Radio Corp., 475 U.S. 574 (1986), vụ án tạo thành bộ ba phán quyết tóm tắt năm 1986; Thẩm phán Brennan bất đồng, cảnh báo quy tắc này về thực chất chuyển gánh nặng chứng minh sang nguyên đơn trước phiên tòa. (初译待校)
+
+Ghi chú học tập cá nhân, không phải tư vấn pháp lý. (初译待校)
+
+### हिन्दी — मूल सारांश (初译待校)
+
+Celotex Corp. v. Catrett, 477 U.S. 317 (1986), जिसे अमेरिकी सर्वोच्च न्यायालय ने न्यायमूर्ति Rehnquist की राय में 5–3 से तय किया, यह कहता है कि संघीय नागरिक प्रक्रिया नियम 56 के तहत संक्षिप्त निर्णय का आवेदक केवल यह इंगित करके अपना प्रारंभिक भार पूरा कर देता है कि गैर-आवेदक के पास उस तत्व पर साक्ष्य नहीं है जिसे उसे सिद्ध करना है — यहाँ एक विधवा का एस्बेस्टस अपकृत्य-मृत्यु दावा, जिसमें Celotex उत्पाद से संपर्क का कोई साक्ष्य नहीं था — और उसे दावे को नकारने वाला सकारात्मक साक्ष्य देने की आवश्यकता नहीं; फिर गैर-आवेदक को विशिष्ट तथ्य रखने होंगे जो विचारण योग्य वास्तविक प्रश्न दिखाएँ। Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986) और Matsushita Electric Industrial Co. v. Zenith Radio Corp., 475 U.S. 574 (1986) के साथ यह 1986 की संक्षिप्त-निर्णय त्रयी बनाता है; न्यायमूर्ति Brennan ने असहमति में चेतावनी दी कि यह नियम सार में विचारण से पहले प्रमाण-भार वादी पर डाल देता है। (初译待校)
+
+ये व्यक्तिगत अध्ययन नोट्स हैं और कानूनी सलाह नहीं हैं। (初译待校)
