@@ -232,3 +232,18 @@ Bài viết này là ghi chép học tập cá nhân, không cấu thành tư v�
   - 한국어: 적법한 몸수색 중 촉감만으로 어떤 물건이 금지 물품임이 즉시 명백하게(immediately apparent) 드러나면 압수할 수 있습니다. 그러나 Dickerson 사건에서는 경찰이 두드려 살핀 뒤 용의자의 주머니 속 물건을 그것이 마약인지 확인하려고 반복해서 쥐고 밀어 보았는데, 이는 무기 몸수색의 범위를 넘은 것으로 보아 압수가 무효가 되었습니다. 몸수색의 권한은 무기의 위험에서 나오므로, 경찰이 무기 확인이 아니라 마약 식별을 하는 순간 그 권한은 소진됩니다. (초역, 원어민 감수 대기)
   - Tiếng Việt: Trong một lần vỗ kiểm tra hợp pháp, nếu chỉ qua xúc giác mà danh tính hàng cấm của vật thể trở nên rõ ràng ngay lập tức (immediately apparent) thì có thể thu giữ; nhưng trong vụ Dickerson, cảnh sát sau khi vỗ kiểm tra đã liên tục bóp và trượt vật thể trong túi nghi phạm để xác định xem đó có phải ma túy hay không, điều này đã vượt quá phạm vi vỗ kiểm tra tìm vũ khí nên việc thu giữ bị phán vô hiệu — quyền vỗ kiểm tra xuất phát từ mối nguy hiểm của vũ khí, một khi cảnh sát chuyển sang nhận diện ma túy thay vì kiểm tra vũ khí thì thẩm quyền đã hết. (Bản dịch sơ bộ, chờ hiệu đính)
   - हिन्दी: वैध थपथपा-जाँच के दौरान यदि केवल स्पर्श से किसी वस्तु की प्रतिबंधित वस्तु के रूप में पहचान तुरंत स्पष्ट (immediately apparent) हो जाए तो उसे ज़ब्त किया जा सकता है; लेकिन Dickerson मामले में अधिकारी ने थपथपाने के बाद संदिग्ध की जेब की वस्तु को यह तय करने के लिए बार-बार दबाया और खिसकाया कि वह नशीला पदार्थ है या नहीं, जो हथियार-जाँच के दायरे से बाहर माना गया और ज़ब्ती अवैध ठहरी — थपथपा-जाँच का अधिकार हथियारों के ख़तरे से आता है, और जैसे ही अधिकारी हथियारों की जाँच के बजाय नशीले पदार्थ की पहचान करने लगे, अधिकार समाप्त हो जाता है। (प्रारंभिक अनुवाद, मूल-भाषी समीक्षा लंबित)
+
+
+## 补译增量（2026-12-08 14:55轮）
+
+中文核心摘要：Terry v. Ohio, 392 U.S. 1 (1968)，Warren 首席大法官执笔：警察基于具体可述事实形成合理怀疑（reasonable suspicion）时可短暂拦查（stop），并在有理由相信对方持有武器时对衣物外层进行拍搜（frisk）；本案侦探观察到反复踩点行为后拦查并搜出枪支，法院认定合宪。该案确立的「拦查＋拍搜」双层结构是第四修正案低门槛干预的源头。
+
+English core summary: Terry v. Ohio, 392 U.S. 1 (1968) (Warren, C.J.): on specific, articulable facts supporting reasonable suspicion, an officer may briefly stop a person and, if reasonably suspecting weapons, pat down outer clothing; the detective's observations of casing behavior justified the stop and the frisk that found guns. （初译待校）
+
+Español resumen: Terry v. Ohio, 392 U.S. 1 (1968): con hechos concretos que sustenten sospecha razonable, el agente puede detener brevemente y cachear la ropa exterior si sospecha armas. (初译待校)
+
+한국어 핵심 요약: Terry v. Ohio, 392 U.S. 1 (1968): 구체적으로 진술 가능한 사실에 근거한 합리적 의심이 있으면 경찰은 짧게 정지(stop)시키고, 무기 소지가 의심되면 겉옷을 두드려 수색(frisk)할 수 있다. (初译待校)
+
+Tiếng Việt tóm tắt: Terry v. Ohio, 392 U.S. 1 (1968): với sự kiện cụ thể tạo nghi ngờ hợp lý, cảnh sát có thể chặn dừng ngắn và vỗ khám bên ngoài quần áo nếu nghi có vũ khí. (初译待校)
+
+हिन्दी सार: Terry v. Ohio, 392 U.S. 1 (1968): ठोस तथ्यों पर आधारित उचित संदेह हो तो पुलिस संक्षेप में रोक (stop) सकती है और हथियार का संदेह हो तो बाहरी कपड़ों की तलाशी (frisk) ले सकती है। (初译待校)
