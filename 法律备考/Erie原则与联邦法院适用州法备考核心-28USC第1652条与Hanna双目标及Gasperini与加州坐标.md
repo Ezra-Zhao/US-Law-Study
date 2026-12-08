@@ -77,3 +77,13 @@ Văn bản chính cũng nêu cụ thể sự kiện của vụ Byrd: South Carol
 Tompkins मामले के तथ्य मूल पाठ में इस प्रकार दिए गए हैं: Tompkins Pennsylvania में एक ट्रेन से टकराकर घायल हुए और उन्होंने New York के संघीय न्यायालय में मुकदमा दायर किया, और विवाद का बिंदु यह था कि अतिचारी के प्रति रेलवे का सावधानी-कर्तव्य राज्य विधि का प्रश्न है या संघीय सामान्य विधि का। (प्रारंभिक अनुवाद, समीक्षा प्रतीक्षित)
 
 मूल पाठ Byrd के तथ्य भी ठोस रूप से देता है: South Carolina ने कार्य-चोट मुआवज़ा मामलों के तथ्य-प्रश्न न्यायाधीश को सौंपे थे, जूरी को नहीं, परंतु सातवें संशोधन की जूरी-विचारण व्यवस्था ने मज़बूत प्रतिपक्षी संघीय हित बनाया, इसलिए तथ्य-प्रश्न जूरी के पास ही रहे। (प्रारंभिक अनुवाद, समीक्षा प्रतीक्षित)
+
+
+## 补译增量（2026-12-08 01:55轮：五语补齐核心摘要，正文原有段落未改动）
+
+- 中文：Erie 原则以 28 U.S.C. § 1652（州法规则法）为制定法落点；Hanna 双目标为遏制论坛挑选与法律的不公平适用。
+- English: The Erie doctrine rests on 28 U.S.C. § 1652 (the Rules of Decision Act); Hanna's twin aims are discouraging forum shopping and avoiding inequitable administration of the laws.
+- Español（初译待校）：La doctrina Erie se apoya en 28 U.S.C. § 1652; los fines gemelos de Hanna son desalentar la elección oportunista de foro y evitar una administración inequitativa de las leyes.
+- 한국어（初译待校）：Erie 원칙은 28 U.S.C. § 1652에 근거하며, Hanna의 쌍둥이 목표는 포럼 쇼핑 억제와 법 적용의 불공평 방지입니다.
+- Tiếng Việt（初译待校）：Học thuyết Erie dựa trên 28 U.S.C. § 1652; mục tiêu kép của Hanna là ngăn chọn tòa có lợi và tránh áp dụng luật thiếu công bằng.
+- हिन्दी（初译待校）：Erie सिद्धांत 28 U.S.C. § 1652 पर आधारित है; Hanna के जुड़वाँ उद्देश्य फ़ोरम शॉपिंग रोकना और कानूनों के असमान प्रशासन से बचना हैं।
