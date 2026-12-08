@@ -293,3 +293,12 @@ Tách chi phí và thời gian theo từng khoản sẽ bớt nhầm lẫn: giai
 *Bài viết này là ghi chú học tập cá nhân, không phải tư vấn pháp lý; vụ việc cụ thể hãy tham vấn luật sư có giấy phép hành nghề. (bản dịch sơ bộ·待校)*
 
 *यह लेख व्यक्तिगत अध्ययन नोट है और कानूनी सलाह नहीं है; विशिष्ट मामले के लिए लाइसेंसधारी वकील से परामर्श करें। (प्रारंभिक अनुवाद·待校)*
+
+## 补译增量（2026-12-08 07:55轮）
+
+- 中文核心摘要：公证员只见证签名与身份、不保证内容真实；加州公证走州务卿任命与《政府法典》第 8200 条以下，跨国文件再走州务卿 Apostille（1961 年海牙公约）或领事认证链。
+- English: A notary witnesses signatures and identity, not the truth of contents; California notaries are commissioned under Government Code § 8200 et seq., and cross-border documents proceed to a Secretary of State Apostille under the 1961 Hague Convention or a consular legalization chain.
+- Español（初译待校）：El notario fe pública de firma e identidad, no del contenido; en California rige el Código de Gobierno § 8200 y ss., y el documento internacional sigue con la Apostilla de La Haya de 1961.
+- 한국어（初译待校）：공증인은 서명과 신분을 확인할 뿐 내용의 진실은 보증하지 않습니다. 캘리포니아 공증은 정부법전 § 8200 이하, 국제 문서는 1961년 헤이그 협약 Apostille로 이어집니다.
+- Tiếng Việt（初译待校）：Công chứng viên chỉ chứng thực chữ ký và danh tính, không bảo đảm nội dung; ở California theo Bộ luật Chính phủ § 8200 trở đi, tài liệu quốc tế tiếp tục bằng Apostille theo Công ước La Hay 1961.
+- हिन्दी（初译待校）：नोटरी केवल हस्ताक्षर व पहचान प्रमाणित करता है, सामग्री की सत्यता नहीं; कैलिफ़ोर्निया में Government Code § 8200 आदि लागू है और अंतरराष्ट्रीय दस्तावेज़ 1961 हेग Apostille से आगे बढ़ता है.
