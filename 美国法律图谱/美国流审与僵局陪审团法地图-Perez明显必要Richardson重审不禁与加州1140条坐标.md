@@ -52,3 +52,30 @@ Trasladado a California, el esqueleto federal aterriza en el artículo 1140 del 
 ---
 
 > 个人学习笔记，不构成法律建议。Personal study notes only; not legal advice. Notas personales de estudio; no constituye asesoría legal. 개인 학습 노트이며 법률 자문이 아닙니다. Ghi chú học tập cá nhân, không phải tư vấn pháp lý. व्यक्तिगत अध्ययन नोट्स हैं; यह कानूनी सलाह नहीं है।案名与引证：United States v. Perez, 22 U.S. (9 Wheat.) 579 (1824)；Arizona v. Washington, 434 U.S. 497 (1978)；Richardson v. United States, 468 U.S. 317 (1984)；Allen v. United States, 164 U.S. 492 (1896)；People v. Gainer, 19 Cal.3d 835 (1977)；California Penal Code § 1140；Federal Rule of Criminal Procedure 26.3。
+
+
+## 补译增量（2026-12-08 04:55轮）
+
+**中文（核心摘要）**
+
+核心摘要：僵局陪审团（hung jury）导致流审（mistrial）时再审不违反双重危险——United States v. Perez, 22 U.S. 579 (1824) 的「明显必要」（manifest necessity）是源头，Richardson v. United States, 468 U.S. 317 (1984) 确认僵局不终止危险、政府可再诉；加州坐标为《刑法典》第 1140 条（陪审员非经全体同意不得解散）与第 1141 条一带。
+
+**English (core summary)**
+
+Core summary: retrial after a mistrial declared for a hung jury does not violate double jeopardy — United States v. Perez, 22 U.S. 579 (1824), supplies the 'manifest necessity' source, and Richardson v. United States, 468 U.S. 317 (1984), confirms that a hung jury does not terminate jeopardy and the government may retry; California coordinates are Penal Code § 1140 (jurors may not be discharged without a verdict except by consent) and § 1141.
+
+**Español（初译待校）**
+
+Resumen: un nuevo juicio tras un juicio nulo por jurado sin veredicto no viola la doble incriminación — United States v. Perez, 22 U.S. 579 (1824), aporta la 'necesidad manifiesta', y Richardson v. United States, 468 U.S. 317 (1984), confirma que el jurado bloqueado no termina el peligro y el gobierno puede reintentar; California: Código Penal § 1140 y § 1141.
+
+**한국어（初译待校）**
+
+핵심 요약: 평결 불일치 배심으로 인한 무효재판 후의 재심은 이중위험에 반하지 않습니다. United States v. Perez, 22 U.S. 579 (1824)의 '명백한 필요성'이 원천이고, Richardson v. United States, 468 U.S. 317 (1984)는 배심 교착이 위험을 종료하지 않아 정부가 다시 기소할 수 있음을 확인했습니다. 캘리포니아 좌표는 형법전 § 1140과 § 1141입니다.
+
+**Tiếng Việt（初译待校）**
+
+Tóm tắt cốt lõi: xét xử lại sau khi phiên tòa bị hủy vì bồi thẩm đoàn bế tắc không vi phạm nguyên tắc không bị xét xử hai lần — United States v. Perez, 22 U.S. 579 (1824) đưa ra 'sự cần thiết hiển nhiên', và Richardson v. United States, 468 U.S. 317 (1984) xác nhận bồi thẩm đoàn bế tắc không chấm dứt tình trạng bị truy tố và chính phủ có thể xét xử lại; tọa độ California là Bộ luật Hình sự § 1140 và § 1141.
+
+**हिन्दी（初译待校）**
+
+मुख्य सारांश: असंगत जूरी के कारण मिस्ट्रायल के बाद पुनः मुकदमा दोहरे खतरे का उल्लंघन नहीं है — United States v. Perez, 22 U.S. 579 (1824) 'प्रकट आवश्यकता' का स्रोत है, और Richardson v. United States, 468 U.S. 317 (1984) पुष्टि करता है कि गतिरोध वाली जूरी खतरे को समाप्त नहीं करती और सरकार पुनः मुकदमा चला सकती है; कैलिफ़ोर्निया निर्देशांक दंड संहिता § 1140 और § 1141 हैं।
