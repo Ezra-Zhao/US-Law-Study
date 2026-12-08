@@ -71,3 +71,30 @@ Tuyên bố: Đây là ghi chú học tập cá nhân, không phải tư vấn p
 दूसरा चरण Mathews v. Eldridge, 424 U.S. 319 (1976) से मापा जाता है: पूर्व सुनवाई के बिना विकलांगता लाभ समाप्त करना तीन-कारक संतुलन पर बरकरार रहा — (1) प्रभावित निजी हित; (2) वर्तमान प्रक्रियाओं में गलत वंचना का जोखिम और अतिरिक्त सुरक्षा का संभावित मूल्य; (3) राजकोषीय व प्रशासनिक बोझ सहित सरकारी हित। लिखित समीक्षा और बाद की पूर्ण सुनवाई पर्याप्त थी, और निजी हित Goldberg v. Kelly, 397 U.S. 254 (1970) के निर्वाह-लाभ जितना तीव्र नहीं था; Goldberg उच्चतम बिंदु बना हुआ है। सूचना की अपनी न्यूनतम सीमा Mullane v. Central Hanover Bank, 339 U.S. 306 (1950) से आती है। समय-गणना: 2026 ऋण 1976 बराबर 50 — Mathews ढांचा आधी सदी से चल रहा है। कैलिफ़ोर्निया निर्देशांक: राज्य संविधान अनुच्छेद I, धारा 7(a) और People v. Ramirez, 25 Cal.3d 260 (1979) का समान संतुलन संघीय ढांचे के समानांतर लागू होता है। (初译待校)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं और कानूनी, कर या चिकित्सा सलाह नहीं हैं। (初译待校)
+
+
+## 补译增量（2026-12-08 05:55轮）
+
+**中文（核心摘要）**
+
+核心摘要：程序正当程序分两步——先按 Board of Regents v. Roth, 408 U.S. 564 (1972) 确认受保护的财产或自由利益来源，再按 Mathews v. Eldridge, 424 U.S. 319 (1976) 三因素（私人利益、错误剥夺风险与新增程序价值、政府利益）衡量应给程序；Goldberg v. Kelly, 397 U.S. 254 (1970) 是事前听证的高点，加州以宪法第 I 条第 7 款(a)项与 People v. Ramirez, 25 Cal.3d 260 (1979) 并行衡量。
+
+**English (core summary)**
+
+Core summary: procedural due process takes two steps — first identify a protected property or liberty interest under Board of Regents v. Roth, 408 U.S. 564 (1972), then measure the process due under the three Mathews v. Eldridge, 424 U.S. 319 (1976) factors (private interest, risk of erroneous deprivation and value of added safeguards, government interest); Goldberg v. Kelly, 397 U.S. 254 (1970) is the pre-termination-hearing high point, and California balances in parallel under article I, section 7(a) and People v. Ramirez, 25 Cal.3d 260 (1979).
+
+**Español（初译待校）**
+
+Resumen: el debido proceso procedimental sigue dos pasos — primero, un interés protegido según Roth (1972); después, la ponderación de tres factores de Mathews (1976); Goldberg (1970) es el punto alto de audiencia previa, y California pondera en paralelo con Ramirez (1979).
+
+**한국어（初译待校）**
+
+핵심 요약: 절차적 적법절차는 두 단계입니다. Roth(1972)로 보호 이익의 원천을 확인하고, Mathews(1976)의 세 요소로 필요한 절차를 가늠합니다. Goldberg(1970)는 사전 청문의 고점이며, 캘리포니아는 Ramirez(1979)로 병행衡量합니다.
+
+**Tiếng Việt（初译待校）**
+
+Tóm tắt cốt lõi: thủ tục tố tụng hợp lệ gồm hai bước — xác định lợi ích được bảo vệ theo Roth (1972), rồi cân đo thủ tục theo ba yếu tố Mathews (1976); Goldberg (1970) là điểm cao của điều trần trước, và California cân đo song song theo Ramirez (1979).
+
+**हिन्दी（初译待校）**
+
+मुख्य सारांश: प्रक्रियात्मक विधिवत प्रक्रिया दो चरणों की है — पहले Roth (1972) के तहत संरक्षित हित पहचानें, फिर Mathews (1976) के तीन कारकों से देय प्रक्रिया मापें; Goldberg (1970) पूर्व-सुनवाई का उच्च बिंदु है, और कैलिफ़ोर्निया Ramirez (1979) से समानांतर संतुलन करता है。
