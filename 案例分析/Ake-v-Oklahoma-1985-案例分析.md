@@ -103,3 +103,18 @@ Các giới hạn cũng nằm trong bản án. Thứ nhất, quyền có cửa: 
 सीमाएँ भी निर्णय में हैं। पहली, अधिकार का द्वार है: प्रारंभिक प्रदर्शन न हो तो दायित्व नहीं। दूसरी, देय सहायता है, चयन नहीं: प्रतिवादी विशेषज्ञ नामित नहीं कर सकता, न कई विशेषज्ञ माँग सकता है। तीसरी, न्यायालय ने यह नहीं कहा कि हर विषय और हर मामला उसी नियम से चलेगा; उसने केवल वह खाना तय किया जहाँ मानसिक स्थिति मुद्दा है और विषय मनोचिकित्सा है, बाद के विस्तार खाने-दर-खाने लड़ने होंगे। न्यायमूर्ति Rehnquist अकेले असहमत हुए; उन्हें आशंका थी कि बहुमत ने देय प्रक्रिया को बिना किनारे वाली विशेषज्ञ-बिल बना दिया है, जो सार्वजनिक धन और विचारण-प्रबंधन पर बोझ डालेगा। प्रारंभिक प्रदर्शन का द्वार उस चिंता का अधिकांश उत्तर है: द्वार न खुले तो बिल आता ही नहीं। इकतालीस वर्ष बाद भी (2026 − 1985 = 41) यह मामला निर्धन प्रतिवादी की विशेषज्ञ-सहायता का पहला उद्धरण है; McWilliams v. Dunn, 582 U.S. 183 (2017) ने बाद में एक खाना और जोड़ा — दिया गया विशेषज्ञ बचाव पक्ष का अपना होना चाहिए, न्यायालय का तटस्थ परीक्षक गिना नहीं जाता।
 
 *ये व्यक्तिगत अध्ययन नोट हैं, कानूनी सलाह नहीं। (初译待校)*
+
+
+## 补译增量（2026-12-08 13:55轮）·六语核心摘要
+
+中文：Ake v. Oklahoma, 470 U.S. 68 (1985)：贫困刑事被告人当精神状态是关键议题时，州须提供精神科专家协助辩护，正当程序三因素权衡（Mathews 框架）下私人利益与错误风险压过州的财政负担。
+
+English: Ake v. Oklahoma, 470 U.S. 68 (1985): when an indigent defendant's sanity is a significant factor, due process requires the state to provide a psychiatric expert for the defense; the Mathews balance favors the private interest and risk of error over the state's fiscal burden.
+
+Español（初译待校）: Ake v. Oklahoma, 470 U.S. 68 (1985): si la salud mental del acusado indigente es un factor significativo, el debido proceso exige que el estado proporcione un perito psiquiatra a la defensa.
+
+한국어（初译待校）: Ake v. Oklahoma, 470 U.S. 68 (1985): 빈곤한 피고인의 정신상태가 핵심 쟁점일 때, 주는 변호를 위한 정신과 전문가를 제공해야 하며, Mathews 형량에서 사적 이익과 오류 위험이 주의 재정 부담에 앞섭니다.
+
+Tiếng Việt（初译待校）: Ake v. Oklahoma, 470 U.S. 68 (1985): khi tình trạng tâm thần của bị cáo nghèo là yếu tố quan trọng, thủ tục tố tụng hợp lệ đòi hỏi tiểu bang cung cấp chuyên gia tâm thần cho phía bào chữa.
+
+हिन्दी（初译待校）: Ake v. Oklahoma, 470 U.S. 68 (1985): जब निर्धन अभियुक्त की मानसिक स्थिति महत्वपूर्ण कारक हो, तो उचित प्रक्रिया के तहत राज्य को बचाव के लिए मनोचिकित्सा विशेषज्ञ देना होगा।
