@@ -66,3 +66,17 @@ Tiếng Việt (初译待校): Cần đặt kỳ vọng cho đúng ngay từ đ�
 Tiếng Việt (初译待校): Khi một bên cha mẹ đã qua đời, nếu người cha hoặc mẹ còn sống lấy tranh chấp thăm nom làm lý do để cắt đứt lâu dài mối liên hệ giữa trẻ và thân nhân của người đã mất, thì Điều 3102 của Bộ luật Gia đình chính là ô được thiết kế cho tình huống đó. Và ở bước đầu tiên của Điều 3104 — việc công nhận mối gắn bó tình cảm (bond) — sự thật rằng trẻ vốn sống chung với ông bà hoặc được ông bà chăm sóc lâu dài có trọng lượng rất lớn. Vì vậy, hồ sơ xin thăm nom không nên chỉ viết nỗi nhớ, mà phải viết thật và chi tiết lịch sử chung sống: hồ sơ sống chung, đưa đón và chăm sóc. (初译待校)
 
 हिन्दी (初译待校): यदि किसी माता-पिता का निधन हो गया हो और जीवित माता-पिता भेंट-विवाद के कारण बच्चे और मृतक पक्ष के संबंधियों के बीच संपर्क लंबे समय तक काट दें, तो परिवार संहिता § 3102 ठीक ऐसी स्थिति के लिए बना खाना है। और § 3104 के पहले चरण — भावनात्मक बंधन (bond) की पहचान — में यह तथ्य भारी पड़ता है कि बच्चा मूलतः दादा-दादी/नाना-नानी के साथ रहता था या लंबे समय से उन्हीं की देखभाल में था। इसलिए आवेदन सामग्री में केवल विरह नहीं लिखना चाहिए, बल्कि साथ रहने का वास्तविक इतिहास विस्तार से लिखना चाहिए: साथ रहने, लाने-ले जाने और देखभाल के रिकॉर्ड। (初译待校)
+
+## 2026-12-07 补译增量（韩/越/印）
+
+### 한국어 (초역 대기)
+
+보충 두 가지. 첫째, 가족법 제3104조의 독립 신청은 조부모와 아이 사이에 이미 형성된 관계와 정서적 유대가 먼저 인정되어야 합니다. 둘째, 부모 양쪽이 모두 면접에 반대하면 면접이 아이의 최상의 이익에 맞지 않는다는 반박 가능한 추정이 작용합니다.
+
+### Tiếng Việt (bản dịch sơ bộ)
+
+Bổ sung hai điểm. Thứ nhất, đơn độc lập theo điều 3104 Bộ luật Gia đình trước hết đòi hỏi công nhận mối quan hệ và gắn bó tình cảm đã hình thành giữa ông bà và trẻ. Thứ hai, nếu cả hai cha mẹ đều phản đối việc thăm nom, sẽ có suy đoán có thể bác bỏ rằng việc thăm nom không phù hợp với lợi ích tốt nhất của trẻ.
+
+### हिन्दी (प्रारंभिक अनुवाद)
+
+दो पूरक बिंदु। पहला, Family Code धारा 3104 के स्वतंत्र आवेदन में पहले यह मानना आवश्यक है कि दादा-दादी/नाना-नानी और बच्चे के बीच पहले से बना संबंध और भावनात्मक बंधन मौजूद है। दूसरा, यदि दोनों माता-पिता मुलाकात का विरोध करते हैं, तो यह खंडनीय अनुमान लागू होता है कि मुलाकात बच्चे के सर्वोत्तम हित में नहीं है।

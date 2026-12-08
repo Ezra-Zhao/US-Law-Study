@@ -1,0 +1,60 @@
+# 在美国离婚后想带孩子搬到外州怎么办：加州《家庭法典》第 7501 条迁居推定、Burgess 与 LaMusga 最佳利益复审及 UCCJEA 坐标
+
+## 这篇讲什么
+
+- 只讲离婚或监护判决之后、直接抚养孩子的一方想搬家（move-away）这一种情形：先看第 7501 条给的推定起点，再看对方反对时法院怎样用 Burgess 与 LaMusga 两案复审，最后落到跨州管辖的 UCCJEA。
+- 先搬走再补手续是最常见的错误：对方可以申请命令把孩子带回或临时改判监护，顺序永远是先申请、后搬家。
+
+## 一、起点是第 7501 条的推定权利，Burgess 说不必先过一场最佳利益听证
+
+### 中文
+
+加州《家庭法典》第 7501(a) 条写明：有权获得孩子监护的一方父母，有权决定孩子的居住地；但第 7501(b) 条同时保留法院的权力——如果搬迁会损害孩子的权利或福利，法院可以发布命令阻止。1996 年的 In re Marriage of Burgess, 13 Cal.4th 25 把这条推定落了地：有实际主要抚养的一方有一个推定的迁居权，法院不必仅因对方反对就先办一场全面的「最佳利益」听证；想拦下搬家的一方，要先拿出搬迁会给孩子造成损害（detriment）的初步证据。换句话说，举证的启动责任在反对搬家的一方，而不是要求搬家的一方先自证搬家对孩子最好。但推定不等于通行证：共同法律监护、判决书里的搬迁通知条款、以及对方及时提出的申请，都会把案件送进下一层的复审。
+
+### English
+
+California Family Code section 7501(a) states that a parent entitled to custody of a child has the right to determine the child's residence, while section 7501(b) preserves the court's power to restrain a relocation that would prejudice the rights or welfare of the child. In re Marriage of Burgess, 13 Cal.4th 25 (1996), put that presumption into practice: a parent with primary physical custody has a presumptive right to relocate, and the court need not hold a full best-interest hearing merely because the other parent objects; the parent opposing the move must first make a threshold showing that the relocation will be detrimental to the child. In other words, the initial burden sits with the parent resisting the move, not with the relocating parent proving the move is affirmatively best. But a presumption is not a pass: joint legal custody, notice clauses written into the judgment, and a timely application by the other parent all push the case into the next layer of review.
+
+### Español (初译待校)
+
+El artículo 7501(a) del Código de Familia de California establece que el progenitor con derecho a la custodia tiene derecho a determinar la residencia del menor, mientras que el 7501(b) reserva al tribunal la facultad de impedir una mudanza que perjudique los derechos o el bienestar del niño. In re Marriage of Burgess, 13 Cal.4th 25 (1996), concretó esa presunción: el progenitor con custodia física principal tiene un derecho presunto a mudarse, y el tribunal no debe celebrar una audiencia completa de «mejor interés» solo porque el otro progenitor se oponga; quien se opone debe primero mostrar de forma preliminar que la mudanza será perjudicial (detriment) para el niño. La carga inicial recae así en quien resiste la mudanza. Pero la presunción no es un pase libre: la custodia legal conjunta, las cláusulas de aviso del fallo y una solicitud oportuna del otro progenitor llevan el caso a la siguiente capa de revisión.
+
+### 한국어 (초역 대기)
+
+캘리포니아 가족법 제7501조(a)는 양육권을 가진 부모에게 자녀의 거주지를 정할 권리를 주고, 제7501조(b)는 이주가 자녀의 권리나 복지를 해칠 경우 법원이 이를 막을 명령을 내릴 권한을 유보합니다. In re Marriage of Burgess, 13 Cal.4th 25 (1996)는 이 추정을 실행에 옮겼습니다. 주된 실제 양육권을 가진 부모에게는 이주할 추정적 권리가 있고, 상대방이 반대한다는 이유만으로 법원이 전면적인 «최선의 이익» 심리를 열 필요는 없으며, 이주를 막으려는 쪽이 먼저 이주가 자녀에게 해(detriment)가 된다는 예비적 소명을 해야 합니다. 즉 초기 입증 부담은 이주하는 쪽이 아니라 반대하는 쪽에 있습니다. 다만 추정은 통행증이 아닙니다. 공동 법적 양육권, 판결문에 적힌 이주 통지 조항, 상대방의 적시 신청은 사건을 다음 단계 심사로 밀어 넣습니다.
+
+### Tiếng Việt (bản dịch sơ bộ)
+
+Điều 7501(a) Bộ luật Gia đình California quy định cha/mẹ có quyền nuôi con có quyền quyết định nơi cư trú của trẻ, trong khi điều 7501(b) giữ cho tòa án quyền ngăn chặn việc dời chỗ nếu gây phương hại đến quyền lợi hay phúc lợi của trẻ. Vụ In re Marriage of Burgess, 13 Cal.4th 25 (1996) đã cụ thể hóa suy đoán này: cha/mẹ có quyền nuôi dưỡng thực tế chính có quyền được suy đoán là được dời chỗ, và tòa không cần mở một phiên điều trần toàn diện về «lợi ích tốt nhất» chỉ vì phía còn lại phản đối; người phản đối phải trước hết đưa ra chứng cứ sơ bộ rằng việc dời chỗ sẽ gây hại (detriment) cho trẻ. Nói cách khác, gánh nặng ban đầu nằm ở phía chống lại việc dời chỗ. Nhưng suy đoán không phải giấy thông hành: quyền nuôi pháp lý chung, điều khoản thông báo trong bản án và đơn kịp thời của phía còn lại đều đẩy vụ việc sang lớp xét lại tiếp theo.
+
+### हिन्दी (प्रारंभिक अनुवाद)
+
+California Family Code धारा 7501(a) कहती है कि जिस माता-पिता को बच्चे की custody का अधिकार है, उसे बच्चे का निवास तय करने का अधिकार है, जबकि धारा 7501(b) न्यायालय को यह शक्ति सुरक्षित रखती है कि वह ऐसे स्थानांतरण को रोक सके जो बच्चे के अधिकारों या कल्याण के लिए हानिकारक हो। In re Marriage of Burgess, 13 Cal.4th 25 (1996) ने इस अनुमान को व्यवहार में उतारा: प्राथमिक वास्तविक custody वाले माता-पिता को स्थानांतरित होने का अनुमानित अधिकार है, और केवल दूसरे माता-पिता के विरोध पर न्यायालय को पूर्ण «सर्वोत्तम हित» सुनवाई करने की आवश्यकता नहीं; विरोध करने वाले को पहले यह प्रारंभिक रूप से दिखाना होगा कि स्थानांतरण बच्चे के लिए हानिकारक (detriment) होगा। अर्थात प्रारंभिक बोझ विरोध करने वाले पर है। लेकिन अनुमान पास नहीं है: संयुक्त कानूनी custody, निर्णय में लिखी सूचना-शर्तें और दूसरे पक्ष का समय पर आवेदन, मामले को समीक्षा की अगली परत में ले जाते हैं।
+
+## 二、对方过了损害门槛，就进 LaMusga 的最佳利益复审；跨州还要过 UCCJEA
+
+### 中文
+
+2004 年的 In re Marriage of LaMusga, 32 Cal.4th 1072 补上了第二层：当不搬家的一方既证明了搬迁对孩子有损害、又证明情况已有变化时，法院要重新按最佳利益评估监护安排。LaMusga 列的因素包括：孩子与父母双方关系的性质与数量、搬迁距离、孩子年龄、搬家理由、现有监护安排的稳定性、以及搬家后探视能否现实地延续。程序上，想搬的一方应先按判决书的通知条款书面通知对方，没有条款也应尽早书面告知并提出修改监护与探视的申请（Request for Order），不要先斩后奏。跨州层面看 UCCJEA（加州《家庭法典》第 3400 条以下）：初始监护管辖原则上归孩子的「本州」（home state，第 3402(g) 条指起诉前紧接的六个月孩子与父母一方共同生活的州），第 3421 条定初始管辖、第 3422 条定已作判决州的排他持续管辖；联邦《父母绑架预防法》（PKPA，28 U.S.C. § 1738A）要求各州对符合条件的他州监护判决给予完全诚信与信用。搬家前把新州的入学、医疗与探视执行安排一并写进申请，胜算远高于只讲自己的工作机会。
+
+### English
+
+In re Marriage of LaMusga, 32 Cal.4th 1072 (2004), added the second layer: when the non-relocating parent shows both detriment to the child and changed circumstances, the court re-evaluates the custody arrangement under the best-interest standard. The LaMusga factors include the nature and amount of the child's contact with each parent, the distance of the move, the child's age, the reasons for the move, the stability of the existing arrangement, and whether visitation can realistically continue after the move. Procedurally, the relocating parent should give written notice under any notice clause in the judgment, and in any event should notify early in writing and file a Request for Order to modify custody and visitation — never move first and paper it later. Across state lines the UCCJEA (California Family Code sections 3400 et seq.) governs: initial jurisdiction generally belongs to the child's home state (section 3402(g): the state where the child lived with a parent for the six consecutive months immediately before the filing), with section 3421 setting initial jurisdiction and section 3422 giving the decree state exclusive, continuing jurisdiction. The federal Parental Kidnapping Prevention Act (PKPA, 28 U.S.C. section 1738A) requires states to give full faith and credit to qualifying sister-state custody determinations. Applications that attach the new state's schooling, medical, and visitation-enforcement plan fare far better than applications that argue only the parent's job opportunity.
+
+### Español (初译待校)
+
+In re Marriage of LaMusga, 32 Cal.4th 1072 (2004), añadió la segunda capa: cuando el progenitor que no se muda demuestra perjuicio para el niño y un cambio de circunstancias, el tribunal reevalúa la custodia bajo el estándar del mejor interés. Los factores de LaMusga incluyen la naturaleza y cantidad del contacto del niño con cada progenitor, la distancia de la mudanza, la edad del niño, los motivos, la estabilidad del arreglo actual y si las visitas pueden continuar realistamente. En el procedimiento, quien se muda debe avisar por escrito según la cláusula del fallo y, en todo caso, notificar temprano y presentar una Request for Order para modificar custodia y visitas: nunca mudarse primero y regularizar después. Entre estados rige la UCCJEA (Código de Familia, artículos 3400 y siguientes): la jurisdicción inicial corresponde en general al «estado de origen» del niño (artículo 3402(g): donde vivió con un progenitor los seis meses consecutivos previos a la demanda), el artículo 3421 fija la jurisdicción inicial y el 3422 otorga jurisdicción exclusiva y continua al estado que dictó el fallo. La ley federal PKPA (28 U.S.C. § 1738A) exige dar plena fe y crédito a las decisiones de custodia de otros estados que cumplan los requisitos. Las solicitudes que adjuntan el plan de escuela, salud y ejecución de visitas en el nuevo estado prosperan mucho más que las que solo alegan la oportunidad laboral del progenitor.
+
+### 한국어 (초역 대기)
+
+In re Marriage of LaMusga, 32 Cal.4th 1072 (2004)는 두 번째 층을 보탰습니다. 이주하지 않는 쪽이 자녀에 대한 해와 사정 변경을 모두 보이면, 법원은 최선의 이익 기준으로 양육 배치를 다시 평가합니다. LaMusga 요소에는 자녀와 각 부모의 접촉의 성격과 양, 이주 거리, 자녀의 나이, 이주 이유, 기존 배치의 안정성, 이주 후 면접교섭이 현실적으로 이어질 수 있는지가 포함됩니다. 절차적으로는 판결문의 통지 조항에 따라 서면 통지를 하고, 조항이 없어도 일찍 서면으로 알린 뒤 양육·면접교섭 변경 신청(Request for Order)을 내야 하며, 먼저 이사하고 나중에 서류를 맞추는 일은 절대 금물입니다. 주를 넘나드는 문제는 UCCJEA(가족법 제3400조 이하)가 다스립니다. 최초 관할은 원칙적으로 자녀의 «본주(home state)»(제3402(g)조: 신청 직전 6개월 연속 자녀가 부모와 함께 산 주)에 있고, 제3421조가 최초 관할을, 제3422조가 판결 주의 배타적·계속적 관할을 정합니다. 연방 부모 납치 방지법(PKPA, 28 U.S.C. § 1738A)은 요건을 갖춘 타주 양육 판결에 완전한 신뢰와 신용을 부여하도록 요구합니다. 새 주의 입학·의료·면접교섭 집행 계획을 신청에 함께 붙이는 쪽이, 부모 본인의 일자리 기회만 주장하는 쪽보다 훨씬 유리합니다.
+
+### Tiếng Việt (bản dịch sơ bộ)
+
+Vụ In re Marriage of LaMusga, 32 Cal.4th 1072 (2004) bổ sung lớp thứ hai: khi phía không dời chỗ chứng minh được cả thiệt hại cho trẻ lẫn hoàn cảnh đã thay đổi, tòa sẽ đánh giá lại arrangement nuôi con theo chuẩn lợi ích tốt nhất. Các yếu tố LaMusga gồm tính chất và mức độ tiếp xúc của trẻ với mỗi cha/mẹ, khoảng cách dời chỗ, tuổi của trẻ, lý do dời chỗ, tính ổn định của arrangement hiện tại, và việc thăm nom có thể thực tế tiếp tục sau khi dời chỗ hay không. Về thủ tục, phía muốn dời chỗ nên thông báo bằng văn bản theo điều khoản trong bản án, và dù thế nào cũng nên báo sớm bằng văn bản và nộp Request for Order để sửa đổi quyền nuôi và thăm nom — tuyệt đối không dời đi trước rồi hợp thức hóa sau. Ở cấp liên bang giữa các bang, UCCJEA (Bộ luật Gia đình, các điều từ 3400) điều chỉnh: thẩm quyền ban đầu thường thuộc «bang nhà» của trẻ (điều 3402(g): bang nơi trẻ sống cùng cha/mẹ trong sáu tháng liên tiếp ngay trước khi nộp đơn), điều 3421 định thẩm quyền ban đầu và điều 3422 cho bang đã ra bản án thẩm quyền độc quyền, liên tục. Đạo luật liên bang PKPA (28 U.S.C. § 1738A) yêu cầu các bang công nhận đầy đủ các phán quyết nuôi con đủ điều kiện của bang khác. Hồ sơ kèm theo kế hoạch học tập, y tế và thi hành thăm nom ở bang mới có cơ hội thành công cao hơn hẳn hồ sơ chỉ nêu cơ hội việc làm của cha/mẹ.
+
+### हिन्दी (प्रारंभिक अनुवाद)
+
+In re Marriage of LaMusga, 32 Cal.4th 1072 (2004) ने दूसरी परत जोड़ी: जब न स्थानांतरित होने वाला माता-पिता बच्चे को हानि और बदली हुई परिस्थितियाँ दोनों दिखा दे, तो न्यायालय सर्वोत्तम हित मानक के तहत custody व्यवस्था का पुनर्मूल्यांकन करता है। LaMusga कारकों में बच्चे का प्रत्येक माता-पिता से संपर्क की प्रकृति और मात्रा, स्थानांतरण की दूरी, बच्चे की आयु, स्थानांतरण के कारण, मौजूदा व्यवस्था की स्थिरता, और क्या स्थानांतरण के बाद मुलाकात वास्तविक रूप से जारी रह सकती है, शामिल हैं। प्रक्रिया की दृष्टि से, स्थानांतरित होने वाले को निर्णय की सूचना-शर्त के अनुसार लिखित सूचना देनी चाहिए, और हर हाल में जल्दी लिखित रूप से बताकर custody व मुलाकात में संशोधन के लिए Request for Order दाखिल करना चाहिए — पहले चले जाना और बाद में कागज़ बनाना कभी नहीं। राज्यों के बीच UCCJEA (Family Code धारा 3400 और आगे) लागू होता है: प्रारंभिक अधिकार-क्षेत्र सामान्यतः बच्चे के «गृह राज्य» (home state, धारा 3402(g): वह राज्य जहाँ बच्चा दाखिले से ठीक पहले लगातार छह महीने माता-पिता के साथ रहा) का होता है, धारा 3421 प्रारंभिक अधिकार-क्षेत्र और धारा 3422 निर्णय देने वाले राज्य को अनन्य, सतत अधिकार-क्षेत्र देती है। संघीय PKPA (28 U.S.C. § 1738A) राज्यों से कहता है कि वे अन्य राज्यों के योग्य custody निर्णयों को पूर्ण विश्वास और मान्यता दें। जो आवेदन नए राज्य की स्कूली शिक्षा, चिकित्सा और मुलाकात-प्रवर्तन योजना साथ जोड़ते हैं, वे केवल माता-पिता के नौकरी के अवसर का तर्क देने वालों की तुलना में कहीं बेहतर करते हैं।
+
+> 个人学习笔记，不构成法律建议。来源：加州《家庭法典》第 7501 条、第 3400 条以下（UCCJEA）与第 3402(g)、3421、3422 条；In re Marriage of Burgess, 13 Cal.4th 25 (1996)；In re Marriage of LaMusga, 32 Cal.4th 1072 (2004)；28 U.S.C. § 1738A（PKPA）。Personal study notes, not legal advice.
