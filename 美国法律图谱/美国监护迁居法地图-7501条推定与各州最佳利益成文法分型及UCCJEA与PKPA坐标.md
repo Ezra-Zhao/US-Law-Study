@@ -58,3 +58,26 @@ Dù mô hình thực chất nào áp dụng, thẩm quyền giữa các bang đ�
 जो भी सारभूत मॉडल लागू हो, अंतर-राज्य अधिकार-क्षेत्र एक ही ढाँचे का पालन करता है। UCCJEA को Massachusetts को छोड़कर हर राज्य ने अपनाया है (California संस्करण Family Code धारा 3400 और आगे में है): धारा 3421 प्रारंभिक अधिकार-क्षेत्र बच्चे के गृह राज्य (धारा 3402(g), दाखिले से ठीक पहले लगातार छह महीने निवास) को देती है, और गृह राज्य न होने पर ही महत्वपूर्ण-संपर्क जैसे वैकल्पिक आधार काम करते हैं; धारा 3422 निर्णय देने वाले राज्य में अनन्य, सतत अधिकार-क्षेत्र तब तक रखती है जब तक उस राज्य का न्यायालय संपर्क टूटा न घोषित करे; धारा 3427 असुविधाजनक मंच के आधार पर इनकार की गुंजाइश देती है। संघीय स्तर पर PKPA (28 U.S.C. § 1738A) जुड़ता है: उसके अधिकार-क्षेत्रीय मानदंडों पर खरा अन्य राज्य का custody निर्णय बाकी राज्यों द्वारा लागू किया जाना चाहिए और बदला नहीं जा सकता। इसलिए व्यावहारिक निर्देशांक स्पष्ट हैं: स्थानांतरण का विवाद पहले निर्णय वाले राज्य में लड़ें और अनुमति या नए आदेश के बाद ही जाएँ; नए राज्य में नई कार्यवाही शुरू करने से ऐसा आदेश मिलेगा जिसे निर्णय वाला राज्य मानने को बाध्य नहीं, और यह अवमानना भी हो सकती है। California निर्देशांक: धारा 7501 (सारभूत अनुमान), धारा 3400 और आगे (अधिकार-क्षेत्र ढाँचा), और Burgess/LaMusga (समीक्षा सीढ़ी)।
 
 > 个人学习笔记，不构成法律建议。来源：加州《家庭法典》第 7501、3402(g)、3421、3422、3427 条；In re Marriage of Burgess, 13 Cal.4th 25 (1996)；In re Marriage of LaMusga, 32 Cal.4th 1072 (2004)；28 U.S.C. § 1738A（PKPA）；UCCJEA 全国采纳情况（统一法委员会）。Personal study notes, not legal advice.
+
+
+## 补译增量（2026-12-08 03:55轮：五语补齐核心摘要，正文原有段落未改动）
+
+**English**
+
+Core restatement: interstate custody jurisdiction runs on the UCCJEA — 'child custody proceeding' is defined at California Family Code § 3402(g), initial jurisdiction at § 3421, continuing exclusive jurisdiction at § 3422, and inconvenient-forum analysis at § 3427 — while the federal PKPA, 28 U.S.C. § 1738A, overlays full faith and credit for custody determinations across state lines.
+
+**Español（初译待校）**
+
+Reformulación central: la jurisdicción interestatal de custodia se rige por la UCCJEA — la definición de procedimiento de custodia está en el Código de Familia de California § 3402(g), la jurisdicción inicial en § 3421, la jurisdicción exclusiva continua en § 3422 y el foro inconveniente en § 3427 — mientras la PKPA federal, 28 U.S.C. § 1738A, superpone plena fe y crédito a las decisiones de custodia entre estados.
+
+**한국어（初译待校）**
+
+핵심 재진술: 주간 양육권 관할은 UCCJEA로 운용됩니다. '양육 절차'의 정의는 캘리포니아 가족법전 § 3402(g), 최초 관할은 § 3421, 계속적 전속 관할은 § 3422, 불편한 법정지 분석은 § 3427에 있고, 연방 PKPA(28 U.S.C. § 1738A)는 양육 결정에 대한 완전한 신뢰와 신용을 그 위에 얹습니다.
+
+**Tiếng Việt（初译待校）**
+
+Tóm lược cốt lõi: thẩm quyền giám hộ liên bang vận hành theo UCCJEA — định nghĩa «thủ tục giám hộ trẻ em» tại Bộ luật Gia đình California § 3402(g), thẩm quyền ban đầu tại § 3421, thẩm quyền độc quyền tiếp diễn tại § 3422, và phân tích diễn đàn bất tiện tại § 3427 — trong khi PKPA liên bang, 28 U.S.C. § 1738A, phủ lớp tin cậy đầy đủ lên các quyết định giám hộ giữa các bang.
+
+**हिन्दी（初译待校）**
+
+मूल पुनर्कथन: अंतर्राज्यीय अभिरक्षा क्षेत्राधिकार UCCJEA से चलता है — 'बाल अभिरक्षा कार्यवाही' की परिभाषा कैलिफ़ोर्निया परिवार संहिता § 3402(g) में, प्रारंभिक क्षेत्राधिकार § 3421 में, निरंतर अनन्य क्षेत्राधिकार § 3422 में और असुविधाजनक मंच विश्लेषण § 3427 में है — जबकि संघीय PKPA, 28 U.S.C. § 1738A, राज्यों के पार अभिरक्षा निर्णयों को पूर्ण विश्वास और मान्यता की परत देता है।
