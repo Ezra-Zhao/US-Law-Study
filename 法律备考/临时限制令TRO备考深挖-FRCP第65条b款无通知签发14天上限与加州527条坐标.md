@@ -73,3 +73,18 @@ Tuyên bố: Đây là ghi chú học tập cá nhân, không phải tư vấn p
 नियम 65(b)(2) हर TRO पर 14-दिन की घड़ी लगाता है: आदेश में समाप्ति का समय लिखना होगा, जारी होने के 14 दिनों से बाद नहीं, और विस्तार केवल उचित कारण से समान अवधि के लिए, या प्रतिबंधित पक्ष की सहमति से अधिक अवधि के लिए हो सकता है, कारण अभिलेख में दर्ज करने होंगे। घड़ी खत्म होने पर बैटन प्रारंभिक निषेधाज्ञा को जाता है: नियम 65(b)(3) के तहत एकपक्षीय TRO के बाद निषेधाज्ञा प्रस्ताव की सुनवाई यथाशीघ्र तय होनी चाहिए और उसे अन्य मामलों पर प्राथमिकता मिलती है; यदि आवेदक आगे न बढ़े तो विपक्षी दो दिन की सूचना पर विघटन माँग सकता है। प्रतिबंधित पक्ष भी असहाय नहीं — नियम 65(b)(4) उसे दो दिन की सूचना पर उपस्थित होकर विघटन या संशोधन माँगने देता है, और न्यायालय को शीघ्र सुनकर निर्णय करना होता है। स्मरण-सूत्र: TRO छोटा, तत्काल और कागज़ पर होता है — 14-दिन की सीमा, एकपक्षीय गति, और हर तत्व दस्तावेज़ में। कैलिफ़ोर्निया निर्देशांक: सिविल प्रक्रिया संहिता धारा 527 की अपनी व्यवस्था है — राज्य-न्यायालय TRO भी आपातकालीन एकपक्षीय राहत है जिसमें कारण-दिखाओ सुनवाई अल्प अवधि में तय होती है, जबकि प्रारंभिक निषेधाज्ञा सूचित व सुनी गई प्रक्रिया में लौटती है। संघीय और राज्य दिन-गणना भिन्न है; संख्या लगाने से पहले मंच पहचानना ही वह जगह है जहाँ इस विषय में सबसे अधिक अंक कटते हैं। (初译待校)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं और कानूनी सलाह नहीं हैं। (初译待校)
+
+
+## 补译增量（2026-12-08 19:55轮，六语核心摘要）
+
+中文核心摘要：临时限制令（TRO）依《联邦民事诉讼规则》第 65(b) 条：无通知签发须满足具体的紧急性证明（宣誓书载明不可弥补损害＋律师书面证明已作通知努力或无需通知的理由），有效期原则上不超过 14 天、经正当理由可延长一次；加州对应坐标为《民事诉讼法典》第 527 条。本摘要只复述本篇原文已述事实。
+
+English core summary: A temporary restraining order under Federal Rule of Civil Procedure 65(b) may issue without notice only on specific proof of immediate irreparable injury plus the attorney's written certification of notice efforts, and it expires within 14 days, extendable once for good cause; the California coordinate is Code of Civil Procedure § 527. (初译待校)
+
+Español resumen: La orden de restricción temporal del Rule 65(b) sin notificación exige prueba específica de daño irreparable inmediato y certificación escrita del abogado; dura como máximo 14 días, prorrogables una vez por causa justificada; en California, el § 527 del Código de Procedimiento Civil. (初译待校)
+
+한국어 핵심 요약: 임시제한명령(TRO)은 연방민사소송규칙 65(b)에 따라, 통지 없는 발령은 즉각적이고 회복 불가능한 손해에 대한 구체적 증명과 변호사의 서면 확인이 있을 때만 가능하며, 효력은 원칙적으로 14일을 넘지 않고 정당한 사유가 있으면 1회 연장할 수 있습니다. 캘리포니아 좌표는 민사소송법전 제527조입니다. (初译待校)
+
+Tiếng Việt tóm tắt: Lệnh hạn chế tạm thời (TRO) theo Quy tắc Tố tụng Dân sự Liên bang 65(b): cấp không cần thông báo chỉ khi có chứng minh cụ thể về thiệt hại không thể khắc phục ngay tức thì kèm xác nhận bằng văn bản của luật sư; hiệu lực tối đa 14 ngày, gia hạn một lần khi có lý do chính đáng; tọa độ California là Bộ luật Tố tụng Dân sự § 527. (初译待校)
+
+हिन्दी सार: अस्थायी निरोधक आदेश (TRO) संघीय नागरिक प्रक्रिया नियम 65(b) के तहत बिना सूचना के तभी जारी होता है जब तत्काल अपूरणीय क्षति का विशिष्ट प्रमाण और वकील का लिखित प्रमाणन हो; अवधि अधिकतम 14 दिन, उचित कारण पर एक बार विस्तार संभव; कैलिफ़ोर्निया निर्देशांक नागरिक प्रक्रिया संहिता § 527 है। (初译待校)
