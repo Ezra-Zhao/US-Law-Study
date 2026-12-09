@@ -73,3 +73,18 @@ Allen Alleyne पर 18 U.S.C. § 924(c)(1)(A) के तहत मुकदम�
 सर्वोच्च न्यायालय ने 5–4 से, न्यायमूर्ति Thomas के बहुमत मत में, कहा कि निर्धारित दंड बढ़ाने वाला प्रत्येक तथ्य — अधिकतम हो या न्यूनतम — एक तत्व है, जिसे जूरी के समक्ष रखा जाना और युक्तियुक्त संदेह से परे सिद्ध किया जाना चाहिए। तर्क: Apprendi का जूरी अधिकार संपूर्ण निर्धारित परास की रक्षा करता है और निचली सीमा भी विधिक परिणाम तय करती है; ऐतिहासिक रूप से दंड-वर्धक तथ्य तत्व माने जाते थे। न्यायमूर्ति Breyer ने सहमति दी क्योंकि Harris अब Apprendi से मेल नहीं खाता; न्यायमूर्ति Alito असहमत रहे। परीक्षा-सूत्र: ऊपरी सीमा — Apprendi; निचली सीमा — Alleyne; पूर्व-दोषसिद्धि अपवाद (Almendarez-Torres) अभी बचा है। कैलिफ़ोर्निया में दंड संहिता § 1170(b) और Cunningham v. California, 549 U.S. 270 (2007) यही सिद्धांत लागू करते हैं।
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं, कानूनी सलाह नहीं।
+
+
+## 补译增量（2026-12-09 01:55轮）
+
+**中文：** Alleyne v. United States, 570 U.S. 99 (2013)：提高强制最低刑的事实属『要素』，须提交陪审团并以超越合理怀疑证明；推翻 Harris v. United States, 536 U.S. 545 (2002)，为 Apprendi 规则向强制最低刑的延伸。
+
+**English:** Alleyne v. United States, 570 U.S. 99 (2013): facts raising a mandatory minimum are elements for the jury under proof beyond a reasonable doubt, overruling Harris (2002) and extending Apprendi.
+
+**Español（初译待校）:** Alleyne v. United States, 570 U.S. 99 (2013): los hechos que elevan un mínimo obligatorio son elementos para el jurado, más allá de duda razonable; revoca Harris (2002) y extiende Apprendi.
+
+**한국어（初译待校）:** Alleyne v. United States, 570 U.S. 99 (2013): 의무적 최저형을 높이는 사실은 배심이 합리적 의심 없이 판단할 요소이며 Harris(2002)를 뒤집고 Apprendi를 확장한다.
+
+**Tiếng Việt（初译待校）:** Alleyne v. United States, 570 U.S. 99 (2013): sự kiện làm tăng mức tối thiểu bắt buộc là yếu tố thuộc bồi thẩm đoàn, chứng minh vượt nghi ngờ hợp lý; bác Harris (2002), mở rộng Apprendi.
+
+**हिन्दी（初译待校）:** Alleyne v. United States, 570 U.S. 99 (2013): अनिवार्य न्यूनतम बढ़ाने वाले तथ्य जूरी के तत्व हैं, उचित संदेह से परे सिद्ध; Harris (2002) उलटा, Apprendi विस्तारित।
