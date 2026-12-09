@@ -56,3 +56,20 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 면책: 개인 학습 노트이며 법률·세무·의료 조언이 아닙니다. (초역, 교정 대기)
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. (Bản dịch sơ bộ, chờ hiệu đính)
 अस्वीकरण: यह व्यक्तिगत अध्ययन नोट है; कानूनी, कर या चिकित्सा सलाह नहीं है। (प्रारंभिक अनुवाद, समीक्षा लंबित)
+
+
+---
+
+## 补译增量（2026-12-09 14:55轮）
+
+中文核心摘要：Michigan v. Bryant, 562 U.S. 344 (2011)，最高法院 6 比 2（Sotomayor 执笔，Scalia 与 Ginsburg 异议，Kagan 回避）撤销密歇根州最高法院：垂死伤者 Covington 指认枪手的陈述是否「证明性」，客观地看陈述人与讯问人双方的主要目的（primary purpose）；枪手不明、持续紧急状态（ongoing emergency）未解时，讯问旨在应对紧急状态，陈述非证明性，不受对质条款阻挡。个人学习笔记，不构成法律建议。
+
+English core summary: Michigan v. Bryant, 562 U.S. 344 (2011), decided 6 to 2 (Sotomayor, J.; Scalia and Ginsburg, JJ., dissenting; Kagan, J., not participating), vacated the Michigan Supreme Court: whether the dying victim Covington's identification statements were testimonial turns objectively on the primary purpose of both declarant and interrogators; with the shooter unidentified and an ongoing emergency unresolved, the questioning aimed to meet that emergency, so the statements were nontestimonial and the Confrontation Clause did not bar them. Personal study notes only; not legal advice.
+
+Español（初译待校）：Michigan v. Bryant, 562 U.S. 344 (2011), resuelto por 6 a 2 (opinión de Sotomayor; disenso de Scalia y Ginsburg; Kagan no participó), revocó a la Corte Suprema de Michigan: si las declaraciones identificatorias de la víctima moribunda Covington eran testimoniales depende objetivamente del propósito principal (primary purpose) de declarante e interrogadores; con el tirador sin identificar y una emergencia en curso (ongoing emergency) sin resolver, el interrogatorio buscaba atender la emergencia, así que las declaraciones no eran testimoniales y la cláusula de confrontación no las excluía. Notas personales de estudio; no es asesoría legal.（初译待校）
+
+한국어（初译待校）：Michigan v. Bryant, 562 U.S. 344 (2011)는 6 대 2 판결(Sotomayor 대법관 집필, Scalia·Ginsburg 대법관 반대, Kagan 대법관 불참)로 미시간주 대법원을 파기했습니다. 빈사 상태의 피해자 Covington의 범인 지목 진술이 증언적인지는 진술자와 신문자 양쪽의 주된 목적(primary purpose)을 객관적으로 봅니다. 총격범이 특정되지 않고 진행 중인 긴급상황(ongoing emergency)이 해소되지 않은 동안 신문의 목적은 긴급상황 대응이었으므로 진술은 비증언적이고 대면권 조항에 막히지 않습니다. 개인 학습 노트이며 법률 자문이 아닙니다.（初译待校）
+
+Tiếng Việt（初译待校）：Michigan v. Bryant, 562 U.S. 344 (2011), phán quyết 6-2 (Thẩm phán Sotomayor viết ý kiến đa số; Scalia và Ginsburg bất đồng; Kagan không tham gia), đã hủy phán quyết của Tòa Tối cao Michigan: lời khai nhận diện kẻ nổ súng của nạn nhân hấp hối Covington có phải là lời khai mang tính chứng ngôn hay không tùy thuộc khách quan vào mục đích chính (primary purpose) của cả người khai lẫn người hỏi; khi kẻ nổ súng chưa được xác định và tình trạng khẩn cấp đang diễn ra (ongoing emergency) chưa kết thúc, việc hỏi nhằm ứng phó tình trạng khẩn cấp, nên lời khai không mang tính chứng ngôn và Điều khoản Đối chất không ngăn cản. Ghi chú học tập cá nhân, không phải tư vấn pháp lý.（初译待校）
+
+हिन्दी（初译待校）：Michigan v. Bryant, 562 U.S. 344 (2011), 6-2 से निर्णय (बहुमत राय Sotomayor, J.; Scalia और Ginsburg, JJ., असहमत; Kagan, J., भाग नहीं लिया), ने मिशिगन सर्वोच्च न्यायालय को रद्द किया: मरते हुए पीड़ित Covington के पहचान-बयानों का गवाही-स्वरूप वस्तुनिष्ठ रूप से घोषणाकर्ता और पूछताछकर्ताओं दोनों के मुख्य उद्देश्य (primary purpose) पर निर्भर करता है; जब गोली चलाने वाला अज्ञात था और चल रही आपात स्थिति (ongoing emergency) समाप्त नहीं हुई थी, तो पूछताछ का उद्देश्य आपात स्थिति से निपटना था, इसलिए बयान गवाही-स्वरूप नहीं थे और सामना खंड उन्हें नहीं रोकता। व्यक्तिगत अध्ययन नोट; विधिक सलाह नहीं।（初译待校）
