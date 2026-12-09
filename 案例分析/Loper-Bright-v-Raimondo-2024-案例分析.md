@@ -133,3 +133,32 @@ Bốn điểm ôn thi. (1) Trích dẫn và đội hình: 603 U.S. 369 (2024), p
 ### हिन्दी (प्रारंभिक अनुवाद·待校)
 
 परीक्षा के चार बिंदु। (1) उद्धरण व संरचना: 603 U.S. 369 (2024), 28 जून 2024 को निर्णीत, 6–3; रॉबर्ट्स बहुमत, थॉमस व गोरसच सहमत, केगन असहमत और सोटोमायोर व जैक्सन उनके साथ। (2) पुराना ढाँचा: Chevron, 467 U.S. 837 (1984) के दो चरण — पहले यह कि कांग्रेस ने स्पष्ट कहा या नहीं, फिर एजेंसी की उचित व्याख्या स्वीकार करना — अब पूरी तरह पलट दिया गया है। (3) नया नियम: 5 U.S.C. § 706 के तहत अदालतें स्वतंत्र रूप से 'सभी प्रासंगिक कानूनी प्रश्नों का निर्णय' करती हैं, और एजेंसी की व्याख्या को केवल Skidmore, 323 U.S. 134 (1944) के अनुसार उसकी आश्वस्त करने की शक्ति के आधार पर सम्मान मिलता है। (4) आरक्षण व सीमा: Chevron के तहत दिए गए पूर्व निर्णय स्वतः समाप्त नहीं होते; कांग्रेस को एजेंसी को अधिकार देना हो तो स्पष्ट कहना होगा; इस मामले को उसी दिन निर्णीत Relentless के साथ पढ़ा जाए। अस्वीकरण: यह व्यक्तिगत अध्ययन नोट है, कानूनी सलाह नहीं; विशिष्ट मामलों में लाइसेंसधारी वकील से परामर्श करें।
+
+
+---
+
+## 补译增量（2026-12-09 08:55轮）
+
+**中文（核心摘要）**
+
+Loper Bright Enterprises v. Raimondo, 603 U.S. 369 (2024)：最高法院推翻 Chevron 两步尊重框架，法院须独立解释法律、行使独立判断；机构解释可依 Skidmore 凭说服力获得尊重，但不再具约束力。本摘要为六语核心补译，原文段落未改动。
+
+**English (core summary)**
+
+Loper Bright Enterprises v. Raimondo, 603 U.S. 369 (2024): the Supreme Court overruled the Chevron two-step deference framework; courts must interpret statutes independently, while agency views may still earn Skidmore respect proportional to their power to persuade. Core summary in six languages; the original text is unchanged.
+
+**Español (resumen central)（初译待校）**
+
+Loper Bright Enterprises v. Raimondo, 603 U.S. 369 (2024): la Corte Suprema anuló el marco de deferencia Chevron en dos pasos; los tribunales deben interpretar la ley de forma independiente y las interpretaciones administrativas solo merecen el respeto persuasivo de Skidmore. (初译待校)
+
+**한국어 (핵심 요약) (초역, 교정 대기)**
+
+Loper Bright Enterprises v. Raimondo, 603 U.S. 369 (2024): 대법원은 Chevron 2단계 존중 틀을 뒤집었고, 법원은 법률을 독립적으로 해석해야 하며 기관 해석은 Skidmore에 따른 설득력만큼만 존중받습니다. (초역, 교정 대기)
+
+**Tiếng Việt (tóm tắt cốt lõi) (Bản dịch sơ bộ, chờ hiệu đính)**
+
+Loper Bright Enterprises v. Raimondo, 603 U.S. 369 (2024): Tòa án Tối cao đã lật bỏ khung tôn trọng hai bước Chevron; tòa phải tự giải thích luật, và cách giải thích của cơ quan chỉ được tôn trọng theo mức thuyết phục kiểu Skidmore. (Bản dịch sơ bộ, chờ hiệu đính)
+
+**हिन्दी (मुख्य सारांश) (प्रारंभिक अनुवाद, समीक्षा लंबित)**
+
+Loper Bright Enterprises v. Raimondo, 603 U.S. 369 (2024): सर्वोच्च न्यायालय ने Chevron दो-चरणीय सम्मान ढाँचा पलट दिया; अदालतों को कानून की स्वतंत्र व्याख्या करनी होगी और एजेंसी की व्याख्या को केवल Skidmore के अनुसार उसकी प्रेरक शक्ति भर का सम्मान मिलेगा। (प्रारंभिक अनुवाद, समीक्षा लंबित)
