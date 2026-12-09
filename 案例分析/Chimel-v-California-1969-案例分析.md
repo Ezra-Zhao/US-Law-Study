@@ -71,3 +71,18 @@ Chi tiết bổ sung 1: Việc khám xét đi kèm bắt giữ được phép kh
 
 ### हिन्दी (प्रारंभिक अनुवाद, 初译待校)
 पूरक विवरण 1: गिरफ़्तारी के साथ की जाने वाली तलाशी बिना वारंट केवल दो कारणों से जायज़ है: गिरफ़्तार व्यक्ति हथियार तक हाथ बढ़ाकर पुलिस को नुकसान पहुँचा सकता है या भाग सकता है, और वह सबूत नष्ट कर सकता है या छिपा सकता है। दोनों कारण एक ही स्थान तक सीमित हैं: गिरफ़्तार व्यक्ति स्वयं और उसके तत्काल नियंत्रण का क्षेत्र, यानी वह छोटा घेरा जहाँ हाथ बढ़ाते ही हथियार या सबूत मिल जाए। पूरक विवरण 2: फ़ैसला 23 जून 1969 को 6 बनाम 2 से आया और बहुमत राय न्यायमूर्ति Stewart ने लिखी; मतदान में भाग लेने वाले 8 में से 6, यानी 6 भाग 8 बराबर 75 प्रतिशत। (प्रारंभिक अनुवाद, 初译待校)
+
+
+## 补译增量（2026-12-08 16:55轮）
+
+中文核心摘要：Chimel v. California, 395 U.S. 752 (1969)，Stewart 大法官执笔，最高法院以 6 比 2 撤销定罪；规则是逮捕附带搜查只限被捕人即刻可及的范围（the area within his immediate control），其正当性只来自两个理由——防止被捕人取得武器，以及防止其毁灭或藏匿证据，理由到哪、手到哪。本摘要只复述本篇原文已述事实。
+
+English core summary: Chimel v. California, 395 U.S. 752 (1969) (Stewart, J.), decided 6–2, reversed the conviction: a search incident to arrest is confined to the area within the arrestee's immediate control, justified only by officer safety (access to weapons) and preventing destruction or concealment of evidence. This summary restates only facts already in the article above. （初译待校）
+
+Español resumen: Chimel v. California, 395 U.S. 752 (1969), decisión 6 a 2 que revocó la condena: el registro incidente al arresto se limita al área bajo el control inmediato del arrestado, justificado solo por la seguridad del agente (armas) y por evitar la destrucción u ocultación de pruebas. (初译待校)
+
+한국어 핵심 요약: Chimel v. California, 395 U.S. 752 (1969)는 6대 2로 유죄를 파기했습니다. 체포에 부수한 수색은 체포된 사람의 즉각 통제 범위(the area within his immediate control)로 한정되며, 그 정당화는 무기 접근 방지와 증거 인멸·은닉 방지 두 가지뿐입니다. (初译待校)
+
+Tiếng Việt tóm tắt: Chimel v. California, 395 U.S. 752 (1969), phán quyết 6–2, hủy bản án kết tội: khám xét đi kèm bắt giữ chỉ giới hạn trong khu vực thuộc tầm kiểm soát tức thời của người bị bắt, với lý do duy nhất là ngăn tiếp cận vũ khí và ngăn hủy hoặc giấu chứng cứ. (初译待校)
+
+हिन्दी सार: Chimel v. California, 395 U.S. 752 (1969), 6–2 से दोषसिद्धि उलटी गई: गिरफ़्तारी के अनुषंग तलाशी गिरफ्तार व्यक्ति के तत्काल नियंत्रण क्षेत्र तक सीमित है, जिसका औचित्य केवल हथियारों तक पहुँच रोकना और साक्ष्य के विनाश या छिपाव को रोकना है। (初译待校)
