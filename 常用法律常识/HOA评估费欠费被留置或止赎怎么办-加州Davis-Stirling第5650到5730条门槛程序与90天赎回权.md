@@ -64,3 +64,18 @@ California में HOA के अवैतनिक मूल्यांक�
 1. किश्त योजना की प्रक्रिया का विवरण (धारा 5665): जब कोई मालिक लिखित रूप से किश्त भुगतान योजना (payment plan) पर विचार करने का अनुरोध करता है, तो एसोसिएशन को अपने किश्त मानक बताने होते हैं, और बोर्ड को उस अनुरोध पर अपनी कार्यकारी बैठक में चर्चा करनी होती है। अर्थात किश्तें एसोसिएशन की मनमानी कृपा नहीं हैं, बल्कि मानक-प्रकटीकरण और बोर्ड-चर्चा से जुड़ी एक औपचारिक प्रक्रिया हैं।
 2. वार्षिक नीति विवरण की छपाई की शर्त (धारा 5730): एसोसिएशन को हर वर्ष अपने वार्षिक नीति विवरण में धारा 5730 द्वारा निर्धारित «मूल्यांकन और ज़ब्ती सूचना» का मूल पाठ छापना होता है, और वह दस्तावेज़ कम से कम 12 पॉइंट आकार में छपा होना चाहिए। वार्षिक दस्तावेज़ मिलते ही उस पृष्ठ को खोलकर अपने मामले से मिलाना, बाद में प्रक्रिया का अनुमान लगाने से कहीं अधिक भरोसेमंद है।
 
+## 补译增量（2026-12-09 09:55轮）
+
+核心摘要：加州 Davis-Stirling 法下，业主协会就欠缴评估费设置留置与止赎受《民法典》第 5650 条起的程序约束；第 5725 条设金额与时间双门——可止赎的欠费（不含费用与成本）须达 1,800 美元或拖欠满 12 个月；止赎售出后业主另有 90 天赎回期。先核对账目与听证程序，再谈付款计划。
+
+Core summary: Under California's Davis-Stirling Act, an HOA's assessment lien and foreclosure are governed by Civil Code sections 5650 onward; section 5725 sets a dual threshold — foreclosable delinquent assessments (excluding fees and costs) must reach $1,800 or be at least 12 months delinquent — and the owner keeps a 90-day redemption period after a foreclosure sale. Verify the ledger and hearing process before negotiating a payment plan. (English core summary)
+
+Resumen: bajo la ley Davis-Stirling de California, el gravamen y la ejecución por cuotas impagas se rigen por los artículos 5650 y siguientes del Código Civil; el artículo 5725 fija un doble umbral — las cuotas ejecutables (sin cargos ni costos) deben llegar a 1.800 dólares o tener 12 meses de mora — y el propietario conserva 90 días de redención tras la venta. Verifique el estado de cuenta y el proceso de audiencia antes de negociar un plan de pago. (初译待校)
+
+핵심 요약: 캘리포니아 Davis-Stirling 법에서 관리비 체납에 대한 유치권과 압류는 민법 제5650조 이하의 절차를 따르고, 제5725조는 이중 문턱(수수료·비용 제외 체납액 1,800달러 또는 12개월 이상 체납)을 두며, 압류 매각 후 소유자에게 90일의 환매 기간이 있다. 납부 계획을 협상하기 전에 장부와 청문 절차를 먼저 확인하라. (初译待校)
+
+Tóm tắt cốt lõi: theo Đạo luật Davis-Stirling của California, quyền lưu giữ và tịch thu do nợ phí quản lý chịu sự điều chỉnh của Bộ luật Dân sự từ Điều 5650; Điều 5725 đặt ngưỡng kép — khoản phí có thể tịch thu (không gồm lệ phí và chi phí) phải đạt 1.800 đô la hoặc quá hạn ít nhất 12 tháng — và chủ sở hữu giữ quyền chuộc lại 90 ngày sau bán tịch thu. Hãy kiểm tra sổ sách và thủ tục điều trần trước khi thương lượng kế hoạch trả nợ. (初译待校)
+
+मुख्य सार: कैलिफ़ोर्निया के Davis-Stirling अधिनियम के तहत, बकाया मूल्यांकन पर HOA का ग्रहणाधिकार और फ़ोरक्लोज़र सिविल कोड धारा 5650 से आगे की प्रक्रिया से चलता है; धारा 5725 दोहरी सीमा रखती है — फ़ोरक्लोज़र योग्य बकाया (शुल्क व लागत छोड़कर) $1,800 तक पहुँचना चाहिए या कम से कम 12 महीने पुराना होना चाहिए — और बिक्री के बाद मालिक के पास 90 दिन की मोचन अवधि रहती है। भुगतान योजना पर बात करने से पहले बही-खाता और सुनवाई प्रक्रिया सत्यापित करें। (初译待校)
+
+声明：本文为个人学习笔记，不构成专业建议。
