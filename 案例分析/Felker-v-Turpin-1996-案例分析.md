@@ -49,3 +49,34 @@ Tòa án kết luận AEDPA không bãi bỏ thẩm quyền của Tòa án Tối
 न्यायालय ने कहा कि AEDPA ने § 2241 के तहत मूल habeas सुनने की सर्वोच्च न्यायालय की शक्ति समाप्त नहीं की, और § 2244(b)(3)(E) का पुनरावलोकन-प्रतिबंध असंवैधानिक नहीं है। Felker AEDPA की संवैधानिकता का आधार-निर्णय है; बाद के विवाद 'claim' और 'second or successive' की परिभाषा पर केंद्रित हुए (Burton v. Stewart, 2007; Magwood v. Patterson, 2010)।
 
 > 本文为个人学习笔记，不构成法律、税务或医疗建议。/ This is a personal study note, not legal, tax, or medical advice.
+
+
+---
+
+## 补译增量（2026-12-09 07:55轮）：六语核心摘要
+
+说明：原文西/韩/越/印四语为压缩稿，本增量将四语扩译至与中文主文等量，并补齐六语核心摘要；原文段落未改动。
+
+### 中文核心摘要
+
+Felker v. Turpin, 518 U.S. 651 (1996)：AEDPA 第 106 条的二次请愿守门制（28 U.S.C. § 2244(b)）不违宪。守门制没有废除最高法院依 § 2241 受理原始人身保护请愿的权力——该权力自 Ex parte Royall 以来即在成文法框架内行使，国会调整行使方式不等于暂停令状；§ 2244(b)(3)(E) 排除对授权决定的上诉与调卷审查，因原始请愿通道仍在，不构成违宪剥夺上诉管辖权。Felker 的请求不满足新规则或新证据加清白的出口，原始请愿与暂缓申请均驳回。本案为 AEDPA 合宪性奠基判例，后续争议转入『claim』与『second or successive』的界定。加州坐标：加州死刑犯联邦救济同受此门，州请愿走《刑法典》第 1473 条，两轨分行。
+
+### English Core Summary
+
+Felker v. Turpin, 518 U.S. 651 (1996): AEDPA's gatekeeping for second or successive habeas petitions (28 U.S.C. § 2244(b)) is constitutional. Gatekeeping did not abolish the Supreme Court's authority to entertain original habeas petitions under § 2241 — that authority has always been exercised within a statutory framework since Ex parte Royall, and adjusting its exercise is not a suspension of the writ. Section 2244(b)(3)(E)'s bar on appeal and certiorari review of authorization decisions is valid because the original-petition channel remains open. Felker's own request met neither the new-rule nor the new-evidence-plus-innocence gateway, so the petition and stay were denied. The case is the foundational AEDPA decision; later litigation shifted to defining 'claim' and 'second or successive.' California coordinate: the same gate governs federal relief for California death-row prisoners, while state petitions proceed under Penal Code § 1473 on a separate track.
+
+### Español（初译待校）：Resumen central
+
+Felker v. Turpin, 518 U.S. 651 (1996): el control de peticiones sucesivas de hábeas de la AEDPA (28 U.S.C. § 2244(b)) es constitucional. No abolió la facultad de la Corte Suprema de conocer peticiones originales bajo el § 2241 — ejercida siempre dentro de un marco legal desde Ex parte Royall — ni el § 2244(b)(3)(E) privó inconstitucionalmente la revisión, pues subsiste la vía de la petición original. La solicitud de Felker no cumplía las salidas de nueva regla ni de nueva prueba más inocencia, y fue denegada. Es el precedente fundacional de la AEDPA. En California, el mismo control rige el hábeas federal y las peticiones estatales van por el § 1473 del Código Penal.
+
+### 한국어（초역, 교정 대기）: 핵심 요약
+
+Felker v. Turpin, 518 U.S. 651 (1996): AEDPA의 2차·연속 인신보호 청구에 대한 관문제도(28 U.S.C. § 2244(b))는 합헌입니다. 관문제도는 § 2241에 따른 대법원의 원심 인신보호 심리 권한을 폐지하지 않았고 — 그 권한은 Ex parte Royall 이래 법률 틀 안에서 행사되어 왔으며 행사 방식의 조정은 영장 정지가 아닙니다 — § 2244(b)(3)(E)의 인가 결정에 대한 항소·상고 금지도 원심 청구 경로가 남아 있어 위헌이 아닙니다. Felker의 청구는 신규칙 또는 신규증거+무죄의 출구를 충족하지 못해 기각됐습니다. AEDPA 합헌성의 기둥 판결이며, 이후 쟁점은 'claim'과 'second or successive'의 정의로 옮겨갔습니다. 캘리포니아에서는 연방 구제에 같은 문이 적용되고 주 청구는 형법 § 1473으로 따로 갑니다.
+
+### Tiếng Việt（Bản dịch sơ bộ, chờ hiệu đính）: Tóm tắt cốt lõi
+
+Felker v. Turpin, 518 U.S. 651 (1996): cơ chế gác cổng của AEDPA đối với đơn habeas lần hai hoặc tiếp nối (28 U.S.C. § 2244(b)) là hợp hiến. Nó không bãi bỏ quyền của Tòa án Tối cao xét đơn habeas gốc theo § 2241 — quyền này từ Ex parte Royall luôn được thực thi trong khuôn khổ luật định, và điều chỉnh cách thực thi không phải đình chỉ lệnh. Lệnh cấm phúc thẩm và xét lại theo § 2244(b)(3)(E) vẫn hợp lệ vì kênh đơn gốc còn mở. Đơn của Felker không đáp ứng cửa quy tắc mới hay bằng chứng mới kèm vô tội nên bị bác. Đây là án lệ nền tảng về AEDPA. Tại California, cùng cánh cổng này áp dụng cho cứu濟 liên bang, còn đơn bang đi theo § 1473 Bộ luật Hình sự.
+
+### हिन्दी（प्रारंभिक अनुवाद, समीक्षा लंबित）: मुख्य सारांश
+
+Felker v. Turpin, 518 U.S. 651 (1996): AEDPA का दूसरे या क्रमागत habeas याचिकाओं पर द्वार-रक्षा तंत्र (28 U.S.C. § 2244(b)) संवैधानिक है। इसने § 2241 के तहत सर्वोच्च न्यायालय की मूल habeas याचिका सुनने की शक्ति समाप्त नहीं की — वह शक्ति Ex parte Royall से ही वैधानिक ढाँचे में चली आ रही है, और उसके प्रयोग का समायोजन writ का निलंबन नहीं है। § 2244(b)(3)(E) का अपील व certiorari प्रतिबंध भी वैध है क्योंकि मूल-याचिका मार्ग खुला है। Felker का अनुरोध न नए-नियम के, न नए-साक्ष्य+निर्दोषता के द्वार पर खरा उतरा, इसलिए अस्वीकृत हुआ। यह AEDPA की आधारशिला है। कैलिफ़ोर्निया में संघीय राहत पर यही द्वार है, राज्य याचिकाएँ Penal Code § 1473 से अलग चलती हैं।
