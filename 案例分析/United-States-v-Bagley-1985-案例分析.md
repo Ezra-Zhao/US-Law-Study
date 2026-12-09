@@ -40,3 +40,23 @@
 
 ---
 *声明：个人学习笔记，不构成法律建议。 / Disclaimer: Personal study notes only; not legal advice.*
+
+
+## 补译增量（2026-12-09 06:55轮，西/韩/越/印四语由压缩稿扩译至与中文主文等量，初译待校）
+### Español（初译待校）— Hechos y fallo, versión ampliada
+**Hechos.** Bagley fue condenado por delitos federales de drogas y armas de fuego. Después, mediante solicitudes FOIA, obtuvo documentos que mostraban que los dos testigos informantes clave del gobierno habían firmado contratos de servicios con la ATF por un total de 25.000 dólares, contratos que la fiscalía nunca reveló a la defensa. La cuestión era si la prueba de impugnación — la que sirve para desacreditar a un testigo — se rige por el mismo estándar de materialidad que la prueba exculpatoria bajo Brady v. Maryland (1963) y Giglio v. United States (1972).
+**Fallo.** La Corte unificó el estándar: ya sea prueba exculpatoria o de impugnación, la falta de revelación viola Brady solo si existe una probabilidad razonable de que, de haberse revelado, el resultado habría sido distinto — una probabilidad suficiente para socavar la confianza en el resultado. No se exige demostrar que lo distinto sea más probable que lo contrario; el umbral es la confianza quebrada. El caso se devolvió para que el tribunal de distrito evaluara los contratos bajo ese estándar, y Kyles v. Whitley (1995) precisó después que la materialidad se valora de forma acumulativa, sobre el conjunto de lo no revelado, no elemento por elemento.
+
+### 한국어（초역, 교정 대기）— 사실관계와 판결 확장본
+**사실관계.** Bagley는 연방 마약·총기법 위반으로 유죄판결을 받았습니다. 이후 FOIA로 입수한 자료에서 정부의 핵심 정보원 증인 2명이 ATF와 총 25,000달러의 정보원 계약을 맺었고 검찰이 이를 공개하지 않은 사실이 드러났습니다. 쟁점은 증인의 신빙성을 탄핵하는 증거에도 Brady v. Maryland (1963)와 Giglio v. United States (1972)의 무죄 증거와 같은 중요성 기준이 적용되는지였습니다.
+**판결.** 대법원은 기준을 통일했습니다. 무죄 증거든 탄핵 증거든, 공개했더라면 결과가 달라졌을 합리적 가능성이 있어 판결에 대한 신뢰를 흔들 정도여야 Brady 위반입니다. '달라졌을 가능성이 더 높다'까지 증명할 필요는 없고, 신뢰가 흔들리는지가 문턱입니다. 사건은 이 기준으로 계약의 영향을 심사하도록 지방법원으로 환송됐고, Kyles v. Whitley (1995)는 이후 중요성을 개별 항목이 아니라 미공개 증거 전체의 누적 효과로 평가한다고 확인했습니다.
+
+### Tiếng Việt（Bản dịch sơ bộ, chờ hiệu đính）— Sự kiện và phán quyết, bản mở rộng
+**Sự kiện.** Bagley bị kết án về tội ma túy và súng đạn liên bang. Sau đó, qua hồ sơ FOIA, ông biết hai nhân chứng chỉ điểm chủ chốt của chính phủ đã ký hợp đồng dịch vụ chỉ điểm với ATF tổng cộng 25.000 đô la, và bên công tố chưa từng tiết lộ. Vấn đề là chứng cứ luận tội nhân chứng (impeachment) có chịu cùng tiêu chuẩn trọng yếu như chứng cứ minh oan theo Brady v. Maryland (1963) và Giglio v. United States (1972) hay không.
+**Phán quyết.** Tòa thống nhất tiêu chuẩn: dù là chứng cứ minh oan hay luận tội nhân chứng, việc không tiết lộ chỉ vi phạm Brady khi có khả năng hợp lý rằng nếu đã tiết lộ thì kết quả sẽ khác — một khả năng đủ để làm suy giảm niềm tin vào kết quả. Không cần chứng minh khả năng khác là cao hơn; ngưỡng là niềm tin bị lung lay. Vụ án được chuyển lại để tòa sơ thẩm đánh giá các hợp đồng theo tiêu chuẩn đó, và Kyles v. Whitley (1995) sau này xác nhận tính trọng yếu được đánh giá tích lũy trên toàn bộ những gì không được tiết lộ, không phải từng mục riêng lẻ.
+
+### हिन्दी（प्रारंभिक अनुवाद, समीक्षा लंबित）— तथ्य और निर्णय, विस्तारित रूप
+**तथ्य.** Bagley को संघीय मादक और आग्नेयास्त्र अपराधों में दोषी ठहराया गया था। बाद में FOIA अभिलेखों से पता चला कि सरकार के दो प्रमुख मुखबिर गवाहों ने ATF के साथ कुल 25,000 डॉलर के मुखबिर सेवा अनुबंध किए थे, जिन्हें अभियोजन ने कभी प्रकट नहीं किया। प्रश्न था कि क्या गवाह की विश्वसनीयता पर प्रहार करने वाला साक्ष्य भी Brady v. Maryland (1963) और Giglio v. United States (1972) के दोषमुक्ति साक्ष्य के समान महत्वपूर्णता मानक से चलता है।
+**निर्णय.** न्यायालय ने मानक एकीकृत किया: चाहे दोषमुक्ति साक्ष्य हो या अभियोजन-विरोधी साक्ष्य, अप्रकटीकरण Brady उल्लंघन तभी है जब उचित संभावना हो कि प्रकट करने पर परिणाम भिन्न होता — इतनी संभावना जो परिणाम पर विश्वास डगमगा दे। 'भिन्न होना अधिक संभाव्य है' सिद्ध करना आवश्यक नहीं; दहलीज़ डगमगाया विश्वास है। मामला इसी मानक से अनुबंधों का मूल्यांकन करने हेतु ज़िला न्यायालय को वापस भेजा गया, और Kyles v. Whitley (1995) ने बाद में पुष्टि की कि महत्वपूर्णता अप्रकट साक्ष्य के सामूहिक प्रभाव से आँकी जाती है, अलग-अलग मदों से नहीं।
+
+声明：个人学习笔记，不构成法律建议。

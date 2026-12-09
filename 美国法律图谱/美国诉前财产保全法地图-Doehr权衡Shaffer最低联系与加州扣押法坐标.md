@@ -30,3 +30,19 @@
 
 ---
 > 个人学习笔记，不构成法律/税务/医疗建议。Personal study notes only; not legal, tax, or medical advice.
+
+
+## 补译增量（2026-12-09 06:55轮，西/韩/越/印四语由压缩稿扩译至与中文主文等量，初译待校）
+### Español（初译待校）— Versión ampliada
+**Eje procesal.** La línea Sniadach (1969) → Fuentes (1972) → Mitchell v. W.T. Grant, 416 U.S. 600 (1974) (emisión judicial con hechos jurados puede sostener medidas ex parte) culmina en Connecticut v. Doehr (1991), que aplica el balance de tres factores de Mathews: el interés privado afectado, el riesgo de privación errónea y el valor de salvaguardias adicionales, y el interés del gobierno y del solicitante. **Eje jurisdiccional.** Shaffer v. Heitner, 433 U.S. 186 (1977), sometió también la jurisdicción quasi in rem a los contactos mínimos de International Shoe: que el bien esté en el estado ya no basta, por sí solo, para ejercer jurisdicción sobre reclamos ajenos al bien. En California hay que separar tres etapas que no se deben mezclar: el embargo prejudicial del § 481.010 y ss. (principalmente comercial, con piso de 500 dólares en el § 483.010), las medidas equitativas del § 527.010 y ss. (órdenes de restricción temporal e inhibiciones preliminares) y la ejecución posterior a la sentencia del § 708.010 y ss.
+
+### 한국어（초역, 교정 대기）— 확장본
+**절차 축.** Sniadach (1969) → Fuentes (1972) → Mitchell v. W.T. Grant, 416 U.S. 600 (1974)(판사 발령과 선서 사실이 있으면 ex parte 조치 가능) → Doehr (1991)의 Mathews 3요소 형량(영향받는 사적 이익, 잘못된 박탈의 위험과 추가 안전장치의 가치, 정부와 신청인의 이익)으로 이어집니다. **관할 축.** Shaffer v. Heitner, 433 U.S. 186 (1977)은 준대물관할에도 International Shoe의 최소접촉 검사를 적용했습니다. 재산이 주 안에 있다는 사실만으로는 그 재산과 무관한 청구에 대한 관할을 세울 수 없습니다. 캘리포니아에서는 세 단계를 섞지 말아야 합니다. 판결 전 압류 §481.010 이하(주로 상업적, §483.010의 500달러 하한), 형평법상 보전 §527.010 이하(임시제한명령과 가처분), 판결 후 집행 §708.010 이하입니다.
+
+### Tiếng Việt（Bản dịch sơ bộ, chờ hiệu đính）— Bản mở rộng
+**Trục thủ tục.** Dòng Sniadach (1969) → Fuentes (1972) → Mitchell v. W.T. Grant, 416 U.S. 600 (1974) (thẩm phán cấp lệnh kèm sự kiện tuyên thệ có thể duy trì biện pháp ex parte) dẫn đến Connecticut v. Doehr (1991) với cân bằng ba yếu tố Mathews: lợi ích tư nhân bị ảnh hưởng, nguy cơ tước đoạt sai và giá trị của các bảo đảm bổ sung, và lợi ích của chính phủ cùng người nộp đơn. **Trục thẩm quyền.** Shaffer v. Heitner, 433 U.S. 186 (1977) buộc cả thẩm quyền quasi in rem phải qua kiểm tra tiếp xúc tối thiểu của International Shoe: chỉ việc tài sản nằm trong bang không còn đủ để thực thi thẩm quyền với các yêu cầu không liên quan đến tài sản. Tại California, ba giai đoạn không được lẫn lộn: kê biên trước phán quyết § 481.010 trở đi (chủ yếu thương mại, sàn 500 đô la tại § 483.010), bảo toàn công bằng § 527.010 trở đi (lệnh hạn chế tạm thời và lệnh cấm sơ bộ), và thi hành sau phán quyết § 708.010 trở đi.
+
+### हिन्दी（प्रारंभिक अनुवाद, समीक्षा लंबित）— विस्तारित रूप
+**प्रक्रिया अक्ष.** Sniadach (1969) → Fuentes (1972) → Mitchell v. W.T. Grant, 416 U.S. 600 (1974) (न्यायाधीश द्वारा जारी आदेश और शपथ-तथ्य ex parte उपाय को सहारा दे सकते हैं) → Doehr (1991) का Mathews त्रि-कारक संतुलन: प्रभावित निजी हित, ग़लत वंचना का जोखिम और अतिरिक्त सुरक्षा का मूल्य, तथा सरकार और आवेदक का हित। **अधिकार-क्षेत्र अक्ष.** Shaffer v. Heitner, 433 U.S. 186 (1977) ने quasi in rem अधिकार-क्षेत्र को भी International Shoe के न्यूनतम संपर्क परीक्षण के अधीन किया: संपत्ति का राज्य में होना मात्र, संपत्ति से असंबंधित दावों पर अधिकार-क्षेत्र के लिए पर्याप्त नहीं। कैलिफ़ोर्निया में तीन चरण अलग रखें: निर्णय-पूर्व कुर्की §481.010 आदि (मुख्यतः वाणिज्यिक, §483.010 में $500 न्यूनतम), साम्या-आधारित संरक्षण §527.010 आदि (अस्थायी प्रतिबंध आदेश और प्रारंभिक निषेधाज्ञा), और निर्णय-पश्चात प्रवर्तन §708.010 आदि।
+
+声明：个人学习笔记，不构成法律建议。
