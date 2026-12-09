@@ -73,3 +73,24 @@ Tuyên bố: ghi chú học tập cá nhân, không phải tư vấn. (初译待
 सर्वोच्च न्यायालय ने न्यायाधीश Kagan के मत से 6–3 से पाँचवें सर्किट को उलट दिया। बहुमत ने कहा कि धारा 254 लाभार्थियों, सम्मिलित सेवाओं और पर्याप्त व पूर्वानुमेय समर्थन जैसे मानकों को पहचानती है — यह बोधगम्य सिद्धांत है — इसलिए कांग्रेस ने विधायी शक्ति नहीं सौंपी; यह अंशदान एक नियामक शुल्क है, वह कर नहीं जिसे कांग्रेस स्वयं तय करे। निजी प्रत्यायोजन पर, USAC केवल FCC के निर्णयों को अधीनस्थ सहायक के रूप में लागू करती है, अंतिम अधिकार आयोग के पास है, इसलिए कोई निजी पक्ष सरकारी शक्ति का प्रयोग नहीं करता। परीक्षा के दो बिंदु: गैर-प्रत्यायोजन समीक्षा Gundy (2019) से जुड़े उदार बोधगम्य-सिद्धांत ढाँचे में ही रही, और निजी भागीदारी की रेखा यह है कि अंतिम निर्णय कौन लेता है — अधीनस्थ सहायता अनुमत है, स्वतंत्र विवेक नहीं। न्यायाधीश Gorsuch के असहमति-मत ने अधिक कठोर मानक की माँग की। (初译待校)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं, सलाह नहीं हैं। (初译待校)
+
+
+## 补译增量（2026-12-09 04:55轮）六语核心摘要
+
+### 中文
+FCC v. Consumers' Research, 600 U.S. (2025)：最高法院 6 比 3 撤销第五巡回法院判决，Kagan 大法官执笔。多数意见认定《通信法》第 254 条为普遍服务基金的供款机制提供了可理解原则（受益人群、纳入服务与「充分且可预期」的支持标准），国会没有违宪地让渡立法权；该供款是监管费而非须由国会亲自设定的税。私人让渡一节：USAC 只是以从属助手身份执行 FCC 的决定、最终权力在委员会，故私人主体并未行使政府权力。Gorsuch 大法官异议主张更严格的非让渡标准。
+
+### English
+FCC v. Consumers' Research, 600 U.S. (2025): the Supreme Court, 6–3, reversed the Fifth Circuit, in an opinion by Justice Kagan. The majority held that section 254 of the Communications Act supplies an intelligible principle for the Universal Service Fund contribution mechanism — identifying beneficiaries, covered services, and support that is "sufficient and predictable" — so Congress did not unconstitutionally delegate legislative power; the contribution is a regulatory fee, not a tax Congress itself must set. On private delegation, USAC acts only as a subordinate helper carrying out the FCC's decisions, with final authority in the Commission, so no private party exercises governmental power. Justice Gorsuch dissented, urging a stricter nondelegation standard.
+
+### Español (译稿·初译待校)
+FCC v. Consumers' Research, 600 U.S. (2025): la Corte Suprema, por 6 a 3, revocó al Quinto Circuito, con opinión de la jueza Kagan. La mayoría sostuvo que el artículo 254 de la Ley de Comunicaciones aporta un principio inteligible para el mecanismo de contribuciones del Fondo de Servicio Universal —beneficiarios, servicios incluidos y un apoyo «suficiente y previsible»—, de modo que el Congreso no delegó inconstitucionalmente el poder legislativo; la contribución es una tarifa regulatoria y no un impuesto que el Congreso deba fijar en persona. Sobre la delegación privada, USAC actúa solo como auxiliar subordinado que ejecuta las decisiones de la FCC, con la autoridad final en la Comisión, así que ningún privado ejerce poder gubernamental. El juez Gorsuch disintió, reclamando un estándar de no delegación más estricto.
+
+### 한국어 (초역·待校)
+FCC v. Consumers' Research, 600 U.S. (2025): 연방대법원은 6 대 3으로 제5순회법원의 판결을 파기했고, Kagan 대법관이 의견을 썼다. 다수 의견은 《통신법》 제254조가 보편 서비스 기금의 분담 메커니즘에 이해 가능한 원칙(수혜자, 포함 서비스, '충분하고 예측 가능한' 지원 기준)을 제공하므로 의회가 입법권을 위헌적으로 위임하지 않았고, 그 분담금은 의회가 직접 정해야 할 세금이 아니라 규제 수수료라고 보았다. 민간 위임 부분에서는 USAC가 FCC의 결정을 집행하는 종속적 보조자일 뿐이고 최종 권한은 위원회에 있으므로, 민간 주체가 정부 권한을 행사하는 것이 아니다. Gorsuch 대법관은 더 엄격한 비위임 기준을 주장하며 반대 의견을 냈다.
+
+### Tiếng Việt (bản dịch sơ bộ·待校)
+FCC v. Consumers' Research, 600 U.S. (2025): Tòa án Tối cao, với tỷ lệ 6–3, đảo ngược phán quyết của Tòa Phúc thẩm Khu vực 5, do Thẩm phán Kagan viết ý kiến. Đa số cho rằng Điều 254 của Đạo luật Truyền thông cung cấp một nguyên tắc có thể hiểu được cho cơ chế đóng góp vào Quỹ Dịch vụ Phổ cập — xác định người hưởng, dịch vụ được bao gồm và mức hỗ trợ "đầy đủ và dự đoán được" — nên Quốc hội không ủy quyền lập pháp một cách vi hiến; khoản đóng góp là phí quản lý chứ không phải thuế mà Quốc hội phải tự ấn định. Về ủy quyền tư nhân, USAC chỉ hành động như một trợ tá cấp dưới thi hành quyết định của FCC, với quyền cuối cùng thuộc về Ủy ban, nên không bên tư nhân nào thực thi quyền lực nhà nước. Thẩm phán Gorsuch bất đồng, kêu gọi một chuẩn không ủy quyền nghiêm ngặt hơn.
+
+### हिन्दी (प्रारंभिक अनुवाद·待校)
+FCC v. Consumers' Research, 600 U.S. (2025): सर्वोच्च न्यायालय ने न्यायाधीश Kagan के मत से 6–3 से पाँचवें सर्किट को उलट दिया। बहुमत ने कहा कि संचार अधिनियम की धारा 254 सार्वभौमिक सेवा कोष के अंशदान तंत्र को बोधगम्य सिद्धांत देती है — लाभार्थी, सम्मिलित सेवाएँ और "पर्याप्त व पूर्वानुमेय" समर्थन का मानक — इसलिए कांग्रेस ने विधायी शक्ति का असंवैधानिक प्रत्यायोजन नहीं किया; यह अंशदान एक नियामक शुल्क है, वह कर नहीं जिसे कांग्रेस स्वयं तय करे। निजी प्रत्यायोजन पर, USAC केवल FCC के निर्णयों को लागू करने वाला अधीनस्थ सहायक है, अंतिम अधिकार आयोग के पास है, इसलिए कोई निजी पक्ष सरकारी शक्ति का प्रयोग नहीं करता। न्यायाधीश Gorsuch ने असहमति में अधिक कठोर ग़ैर-प्रत्यायोजन मानक की माँग की।
