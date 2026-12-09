@@ -289,3 +289,20 @@ Bài viết này là ghi chú học tập cá nhân, không phải tư vấn ph�
 *한국어·베트남어·힌디어 본문은 학습용 초역으로, 원어민 감수를 기다리고 있습니다.*
 *Bản tiếng Hàn, tiếng Việt và tiếng Hindi là bản dịch học tập, đang chờ người bản ngữ hiệu đính.*
 *कोरियाई, वियतनामी और हिंदी पाठ अध्ययन अनुवाद हैं; मूल-भाषी समीक्षा लंबित है।*
+
+
+---
+
+## 补译增量（2026-12-08 21:55轮）六语核心摘要
+
+中文核心摘要：Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803)，美国最高法院（马歇尔首席大法官执笔）：法院认定 Marbury 对委任状有权利、法律救济本应存在，但 1789 年《司法法》第 13 条把最高法院的初审管辖扩到宪法之外，属违宪而无效，法院因此无权签发强制令——同时确立司法审查：与宪法抵触的法律无效。（初译待校）
+
+English core summary: Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803), U.S. Supreme Court (Marshall, C.J.): the Court held Marbury had a right to his commission and that a legal remedy would ordinarily exist, but Section 13 of the Judiciary Act of 1789 unconstitutionally expanded the Court's original jurisdiction, so the Court could not issue mandamus — establishing judicial review: a law repugnant to the Constitution is void. (初译待校)
+
+Español resumen: Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803), Corte Suprema de EE. UU. (presidente Marshall): Marbury tenía derecho a su nombramiento y en principio existía remedio legal, pero la sección 13 de la Ley Judicial de 1789 ampliaba inconstitucionalmente la jurisdicción originaria de la Corte, que por ello no pudo emitir el mandamus; así se estableció la revisión judicial: la ley contraria a la Constitución es nula. (初译待校)
+
+한국어 핵심 요약: Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803), 미국 연방대법원(Marshall 대법원장): Marbury에게 임명장에 대한 권리가 있고 원칙적으로 법적 구제가 존재하지만, 1789년 사법법 제13조가 대법원의 1심 관할을 헌법 밖으로 위헌적으로 확장했으므로 법원은 집행명령을 발부할 수 없다고 했습니다. 동시에 사법심사가 확립되었습니다. 헌법에 반하는 법률은 무효입니다. (初译待校)
+
+Tiếng Việt tóm tắt: Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803), Tòa án Tối cao Hoa Kỳ (Chánh án Marshall): Marbury có quyền đối với giấy ủy nhiệm của mình và về nguyên tắc có biện pháp khắc phục pháp lý, nhưng Điều 13 của Đạo luật Tư pháp 1789 đã mở rộng thẩm quyền sơ thẩm của Tòa một cách vi hiến, nên Tòa không thể ban hành mandamus — đồng thời xác lập quyền xem xét tư pháp: luật trái với Hiến pháp thì vô hiệu. (初译待校)
+
+हिन्दी सार: Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803), अमेरिकी सर्वोच्च न्यायालय (मुख्य न्यायाधीश Marshall): Marbury को अपने commission का अधिकार था और सिद्धांततः कानूनी उपचार मौजूद था, किंतु Judiciary Act 1789 की धारा 13 ने न्यायालय के मूल क्षेत्राधिकार का असंवैधानिक विस्तार किया, इसलिए न्यायालय mandamus जारी नहीं कर सका — साथ ही न्यायिक पुनरावलोकन स्थापित हुआ: संविधान के प्रतिकूल कानून शून्य है। (初译待校)
