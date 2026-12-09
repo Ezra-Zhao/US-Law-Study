@@ -108,3 +108,20 @@ Việc sửa sai không diễn ra qua một đêm; nó chạy trên ba tuyến. 
 *Bài viết này là ghi chép học tập cá nhân, không phải tư vấn pháp lý. Với trường hợp cụ thể, hãy hỏi luật sư có giấy phép. (bản dịch sơ bộ·待校)*
 
 *यह लेख व्यक्तिगत अध्ययन नोट है, कानूनी सलाह नहीं। विशिष्ट मामले के लिए लाइसेंसधारी वकील से परामर्श करें। (प्रारंभिक अनुवाद·待校)*
+
+
+---
+
+## 补译增量（2026-12-08 20:55轮）六语核心摘要
+
+中文核心摘要：Korematsu v. United States, 323 U.S. 214 (1944)：最高法院 6 比 3 维持针对日裔美国人的排除令，称种族分类须受「最严格审查」却仍以军事必要性放行；该判决后被广泛否定，1980 年代经 coram nobis 程序撤销 Korematsu 本人的定罪，2018 年 Trump v. Hawaii 多数意见亦明确斥其错误。（初译待校）
+
+English core summary: Korematsu v. United States, 323 U.S. 214 (1944): the Supreme Court, 6–3, upheld the exclusion order against Japanese Americans, stating that racial classifications face the most rigid scrutiny yet deferring to military necessity; the decision was later widely repudiated, Korematsu's own conviction was vacated on coram nobis in the 1980s, and the Trump v. Hawaii (2018) majority expressly disowned it. (初译待校)
+
+Español resumen: Korematsu v. United States, 323 U.S. 214 (1944): la Corte Suprema, por 6 a 3, confirmó la orden de exclusión contra los japoneses-americanos, afirmando que las clasificaciones raciales enfrentan el escrutinio más estricto pero deferiendo a la necesidad militar; el fallo fue luego ampliamente repudiado, la condena de Korematsu fue anulada vía coram nobis en los años ochenta y la mayoría en Trump v. Hawaii (2018) lo desautorizó expresamente. (初译待校)
+
+한국어 핵심 요약: Korematsu v. United States, 323 U.S. 214 (1944): 연방대법원은 6대 3으로 일본계 미국인에 대한 배제 명령을 유지하며, 인종 분류는 가장 엄격한 심사를 받는다고 하면서도 군사적 필요성에 양보했습니다. 이 판결은 이후 널리 부정되었고, 1980년대 coram nobis 절차로 Korematsu 본인의 유죄가 취소되었으며, Trump v. Hawaii (2018) 다수의견도 이를 명시적으로 부정했습니다. (初译待校)
+
+Tiếng Việt tóm tắt: Korematsu v. United States, 323 U.S. 214 (1944): Tòa án Tối cao, với tỷ lệ 6–3, giữ nguyên lệnh loại trừ đối với người Mỹ gốc Nhật, tuyên bố phân loại chủng tộc phải chịu sự kiểm tra nghiêm ngặt nhất nhưng vẫn nhường cho nhu cầu quân sự; phán quyết sau đó bị phủ nhận rộng rãi, bản án của chính Korematsu bị hủy qua coram nobis trong thập niên 1980, và đa số trong Trump v. Hawaii (2018) cũng công khai bác bỏ nó. (初译待校)
+
+हिन्दी सार: Korematsu v. United States, 323 U.S. 214 (1944): सर्वोच्च न्यायालय ने 6–3 से जापानी-अमेरिकियों के विरुद्ध बहिष्करण आदेश बरकरार रखा, कहा कि नस्लीय वर्गीकरण सबसे कठोर जांच के अधीन है, फिर भी सैन्य आवश्यकता को मान दिया; निर्णय बाद में व्यापक रूप से खारिज हुआ, 1980 के दशक में coram nobis से Korematsu की अपनी सज़ा रद्द हुई, और Trump v. Hawaii (2018) के बहुमत ने भी इसे स्पष्ट रूप से अस्वीकार किया। (初译待校)
