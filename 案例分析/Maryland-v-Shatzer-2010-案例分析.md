@@ -56,3 +56,11 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 면책: 개인 학습 노트이며 법률·세무·의료 조언이 아닙니다. (초역, 교정 대기)
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. (Bản dịch sơ bộ, chờ hiệu đính)
 अस्वीकरण: यह व्यक्तिगत अध्ययन नोट है; कानूनी, कर या चिकित्सा सलाह नहीं है। (प्रारंभिक अनुवाद, समीक्षा लंबित)
+
+## 补译增量（2026-12-09 05:55轮）
+- 中文核心摘要：Shatzer, 559 U.S. 98 (2010)：Edwards 保护在羁押中断 14 天后失效，获释回普通监狱人群即构成中断。声明：个人学习笔记，不构成法律建议。
+- English core summary: Shatzer, 559 U.S. 98 (2010): Edwards protection lapses after a 14-day break in custody; release back into the general prison population counts as such a break. Personal study notes, not legal advice.
+- Español resumen: Shatzer, 559 U.S. 98 (2010): la protección de Edwards caduca tras 14 días de interrupción de la custodia. (初译待校)
+- 한국어 요약: Shatzer, 559 U.S. 98 (2010): Edwards 보호는 구금 중단 14일 후 소멸합니다. (初译待校)
+- Tiếng Việt tóm tắt: Shatzer, 559 U.S. 98 (2010): bảo vệ Edwards hết hiệu lực sau 14 ngày gián đoạn giam giữ. (初译待校)
+- हिन्दी सार: Shatzer, 559 U.S. 98 (2010): Edwards सुरक्षा हिरासत में 14 दिन के विराम के बाद समाप्त होती है। (初译待校)
