@@ -93,3 +93,32 @@ Bổ sung 2 — Ranh giới với FAIR và trục thời gian: trong Rumsfeld v.
 पूरक 2 — FAIR से सीमा और समय-रेखा: Rumsfeld v. FAIR, 547 U.S. 47 (2006) में विधि-विद्यालयों को सैन्य भर्तीकर्ताओं की मेज़बानी करनी पड़ी, पर वह विद्यालयों का अपना कथन नहीं था और दर्शक भर्ती-सूचना को विद्यालय का कथन भी नहीं मानते थे, इसलिए बाध्य कथन नहीं बना; यह मामला ठीक उल्टा है — तैयार उत्पाद ही डिज़ाइनर की अपनी अभिव्यक्ति है और नाम व प्रतिष्ठा उसी के खाते में जाती है. समय-रेखा पर, 2016 में वाद से 2023 के निर्णय तक 2023 − 2016 = 7 वर्ष लगे, और Hurley (1995) से अंतर 2023 − 1995 = 28 वर्ष है (स्थानीय पुनर्गणना दो बार, समान).
 
 （本轮补译注记：韩／越／印三语各补 2 项细节增量——约定事实三件套（按内容非身份接单、网站为定制原创且属她本人的表达、违心项目对谁都不做）与同 FAIR 的划界（接待招聘非学校自己的表达、旁观者不归于学校，对照本案成品署名与声誉归设计师）及 2016 年起诉至 2023 年判决共 7 年、距 Hurley 28 年的时间线；增量只取中文主文已有事实，经交叉验证后见本轮记录。）
+
+
+---
+
+## 补译增量（2026-12-09 19:55轮）
+
+### 中文
+
+核心摘要：本案为 303 Creative LLC v. Elenis, 600 U.S. 570 (2023)，最高法院以 6 比 3（Gorsuch 执笔）认定第一修正案禁止科罗拉多州以其反歧视法强迫网站设计师创作其不认同的表达性婚礼网站；同时，判决的射程只护表达性创作的内容标准，不护按身份拒客，卖现成商品与提供非表达性服务仍可由公共营业场所法规制。本节只复述原文已有这两项事实，不新增数字与法条。
+
+### English
+
+Core summary: In 303 Creative LLC v. Elenis, 600 U.S. 570 (2023), the Supreme Court held 6–3, in an opinion by Justice Gorsuch, that the First Amendment bars Colorado from using its anti-discrimination law to compel a website designer to create expressive wedding websites she does not endorse; at the same time, the decision protects only an expressive creator's content-based line, not status-based refusals, and selling ready-made goods or providing non-expressive services remains regulable under public-accommodations law. This section restates only these two facts already in the article, adding no new figures or provisions.
+
+### Español
+
+Resumen central: en 303 Creative LLC v. Elenis, 600 U.S. 570 (2023), la Corte Suprema resolvió por 6 a 3, con opinión del juez Gorsuch, que la Primera Enmienda impide a Colorado usar su ley antidiscriminación para obligar a una diseñadora web a crear sitios de boda expresivos que ella no aprueba; al mismo tiempo, la decisión protege solo la línea de contenido de una creadora expresiva, no los rechazos por identidad, y vender productos ya hechos o prestar servicios no expresivos sigue siendo regulable por las leyes de pública concurrencia. Esta sección solo repite estos dos hechos ya presentes en el artículo, sin añadir cifras ni normas nuevas.
+
+### 한국어（初译待校）
+
+핵심 요약: 303 Creative LLC v. Elenis, 600 U.S. 570 (2023)에서 연방대법원은 Gorsuch 대법관의 의견으로 6대 3으로, 수정헌법 제1조가 콜로라도주가 차별금지법을 이용해 웹사이트 디자이너에게 본인이 지지하지 않는 표현적 결혼 웹사이트 제작을 강요하는 것을 금지한다고 판시했다; 동시에 이 판결은 표현적 창작자의 내용 기준만을 보호할 뿐 신분 기준의 거절은 보호하지 않으며, 기성품 판매나 비표현적 서비스 제공은 여전히 공공영업장소법으로 규제할 수 있다. 본 절은 원문에 이미 있는 이 두 가지 사실만을 다시 서술하며 새로운 숫자나 법조문을 추가하지 않는다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: trong 303 Creative LLC v. Elenis, 600 U.S. 570 (2023), Tòa án Tối cao đã phán quyết 6–3, với ý kiến do Thẩm phán Gorsuch viết, rằng Tu chính án 1 ngăn Colorado dùng luật chống phân biệt đối xử của mình để ép một nhà thiết kế web tạo các trang web đám cưới mang tính biểu đạt mà cô không tán thành; đồng thời, phán quyết chỉ bảo vệ ranh giới nội dung của một người sáng tạo biểu đạt, chứ không bảo vệ việc từ chối theo danh tính, và việc bán hàng có sẵn hay cung cấp dịch vụ không mang tính biểu đạt vẫn có thể bị điều chỉnh theo luật về nơi công cộng. Phần này chỉ nhắc lại hai sự kiện đã có trong bài, không thêm số liệu hay điều luật mới.
+
+### हिन्दी（初译待校）
+
+मूल सारांश: 303 Creative LLC v. Elenis, 600 U.S. 570 (2023) में सर्वोच्च न्यायालय ने न्यायमूर्ति Gorsuch की राय से 6–3 से निर्णय दिया कि पहला संशोधन Colorado को अपने भेदभाव-विरोधी कानून के बल पर किसी वेबसाइट डिज़ाइनर को ऐसे अभिव्यंजक विवाह-वेबसाइट बनाने के लिए विवश करने से रोकता है जिनका वह समर्थन नहीं करती; साथ ही, यह निर्णय केवल किसी अभिव्यंजक रचनाकार की सामग्री-रेखा की रक्षा करता है, पहचान-आधारित इनकार की नहीं, और तैयार माल बेचना या ग़ैर-अभिव्यंजक सेवाएँ देना सार्वजनिक-आवास कानूनों से अब भी विनियमित हो सकता है। यह खंड केवल लेख में पहले से मौजूद इन्हीं दो तथ्यों को दोहराता है, कोई नया आँकड़ा या प्रावधान नहीं जोड़ता।
