@@ -101,3 +101,19 @@ Hustler की विनिमय-शर्त भी सटीक लिखन�
 本文为个人学习笔记，不构成法律建议。This is a personal study note, not legal advice. Esta es una nota de estudio personal, no asesoría legal. 개인 학습 노트이며 법률 자문이 아닙니다. Đây là ghi chép học tập cá nhân, không phải tư vấn pháp lý. यह व्यक्तिगत अध्ययन नोट है, कानूनी सलाह नहीं।
 
 *Español、한국어、Tiếng Việt、हिन्दी 为初译待校。*
+
+---
+
+## 补译增量（2026-12-10 13:55轮）
+
+**中文核心摘要**：Snyder v. Phelps, 562 U.S. 443 (2011)，最高法院 8 比 1、首席大法官 Roberts 执笔：Westboro 浸信会在阵亡军人 Matthew Snyder 葬礼附近公共土地上的和平纠察，内容指向战争、同性恋等公共关切议题，属第一修正案核心保护的公共关切言论；马里兰州故意精神损害（IIED）侵权判决不得借「伤害感情」绕开第一修正案对公共场所合法纠察的保护——言论是否受保护看内容、形式与场合的整体判断，纠察地点合法、未扰乱葬礼本身是关键事实。Alito 大法官独自异议，主张针对私人个体的残酷言语攻击不应受保护。
+
+**English (core summary)**: Snyder v. Phelps, 562 U.S. 443 (2011), decided 8–1 with Chief Justice Roberts writing: the Westboro Baptist Church's peaceful picketing on public land near the funeral of Marine Matthew Snyder addressed matters of public concern and sits at the core of First Amendment protection; a Maryland intentional-infliction-of-emotional-distress judgment cannot be used to circumvent that protection for lawful picketing in a public place — protection turns on content, form, and context, and the picketers' lawful location and non-disruption of the funeral itself were decisive facts. Justice Alito alone dissented, arguing that brutal speech attacks on a private individual should not be protected.
+
+**Español（初译待校）**：Snyder v. Phelps, 562 U.S. 443 (2011), resuelto 8 a 1 con opinión del presidente Roberts: el piquete pacífico de la iglesia bautista de Westboro en suelo público cerca del funeral del marine Matthew Snyder trataba asuntos de interés público y ocupa el núcleo de la Primera Enmienda; una condena de Maryland por daño emocional intencional (IIED) no puede usarse para eludir esa protección del piquete lícito en un lugar público: la protección depende del contenido, la forma y el contexto, y fueron decisivos el lugar lícito y que el funeral no fue perturbado. El juez Alito disintió en solitario, sosteniendo que los ataques verbales brutales contra un particular no deberían estar protegidos.
+
+**한국어（初译待校）**：Snyder v. Phelps, 562 U.S. 443 (2011)은 8대 1, Roberts 대법원장 집필로, 해병 Matthew Snyder의 장례식 인근 공공 토지에서 이뤄진 Westboro 침례교회의 평화적 피켓 시위가 공공 관심사에 관한 발언으로서 수정헌법 제1조의 핵심 보호 영역에 있다고 했습니다. 메릴랜드주의 고의적 정신적 고통 가해(IIED) 배상 판결로 공공장소에서의 합법적 피켓 시위에 대한 보호를 우회할 수 없으며, 보호 여부는 내용·형식·맥락을 종합해 판단하고, 시위 장소가 합법적이었고 장례 자체를 방해하지 않았다는 점이 결정적 사실이었습니다. Alito 대법관은 사적 개인에 대한 잔혹한 언어 공격은 보호되어서는 안 된다며 홀로 반대했습니다.
+
+**Tiếng Việt（初译待校）**：Snyder v. Phelps, 562 U.S. 443 (2011), phán quyết 8-1 do Chánh án Roberts chấp bút: cuộc biểu tình ôn hòa của nhà thờ Baptist Westboro trên đất công gần đám tang của lính thủy đánh bộ Matthew Snyder bàn về các vấn đề quan tâm công cộng và nằm ở lõi bảo vệ của Tu chính án thứ nhất; bản án Maryland về tội cố ý gây tổn thương tinh thần (IIED) không thể được dùng để lách sự bảo vệ đó đối với biểu tình hợp pháp nơi công cộng — việc bảo vệ tùy thuộc nội dung, hình thức và bối cảnh, và các sự kiện quyết định là địa điểm hợp pháp cùng việc đám tang không bị quấy rối. Thẩm phán Alito một mình bất đồng, cho rằng các cuộc tấn công bằng lời nói tàn nhẫn nhắm vào cá nhân riêng tư không nên được bảo vệ.
+
+**हिन्दी（初译待校）**：Snyder v. Phelps, 562 U.S. 443 (2011), 8-1 से निर्णीत, मुख्य न्यायाधीश Roberts की राय: मरीन Matthew Snyder के अंतिम संस्कार के पास सार्वजनिक भूमि पर Westboro Baptist Church का शांतिपूर्ण धरना सार्वजनिक चिंता के विषयों पर था और प्रथम संशोधन संरक्षण के केंद्र में है; Maryland का जानबूझकर भावनात्मक पीड़ा (IIED) वाला निर्णय सार्वजनिक स्थान पर वैध धरने के उस संरक्षण को चकमा देने के लिए इस्तेमाल नहीं हो सकता — संरक्षण सामग्री, रूप और संदर्भ पर निर्भर करता है, और निर्णायक तथ्य थे वैध स्थान तथा अंतिम संस्कार में कोई बाधा न होना। न्यायमूर्ति Alito अकेले असहमत रहे; उनका मत था कि निजी व्यक्ति पर क्रूर मौखिक हमले संरक्षित नहीं होने चाहिए।
