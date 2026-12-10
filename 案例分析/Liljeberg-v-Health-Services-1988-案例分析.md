@@ -90,3 +90,26 @@ Tóm tắt tiếng Việt: Liljeberg v. Health Services Acquisition Corp., 486 U
 हिन्दी सारांश: Liljeberg v. Health Services Acquisition Corp., 486 U.S. 847 (1988), अमेरिकी सर्वोच्च न्यायालय, न्यायमूर्ति Stevens। जिला न्यायाधीश Collins Loyola विश्वविद्यालय के बोर्ड सदस्य थे, जिसका विजयी पक्ष के साथ भूमि सौदा मुकदमे के परिणाम पर निर्भर था, फिर भी उन्होंने 28 U.S.C. § 455(a), (b)(4) के तहत स्वयं को अलग नहीं किया। न्यायालय ने कहा कि § 455(a) का मानक — जब निष्पक्षता पर युक्तियुक्त रूप से प्रश्न उठ सकता हो तो अलग होना — सक्रिय हुआ, और FRCP नियम 60(b)(6) के तहत राहत तौलते समय न्यायाधीश के ज्ञान, अघोषणा के जोखिम, निर्णय और हित के संबंध तथा न्यायपालिका में सार्वजनिक विश्वास को देखकर निर्णय रद्द करने की पुष्टि की। (初译待校)
 
 声明：本文为个人学习笔记，不构成法律建议。
+
+
+---
+
+## 补译增量（2026-12-10 02:55轮）
+
+### 中文核心摘要
+Liljeberg v. Health Services Acquisition Corp., 486 U.S. 847 (1988)：承审法官同时是将在交易中受益的大学的董事而未回避，触及 28 U.S.C. § 455(a)——法官在公正性可能受到合理质疑的任何程序中应自行回避。§455(a) 的违反采客观外观标准、不要求法官主观明知（无 scienter 要件）；但违反不自动导致撤销判决，Rule 60(b) 救济须衡量对当事人造成不公的风险、拒绝救济的风险与损害公众对司法信心之风险。本轮补译：原文段落未改动，本增量为六语核心摘要补齐。
+
+### English Core Summary
+Liljeberg v. Health Services Acquisition Corp., 486 U.S. 847 (1988): the trial judge sat while serving as a trustee of a university that stood to benefit from the transaction, implicating 28 U.S.C. § 455(a)—a judge shall disqualify himself in any proceeding in which his impartiality might reasonably be questioned. A § 455(a) violation uses an objective appearance standard and requires no scienter; but violation does not automatically vacate the judgment—Rule 60(b) relief weighs the risk of injustice to the parties, the risk that denial of relief will produce injustice in other cases, and the risk of undermining public confidence in the judicial process.
+
+### Español Resumen central【初译待校】
+Liljeberg v. Health Services Acquisition Corp., 486 U.S. 847 (1988): el juez de la causa era a la vez fiduciario de una universidad que se beneficiaría de la transacción, lo que implicaba 28 U.S.C. § 455(a): un juez debe recusarse en todo procedimiento en que su imparcialidad pudiera razonablemente cuestionarse. La violación del § 455(a) usa un estándar objetivo de apariencia y no exige scienter; pero la violación no anula automáticamente la sentencia: el alivio bajo la Rule 60(b) pondera el riesgo de injusticia para las partes, el riesgo de que denegar el alivio produzca injusticia en otros casos y el riesgo de socavar la confianza pública en el proceso judicial.
+
+### 한국어 핵심 요약【初译待校】
+Liljeberg v. Health Services Acquisition Corp., 486 U.S. 847 (1988): 담당 판사가 거래에서 이익을 얻을 대학의 이사로 재직하면서 회피하지 않아 28 U.S.C. § 455(a)가 문제 되었다. 판사는 공정성이 합리적으로 의심될 수 있는 모든 절차에서 스스로 회피해야 한다. §455(a) 위반은 객관적 외관 기준을 쓰며 주관적 인식(scienter)을 요구하지 않는다. 다만 위반이 자동으로 판결 취소를 가져오지는 않으며, Rule 60(b) 구제는 당사자에 대한 불공정 위험, 구제 거부가 다른 사건에서 불공정을 낳을 위험, 사법 절차에 대한 공중 신뢰 훼손 위험을衡量한다.
+
+### Tiếng Việt Tóm tắt cốt lõi【初译待校】
+Liljeberg v. Health Services Acquisition Corp., 486 U.S. 847 (1988): thẩm phán xét xử đồng thời là ủy viên quản trị của một trường đại học sẽ hưởng lợi từ giao dịch mà không tự rút lui, liên quan đến 28 U.S.C. § 455(a)—thẩm phán phải tự loại mình khỏi mọi thủ tục mà tính vô tư của mình có thể bị nghi ngờ một cách hợp lý. Vi phạm § 455(a) dùng tiêu chuẩn khách quan về vẻ bề ngoài và không đòi hỏi scienter; nhưng vi phạm không tự động hủy bản án—cứu济 theo Rule 60(b) cân nhắc nguy cơ bất công cho các bên, nguy cơ việc từ chối cứu济 gây bất công trong các vụ khác, và nguy cơ làm suy yếu niềm tin công chúng vào quy trình tư pháp.
+
+### हिन्दी मुख्य सारांश【初译待校】
+Liljeberg v. Health Services Acquisition Corp., 486 U.S. 847 (1988): सुनवाई न्यायाधीश उस विश्वविद्यालय के न्यासी थे जिसे लेन-देन से लाभ होना था, फिर भी उन्होंने स्वयं को अलग नहीं किया, जिससे 28 U.S.C. § 455(a) लागू हुआ—न्यायाधीश किसी भी कार्यवाही में स्वयं को अयोग्य ठहराएगा जिसमें उसकी निष्पक्षता पर युक्तियुक्त प्रश्न उठ सकता हो। § 455(a) उल्लंघन वस्तुनिष्ठ आभास मानक का उपयोग करता है और scienter आवश्यक नहीं है; लेकिन उल्लंघन से निर्णय स्वतः रद्द नहीं होता—Rule 60(b) राहत पक्षों के प्रति अन्याय के जोखिम, राहत से इनकार से अन्य मामलों में अन्याय के जोखिम, और न्यायिक प्रक्रिया में जनता के विश्वास को कमज़ोर करने के जोखिम को तौलती है।
