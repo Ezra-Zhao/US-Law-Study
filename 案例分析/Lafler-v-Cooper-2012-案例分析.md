@@ -82,3 +82,14 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 면책: 개인 학습 노트이며 법률·세무·의료 조언이 아닙니다. (초역, 교정 대기)
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. (Bản dịch sơ bộ, chờ hiệu đính)
 अस्वीकरण: यह व्यक्तिगत अध्ययन नोट है; कानूनी, कर या चिकित्सा सलाह नहीं है। (प्रारंभिक अनुवाद, समीक्षा लंबित)
+
+---
+
+## 补译增量（2026-12-09 21:55轮）
+
+- 中文核心摘要：Lafler v. Cooper, 566 U.S. 156 (2012)，Kennedy 执笔、5 比 4：第六修正案有效辩护权及于认罪协商；律师错误劝拒 51–85 个月的认罪协议、审判后获刑 185–360 个月，被告须证明若非错误建议本会接受协议、协议本会被法院接受且结果更有利，救济由州提出重开协商等方案供法院裁量。
+- English: Lafler v. Cooper, 566 U.S. 156 (2012), 5–4, Kennedy, J.: the Sixth Amendment right to effective counsel extends to plea bargaining; after counsel's erroneous advice to reject a 51–85-month offer led to a 185–360-month sentence, the defendant must show he would have accepted, the court would have approved, and the outcome would have been better, with the remedy tailored by reoffer and judicial discretion.
+- Español (初译待校): Lafler v. Cooper, 566 U.S. 156 (2012), 5 a 4, ponencia de Kennedy: la Sexta Enmienda protege también la negociación de culpabilidad; tras el consejo erróneo de rechazar una oferta de 51 a 85 meses y una condena de 185 a 360, el acusado debe probar que habría aceptado, que el tribunal habría aprobado y que el resultado habría sido mejor, con reparación ajustada por el tribunal.
+- 한국어 (初译待校): Lafler v. Cooper, 566 U.S. 156 (2012), 5대 4, Kennedy 대법관: 수정헌법 제6조의 유효한 변호권은 유죄 협상 단계에도 미칩니다. 51–85개월 제안을 거절하라는 잘못된 조언 후 185–360개월이 선고된 사안에서, 피고인은 조언이 없었다면 제안을 수락했을 것, 법원이 승인했을 것, 결과가 더 유리했을 것을 입증해야 하며 구제는 재제안과 법원 재량으로 조정됩니다.
+- Tiếng Việt (初译待校): Lafler v. Cooper, 566 U.S. 156 (2012), 5–4, thẩm phán Kennedy: quyền được luật sư hiệu quả theo Tu chính án thứ Sáu mở rộng tới thương lượng nhận tội; sau lời khuyên sai khiến bị cáo từ chối đề nghị 51–85 tháng và nhận án 185–360 tháng, bị cáo phải chứng minh mình đã sẽ chấp nhận, tòa đã sẽ phê chuẩn và kết quả đã sẽ tốt hơn, với biện pháp khắc phục do tòa điều chỉnh.
+- हिन्दी (初译待校): Lafler v. Cooper, 566 U.S. 156 (2012), 5–4, न्यायमूर्ति Kennedy: छठे संशोधन का प्रभावी वकील अधिकार सौदा-वार्ता तक फैला है; 51–85 माह के प्रस्ताव को ठुकराने की ग़लत सलाह के बाद 185–360 माह की सज़ा पर, प्रतिवादी को दिखाना होगा कि वह स्वीकार करता, अदालत मंज़ूर करती और परिणाम बेहतर होता, उपचार अदालत के विवेक से तय होगा।
