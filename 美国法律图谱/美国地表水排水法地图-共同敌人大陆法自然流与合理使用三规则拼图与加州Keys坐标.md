@@ -1,0 +1,104 @@
+# 美国地表水排水法地图：三套规则的拼图与加州坐标
+
+## 中文主文一：同一场雨，落在不同州是三个案子
+
+美国没有全国统一的邻里排水法。地表水（diffused surface water）纠纷是州法问题，各州历史上在三套规则里选边，现代又大多向中间靠拢，看懂这张拼图，跨州看案例才不会张冠李戴。
+
+第一套是「共同敌人」规则（common enemy doctrine），源自英格兰普通法，约 1850 年前后由马萨诸塞州判例引入美国：地表水是人人可以自卫抵御的「共同敌人」，地主在自家地上挡水、排水，哪怕把水推给邻居，原则上不担责。它的极端形态今天几乎没有州原样保留——多数保留此名的州都打了补丁：不得把散水收集成集中的水流倾泻到邻地，行事须尽合理注意。
+
+第二套是「大陆法」规则（civil law rule，又称自然流规则 natural flow rule），源自法、西大陆法传统，与共同敌人正好相反：低地对高地负有承受自然排水的天然役权（servitude），高地地主不得改变自然排水系统、不得增加低地的负担，低地地主也不得筑坝把自然流来的水顶回去。它的问题是太僵硬——任何开发几乎都会改变径流，所以采用此规则的州后来也普遍容忍「合理开发」带来的变化。
+
+第三套是「合理使用」规则（reasonable use rule），新罕布什尔州早在 Bassett v. Salisbury Mfg. Co. (1862) 就拒绝了两个极端、走向权衡；新泽西州在 Armstrong v. Francis Corp., 20 N.J. 334 (1956) 采用合理使用，地主可以合理利用土地，但把排水改变造成的损害不合理地转嫁邻居要担责；密苏里州在 Heins Implement Co. v. Missouri Highway & Transportation Commission, 859 S.W.2d 681 (Mo. 1993)（全席审理）正式放弃共同敌人规则、改采合理使用。《侵权法重述（第二版）》第 833 条处理地表水干扰，其合理性判断接回第 826 条的权衡因素：行为的效用与损害的严重程度相比是否占优。现代趋势很清楚：三套规则的名号还在，但多数州的实际裁判都在向合理使用收敛——差别主要在举证的起点和推定方向。
+
+## Section 1 (English): The same rainstorm is three different cases in three states
+
+There is no national neighbour-drainage code in the United States. Diffused surface water disputes are state law, and states historically chose among three rules, most of them since drifting toward the middle.
+
+The first is the common enemy doctrine, drawn from English common law and introduced into American case law by Massachusetts decisions around 1850: surface water is a "common enemy" each owner may fend off, and an owner who blocks or diverts it on his own land is in principle not liable even if the water lands on a neighbour. Almost no state keeps the pure form today; states retaining the label have patched it — notably, an owner may not collect diffused water into a concentrated flow and dump it on a neighbour, and must exercise reasonable care.
+
+The second is the civil law rule, or natural flow rule, from the French and Spanish civil law tradition, and the mirror opposite: lower land bears a natural servitude to receive drainage from higher land, the upper owner may not alter the natural drainage system or increase the lower owner's burden, and the lower owner may not dam the natural flow back. Its rigidity — nearly all development alters runoff — led adopting states to tolerate changes from reasonable development.
+
+The third is the reasonable use rule. New Hampshire rejected both extremes as early as Bassett v. Salisbury Mfg. Co. (1862); New Jersey adopted reasonable use in Armstrong v. Francis Corp., 20 N.J. 334 (1956), under which an owner may make reasonable use of land but is liable for unreasonably shifting drainage harm onto neighbours; and Missouri, in Heins Implement Co. v. Missouri Highway & Transportation Commission, 859 S.W.2d 681 (Mo. 1993) (en banc), formally abandoned the common enemy rule for reasonable use. The Restatement (Second) of Torts §833 addresses interference with surface water, and its reasonableness inquiry ties back to the §826 balancing of the utility of the conduct against the gravity of the harm. The modern trend is plain: the three labels survive, but most states' actual decisions converge on reasonable use, differing mainly in where the proof starts and which way presumptions lean.
+
+## Sección 1 (Español): La misma lluvia es tres casos distintos según el estado
+
+No existe un código nacional de drenaje entre vecinos en Estados Unidos. Las disputas por aguas superficiales difusas son materia estatal, y los estados eligieron históricamente entre tres reglas, hoy en su mayoría acercándose al centro.
+
+La primera es la doctrina del enemigo común (common enemy), de origen inglés e introducida en la jurisprudencia estadounidense por decisiones de Massachusetts hacia 1850: el agua superficial es un "enemigo común" del que cada propietario puede defenderse, y quien la bloquea o desvía en su terreno en principio no responde aunque el agua termine en el vecino. Casi ningún estado conserva hoy la forma pura; los que mantienen el nombre lo han corregido: no se puede reunir el agua difusa en un flujo concentrado y verterla sobre el vecino, y debe actuarse con cuidado razonable.
+
+La segunda es la regla del derecho civil (civil law rule o natural flow rule), de tradición francesa y española, y es el espejo opuesto: la parcela baja soporta una servidumbre natural de recibir el drenaje de la alta, el propietario alto no puede alterar el sistema natural de drenaje ni aumentar la carga del bajo, y este no puede represar el flujo natural. Su rigidez llevó a los estados que la adoptaron a tolerar los cambios propios de un desarrollo razonable.
+
+La tercera es la regla del uso razonable (reasonable use). Nuevo Hampshire rechazó ambos extremos ya en Bassett v. Salisbury Mfg. Co. (1862); Nueva Jersey la adoptó en Armstrong v. Francis Corp., 20 N.J. 334 (1956), y Misuri abandonó formalmente el enemigo común por el uso razonable en Heins Implement Co. v. Missouri Highway & Transportation Commission, 859 S.W.2d 681 (Mo. 1993). El Restatement (Second) of Torts §833 trata la interferencia con aguas superficiales y remite su razonabilidad al balance del §826 entre la utilidad de la conducta y la gravedad del daño. La tendencia moderna es clara: subsisten los tres nombres, pero la mayoría de las decisiones convergen hacia el uso razonable.
+
+## 제1절 (한국어 · 초역, 初译待校): 같은 비도 주마다 세 가지 사건이 됩니다
+
+미국에는 전국 통일의 이웃 배수법이 없습니다. 지표수 분쟁은 주법 문제이고, 각 주는 역사적으로 세 가지 규칙 중 하나를 택했으며 오늘날 대부분 중간으로 수렴하고 있습니다.
+
+첫째는 '공동의 적' 규칙(common enemy doctrine)입니다. 영국 보통법에서 유래해 1850년 무렵 매사추세츠 판례로 미국에 들어왔습니다. 지표수는 누구나 막아낼 수 있는 공동의 적이며, 자기 땅에서 물을 막거나 돌리는 지주는 그 물이 이웃에게 가도 원칙적으로 책임을 지지 않습니다. 오늘날 순수한 형태를 유지하는 주는 거의 없고, 이름을 유지하는 주도 패치를 붙였습니다. 흩어진 물을 모아 집중된 흐름으로 이웃에게 쏟아서는 안 되고, 합리적인 주의를 다해야 한다는 것입니다.
+
+둘째는 '대륙법' 규칙(civil law rule, 자연 흐름 규칙)입니다. 프랑스·스페인 대륙법 전통에서 왔고 공동의 적과 정반대입니다. 낮은 땅은 높은 땅의 자연 배수를 받아들일 천연 지역권을 부담하고, 높은 땅의 소유자는 자연 배수 체계를 바꾸거나 낮은 땅의 부담을 늘릴 수 없으며, 낮은 땅의 소유자도 자연히 흘러오는 물을 막아 되돌릴 수 없습니다. 거의 모든 개발이 유출을 바꾸는 만큼 너무 경직적이어서, 이 규칙을 택한 주도 합리적 개발에 따른 변화를 용인하게 됐습니다.
+
+셋째는 '합리적 사용' 규칙(reasonable use rule)입니다. 뉴햄프셔는 이미 Bassett v. Salisbury Mfg. Co. (1862)에서 두 극단을 거부했고, 뉴저지는 Armstrong v. Francis Corp., 20 N.J. 334 (1956)에서 합리적 사용을 채택했으며, 미주리는 Heins Implement Co. v. Missouri Highway & Transportation Commission, 859 S.W.2d 681 (Mo. 1993)(전원합의체)에서 공동의 적 규칙을 공식적으로 버리고 합리적 사용으로 바꿨습니다. 불법행위 리스테이트먼트(제2판) 제833조는 지표수 간섭을 다루고, 그 합리성 판단은 제826조의 형량, 즉 행위의 효용과 손해의 중대성 비교로 이어집니다. 현대의 추세는 분명합니다. 세 가지 이름은 남아 있지만 대부분의 실제 재판은 합리적 사용으로 수렴하고, 차이는 주로 입증의 출발점과 추정의 방향에 있습니다. (初译待校)
+
+## Phần 1 (Tiếng Việt · bản dịch sơ bộ, 初译待校): Cùng một cơn mưa, ở ba bang là ba vụ án khác nhau
+
+Hoa Kỳ không có bộ luật thoát nước giữa hàng xóm áp dụng toàn quốc. Tranh chấp về nước mặt phân tán thuộc luật bang, và các bang trong lịch sử đã chọn một trong ba quy tắc, nay phần lớn đều dịch chuyển về phía trung dung.
+
+Quy tắc thứ nhất là học thuyết "kẻ thù chung" (common enemy doctrine), bắt nguồn từ thông luật Anh và được đưa vào án lệ Mỹ qua các phán quyết của Massachusetts khoảng năm 1850: nước mặt là kẻ thù chung mà mỗi chủ đất đều có thể chống đỡ, và người chặn hay đổi hướng nước trên đất của mình về nguyên tắc không chịu trách nhiệm dù nước chảy sang nhà hàng xóm. Ngày nay hầu như không bang nào giữ nguyên dạng thuần túy; các bang giữ tên gọi này đều đã vá lại — đáng chú ý là không được gom nước phân tán thành dòng tập trung rồi đổ sang đất hàng xóm, và phải thận trọng hợp lý.
+
+Quy tắc thứ hai là quy tắc dân luật (civil law rule, hay quy tắc dòng chảy tự nhiên), từ truyền thống dân luật Pháp và Tây Ban Nha, và đối ngược hoàn toàn: đất thấp mang địa dịch tự nhiên phải nhận nước thoát từ đất cao, chủ đất cao không được thay đổi hệ thống thoát nước tự nhiên hay tăng gánh nặng cho đất thấp, và chủ đất thấp không được đắp đập đẩy dòng chảy tự nhiên trở lại. Tính cứng nhắc của nó khiến các bang áp dụng cũng phải dung thứ những thay đổi từ việc phát triển hợp lý.
+
+Quy tắc thứ ba là quy tắc sử dụng hợp lý (reasonable use rule). New Hampshire đã bác bỏ cả hai cực đoan từ Bassett v. Salisbury Mfg. Co. (1862); New Jersey áp dụng sử dụng hợp lý trong Armstrong v. Francis Corp., 20 N.J. 334 (1956); và Missouri chính thức từ bỏ kẻ thù chung để chuyển sang sử dụng hợp lý trong Heins Implement Co. v. Missouri Highway & Transportation Commission, 859 S.W.2d 681 (Mo. 1993) (toàn thể thẩm phán). Restatement (Second) of Torts §833 xử lý việc can thiệp vào nước mặt, và phép thử tính hợp lý của nó nối về phép cân bằng §826 giữa ích lợi của hành vi và mức độ nghiêm trọng của thiệt hại. Xu hướng hiện đại rất rõ: ba tên gọi vẫn còn, nhưng hầu hết phán quyết thực tế đều hội tụ về sử dụng hợp lý. (初译待校)
+
+## भाग 1 (हिन्दी · प्रारंभिक अनुवाद, 初译待校): एक ही बारिश, अलग-अलग राज्यों में तीन अलग मामले
+
+संयुक्त राज्य अमेरिका में पड़ोसियों की जल-निकासी का कोई राष्ट्रीय संहिता नहीं है। सतही जल के विवाद राज्य-विधि का विषय हैं, और राज्यों ने ऐतिहासिक रूप से तीन नियमों में से एक चुना; आज अधिकांश बीच की ओर बढ़ गए हैं।
+
+पहला है 'साझा शत्रु' सिद्धांत (common enemy doctrine), जो अंग्रेज़ी सामान्य विधि से आया और लगभग 1850 में मैसाचुसेट्स के निर्णयों से अमेरिकी न्याय-व्यवस्था में प्रवेश किया: सतही जल एक साझा शत्रु है जिससे हर मालिक बचाव कर सकता है, और अपनी ज़मीन पर पानी रोकने या मोड़ने वाला सैद्धांतिक रूप से उत्तरदायी नहीं है, भले ही पानी पड़ोसी के यहाँ पहुँच जाए। आज लगभग कोई राज्य शुद्ध रूप नहीं रखता; नाम बनाए रखने वाले राज्यों ने इसमें सुधार जोड़े हैं — विशेषकर, बिखरे पानी को केंद्रित प्रवाह में इकट्ठा करके पड़ोसी पर नहीं डाला जा सकता और युक्तियुक्त सावधानी बरतनी होगी।
+
+दूसरा है 'नागरिक विधि' नियम (civil law rule या natural flow rule), जो फ़्रांसीसी और स्पेनी परंपरा से आया है और ठीक उल्टा है: निचली ज़मीन पर ऊँची ज़मीन की प्राकृतिक निकासी स्वीकार करने का प्राकृतिक भार होता है, ऊँची ज़मीन का मालिक प्राकृतिक निकासी व्यवस्था नहीं बदल सकता और निचली ज़मीन का बोझ नहीं बढ़ा सकता, और निचली ज़मीन का मालिक प्राकृतिक प्रवाह को बाँधकर वापस नहीं धकेल सकता। इसकी कठोरता के कारण इसे अपनाने वाले राज्यों ने भी युक्तियुक्त विकास से होने वाले बदलावों को स्वीकार किया।
+
+तीसरा है 'युक्तियुक्त उपयोग' नियम (reasonable use rule)। न्यू हैम्पशायर ने Bassett v. Salisbury Mfg. Co. (1862) में ही दोनों चरमों को ठुकरा दिया था; न्यू जर्सी ने Armstrong v. Francis Corp., 20 N.J. 334 (1956) में युक्तियुक्त उपयोग अपनाया; और मिसौरी ने Heins Implement Co. v. Missouri Highway & Transportation Commission, 859 S.W.2d 681 (Mo. 1993) (पूर्ण पीठ) में साझा शत्रु नियम को औपचारिक रूप से छोड़कर युक्तियुक्त उपयोग अपनाया। Restatement (Second) of Torts §833 सतही जल में हस्तक्षेप को संबोधित करता है, और उसकी युक्तियुक्तता §826 के संतुलन — आचरण की उपयोगिता बनाम हानि की गंभीरता — से जुड़ती है। आधुनिक रुझान स्पष्ट है: तीनों नाम बने हुए हैं, परंतु अधिकांश वास्तविक निर्णय युक्तियुक्त उपयोग की ओर अभिसरित होते हैं। (初译待校)
+
+## 中文主文二：加州在这张地图上的位置，以及读图方法
+
+加州不在三个纯粹格子里，它站在大陆法一侧、向合理使用挪了一步。Keys v. Romley, 64 Cal.2d 396 (1966)，加州最高法院明说加州遵循的是大陆法规则，但以合理性修正之：双方都负合理注意义务，受威胁方要采取合理预防，改动方不合理行事即担责；双方都合理时，改变自然排水系统的一方承担损失（该案赔偿 4,384.78 美元并发出禁令）。往后读加州案子，要先问三个问题：水原来怎么流、谁改了什么、双方各自是否合理——而不是先问「水是不是流过界了」。成文法一侧没有专门的地表水法典条文，实务上靠判例规则＋滋扰法衔接：《民法典》第 3479 条（滋扰定义）、第 3481 条（私人滋扰），以及《民事诉讼法典》第 731 条（消除滋扰之诉）与第 338(b) 条（财产损害 3 年时效）。市、县的地方条例是第四层：不少城市另有雨水管理条例，禁止把雨水集中排向相邻地块、要求新开发自留径流，违反条例本身就能成为「不合理」的证据。
+
+读这张地图的三个提醒。其一，别把天然水道规则混进来：水一旦汇入有固定河床的天然水道，改道与堵塞适用另一套更严的规则，本图只管漫流的地表水。其二，别把公共工程规则混进来：政府道路、雨水管网造成的淹水另有逆征收与政府索赔的框架（如加州《政府法典》第 810 条起的索赔程序），被告是私人邻居时不要套用。其三，州名标签只是起点：同名规则在各州的补丁不同，真正决定结果的往往是「是否集中排放、是否改了排放点、损害是否可预见、有没有更便宜的替代改法」这组事实——这也是三套规则殊途同归的原因。配套实务篇见本仓常用法律常识《在美国邻居改排水把雨水引到自家院子怎么办》。
+
+## Section 2 (English): Where California sits on the map, and how to read it
+
+California fits none of the three pure boxes; it stands on the civil law side, one step toward reasonable use. In Keys v. Romley, 64 Cal.2d 396 (1966), the California Supreme Court stated that California follows the civil law rule modified by reasonableness: both owners owe reasonable care, the threatened owner must take reasonable precautions, an owner who alters drainage unreasonably is liable, and where both acted reasonably the owner who changed the natural drainage system bears the loss — in that case $4,384.78 in damages plus an injunction. Reading a California case therefore starts with three questions — how did the water flow before, who changed what, and was each side reasonable — not with whether water crossed a boundary. There is no dedicated surface-water code section; practice runs on the case-law rule plus nuisance law: Civil Code §3479 (definition of nuisance), §3481 (private nuisance), Code of Civil Procedure §731 (action to abate a nuisance) and §338(b) (three years for injury to real property). Local ordinances form a fourth layer: many cities separately regulate stormwater, ban concentrating runoff onto an adjoining lot, or require new development to retain its runoff, and an ordinance violation can itself evidence unreasonableness.
+
+Three cautions for reading this map. First, do not import natural-watercourse rules: once water collects into a defined channel, a different and stricter set of rules governs diversion and obstruction; this map covers only diffused flow. Second, do not import public-works rules: flooding caused by government roads or storm drains follows inverse-condemnation and government-claims frameworks (in California, the claim procedures beginning at Government Code §810), which do not apply to a private neighbour. Third, a state label is only a starting point: the patches differ state by state, and outcomes usually turn on a shared set of facts — whether the flow was concentrated, whether the discharge point moved, whether the harm was foreseeable, and whether a cheaper alternative existed — which is why the three rules converge in practice. For the companion practice guide, see this repository's Common Legal Knowledge article on a neighbour who redirects drainage into your yard.
+
+## Sección 2 (Español): El lugar de California en el mapa y cómo leerlo
+
+California no encaja en ninguna de las tres casillas puras: está del lado del derecho civil, un paso hacia el uso razonable. En Keys v. Romley, 64 Cal.2d 396 (1966), la Corte Suprema de California afirmó que el estado sigue la regla del derecho civil modificada por la razonabilidad: ambos propietarios deben actuar con cuidado razonable, el amenazado debe tomar precauciones razonables, quien altera el drenaje de forma irrazonable responde, y si ambos actuaron razonablemente, quien cambió el sistema natural de drenaje soporta la pérdida — en ese caso, 4,384.78 dólares y una orden de cese. Por eso un caso californiano se lee preguntando primero cómo fluía el agua antes, quién cambió qué y si cada parte fue razonable. No hay un artículo codificado específico sobre aguas superficiales; la práctica combina la regla jurisprudencial con el derecho de molestias: Código Civil §3479 y §3481, y Código de Procedimiento Civil §731 y §338(b) (tres años para daños a inmuebles). Las ordenanzas locales forman una cuarta capa: muchas ciudades regulan las aguas pluviales, prohíben concentrar la escorrentía hacia la parcela vecina o exigen que el nuevo desarrollo retenga su escorrentía, y violar la ordenanza puede probar la irrazonabilidad.
+
+Tres advertencias. Primera: no mezcle las reglas de los cursos de agua naturales, más estrictas; este mapa solo cubre el flujo difuso. Segunda: no mezcle las reglas de obra pública; la inundación causada por carreteras o drenajes gubernamentales sigue el marco de expropiación inversa y reclamaciones contra el gobierno (en California, desde el artículo 810 del Código de Gobierno), inaplicable a un vecino privado. Tercera: la etiqueta estatal es solo el punto de partida; deciden los hechos — si el flujo se concentró, si se movió el punto de descarga, si el daño era previsible y si existía una alternativa más barata.
+
+## 제2절 (한국어 · 초역, 初译待校): 지도 위 캘리포니아의 위치와 읽는 법
+
+캘리포니아는 세 가지 순수한 칸 어디에도 들어가지 않습니다. 대륙법 쪽에 서서 합리적 사용 쪽으로 한 걸음 옮긴 위치입니다. 캘리포니아주 대법원은 Keys v. Romley, 64 Cal.2d 396 (1966)에서 캘리포니아가 합리성으로 수정된 대륙법 규칙을 따른다고 밝혔습니다. 양쪽 모두 합리적인 주의를 다해야 하고, 위협받는 쪽은 합리적인 예방 조치를 해야 하며, 배수를 부당하게 바꾼 쪽이 책임을 집니다. 양쪽이 모두 합리적이었다면 자연 배수 체계를 바꾼 쪽이 손해를 부담하는데, 그 사건에서는 4,384.78달러의 배상과 금지명령이 내려졌습니다. 그래서 캘리포니아 사건은 '물이 경계를 넘었는가'가 아니라 '원래 물이 어떻게 흘렀는가, 누가 무엇을 바꿨는가, 각자 합리적이었는가'라는 세 질문에서 시작합니다. 지표수 전용 성문 조항은 없고, 실무는 판례 규칙과 생활방해법을 잇습니다. 민법 제3479조(생활방해의 정의), 제3481조(사적 생활방해), 민사소송법 제731조(생활방해 제거 소송), 제338(b)조(부동산 손해 3년 시효)가 그것입니다. 지방 조례가 네 번째 층을 이룹니다. 많은 도시가 우수를 별도로 규제해 이웃 땅으로의 집중 배수를 금지하거나 신규 개발에 유출 저류를 요구하고, 조례 위반 자체가 불합리성의 증거가 될 수 있습니다.
+
+지도를 읽을 때 세 가지를 주의하십시오. 첫째, 자연 수로 규칙을 섞지 마십시오. 물이 고정된 하상을 가진 수로에 모이면 더 엄격한 다른 규칙이 적용되고, 이 지도는 흩어져 흐르는 지표수만 다룹니다. 둘째, 공공공사 규칙을 섞지 마십시오. 정부 도로와 우수관로가 일으킨 침수는 역수용과 정부 청구 절차(캘리포니아는 정부법전 제810조 이하)의 틀을 따르며, 사인 이웃에게는 적용되지 않습니다. 셋째, 주의 이름표는 출발점일 뿐입니다. 결과는 대개 흐름이 집중됐는지, 배출 지점이 옮겨졌는지, 손해를 예견할 수 있었는지, 더 저렴한 대안이 있었는지라는 사실 묶음에서 갈립니다. (初译待校)
+
+## Phần 2 (Tiếng Việt · bản dịch sơ bộ, 初译待校): Vị trí của California trên bản đồ và cách đọc
+
+California không nằm trọn trong ô thuần túy nào; bang này đứng về phía dân luật, dịch một bước về phía sử dụng hợp lý. Trong Keys v. Romley, 64 Cal.2d 396 (1966), Tòa Tối cao California tuyên bố bang theo quy tắc dân luật được điều chỉnh bởi tính hợp lý: cả hai chủ đất đều phải thận trọng hợp lý, bên bị đe dọa phải áp dụng biện pháp phòng ngừa hợp lý, người thay đổi thoát nước một cách phi lý phải chịu trách nhiệm, và nếu cả hai đều hợp lý thì người đã thay đổi hệ thống thoát nước tự nhiên chịu thiệt hại — trong vụ đó là 4.384,78 đô la bồi thường cộng lệnh cấm. Vì vậy một vụ án ở California bắt đầu bằng ba câu hỏi: trước đây nước chảy thế nào, ai đã thay đổi điều gì, và mỗi bên có hợp lý hay không. Không có điều luật thành văn riêng cho nước mặt; thực tiễn nối quy tắc án lệ với luật phiền toái: Bộ luật Dân sự §3479 và §3481, Bộ luật Tố tụng Dân sự §731 và §338(b) (ba năm cho thiệt hại bất động sản). Sắc lệnh địa phương tạo thành lớp thứ tư: nhiều thành phố quy định riêng về nước mưa, cấm dồn nước chảy sang thửa đất kề bên hoặc yêu cầu công trình mới giữ lại nước mưa, và việc vi phạm sắc lệnh tự nó có thể chứng minh tính phi lý.
+
+Ba lưu ý khi đọc bản đồ này. Thứ nhất, đừng trộn quy tắc về dòng nước tự nhiên, vốn nghiêm ngặt hơn; bản đồ này chỉ nói về dòng chảy phân tán. Thứ hai, đừng trộn quy tắc công trình công cộng: ngập do đường sá hay cống thoát của chính quyền đi theo khung trưng thu ngược và khiếu nại chính quyền (ở California, thủ tục khiếu nại bắt đầu tại Bộ luật Chính quyền §810), không áp dụng cho hàng xóm tư nhân. Thứ ba, nhãn tên bang chỉ là điểm khởi đầu; kết quả thường quyết định bởi nhóm sự kiện chung — dòng chảy có bị dồn lại không, điểm xả có bị dời không, thiệt hại có lường trước được không, và có phương án rẻ hơn không. (初译待校)
+
+## भाग 2 (हिन्दी · प्रारंभिक अनुवाद, 初译待校): मानचित्र पर कैलिफ़ोर्निया का स्थान और इसे पढ़ने की विधि
+
+कैलिफ़ोर्निया तीनों शुद्ध खानों में से किसी में नहीं बैठता; यह नागरिक-विधि पक्ष में खड़ा है, युक्तियुक्त उपयोग की ओर एक कदम बढ़ा हुआ। Keys v. Romley, 64 Cal.2d 396 (1966) में कैलिफ़ोर्निया सर्वोच्च न्यायालय ने कहा कि राज्य युक्तियुक्तता से संशोधित नागरिक-विधि नियम अपनाता है: दोनों मालिकों को युक्तियुक्त सावधानी बरतनी होती है, ख़तरे में पड़ा पक्ष युक्तियुक्त सावधानियाँ ले, निकासी को अयुक्तियुक्त ढंग से बदलने वाला उत्तरदायी हो, और यदि दोनों युक्तियुक्त रहे हों तो प्राकृतिक निकासी व्यवस्था बदलने वाला हानि वहन करे — उस मामले में 4,384.78 डॉलर की क्षतिपूर्ति और निषेधाज्ञा मिली। इसलिए कैलिफ़ोर्निया का मामला तीन प्रश्नों से शुरू होता है — पहले पानी कैसे बहता था, किसने क्या बदला, और क्या प्रत्येक पक्ष युक्तियुक्त था। सतही जल के लिए कोई समर्पित संहिताबद्ध धारा नहीं है; व्यवहार में नियम न्यायिक नियम और उपद्रव विधि से जुड़ता है: सिविल संहिता §3479 और §3481, सिविल प्रक्रिया संहिता §731 और §338(b) (अचल संपत्ति की क्षति के लिए तीन वर्ष)। स्थानीय अध्यादेश चौथी परत बनाते हैं: कई नगर वर्षा-जल को अलग से नियंत्रित करते हैं, पड़ोसी भूखंड की ओर केंद्रित निकासी पर रोक लगाते हैं या नए विकास से अपना अपवाह रोकने की अपेक्षा करते हैं, और अध्यादेश का उल्लंघन स्वयं अयुक्तियुक्तता का साक्ष्य हो सकता है।
+
+इस मानचित्र को पढ़ते समय तीन सावधानियाँ रखें। पहली, प्राकृतिक जलधारा के अधिक कड़े नियम न मिलाएँ; यह मानचित्र केवल बिखरे प्रवाह की बात करता है। दूसरी, सार्वजनिक निर्माण के नियम न मिलाएँ: सरकारी सड़कों या नालों से हुई बाढ़ प्रतिलोम अधिग्रहण और सरकारी दावा ढांचे (कैलिफ़ोर्निया में शासन संहिता §810 से शुरू होने वाली प्रक्रियाएँ) के अधीन है, जो निजी पड़ोसी पर लागू नहीं होता। तीसरी, राज्य का नाम केवल प्रारंभिक बिंदु है; परिणाम प्रायः तथ्यों के एक साझा समूह से तय होता है — क्या प्रवाह केंद्रित किया गया, क्या निकास बिंदु बदला, क्या हानि पूर्वानुमेय थी, और क्या कोई सस्ता विकल्प मौजूद था। (初译待校)
+
+> 声明：本文为个人学习笔记，不构成法律建议；具体事项请咨询持牌律师。
+> Disclaimer: Personal study notes only, not legal advice.
+> Aviso: Notas personales de estudio; no constituyen asesoría legal.
+> 고지: 본 글은 개인 학습 노트이며 법률 자문이 아닙니다. (初译待校)
+> Lưu ý: Đây là ghi chép học tập cá nhân, không phải tư vấn pháp lý. (初译待校)
+> सूचना: ये व्यक्तिगत अध्ययन नोट्स हैं, कानूनी सलाह नहीं। (初译待校)
