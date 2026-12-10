@@ -88,3 +88,24 @@ Tóm tắt cốt lõi: xét lỗi có ba tầng — lỗi hiến pháp theo Chap
 
 मुख्य सार: त्रुटि-समीक्षा के तीन स्तर हैं — Chapman v. California, 386 U.S. 18 (1967) के तहत संवैधानिक त्रुटि, जहाँ सरकार को उचित संदेह से परे हानिहीनता सिद्ध करनी होती है; Kotteakos v. United States, 328 U.S. 750 (1946) के तहत गैर-संवैधानिक त्रुटि, जो निर्णय पर सारभूत प्रभाव देखती है; और संरचनात्मक त्रुटि (Arizona v. Fulminante, 499 U.S. 279 (1991)), जो हानिहीन-समीक्षा से मुक्त होकर स्वतः निरस्त होती है। असंरक्षित त्रुटि United States v. Olano, 507 U.S. 725 (1993) की चार शर्तों वाली स्पष्ट-त्रुटि समीक्षा से गुज़रती है। कैलिफ़ोर्निया में गैर-संवैधानिक त्रुटि के लिए People v. Watson, 46 Cal.2d 818 (1956) का उचित-संभावना मानक लागू होता है। (初译待校)
 
+---
+
+## 补译增量（2026-12-09 17:55轮）六语核心摘要
+
+### 中文
+无害错误分三轨：宪法错误看 Chapman v. California, 386 U.S. 18 (1967)——检方须证明错误无害达到排除合理怀疑；非宪法联邦错误看 Kotteakos v. United States, 328 U.S. 750 (1946)——错误是否对判决有实质且有害的影响；未及时异议的明显错误走《联邦刑事诉讼规则》第 52(b) 条四要件。加州坐标：州法错误用 People v. Watson, 46 Cal.2d 818 (1956) 的「合理可能」标准，宪法错误在州法院仍用 Chapman。个人学习笔记，不构成法律建议。
+
+### English
+Harmless error runs on three tracks: constitutional error under Chapman v. California, 386 U.S. 18 (1967) — the prosecution must prove harmlessness beyond a reasonable doubt; nonconstitutional federal error under Kotteakos v. United States, 328 U.S. 750 (1946) — whether the error had a substantial and injurious effect on the verdict; and plain error under Federal Rule of Criminal Procedure 52(b) for unpreserved claims. California: state-law error uses People v. Watson, 46 Cal.2d 818 (1956) (reasonable probability), while constitutional error in state court still uses Chapman. Personal study notes; not legal advice.
+
+### Español（初译待校）
+El error inocuo va por tres vías: el error constitucional sigue Chapman v. California, 386 U.S. 18 (1967) —la fiscalía debe probar la inocuidad más allá de duda razonable—; el error federal no constitucional sigue Kotteakos v. United States, 328 U.S. 750 (1946) —efecto sustancial y perjudicial sobre el veredicto—; y el error manifiesto de la Regla Federal 52(b) cubre lo no objetado. En California, el error de derecho estatal usa People v. Watson, 46 Cal.2d 818 (1956) y el constitucional sigue Chapman. Notas personales de estudio; no constituye asesoramiento legal.
+
+### 한국어（初译待校）
+무해한 오류는 세 궤도다. 헌법 오류는 Chapman v. California, 386 U.S. 18 (1967) — 검찰이 합리적 의심을 배제할 정도로 무해함을 입증한다. 비헌법 연방 오류는 Kotteakos v. United States, 328 U.S. 750 (1946) — 평결에 실질적이고 해로운 영향을 줬는지가 기준이다. 제때 이의하지 못한 오류는 《연방형사소송규칙》 제52(b)조의 명백한 오류로 본다. 캘리포니아는 주법 오류에 People v. Watson, 46 Cal.2d 818 (1956)의 합리적 가능성 기준을, 헌법 오류에는 Chapman을 쓴다. 개인 학습 노트이며 법률 자문이 아닙니다.
+
+### Tiếng Việt（初译待校）
+Lỗi vô hại chạy trên ba hướng: lỗi hiến pháp theo Chapman v. California, 386 U.S. 18 (1967) — bên công tố phải chứng minh vô hại vượt qua nghi ngờ hợp lý; lỗi liên bang phi hiến pháp theo Kotteakos v. United States, 328 U.S. 750 (1946) — lỗi có ảnh hưởng thực chất và gây hại tới phán quyết hay không; và lỗi rõ ràng theo Quy tắc 52(b) cho khiếu nại không được nêu kịp. Tại California, lỗi luật bang dùng People v. Watson, 46 Cal.2d 818 (1956), còn lỗi hiến pháp vẫn dùng Chapman. Ghi chú học tập cá nhân; không phải tư vấn pháp lý.
+
+### हिन्दी（初译待校）
+हानिरहित त्रुटि तीन पट्टियों पर चलती है: संवैधानिक त्रुटि Chapman v. California, 386 U.S. 18 (1967) के तहत — अभियोजन को उचित संदेह से परे हानिरहितता सिद्ध करनी होती है; ग़ैर-संवैधानिक संघीय त्रुटि Kotteakos v. United States, 328 U.S. 750 (1946) के तहत — क्या त्रुटि का निर्णय पर सारभूत व हानिकारक प्रभाव पड़ा; और असंरक्षित दावों हेतु नियम 52(b) की स्पष्ट त्रुटि। कैलिफ़ोर्निया में राज्य-कानून त्रुटि पर People v. Watson, 46 Cal.2d 818 (1956) और संवैधानिक त्रुटि पर Chapman लागू होता है। व्यक्तिगत अध्ययन नोट; कानूनी सलाह नहीं।
