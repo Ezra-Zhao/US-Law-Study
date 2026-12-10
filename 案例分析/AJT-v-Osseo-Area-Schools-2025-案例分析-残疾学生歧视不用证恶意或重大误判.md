@@ -45,3 +45,32 @@ A.J.T. v. Osseo Area Schools, Independent School District No. 279, 605 U.S. 335 
 ## 免责声明（六语）
 
 中文：个人学习笔记，不构成法律建议。 / English: Study notes only; not legal advice. / Español: Notas de estudio; no es asesoría legal. (初译待校) / 한국어: 학습 노트이며 법률 조언이 아닙니다. (初译待校) / Tiếng Việt: Ghi chú học tập, không phải tư vấn pháp lý. (初译待校) / हिन्दी: यह अध्ययन-टिप्पणी है, कानूनी सलाह नहीं। (初译待校)
+
+
+---
+
+## 补译增量（2026-12-09 18:55轮）
+
+### 中文核心摘要
+
+A.J.T. v. Osseo Area Schools, 605 U.S. ___ (2025)：残障学生依 ADA 与《康复法》第 504 条诉学区教育相关歧视时，无须证明学区出于恶意或重大误判（bad faith or gross misjudgment）；最高法院一致裁定该加重门槛无文本依据，适用一般故意歧视标准。本增量为六语核心摘要补译，原文段落未改动。
+
+### English
+
+In A.J.T. v. Osseo Area Schools, 605 U.S. ___ (2025), a student with a disability suing a school district for education-related discrimination under the ADA and Section 504 of the Rehabilitation Act need not prove bad faith or gross misjudgment; a unanimous Supreme Court held that this heightened threshold lacks textual support and that the ordinary intentional-discrimination standard applies.
+
+### Español
+
+En A.J.T. v. Osseo Area Schools, 605 U.S. ___ (2025), un estudiante con discapacidad que demanda a un distrito escolar por discriminación educativa bajo la ADA y la Sección 504 de la Ley de Rehabilitación no debe probar mala fe ni error grave de juicio; la Corte Suprema, por unanimidad, sostuvo que ese umbral agravado carece de apoyo textual y que rige el estándar ordinario de discriminación intencional.
+
+### 한국어（初译待校）
+
+A.J.T. v. Osseo Area Schools, 605 U.S. ___ (2025)에서 장애 학생이 ADA와 재활법 제504조에 따라 교육 관련 차별로 학군을 제소할 때 학군의 악의나 중대한 판단 오류를 입증할 필요가 없으며, 연방대법원은 만장일치로 그 가중 문턱에 문언적 근거가 없고 일반적인 고의적 차별 기준이 적용된다고 판시했다.
+
+### Tiếng Việt（初译待校）
+
+Trong A.J.T. v. Osseo Area Schools, 605 U.S. ___ (2025), học sinh khuyết tật kiện học khu về phân biệt đối xử liên quan đến giáo dục theo ADA và Mục 504 của Đạo luật Phục hồi không cần chứng minh ác ý hay sai lầm phán đoán nghiêm trọng; Tòa án Tối cao nhất trí phán rằng ngưỡng nâng cao đó thiếu căn cứ văn bản và tiêu chuẩn phân biệt đối xử cố ý thông thường được áp dụng.
+
+### हिन्दी（初译待校）
+
+A.J.T. v. Osseo Area Schools, 605 U.S. ___ (2025) में ADA और पुनर्वास अधिनियम की धारा 504 के तहत शिक्षा-संबंधी भेदभाव के लिए स्कूल ज़िले पर मुकदमा करने वाले दिव्यांग छात्र को दुर्भावना या घोर गलत निर्णय सिद्ध नहीं करना पड़ता; सर्वोच्च न्यायालय ने सर्वसम्मति से कहा कि इस बढ़ी हुई दहलीज़ का कोई पाठ्य आधार नहीं है और सामान्य जानबूझकर भेदभाव का मानक लागू होता है।
