@@ -120,3 +120,24 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 면책: 개인 학습 노트이며 법률·세무·의료 조언이 아닙니다. (초역, 교정 대기)
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. (Bản dịch sơ bộ, chờ hiệu đính)
 अस्वीकरण: यह व्यक्तिगत अध्ययन नोट है; कानूनी, कर या चिकित्सा सलाह नहीं है। (प्रारंभिक अनुवाद, समीक्षा लंबित)
+
+
+## 补译增量（2026-12-10 07:55轮）六语核心摘要
+
+### 中文
+*Tome v. United States*, 513 U.S. 150 (1995)：FRE 第 801(d)(1)(B) 条下，先前一致陈述只有在**作伪动机产生之前**作出时，才不算传闻、可用于修复被指作伪的证人证言（pre-motive 规则）；动机产生之后的自我印证陈述不具修复力。本摘要为补译增量，原文段落未改动。
+
+### English
+*Tome v. United States*, 513 U.S. 150 (1995): under FRE 801(d)(1)(B), a prior consistent statement is non-hearsay and admissible to rehabilitate a witness charged with fabrication only if it was made **before the motive to fabricate arose** (the pre-motive rule); post-motive self-corroboration has no rehabilitative force. This supplement adds a six-language summary; the original text is unchanged.
+
+### Español（初译待校）
+*Tome v. United States*, 513 U.S. 150 (1995): según la FRE 801(d)(1)(B), una declaración previa coherente solo rehabilita al testigo acusado de fabricar si se hizo **antes de que surgiera el motivo de fabricar** (regla pre-motivo).
+
+### 한국어（初译待校）
+*Tome v. United States*, 513 U.S. 150 (1995): FRE 801(d)(1)(B)에 따라 사전 일관 진술은 **조작 동기가 생기기 전에** 행해진 경우에만 조작 혐의를 받는 증인의 신빙성 회복에 쓸 수 있습니다(pre-motive 규칙).
+
+### Tiếng Việt（初译待校）
+*Tome v. United States*, 513 U.S. 150 (1995): theo FRE 801(d)(1)(B), lời khai nhất quán trước đó chỉ phục hồi được nhân chứng bị cáo buộc bịa đặt nếu được đưa ra **trước khi động cơ bịa đặt phát sinh** (quy tắc pre-motive).
+
+### हिन्दी（初译待校）
+*Tome v. United States*, 513 U.S. 150 (1995): FRE 801(d)(1)(B) के तहत पूर्व सुसंगत कथन तभी गवाह की विश्वसनीयता बहाल करता है जब वह **गढ़ने के उद्देश्य के उत्पन्न होने से पहले** दिया गया हो (pre-motive नियम)।

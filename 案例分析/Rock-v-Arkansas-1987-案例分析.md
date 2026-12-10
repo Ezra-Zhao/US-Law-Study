@@ -52,3 +52,24 @@ Vấn đề duy nhất: quy tắc chứng cứ của bang loại trừ tuyệt �
 
 > 声明：个人学习笔记，不构成法律建议。
 > Note: Personal study notes only; not legal advice.
+
+
+## 补译增量（2026-12-10 07:55轮）六语核心摘要
+
+### 中文
+*Rock v. Arkansas*, 482 U.S. 44 (1987)：州法以一概排除（per se）规则禁止被告使用经催眠刷新记忆的证言，侵犯被告在刑事审判中**为自己作证的权利**（源于正当程序、强制程序与第六修正案的综合保障）；催眠对记忆可靠性的疑虑应通过个案审查与弹劾处理，不能一概封杀被告本人的证言。本摘要为补译增量，原文段落未改动。
+
+### English
+*Rock v. Arkansas*, 482 U.S. 44 (1987): a state per se rule excluding a defendant's hypnotically refreshed testimony infringes the defendant's **right to testify** in a criminal trial (grounded in due process, compulsory process, and the Sixth Amendment); concerns about hypnotic refreshment go to case-specific scrutiny and impeachment, not a blanket bar on the defendant's own testimony. This supplement adds a six-language summary; the original text is unchanged.
+
+### Español（初译待校）
+*Rock v. Arkansas*, 482 U.S. 44 (1987): una regla estatal que excluye automáticamente el testimonio del acusado refrescado por hipnosis vulnera su **derecho a declarar**; las dudas sobre la hipnosis se tratan caso por caso, no con una prohibición total.
+
+### 한국어（初译待校）
+*Rock v. Arkansas*, 482 U.S. 44 (1987): 최면으로 회복된 피고인 증언을 일률적으로 배제하는 주법은 피고인의 **증언할 권리**를 침해합니다. 최면의 신뢰성 문제는 개별 심사와 탄핵으로 다뤄야 합니다.
+
+### Tiếng Việt（初译待校）
+*Rock v. Arkansas*, 482 U.S. 44 (1987): quy tắc bang loại trừ tự động lời khai của bị cáo được gợi lại bằng thôi miên xâm phạm **quyền tự làm chứng** của bị cáo; nghi ngại về thôi miên phải xử lý theo từng vụ việc, không cấm toàn bộ.
+
+### हिन्दी（初译待校）
+*Rock v. Arkansas*, 482 U.S. 44 (1987): सम्मोहन से ताज़ा की गई अभियुक्त की गवाही को स्वतः बाहर करने वाला राज्य नियम उसके **स्वयं गवाही देने के अधिकार** का उल्लंघन है; सम्मोहन की विश्वसनीयता का प्रश्न मामले-दर-मामले परखा जाना चाहिए।
