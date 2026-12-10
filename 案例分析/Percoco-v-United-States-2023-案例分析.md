@@ -79,3 +79,20 @@ Tòa áp dụng phép thử hai bước: thứ nhất, bị cáo có chi phối 
 ---
 
 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。 / Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+
+---
+
+## 补译增量（2026-12-09 15:55轮）
+
+**中文核心摘要：** Percoco v. United States, 598 U.S. 319 (2023)，Alito 执笔、法院一致：私人公民在两种情形下可对公众负诚实服务受托义务——其对政府事务有实际支配地位（dominant relationship），或公众选任、信任其代行政府职能。本案陪审团指示与此框架相符，定罪不因指示错误而撤销；诚实服务欺诈的法源是 18 U.S.C. §§ 1343、1346。
+
+**English core summary:** Percoco v. United States, 598 U.S. 319 (2023) (Alito, for a unanimous Court): a private citizen can owe the public a fiduciary duty of honest services where he holds a dominant relationship to government affairs or is selected and trusted by the public to perform governmental functions; the jury instructions conformed to that framework, under 18 U.S.C. §§ 1343, 1346.
+
+**Español（初译待校）：** Percoco v. United States, 598 U.S. 319 (2023), por unanimidad (Alito): un particular puede deber servicios honestos si mantiene una relación dominante con asuntos de gobierno o si el público lo selecciona y le confía funciones gubernamentales; §§ 1343, 1346.
+
+**한국어（初译待校）：** Percoco v. United States, 598 U.S. 319 (2023), Alito 집필·만장일치: 사인은 정부 사무에 대한 지배적 지위를 갖거나 공중이 정부 기능을 맡겨 신뢰할 때 정직한 서비스의 수탁 의무를 질 수 있습니다. 근거는 18 U.S.C. §§ 1343, 1346입니다.
+
+**Tiếng Việt（初译待校）：** Percoco v. United States, 598 U.S. 319 (2023), Alito viết, nhất trí: cá nhân có thể mang nghĩa vụ ủy thác dịch vụ trung thực khi có vị thế chi phối công việc chính quyền hoặc được công chúng chọn và tin cậy giao chức năng nhà nước; căn cứ 18 U.S.C. §§ 1343, 1346.
+
+**हिन्दी（初译待校）：** Percoco v. United States, 598 U.S. 319 (2023), Alito द्वारा, सर्वसम्मत: निजी नागरिक तब ईमानदार सेवा का न्यासी कर्तव्य रख सकता है जब उसका सरकारी मामलों पर प्रभुत्वपूर्ण संबंध हो या जनता उसे सरकारी कार्य सौंपकर भरोसा करे; आधार 18 U.S.C. §§ 1343, 1346।
