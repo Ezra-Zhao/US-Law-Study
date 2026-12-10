@@ -56,3 +56,25 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 면책: 개인 학습 노트이며 법률·세무·의료 조언이 아닙니다. (초역, 교정 대기)
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. (Bản dịch sơ bộ, chờ hiệu đính)
 अस्वीकरण: यह व्यक्तिगत अध्ययन नोट है; कानूनी, कर या चिकित्सा सलाह नहीं है। (प्रारंभिक अनुवाद, समीक्षा लंबित)
+
+## 补译增量（2026-12-09 23:55轮）
+
+原文六语正文俱在（变体小节标题），本轮以标准语言标记追加六语核心摘要，原文段落未改动。
+
+### 中文
+核心三层：援引 Miranda 权利须明确无歧义（Davis v. United States, 512 U.S. 452 (1994)，「也许我该找个律师」不算援引）；援引沉默权后看权利是否被审慎尊重（Michigan v. Mosley, 423 U.S. 96 (1975)：立即停止、间隔两小时以上、另一警官就另一案重新警告）；援引律师权则刚性禁止警方主动恢复（Edwards v. Arizona, 451 U.S. 477 (1981)），但羁押中断持续 14 天后推定失效（Maryland v. Shatzer, 559 U.S. 98 (2010)，在监狱普通人群中服刑算中断）。加州《刑法典》第 859.5 条另要求羁押中少年与杀人案嫌疑人讯问电子记录，与联邦可采性规则分开记。
+
+### English
+Three layers: Miranda invocation must be unambiguous (Davis v. United States, 512 U.S. 452 (1994); "maybe I should talk to a lawyer" is not an invocation); after invoking silence, the question is whether the right was scrupulously honored (Michigan v. Mosley, 423 U.S. 96 (1975): immediate stop, over two hours' gap, fresh warnings by another officer about a different crime); invoking counsel rigidly bars police-initiated resumption (Edwards v. Arizona, 451 U.S. 477 (1981)), but the presumption expires after a 14-day break in custody (Maryland v. Shatzer, 559 U.S. 98 (2010); serving time in the general prison population counts as a break). California Penal Code section 859.5 separately requires electronic recording of custodial interrogations of juveniles and homicide suspects — keep it apart from the federal admissibility rules.
+
+### Español (初译待校)
+Tres capas: la invocación Miranda debe ser inequívoca (Davis v. United States, 512 U.S. 452 (1994); «quizás debería hablar con un abogado» no basta); tras invocar el silencio se pregunta si el derecho fue respetado escrupulosamente (Michigan v. Mosley, 423 U.S. 96 (1975): pausa inmediata, más de dos horas, nuevas advertencias de otro agente sobre otro delito); invocar abogado prohíbe rígidamente que la policía reanude (Edwards v. Arizona, 451 U.S. 477 (1981)), pero la presunción caduca tras 14 días de interrupción de la custodia (Maryland v. Shatzer, 559 U.S. 98 (2010); cumplir condena entre la población penitenciaria general cuenta como interrupción). El artículo 859.5 del Código Penal de California exige además grabación electrónica de interrogatorios en custodia de menores y sospechosos de homicidio.
+
+### 한국어 (初译待校)
+세 층입니다. Miranda 권리 행사는 명확해야 하고(Davis v. United States, 512 U.S. 452 (1994); "변호사와 이야기해야 할지도 모른다"는 행사가 아님), 침묵권 행사 후에는 권리가 신중히 존중되었는지를 묻습니다(Michigan v. Mosley, 423 U.S. 96 (1975): 즉시 중단, 두 시간 이상의 간격, 다른 경찰관의 다른 사건에 대한 새 경고). 변호사 권리 행사는 경찰의 재개를 엄격히 막지만(Edwards v. Arizona, 451 U.S. 477 (1981)), 구금 중단이 14일 지속되면 추정이 소멸합니다(Maryland v. Shatzer, 559 U.S. 98 (2010); 교도소 일반 수용자 집단에서의 복역도 중단에 해당). 캘리포니아 형법전 제859.5조는 구금 중 소년·살인 사건 피의자 신문의 전자 기록을 별도로 요구합니다.
+
+### Tiếng Việt (初译待校)
+Ba lớp: việc viện dẫn Miranda phải rõ ràng, không mơ hồ (Davis v. United States, 512 U.S. 452 (1994); "có lẽ tôi nên nói chuyện với luật sư" chưa phải viện dẫn); sau khi viện dẫn quyền im lặng, câu hỏi là quyền có được tôn trọng nghiêm ngặt không (Michigan v. Mosley, 423 U.S. 96 (1975): dừng ngay, cách hơn hai giờ, cảnh sát khác cảnh báo mới về tội khác); viện dẫn luật sư cấm cứng cảnh sát chủ động hỏi lại (Edwards v. Arizona, 451 U.S. 477 (1981)), nhưng suy đoán hết hiệu lực sau 14 ngày gián đoạn giam giữ (Maryland v. Shatzer, 559 U.S. 98 (2010); thụ án trong khu giam chung được tính là gián đoạn). Điều 859.5 Bộ luật Hình sự California còn đòi ghi hình điện tử thẩm vấn khi giam giữ đối với vị thành niên và nghi phạm giết người.
+
+### हिन्दी (初译待校)
+तीन परतें: Miranda अधिकार का प्रयोग स्पष्ट और असंदिग्ध होना चाहिए (Davis v. United States, 512 U.S. 452 (1994); "शायद मुझे वकील से बात करनी चाहिए" प्रयोग नहीं है); मौन का अधिकार प्रयोग करने के बाद प्रश्न यह है कि अधिकार का सावधानीपूर्वक सम्मान हुआ या नहीं (Michigan v. Mosley, 423 U.S. 96 (1975): तुरंत रोक, दो घंटे से अधिक अंतराल, दूसरे अपराध पर दूसरे अधिकारी की नई चेतावनी); वकील का अधिकार पुलिस द्वारा पुनः शुरुआत को कठोरता से रोकता है (Edwards v. Arizona, 451 U.S. 477 (1981)), परंतु हिरासत में 14 दिन के विराम के बाद अनुमान समाप्त हो जाता है (Maryland v. Shatzer, 559 U.S. 98 (2010); जेल की सामान्य आबादी में सज़ा काटना विराम माना जाता है)। कैलिफ़ोर्निया दंड संहिता धारा 859.5 किशोरों और हत्या संदिग्धों की हिरासत पूछताछ की इलेक्ट्रॉनिक रिकॉर्डिंग अलग से आवश्यक करती है。
