@@ -73,3 +73,13 @@ Tuyên bố: Đây là ghi chú học tập cá nhân, không phải tư vấn p
 समन और शिकायत का अर्थ है कि यह अब फ़ोन कॉल नहीं है — जवाब न देने का डिफ़ॉल्ट परिणाम डिफ़ॉल्ट निर्णय है, जिसमें न्यायालय वादी के आँकड़े मान लेता है, फिर वेतन ज़ब्ती और बैंक खाता कुर्की से प्रवर्तन आता है, इसलिए समय-सीमा सबसे पहले है: कैलिफ़ोर्निया राज्य न्यायालय में सामान्यतः समन की तामील के 30 दिनों के भीतर लिखित जवाब चाहिए (सिविल प्रक्रिया संहिता धारा 412.20), और संघीय न्यायालय तामील के बाद 21 दिन देता है (नियम 12(a)) — समन और न्यायालय नियमों से मिलाकर तुरंत दिन गिनें। फिर चार बातें जाँचें: (1) तामील उचित थी या नहीं और वादी वास्तव में ऋण का मालिक है या नहीं (बार-बार बिके ऋण में असाइनमेंट श्रृंखला सिद्ध करनी होती है); (2) राशि की संरचना (मूलधन, ब्याज और शुल्क, मद-दर-मद); (3) परिसीमा (अंतिम भुगतान या स्वीकृति आपके राज्य की अवधि से बाहर है या नहीं — परिसीमा एक सकारात्मक बचाव है जिसे आपको उठाना होगा, वरना वह छूट जाता है); और (4) FDCPA/Rosenthal प्रति-लीवरेज (लाल रेखाएँ पार करने वाला वसूली आचरण आपका प्रति-दावा बनकर समझौते का गणित बदल सकता है)। छोटी राशियों के लिए लघु-दावा न्यायालय और न्यायालय मध्यस्थता वास्तविक निकास हैं; बड़े या जटिल मामलों में उपभोक्ता वकील अक्सर मुफ़्त या सस्ती सलाह देते हैं — पर हर रास्ते पर जवाब की समय-सीमा किसी की प्रतीक्षा नहीं करती। (初译待校)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं और कानूनी सलाह नहीं हैं। (初译待校)
+
+
+## 补译增量（2026-12-11 09:55轮）
+
+- 中文：核心摘要：面对第三方催收先用 FDCPA 的债务验证机制核对债务、留存通话与信件记录；加州 Rosenthal 法把部分保护扩到更多催收人；被起诉时应诉期限从送达起算，缺席比败诉更伤，先核期限再谈还款。
+- English: Core summary: with third-party collectors, use the FDCPA debt-validation mechanism and keep call and letter records; California's Rosenthal Act extends some protections to more collectors; if sued, the answer deadline runs from service—default is worse than losing, so check the deadline first.
+- Español（初译待校）：Resumen: ante cobradores externos use la validación de deuda de la FDCPA y guarde registros; la ley Rosenthal de California amplía parte de la protección; si le demandan, el plazo de respuesta corre desde la notificación.
+- 한국어（初译待校）：핵심 요약: 제3자 추심에는 FDCPA 채무 확인 절차를 쓰고 통화·서신 기록을 보관하세요. 캘리포니아 Rosenthal법은 보호 범위를 넓힙니다. 소송을 당하면 답변 기한은 송달 시점부터 셉니다.
+- Tiếng Việt（初译待校）：Tóm tắt: với bên thu nợ bên thứ ba, hãy dùng cơ chế xác minh nợ của FDCPA và giữ hồ sơ cuộc gọi, thư từ; Đạo luật Rosenthal của California mở rộng một phần bảo vệ; nếu bị kiện, thời hạn trả lời tính từ khi tống đạt.
+- हिन्दी（初译待校）：मुख्य सार: तृतीय-पक्ष वसूली पर FDCPA ऋण-सत्यापन तंत्र का उपयोग करें और रिकॉर्ड रखें; कैलिफ़ोर्निया का Rosenthal कानून सुरक्षा का विस्तार करता है; मुकदमा हो तो उत्तर की समय-सीमा सेवा (service) से चलती है।
