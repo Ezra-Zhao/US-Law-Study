@@ -73,3 +73,23 @@ Tuyên bố: ghi chép học tập cá nhân, không phải tư vấn pháp lý.
 सर्वोच्च न्यायालय (न्यायमूर्ति Gray) ने निर्णय उलटकर मामला वापस भेजा। तर्क-श्रृंखला: किसी व्यक्ति की मानसिक अवस्था — आशय, योजना — शारीरिक स्थिति की तरह एक तथ्य है; जब यह विवादित हो कि उसने बाद में कोई कार्य किया या नहीं, तो पहले घोषित आशय सापेक्षिक परिस्थितिजन्य साक्ष्य है, क्योंकि लोग सामान्यतः आशयों को क्रिया में बदलते हैं। Walters के पत्रों ने उनमें उल्लिखित दूसरों के बारे में तथ्य नहीं, बल्कि उसका अपना तत्कालीन आशय सिद्ध किया, जिससे उसकी गतिविधियों और फिर शव की पहचान का अनुमान लगाया जा सकता था; पत्र स्वीकार्य थे। यह मामला "Hillmon सिद्धांत" का स्रोत बना, जो बाद में FRE नियम 803(3) में संहिताबद्ध हुआ: तत्कालीन मनोभाव अपवाद आशय के कथनों को ग्रहण करता है, जबकि उसका परंतुक Shepard-शैली के प्रतिवाह को रोकता है। कैलिफ़ोर्निया धारा 1250 भी यही तर्क अपनाती है। (प्रारंभिक अनुवाद)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं, कानूनी सलाह नहीं।
+
+## 补译增量（2026-12-11 13:55轮）
+
+### 中文
+Hillmon 意图陈述坐标：以陈述人当时的意图证明其后行为，是 803(3) 的源头判例；与 Tome 的动机前规则并读，一条管意图向前推、一条管一致陈述向后核时点。
+
+### English
+Hillmon coordinates: a declarant's stated intent proves later conduct and anchors Rule 803(3); read with Tome, one rule pushes intent forward while the other checks a consistent statement's timing backward.
+
+### Español（初译待校）
+Coordenadas de Hillmon: la intención declarada prueba la conducta posterior y fundamenta 803(3); con Tome, una regla proyecta la intención hacia adelante y la otra verifica el momento de la declaración consistente.
+
+### 한국어（初译待校）
+Hillmon 좌표: 선언된 의도는 이후 행위의 증거가 되며 803(3)의 원천이다. Tome과 함께 읽으면 한 규칙은 의도를 앞으로, 다른 규칙은 일관 진술의 시점을 뒤로 검증한다.
+
+### Tiếng Việt（初译待校）
+Tọa độ Hillmon: ý định đã tuyên bố chứng minh hành vi sau đó và là nguồn của 803(3); đọc cùng Tome, một quy tắc đẩy ý định về phía trước, quy tắc kia kiểm tra thời điểm của tuyên bố nhất quán.
+
+### हिन्दी（初译待校）
+Hillmon निर्देशांक: घोषित इरादा बाद के आचरण को सिद्ध करता है और 803(3) का स्रोत है; Tome के साथ पढ़ें तो एक नियम इरादे को आगे ले जाता है, दूसरा सुसंगत कथन के समय की जाँच करता है।
