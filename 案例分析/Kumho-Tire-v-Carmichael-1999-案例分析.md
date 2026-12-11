@@ -89,3 +89,26 @@ Carmichael परिवार की मिनीवैन का पिछल�
 ---
 
 *声明：本文为个人学习笔记，不构成法律建议；具体案件请咨询持牌律师。*
+
+
+---
+
+## 补译增量（2026-12-10 21:55轮）六语核心摘要
+
+### 中文
+*Kumho Tire Co. v. Carmichael*, 526 U.S. 137 (1999)：最高法院（Breyer 法官执笔）认定，*Daubert* 的守门义务不限于科学证言，同样适用于技术性与其他专门性专家证言；地区法院适用 *Daubert* 因素时有灵活裁量，排除决定按滥用裁量标准审查。本案中轮胎失效分析师的方法被认定不可靠，排除被维持。本摘要为补译增量，原文段落未改动。
+
+### English
+*Kumho Tire Co. v. Carmichael*, 526 U.S. 137 (1999): the Supreme Court (Breyer, J.) held that *Daubert*'s gatekeeping obligation applies to all expert testimony — technical and other specialized knowledge, not only science — that trial courts have latitude in choosing how to test reliability, and that exclusion decisions are reviewed for abuse of discretion. The tire-failure analyst's methodology was found unreliable and its exclusion was affirmed. This supplement adds a six-language summary; the original text is unchanged.
+
+### Español（初译待校）
+*Kumho Tire Co. v. Carmichael*, 526 U.S. 137 (1999): la Corte Suprema (opinión de Breyer) sostuvo que la función de control de *Daubert* se aplica a todo testimonio pericial —técnico y demás conocimiento especializado, no solo científico—, que los tribunales tienen margen para elegir cómo verificar la fiabilidad y que la exclusión se revisa por abuso de discreción; la metodología del analista de fallas de neumáticos fue considerada no fiable y su exclusión se confirmó.
+
+### 한국어（初译待校）
+*Kumho Tire Co. v. Carmichael*, 526 U.S. 137 (1999): 연방대법원(Breyer 대법관 집필)은 *Daubert*의 문지기 의무가 과학적 증언만이 아니라 기술적·기타 전문적 전문가 증언 전반에 적용되며, 신뢰성 심사 방식의 선택에는 재판법원의 재량이 있고, 배제 결정은 재량 남용 기준으로 심사된다고 했습니다. 타이어 파손 분석가의 방법론은 신뢰할 수 없다고 판단되어 배제가 유지되었습니다.
+
+### Tiếng Việt（初译待校）
+*Kumho Tire Co. v. Carmichael*, 526 U.S. 137 (1999): Tòa án Tối cao (Thẩm phán Breyer viết ý kiến) phán quyết rằng nghĩa vụ "gác cổng" của *Daubert* áp dụng cho mọi lời khai chuyên gia — kiến thức kỹ thuật và chuyên môn khác, không chỉ khoa học — rằng tòa sơ thẩm có quyền linh hoạt trong cách kiểm tra độ tin cậy, và quyết định loại trừ được xét lại theo tiêu chuẩn lạm dụng quyền tùy nghi; phương pháp của chuyên viên phân tích hư hỏng lốp xe bị coi là không đáng tin và quyết định loại trừ được giữ nguyên.
+
+### हिन्दी（初译待校）
+*Kumho Tire Co. v. Carmichael*, 526 U.S. 137 (1999): सर्वोच्च न्यायालय (न्यायमूर्ति Breyer) ने कहा कि *Daubert* का द्वारपाल दायित्व सभी विशेषज्ञ गवाही पर लागू होता है — केवल विज्ञान पर नहीं, तकनीकी और अन्य विशेष ज्ञान पर भी — कि विचारण न्यायालयों को विश्वसनीयता जाँचने के तरीके में छूट है, और बहिष्करण निर्णयों की समीक्षा विवेकाधिकार के दुरुपयोग मानक से होती है; टायर-विफलता विश्लेषक की पद्धति अविश्वसनीय पाई गई और बहिष्करण बरकरार रहा।
