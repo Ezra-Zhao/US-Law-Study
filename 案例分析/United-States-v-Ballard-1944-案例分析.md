@@ -45,3 +45,31 @@ Giá trị của vụ án nằm ở ba dòng tiếp nối. Thứ nhất, tự do
 *来源与依据：United States v. Ballard, 322 U.S. 78 (1944)；Federal Rules of Evidence, Rule 610；Cal. Evid. Code § 789。*
 
 *声明：个人学习笔记，不构成法律建议。*
+
+
+
+## 补译增量（2026-12-11 14:55轮）
+
+### 中文主文
+
+核心摘要两项：Ballard 案（322 U.S. 78 (1944)）确立宗教信仰的真假不得交陪审团裁断、真诚与否可以查；该分工后来成为 FRE 第 610 条信仰不得用于攻防可信度的话题边界背景。
+
+### English
+
+Core points: United States v. Ballard, 322 U.S. 78 (1944), bars juries from deciding the truth of religious beliefs while sincerity may be examined; that division frames the background of FRE 610's bar on using belief to attack or support credibility.
+
+### Español（初译待校）
+
+Puntos clave: United States v. Ballard, 322 U.S. 78 (1944), prohíbe que el jurado decida la verdad de las creencias religiosas, aunque sí puede examinarse la sinceridad; esa división es el trasfondo de la regla FRE 610.
+
+### 한국어（初译待校）
+
+핵심 두 가지: United States v. Ballard, 322 U.S. 78 (1944)는 종교적 믿음의 진위를 배심이 판단할 수 없게 했고 진정성은 심사할 수 있게 했다. 이 구분이 FRE 610의 배경이다.
+
+### Tiếng Việt（初译待校）
+
+Hai điểm chính: United States v. Ballard, 322 U.S. 78 (1944), cấm bồi thẩm đoàn phán xét tính đúng sai của niềm tin tôn giáo, nhưng có thể xét tính chân thành; sự phân chia này là bối cảnh của FRE 610.
+
+### हिन्दी（初译待校）
+
+मुख्य दो बिंदु: United States v. Ballard, 322 U.S. 78 (1944) में jury धार्मिक विश्वासों की सत्यता तय नहीं कर सकती, पर sincerity जाँची जा सकती है; यही विभाजन FRE 610 की पृष्ठभूमि है।

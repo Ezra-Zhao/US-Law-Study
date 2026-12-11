@@ -55,3 +55,31 @@ Vụ án xác lập ba tọa độ: tư cách người báo cáo bắt buộc kh
 ---
 
 > 声明：个人学习笔记，不构成法律/税务/医疗建议。/ Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+
+
+## 补译增量（2026-12-11 14:55轮）
+
+### 中文主文
+
+核心摘要两项：Ohio v. Clark（576 U.S. 237 (2015)）认定三岁幼儿向幼儿园老师的指认陈述非证言性，首要目的是应对保护儿童的紧急状况；老师负有强制报告义务，并不因此变成执法人员。
+
+### English
+
+Core points: Ohio v. Clark, 576 U.S. 237 (2015), held a three-year-old's statements to preschool teachers non-testimonial because their primary purpose was addressing an emergency involving child protection; teachers' mandatory-reporting duty did not make them law-enforcement agents.
+
+### Español（初译待校）
+
+Puntos clave: Ohio v. Clark, 576 U.S. 237 (2015), declaró no testimoniales las declaraciones de un niño de tres años a sus maestras, por tener como propósito principal atender una emergencia de protección infantil; el deber de denuncia de las maestras no las convirtió en agentes policiales.
+
+### 한국어（初译待校）
+
+핵심 두 가지: Ohio v. Clark, 576 U.S. 237 (2015)는 세 살 아동이 유치원 교사에게 한 진술이 아동 보호 긴급상황 대응이 주된 목적이라 비증언적이라고 판시했고, 교사의 의무신고가 그들을 수사관으로 만들지는 않는다고 했다.
+
+### Tiếng Việt（初译待校）
+
+Hai điểm chính: Ohio v. Clark, 576 U.S. 237 (2015), phán quyết lời nói của trẻ ba tuổi với giáo viên mầm non là phi chứng ngôn vì mục đích chính là xử lý tình huống khẩn cấp bảo vệ trẻ; nghĩa vụ báo cáo bắt buộc không biến giáo viên thành nhân viên thực thi pháp luật.
+
+### हिन्दी（初译待校）
+
+मुख्य दो बिंदु: Ohio v. Clark, 576 U.S. 237 (2015) में तीन वर्षीय बच्चे के preschool शिक्षकों को दिए बयान non-testimonial माने गए क्योंकि उनका प्राथमिक उद्देश्य बाल-संरक्षण आपात स्थिति से निपटना था; शिक्षकों का mandatory-reporting कर्तव्य उन्हें law-enforcement नहीं बनाता।
