@@ -50,3 +50,23 @@ Bảo vệ theo từng lĩnh vực: Sarbanes-Oxley §806 (18 U.S.C. §1514A) b�
 
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 > Note: Personal study notes only; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-11 04:55轮）：六语核心摘要
+
+### 中文
+吹哨人奖励三轨：①《虚假申报法》（FCA，31 U.S.C. §§ 3729–3733）qui tam 诉讼——政府介入时举报人分回收额的 15%–25%、政府不介入而举报人自行推进成功时 25%–30%（§ 3730(d)）；②SEC 举报人计划（Dodd-Frank 增设，15 U.S.C. § 78u-6）——制裁额超过 100 万美元时奖金为回收额的 10%–30%；③IRS 举报人计划（26 U.S.C. § 7623(b)）——争议金额超过 200 万美元时强制奖金 15%–30%。反报复的加州坐标是《劳工法典》第 1102.5 条：禁止雇主因员工举报合理相信违法之事而报复。原文六语正文俱在、本增量补齐标准语言标记与核心摘要，原文段落未改动。
+
+### English
+Three whistleblower reward tracks: (1) False Claims Act qui tam suits (31 U.S.C. §§ 3729–3733) — the relator receives 15%–25% of the recovery if the government intervenes, 25%–30% if it declines and the relator succeeds alone (§ 3730(d)); (2) the SEC program (Dodd-Frank, 15 U.S.C. § 78u-6) — awards of 10%–30% where sanctions exceed $1 million; (3) the IRS program (26 U.S.C. § 7623(b)) — mandatory awards of 15%–30% where the amount in dispute exceeds $2 million. California's anti-retaliation coordinate is Labor Code § 1102.5.
+
+### Español（初译待校）
+Tres vías de recompensa: (1) demandas qui tam de la Ley de Reclamaciones Falsas (31 U.S.C. §§ 3729–3733): el denunciante recibe el 15%–25% si el Gobierno interviene y el 25%–30% si no interviene y prospera solo (§ 3730(d)); (2) el programa de la SEC (15 U.S.C. § 78u-6): premios del 10%–30% cuando las sanciones superan un millón de dólares; (3) el programa del IRS (26 U.S.C. § 7623(b)): premios obligatorios del 15%–30% si el importe en disputa supera dos millones. La coordenada antirrepresalias de California es el § 1102.5 del Código Laboral.
+
+### 한국어（初译待校）
+내부고발 보상 세 트랙: (1) 《허위청구법》 qui tam 소송(31 U.S.C. §§ 3729–3733) — 정부가 개입하면 회수액의 15%–25%, 정부가 개입하지 않고 고발인이 단독으로 성공하면 25%–30%(§ 3730(d)). (2) SEC 프로그램(15 U.S.C. § 78u-6) — 제재액이 100만 달러를 넘으면 회수액의 10%–30%. (3) IRS 프로그램(26 U.S.C. § 7623(b)) — 분쟁 금액이 200만 달러를 넘으면 15%–30% 강제 포상. 캘리포니아의 보복 금지 좌표는 《노동법전》 제1102.5조입니다.
+
+### Tiếng Việt（初译待校）
+Ba đường thưởng cho người tố giác: (1) kiện qui tam theo Đạo luật Khiếu nại Gian lận (31 U.S.C. §§ 3729–3733) — người tố giác nhận 15%–25% số tiền thu hồi nếu chính phủ tham gia, 25%–30% nếu chính phủ từ chối và người tố giác tự thắng kiện (§ 3730(d)); (2) chương trình SEC (15 U.S.C. § 78u-6) — thưởng 10%–30% khi khoản phạt vượt một triệu đô la; (3) chương trình IRS (26 U.S.C. § 7623(b)) — thưởng bắt buộc 15%–30% khi số tiền tranh chấp vượt hai triệu đô la. Tọa độ chống trả đũa của California là § 1102.5 Bộ luật Lao động.
+
+### हिन्दी（初译待校）
+व्हिसलब्लोअर पुरस्कार के तीन मार्ग: (1) False Claims Act qui tam वाद (31 U.S.C. §§ 3729–3733) — सरकार हस्तक्षेप करे तो वसूली का 15%–25%, न करे और सूचक अकेले सफल हो तो 25%–30% (§ 3730(d)); (2) SEC कार्यक्रम (15 U.S.C. § 78u-6) — प्रतिबंध एक मिलियन डॉलर से अधिक होने पर 10%–30%; (3) IRS कार्यक्रम (26 U.S.C. § 7623(b)) — विवादित राशि दो मिलियन डॉलर से अधिक होने पर अनिवार्य 15%–30%। कैलिफ़ोर्निया का प्रतिशोध-विरोधी निर्देशांक Labor Code § 1102.5 है।
