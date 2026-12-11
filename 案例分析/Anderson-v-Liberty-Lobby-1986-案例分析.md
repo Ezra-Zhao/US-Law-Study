@@ -55,3 +55,32 @@ White 대법관의 다수 의견은 두 단계 규칙을 세웁니다. 첫째, �
 न्यायमूर्ति White के बहुमत मत ने दो-चरणीय नियम बनाया। पहला, संक्षिप्त निर्णय में साक्ष्य-समीक्षा निर्देशित निर्णय का मानक उधार लेती है: प्रश्न यह है कि क्या युक्तियुक्त जूरी (reasonable jury) प्रस्तुत साक्ष्य पर ग़ैर-प्रस्तावक पक्ष के लिए निर्णय दे सकती है; न्यायाधीश साक्ष्य नहीं तौलता, विश्वसनीयता नहीं आँकता, और परीक्षण नियम 50 के judgment as a matter of law जैसा ही है। दूसरा — इस मामले की नई बात — वास्तविक प्रमाण-भार दहलीज़ की गणना में शामिल होता है: चूँकि इस वादी को वास्तविक दुर्भावना स्पष्ट और विश्वसनीय साक्ष्य से सिद्ध करनी थी, संक्षिप्त निर्णय का प्रश्न यह है कि क्या युक्तियुक्त जूरी उस बढ़े हुए मानक पर दुर्भावना पा सकती है; केवल प्रबलता (preponderance) तक पहुँचने वाला साक्ष्य यहाँ पर्याप्त नहीं। अदालत ने ज़ोर दिया कि इससे संक्षिप्त निर्णय छोटा मुकदमा नहीं बन जाता। न्यायमूर्ति Rehnquist के असहमति मत को दोनों चरणों की सीमा धुंधली होने की चिंता थी। साथी निर्देशांक: Celotex Corp. v. Catrett, 477 U.S. 317 (1986) और Matsushita Elec. Indus. Co. v. Zenith Radio Corp., 475 U.S. 574 (1986); California की अपनी संरचना सिविल प्रक्रिया संहिता धारा 437c में है। व्यक्तिगत अध्ययन नोट; विधिक सलाह नहीं।（初译待校）
 
 来源与声明：Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986)；New York Times Co. v. Sullivan, 376 U.S. 254 (1964)；Celotex Corp. v. Catrett, 477 U.S. 317 (1986)；Matsushita Elec. Indus. Co. v. Zenith Radio Corp., 475 U.S. 574 (1986)；Fed. R. Civ. P. 50, 56；Cal. Civ. Proc. Code § 437c。本文为个人学习笔记，不构成法律建议。
+
+
+---
+
+## 补译增量（2026-12-11 06:55轮）
+
+### 中文
+
+核心摘要：Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986) 定下即决判决的证据标尺——法院判断 Fed. R. Civ. P. 56 动议时，要看记录证据是否足以让理性陪审团为非动议方作出裁决，且适用的实体举证标准（如诽谤案实际恶意的明确而令人信服标准）进入此判断；法官不称量证据、不判可信性。本篇原文已备，本增量补齐六语核心摘要，后四语标初译待校。
+
+### English
+
+Core summary: Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986), sets the evidentiary yardstick for summary judgment under Fed. R. Civ. P. 56—the court asks whether the record evidence could let a rational jury find for the nonmovant, and the governing substantive burden (such as clear-and-convincing proof of actual malice in defamation) enters that inquiry; the judge does not weigh evidence or judge credibility. This increment adds the six-language core summary; the original text is unchanged.
+
+### Español（初译待校）
+
+Resumen: Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986), fija el rasero probatorio del juicio sumario (Regla 56): si la evidencia del expediente permitiría a un jurado racional fallar por la parte no solicitante, incorporando la carga sustantiva aplicable, sin que el juez pese la evidencia ni juzgue credibilidad. (初译待校)
+
+### 한국어（初译待校）
+
+핵심 요약: Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986)는 약식판결(연방민사소송규칙 56)의 증거 기준을 세웠다. 기록 증거로 합리적 배심이 비신청인에게 유리하게 판단할 수 있는지가 관건이며 적용되는 실체적 입증 부담이 이 판단에 들어가고, 법관은 증거의 무게나 신빙성을 재지 않는다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986), đặt thước đo chứng cứ cho phán quyết tóm tắt theo Quy tắc 56—tòa hỏi liệu chứng cứ trong hồ sơ có thể để bồi thẩm đoàn hợp lý phán cho bên không đề nghị hay không, có tính đến gánh nặng chứng minh thực chất áp dụng; thẩm phán không cân đo chứng cứ hay xét độ tin cậy. (初译待校)
+
+### हिन्दी（初译待校）
+
+मुख्य सारांश: Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986), Rule 56 के तहत summary judgment का साक्ष्य मापदंड तय करता है—अदालत देखती है कि अभिलेख-साक्ष्य से कोई तर्कसंगत jury गैर-प्रार्थी के पक्ष में निर्णय दे सकती है या नहीं, जिसमें लागू substantive बोझ भी शामिल है; न्यायाधीश साक्ष्य नहीं तौलता और विश्वसनीयता नहीं परखता। (初译待校)

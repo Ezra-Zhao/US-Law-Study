@@ -58,3 +58,32 @@ Tòa Tối cao hủy bản án và phán quyết rằng bồi thẩm đoàn năm
 > 참고 (한국어 · 初译待校）: 개인 학습 노트이며 법률 조언이 아닙니다. 구체적인 사항은 면허를 가진 전문가와 상담하십시오.
 > Lưu ý (Tiếng Việt · 初译待校）: Ghi chú học tập cá nhân; không phải tư vấn pháp lý; hãy hỏi ý kiến chuyên gia có giấy phép cho từng việc cụ thể.
 > टिप्पणी (हिन्दी · 初译待校）: व्यक्तिगत अध्ययन नोट; यह कानूनी सलाह नहीं है; विशिष्ट मामलों के लिए लाइसेंसधारी पेशेवर से परामर्श करें।
+
+
+---
+
+## 补译增量（2026-12-11 06:55轮）
+
+### 中文
+
+核心摘要：Ballew v. Georgia, 435 U.S. 223 (1978) 判五人陪审团审理州刑事案件违反第六与第十四修正案：陪审团人数减到六人以下会损害陪审团的事实认定与审议功能，六人是联邦宪法的下限（与 Williams v. Florida 的六人合宪构成上下界）。本篇原文已备，本增量补齐六语核心摘要，后四语标初译待校。
+
+### English
+
+Core summary: Ballew v. Georgia, 435 U.S. 223 (1978), held that a five-member jury in a state criminal trial violates the Sixth and Fourteenth Amendments: shrinking a jury below six impairs its fact-finding and deliberative functions, so six is the federal constitutional floor (bookending Williams v. Florida, which upheld six). This increment adds the six-language core summary; the original text is unchanged.
+
+### Español（初译待校）
+
+Resumen: Ballew v. Georgia, 435 U.S. 223 (1978), declaró que un jurado de cinco en un juicio penal estatal viola las Enmiendas VI y XIV: por debajo de seis se dañan la función de hallazgo de hechos y la deliberación; seis es el mínimo constitucional federal. (初译待校)
+
+### 한국어（初译待校）
+
+핵심 요약: Ballew v. Georgia, 435 U.S. 223 (1978)는 주 형사재판의 5인 배심이 수정헌법 제6조와 제14조에 위반된다고 했다. 6인 미만으로 줄이면 사실 인정과 평의 기능이 손상되므로 6인이 연방 헌법상 하한이다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: Ballew v. Georgia, 435 U.S. 223 (1978), phán bồi thẩm đoàn năm người trong xét xử hình sự cấp bang vi phạm Tu chính án VI và XIV: dưới sáu người, chức năng xác định sự kiện và nghị án bị suy giảm, nên sáu là mức tối thiểu hiến định liên bang. (初译待校)
+
+### हिन्दी（初译待校）
+
+मुख्य सारांश: Ballew v. Georgia, 435 U.S. 223 (1978) ने कहा कि राज्य के आपराधिक मुकदमे में पाँच-सदस्यीय jury छठे और चौदहवें संशोधन का उल्लंघन है: छह से नीचे घटाने पर तथ्य-निर्धारण और विचार-विमर्श कार्य क्षतिग्रस्त होते हैं, अतः छह संघीय संवैधानिक न्यूनतम है। (初译待校)
