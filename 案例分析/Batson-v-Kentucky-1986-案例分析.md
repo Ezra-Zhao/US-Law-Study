@@ -179,3 +179,34 @@ James Kirkland Batson 是肯塔基州人，被控二级入室盗窃（burglary�
 - 한국어: 보충할 세부 사항은 두 가지입니다. 첫째, 이유 없는 배제(peremptory challenge)는 오랜 전통이 있지만 헌법이 부여한 권리는 아니며, 전통은 차별의 방패가 될 수 없다는 것이 Powell 다수의견의 명시적인 이유입니다. 둘째, 성별 확장의 무대인 J.E.B. v. Alabama ex rel. T.B., 511 U.S. 127 (1994)는 앨라배마의 친자관계 및 양육비(자녀 부양) 사건으로, 검찰이 후보 명부에서 남성들을 이유 없는 배제로 제거한 사안이며, 연방대법원이 6 대 3으로 Batson을 성별 기반 배제에까지 확장했습니다. (초역, 初译待校)
 - Tiếng Việt: Hai chi tiết được bổ sung như sau. Thứ nhất, quyền loại trừ không cần lý do (peremptory challenge) tuy có truyền thống lâu đời nhưng không phải là quyền do Hiến pháp trao, và truyền thống không thể làm lá chắn cho sự phân biệt đối xử — đây là lý do được ý kiến đa số của thẩm phán Powell nêu rõ. Thứ hai, vụ án mở rộng sang giới tính, J.E.B. v. Alabama ex rel. T.B., 511 U.S. 127 (1994), là một vụ án tại Alabama về xác định quan hệ cha con và cấp dưỡng nuôi con (child support), trong đó công tố đã dùng quyền loại trừ không cần lý do để loại các nam ứng viên khỏi danh sách, và Tòa Tối cao đã mở rộng Batson sang loại trừ dựa trên giới tính với tỷ lệ 6–3. (Bản dịch sơ bộ, 初译待校)
 - हिन्दी: दो विवरण जोड़े जा रहे हैं। पहला, बिना कारण वाला अधिकार (peremptory challenge) लंबी परंपरा होते हुए भी संविधान द्वारा प्रदत्त अधिकार नहीं है, और परंपरा भेदभाव की ढाल नहीं बन सकती — यह न्यायमूर्ति Powell के बहुमत मत का स्पष्ट तर्क है। दूसरा, लिंग तक विस्तार का मामला J.E.B. v. Alabama ex rel. T.B., 511 U.S. 127 (1994) Alabama का पितृत्व और बाल सहायता (child support) मामला था, जिसमें अभियोजन ने बिना कारण वाले अधिकार से पुरुष पैनल-सदस्यों को हटाया था, और सर्वोच्च न्यायालय ने 6–3 से Batson को लिंग-आधारित हटावों तक बढ़ाया। (प्रारंभिक अनुवाद, 初译待校)
+
+
+---
+
+## 补译增量（2026-12-11 11:55轮）
+
+### 中文核心摘要
+
+Batson v. Kentucky, 476 U.S. 79 (1986)，Powell 执笔：刑事被告可依第十四修正案平等保护条款，质疑检方以无因回避（peremptory challenge）基于种族排除陪审员。被告须先提出表面证据（prima facie）：其为某可识别种族群体成员、检方借无因回避移除该群体成员、且事实与推论足以使人推断排除出于种族；举证责任随即转移至检方，须给出种族中立的解释（后由 Purkett 定为不要求有说服力、只要求表面中立），法院最终裁断是否存在故意歧视。后经 J.E.B. 扩及性别、Flowers 等案细化第三步审查。
+
+### English Summary
+
+Batson v. Kentucky, 476 U.S. 79 (1986), per Powell, J.: a criminal defendant may challenge, under the Equal Protection Clause of the Fourteenth Amendment, the prosecution's use of peremptory challenges to exclude jurors on the basis of race. The defendant must first make a prima facie showing — membership in a cognizable racial group, removal of members of that group by peremptory challenge, and facts and inferences raising an inference of racial exclusion; the burden then shifts to the prosecution to give a race-neutral explanation (later, under Purkett, one that need only be facially neutral, not persuasive), and the court finally decides whether purposeful discrimination occurred. J.E.B. later extended the rule to gender, and cases such as Flowers refined step three.
+
+### Español（初译待校）
+
+Batson v. Kentucky, 476 U.S. 79 (1986), opinión de Powell: el acusado puede impugnar, bajo la cláusula de igualdad de la Decimocuarta Enmienda, el uso fiscal de recusaciones sin causa para excluir jurados por raza. Primero debe aportar una prueba prima facie — pertenencia a un grupo racial identificable, exclusión de miembros de ese grupo e indicios de exclusión racial —; luego la carga pasa a la fiscalía, que debe dar una explicación neutral en cuanto a raza (según Purkett, basta neutralidad facial), y el tribunal decide al final si hubo discriminación intencional. J.E.B. lo extendió al género.
+
+### 한국어（初译待校）
+
+Batson v. Kentucky, 476 U.S. 79 (1986), Powell 집필: 형사 피고인은 수정헌법 제14조 평등보호 조항에 근거해 검찰이 이유 없는 기피(peremptory challenge)로 인종을 이유로 배심원을 배제하는 것에 이의를 제기할 수 있다. 피고인은 먼저 식별 가능한 인종 집단의 구성원이라는 점, 검찰이 그 집단 구성원을 기피로 제거한 점, 인종적 배제를 추론할 수 있는 사실과 정황을 소명(prima facie)해야 하고, 그 후 입증책임은 검찰로 넘어가 인종중립적 설명을 제시해야 하며(Purkett 이후 설득력까지는 필요 없고 표면적 중립으로 족함), 최종적으로 법원이 고의적 차별 여부를 판단한다. 이후 J.E.B.로 성별까지 확장됐다.
+
+### Tiếng Việt（初译待校）
+
+Batson v. Kentucky, 476 U.S. 79 (1986), do Powell viết: bị cáo hình sự có thể khiếu nại, theo điều khoản bảo vệ bình đẳng của Tu chính án thứ mười bốn, việc công tố dùng quyền loại trừ không cần lý do (peremptory challenge) để loại bồi thẩm viên vì lý do chủng tộc. Trước hết bị cáo phải đưa ra chứng cứ bề mặt (prima facie) — thuộc một nhóm chủng tộc có thể nhận diện, công tố đã loại thành viên của nhóm đó, và các tình tiết cho phép suy ra việc loại trừ vì chủng tộc; sau đó gánh nặng chuyển sang công tố, phải đưa ra lời giải thích trung lập về chủng tộc (theo Purkett, chỉ cần trung lập trên bề mặt), và cuối cùng tòa quyết định có phân biệt đối xử có chủ ý hay không. J.E.B. sau này mở rộng sang giới tính.
+
+### हिन्दी（初译待校）
+
+Batson v. Kentucky, 476 U.S. 79 (1986), Powell द्वारा: आपराधिक अभियुक्त चौदहवें संशोधन के समान संरक्षण खंड के तहत अभियोजन द्वारा नस्ल के आधार पर जूरी सदस्यों को बिना कारण वाली चुनौती (peremptory challenge) से हटाने को चुनौती दे सकता है। पहले अभियुक्त को प्रथमदृष्ट्या (prima facie) दिखाना होगा — वह पहचान योग्य नस्लीय समूह का सदस्य है, अभियोजन ने उस समूह के सदस्यों को हटाया है, और तथ्यों से नस्लीय बहिष्कार का अनुमान उठता है; फिर भार अभियोजन पर जाता है, जिसे नस्ल-तटस्थ स्पष्टीकरण देना होगा (Purkett के बाद केवल सतही तटस्थता पर्याप्त है), और अंत में न्यायालय तय करता है कि जानबूझकर भेदभाव हुआ या नहीं। बाद में J.E.B. ने इसे लिंग तक बढ़ाया।
+
+声明：个人学习笔记，不构成法律建议。

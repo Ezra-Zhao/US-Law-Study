@@ -173,3 +173,34 @@ Hai chi tiết bổ sung. Thứ nhất, đây không phải vụ công tố gi�
 
 ### हिन्दी (प्रारंभिक अनुवाद, संशोधन अपेक्षित)
 दो पूरक विवरण। पहला, यह ऐसा मामला नहीं था जिसमें अभियोजन ने सबकी जानकारी के बिना साक्ष्य छिपाया हो: बचाव पक्ष ने मुकदमे से पहले स्पष्ट रूप से Boblit के सभी अदालत-बाहर बयानों को देखने की माँग की थी, और अभियोजन ने कई बयान दिए परंतु 9 दिसंबर 1958 वाला वह बयान रोक लिया जिसमें Boblit ने स्वीकार किया था कि हत्या उसी ने की थी। दूसरा, रोका गया बयान दोष के प्रश्न पर मदद नहीं कर सकता था, क्योंकि मैरीलैंड के फ़ेलनी-मर्डर नियम के तहत डकैती में साथी की हत्या पर Brady भी प्रथम-श्रेणी हत्या का दोषी था; वह बयान केवल मृत्युदंड बनाम आजीवन कारावास के चुनाव को प्रभावित कर सकता था। (प्रारंभिक अनुवाद)
+
+
+---
+
+## 补译增量（2026-12-11 11:55轮）
+
+### 中文核心摘要
+
+Brady v. Maryland, 373 U.S. 83 (1963)，Douglas 执笔：检方隐匿对被告有利的证据、且该证据对定罪或量刑具有实质性（material to guilt or to punishment），即违反第十四修正案正当程序，不问检方善意恶意。本案共同被告 Boblit 承认由其亲手勒死被害人的供述被检方扣下，最高法院认定该证据对量刑（死刑与终身监禁之选）具有实质性、仅就量刑发回重审，定罪本身不动。后经 Giglio、Bagley、Kyles 发展为含弹劾证据、实质性以「合理可能性/合理概率」衡量的完整 Brady 义务。
+
+### English Summary
+
+Brady v. Maryland, 373 U.S. 83 (1963), per Douglas, J.: suppression by the prosecution of evidence favorable to the accused, where the evidence is material to guilt or to punishment, violates due process under the Fourteenth Amendment, irrespective of the prosecution's good or bad faith. Co-defendant Boblit's statement admitting he alone strangled the victim was withheld; the Court held it material to punishment (death versus life), remanded for retrial on punishment only, and left the conviction intact. Giglio, Bagley, and Kyles later completed the doctrine: impeachment evidence is covered, and materiality is measured by reasonable possibility/probability.
+
+### Español（初译待校）
+
+Brady v. Maryland, 373 U.S. 83 (1963), opinión de Douglas: la supresión por la fiscalía de prueba favorable al acusado, cuando es material para la culpabilidad o para la pena, viola el debido proceso de la Decimocuarta Enmienda, sin importar la buena o mala fe. La declaración del coacusado Boblit admitiendo que él solo estranguló a la víctima fue retenida; la Corte la declaró material para la pena y devolvió la causa solo para un nuevo juicio de pena. Giglio, Bagley y Kyles completaron después la doctrina.
+
+### 한국어（初译待校）
+
+Brady v. Maryland, 373 U.S. 83 (1963), Douglas 집필: 검찰이 피고인에게 유리한 증거를 숨기고 그 증거가 유죄 판단이나 형벌에 중대하면, 검찰의 선의·악의를 묻지 않고 수정헌법 제14조의 적법절차를 위반한다. 공범 Boblit가 피해자를 혼자 목 졸랐다고 인정한 진술이 숨겨졌고, 법원은 이를 형벌(사형과 종신형의 선택)에 중대하다고 보아 형벌 부분만 파기환송하고 유죄 판단은 유지했다. 이후 Giglio, Bagley, Kyles로 탄핵증거 포함과 중대성 기준으로 완성됐다.
+
+### Tiếng Việt（初译待校）
+
+Brady v. Maryland, 373 U.S. 83 (1963), do Douglas viết: việc công tố che giấu chứng cứ có lợi cho bị cáo, khi chứng cứ đó có tính trọng yếu đối với việc định tội hoặc hình phạt, vi phạm thủ tục tố tụng đúng đắn của Tu chính án thứ mười bốn, bất kể công tố thiện chí hay ác ý. Lời khai của đồng bị cáo Boblit thừa nhận một mình siết cổ nạn nhân đã bị giữ lại; Tòa cho rằng nó trọng yếu đối với hình phạt và chỉ trả về xét xử lại phần hình phạt. Giglio, Bagley và Kyles sau đó hoàn thiện học thuyết này.
+
+### हिन्दी（初译待校）
+
+Brady v. Maryland, 373 U.S. 83 (1963), Douglas द्वारा: अभियोजन द्वारा अभियुक्त के पक्ष के साक्ष्य को छिपाना, जब वह साक्ष्य दोष या दंड के लिए सारभूत हो, चौदहवें संशोधन की उचित प्रक्रिया का उल्लंघन है, चाहे अभियोजन सद्भावी हो या दुर्भावी। सह-अभियुक्त Boblit का यह कथन कि उसने अकेले पीड़ित का गला घोंटा था, रोक लिया गया था; न्यायालय ने इसे दंड के लिए सारभूत माना और केवल दंड पर पुनः विचारण हेतु मामला लौटाया। बाद में Giglio, Bagley और Kyles ने इस सिद्धांत को पूर्ण किया।
+
+声明：个人学习笔记，不构成法律建议。
