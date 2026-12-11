@@ -55,3 +55,23 @@ Tòa Tối cao giữ nguyên một phần, hủy một phần và trả về. V�
 सर्वोच्च न्यायालय ने आंशिक पुष्टि, आंशिक पलटाव कर मामला लौटाया। रिपोर्ट पर वह स्वीकृति के पक्ष में रहा: जाँच-रिपोर्ट में राय या निष्कर्ष के रूप के कथन केवल उस रूप के कारण नियम 803(8) से बाहर नहीं होते। तथ्य/राय की रेखा व्यवहार में साफ़ नहीं खिंचती; असली द्वार अन्यत्र हैं — निष्कर्ष तथ्यात्मक जाँच पर आधारित हो (निराधार अटकल नहीं), विश्वसनीयता-जाँच पार करे, और नियम 403 का संतुलन फिर भी लागू है। पत्र पर वह Rainey के पक्ष में रहा: जब प्रतिवादियों ने पत्र के टुकड़ों से संभाव्य भ्रामक छवि बनाई, तो दूसरा आधा — उपकरण-खराबी मुख्य कारण — निकालने वाली जिरह रोकना विवेक का दुरुपयोग था; पूर्णता के पीछे का निष्पक्षता-सिद्धांत (नियम 106 की सामान्य-विधि जड़) दस्तावेज़ आधा काटकर लाभ नहीं लेने देता। मुख्य न्यायाधीश Rehnquist, न्यायमूर्ति O'Connor के साथ, रिपोर्ट-भाग से सहमत किंतु जिरह-भाग से असहमत रहे। दो निर्देशांक: यह दीवानी मामला था — आपराधिक में नियम 803(8) के जाँच-निष्कर्ष केवल सरकार के विरुद्ध चल सकते हैं; कैलिफ़ोर्निया में साक्ष्य संहिता धारा 1280 व 356 वही तर्क रखती हैं। (प्रारंभिक अनुवाद, समीक्षा लंबित · 初译待校)
 
 > 个人学习笔记，不构成法律建议。来源：Beech Aircraft Corp. v. Rainey, 488 U.S. 153 (1988)（美国最高法院，1988 年 12 月 12 日判决，Brennan 大法官执笔）；《联邦证据规则》第 803(8)、403、106 条；加州《证据法典》第 1280、356 条。
+
+## 补译增量（2026-12-10 23:55轮）
+
+### 中文
+核心摘要：*Beech Aircraft Corp. v. Rainey*, 488 U.S. 153 (1988)，Brennan 大法官执笔。两项规则：其一，FRE 第 803(8) 条（现行第 803(8)(A)(iii) 条）公共调查报告的「事实认定」包括调查者的意见与结论，只要报告可信即可采纳，对方可用不可信因素反驳；其二，完整性原则——一方引用文书的一部分造成误导印象时，对方应能补入语境（本案即 Rainey 信件的完整语境）；最高法院以相关性与裁量权滥用路径认定限制交叉询问错误，未正面裁断 FRE 第 106 条本身的适用范围（第 106 条的当场补全机制系上诉法院的论证路径）。加州坐标：《证据法典》第 1280 条管公共记录、第 350 条与第 352 条供完整性与权衡的州法落点。
+
+### English
+Core summary: *Beech Aircraft Corp. v. Rainey*, 488 U.S. 153 (1988) (Brennan, J.). Two holdings: (1) "factual findings" in Rule 803(8) (now Rule 803(8)(A)(iii)) include an investigator's opinions and conclusions in a public report, admissible if trustworthy, with the opponent free to attack trustworthiness; (2) on completeness, when a party's use of part of a writing leaves a misleading impression, the opponent must be able to supply the context — here, the full context of Rainey's letter; the Court found the restriction of cross-examination an abuse of discretion on relevance grounds and did not decide the scope of Rule 106 itself (the contemporaneous-completion mechanism of Rule 106 was the court of appeals' route). California coordinates: Evidence Code section 1280 (public records) and sections 350/352.
+
+### Español（初译待校）
+Resumen central: *Beech Aircraft Corp. v. Rainey*, 488 U.S. 153 (1988) (opinión de Brennan). Dos reglas: (1) los «hallazgos de hecho» de la Regla 803(8) (hoy 803(8)(A)(iii)) incluyen opiniones y conclusiones del investigador en un informe público, admisibles si son fiables; (2) por la regla de integridad de la Regla 106, si una parte introduce una parte engañosa de un escrito, la contraria puede exigir en el acto las demás partes que en equidad deban considerarse juntas — aquí, el contexto completo de la carta de Rainey. Coordenadas de California: §§ 1280, 350 y 352 del Evidence Code.
+
+### 한국어（初译待校）
+핵심 요약: *Beech Aircraft Corp. v. Rainey*, 488 U.S. 153 (1988)(Brennan 대법관). 두 가지 규칙: (1) 규칙 803(8)(현행 803(8)(A)(iii))의 「사실 인정」에는 공공 조사보고서 작성자의 의견과 결론도 포함되며, 신뢰성이 있으면 채택되고 상대방은 신뢰성을 공격할 수 있습니다. (2) 규칙 106의 완전성 원칙 — 일방이 문서의 일부를 오해하게 인용하면, 상대방은 공정상 함께 고려해야 할 다른 부분을 그 자리에서 제출할 수 있습니다(본건 Rainey 편지의 전체 맥락). 캘리포니아 좌표: 증거법전 제1280조, 제350조, 제352조.
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: *Beech Aircraft Corp. v. Rainey*, 488 U.S. 153 (1988) (Thẩm phán Brennan). Hai quy tắc: (1) «kết luận sự kiện» trong Quy tắc 803(8) (nay là 803(8)(A)(iii)) bao gồm cả ý kiến và kết luận của người điều tra trong báo cáo công, được chấp nhận nếu đáng tin, và bên đối lập có thể tấn công độ tin cậy; (2) theo nguyên tắc đầy đủ của Quy tắc 106, khi một bên trích một phần gây hiểu lầm của văn bản, bên kia có thể yêu cầu ngay việc đưa vào các phần khác mà xét về công bằng cần được xem xét cùng — ở đây là toàn bộ ngữ cảnh lá thư của Rainey. Tọa độ California: các Điều 1280, 350 và 352 Bộ luật Chứng cứ.
+
+### हिन्दी（初译待校）
+मूल सारांश: *Beech Aircraft Corp. v. Rainey*, 488 U.S. 153 (1988) (न्यायमूर्ति Brennan)। दो नियम: (1) नियम 803(8) (अब 803(8)(A)(iii)) के «तथ्यात्मक निष्कर्षों» में सार्वजनिक जाँच-रिपोर्ट के जाँचकर्ता की रायें और निष्कर्ष भी शामिल हैं, विश्वसनीय हों तो स्वीकार्य, और विरोधी विश्वसनीयता पर प्रहार कर सकता है; (2) नियम 106 के पूर्णता-सिद्धांत से, यदि कोई पक्ष किसी लेख का भ्रामक अंश प्रस्तुत करे, तो विरोधी उसी समय वे अन्य अंश माँग सकता है जिन्हें निष्पक्षता से साथ देखा जाना चाहिए — यहाँ Rainey के पत्र का पूरा संदर्भ। कैलिफ़ोर्निया निर्देशांक: साक्ष्य संहिता धाराएँ 1280, 350 और 352।

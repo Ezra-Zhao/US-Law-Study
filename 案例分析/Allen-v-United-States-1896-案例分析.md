@@ -41,3 +41,23 @@ Giá trị ôn thi của vụ án nằm ở vị trí của nó trong dòng án 
 मामले का परीक्षा-मूल्य इसकी वंशावली-स्थिति में है। पीछे देखें तो इसने «जूरी को सहमति का प्रयास करना चाहिए» को संघीय व्यवहार में लिखा; आगे देखें तो इसका हर प्रयोग परखा जाता है: Jenkins v. United States, 380 U.S. 445 (1965) ने वहाँ दोषसिद्धि रद्द की जहाँ न्यायाधीश ने कहा था कि जूरी को निर्णय «करना ही होगा», जबकि Lowenfield v. Phelps, 484 U.S. 231 (1988) ने सौम्य संशोधित रूप को मंज़ूरी दी; कई राज्य और सर्किट अदालतें अब संतुलित, द्वि-दिशा संशोधित Allen निर्देश उपयोग करती हैं (बहुमत को भी अल्पमत सुनने की याद दिलाते हुए), और California ने People v. Gainer, 19 Cal.3d 835 (1977) में Allen को पूरी तरह छोड़कर तटस्थ निर्देश अपनाया (आज का CALCRIM No. 3551)। उत्तर-संरचना: Allen के तीन भागों (पुनर्परीक्षण, श्रवण, आत्मसमर्पण नहीं) से शुरू करें, Jenkins से बलप्रयोग की रेखा खींचें, Lowenfield से संशोधित रूप का समर्थन करें, और क्षेत्राधिकार-विभाजन पर समाप्त करें — संघीय स्तर पर उपलब्ध, California राज्य अदालत में वर्जित। एक-पंक्ति स्मृति: Allen न्यायाधीश को आग लगाने देता है, परंतु अल्पमत को नामित करने या आत्मसमर्पण की समय-सीमा तय करने नहीं देता। (प्रारंभिक अनुवाद, समीक्षा लंबित)
 
 声明：个人学习笔记，不构成法律建议。 / Disclaimer: Personal study notes only; not legal advice.
+
+## 补译增量（2026-12-10 23:55轮）
+
+### 中文
+核心摘要：*Allen v. United States*, 164 U.S. 492 (1896)。陪审团僵局时法官可给补充指示（Allen 指示／dynamite charge）：少数派应结合多数意见重审自己的怀疑、双方应相互倾听，但任何陪审员不得放弃审慎形成的诚实信念；本案指示获维持。后续坐标：*Jenkins v. United States*, 380 U.S. 445 (1965) 划强迫红线、*Lowenfield v. Phelps*, 484 U.S. 231 (1988) 放行改良版；加州在 *People v. Gainer*, 19 Cal.3d 835 (1977) 弃用 Allen、改采中立指示（现行 CALCRIM No. 3551）。
+
+### English
+Core summary: *Allen v. United States*, 164 U.S. 492 (1896). When a jury deadlocks, the judge may give a supplemental "Allen charge": minority jurors should re-examine their doubts in light of the majority's view and both sides should listen to each other, but no juror may surrender an honestly held conviction formed after deliberation; the charge given here was upheld. Later coordinates: *Jenkins v. United States*, 380 U.S. 445 (1965) (coercion line) and *Lowenfield v. Phelps*, 484 U.S. 231 (1988) (modified charge approved); California abandoned Allen in *People v. Gainer*, 19 Cal.3d 835 (1977), in favor of a neutral instruction (now CALCRIM No. 3551).
+
+### Español（初译待校）
+Resumen central: *Allen v. United States*, 164 U.S. 492 (1896). Ante un jurado estancado, el juez puede dar la instrucción suplementaria «Allen»: los jurados en minoría deben reexaminar sus dudas a la luz de la mayoría y ambas partes escucharse, pero ningún jurado debe renunciar a una convicción honesta formada tras deliberar; la instrucción fue confirmada. Coordenadas posteriores: *Jenkins*, 380 U.S. 445 (1965) (línea de coerción) y *Lowenfield*, 484 U.S. 231 (1988) (versión modificada aprobada); California abandonó Allen en *People v. Gainer*, 19 Cal.3d 835 (1977), adoptando una instrucción neutral (hoy CALCRIM No. 3551).
+
+### 한국어（初译待校）
+핵심 요약: *Allen v. United States*, 164 U.S. 492 (1896). 배심이 교착하면 판사는 보충 지시(Allen 지시)를 줄 수 있습니다. 소수 배심원은 다수 의견에 비추어 자신의 의심을 재검토하고 서로 경청해야 하지만, 숙고 끝에 형성한 정직한 확신을 버려서는 안 됩니다. 본건의 지시는 유지되었습니다. 후속 좌표: *Jenkins v. United States*, 380 U.S. 445 (1965)(강압의 선), *Lowenfield v. Phelps*, 484 U.S. 231 (1988)(개량판 인정); 캘리포니아는 *People v. Gainer*, 19 Cal.3d 835 (1977)에서 Allen을 버리고 중립 지시(현행 CALCRIM No. 3551)를 택했습니다.
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: *Allen v. United States*, 164 U.S. 492 (1896). Khi bồi thẩm đoàn bế tắc, thẩm phán có thể đưa hướng dẫn bổ sung «Allen»: bồi thẩm viên thiểu số nên xét lại nghi ngờ của mình dưới ánh sáng của đa số và hai phía nên lắng nghe nhau, nhưng không ai được từ bỏ niềm tin trung thực đã hình thành sau nghị án; hướng dẫn trong vụ này được giữ nguyên. Tọa độ tiếp nối: *Jenkins v. United States*, 380 U.S. 445 (1965) (ranh giới cưỡng ép) và *Lowenfield v. Phelps*, 484 U.S. 231 (1988) (bản cải tiến được chấp thuận); California bỏ Allen trong *People v. Gainer*, 19 Cal.3d 835 (1977), chuyển sang hướng dẫn trung lập (nay là CALCRIM No. 3551).
+
+### हिन्दी（初译待校）
+मूल सारांश: *Allen v. United States*, 164 U.S. 492 (1896)। जूरी गतिरोध पर न्यायाधीश पूरक «Allen निर्देश» दे सकता है: अल्पमत जूरी सदस्य बहुमत के मत के आलोक में अपने संदेह पुनः परखें और दोनों पक्ष एक-दूसरे को सुनें, किंतु कोई जूरी सदस्य विचार-विमर्श के बाद बनी ईमानदार धारणा न छोड़े; यहाँ दिया निर्देश बरकरार रहा। आगे के निर्देशांक: *Jenkins v. United States*, 380 U.S. 445 (1965) (बलप्रयोग-रेखा) और *Lowenfield v. Phelps*, 484 U.S. 231 (1988) (संशोधित रूप स्वीकृत); कैलिफ़ोर्निया ने *People v. Gainer*, 19 Cal.3d 835 (1977) में Allen छोड़कर तटस्थ निर्देश (अब CALCRIM No. 3551) अपनाया।
