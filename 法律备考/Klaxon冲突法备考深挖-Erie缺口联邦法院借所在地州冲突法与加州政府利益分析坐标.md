@@ -31,3 +31,32 @@
 **हिन्दी（初译待校）**: इसे तीन चरणों में लागू करें। पहला, diversity अधिकार-क्षेत्र और राज्य-कानून दावा सुनिश्चित करें। दूसरा, मंच-राज्य का choice-of-law विश्लेषण चलाएँ — उदाहरणतः California अनुबंधों और torts के लिए governmental interest analysis के साथ comparative impairment का उपयोग करता है; California में बैठा संघीय न्यायालय यही पद्धति अपनाएगा और अपनी बनाई federal most-significant-relationship परीक्षा नहीं थोप सकता। तीसरा, governing राज्य कानून चुने जाने के बाद substance और procedure फिर अलग करें: limitation अवधियाँ substantive मानी जाती हैं और चुने गए राज्य कानून के साथ चलती हैं (Guaranty Trust की outcome-determinative सोच), जबकि service और साक्ष्य का रूप संघीय नियमों से चलता है। आम भूलें: Klaxon उस राज्य के conflicts नियम उधार लेता है जहाँ न्यायालय स्थित है, किसी पक्ष के domicile के नहीं; और 28 U.S.C. धारा 1404(a) के तहत स्थानांतरण के बाद Van Dusen v. Barrack (1964) वही राज्य कानून और conflicts नियम बनाए रखता है जो स्थानांतरक न्यायालय लागू करता, ताकि स्थानांतरण से governing कानून न बदले।
 
 > 声明：个人学习笔记，不构成法律建议。 / Disclaimer: Personal study notes, not professional advice.
+
+
+## 补译增量（2026-12-11 02:55轮）
+
+### 中文
+
+核心摘要：Klaxon Co. v. Stentor Electric Manufacturing Co., 313 U.S. 487 (1941) 补上 Erie 的缺口——联邦多样性法院须适用其所在地州的冲突法规则，先选出准据州，再适用该州实体法；若联邦法院自创冲突法，同一案件只因进了联邦法院就换结果，等于鼓励挑选法院。应用三步：确认多样性与州法请求、用所在地州的选法方法选法（加州为政府利益分析加比较损害）、再分实体与程序（时效随州法、送达与证据形式用联邦规则）。移送不改变准据法：依 28 U.S.C. § 1404(a) 移送后，Van Dusen v. Barrack (1964) 保留原法院本应适用的州法与冲突法。
+
+### English
+
+Core summary: Klaxon Co. v. Stentor Electric Manufacturing Co., 313 U.S. 487 (1941), fills Erie's gap — a federal diversity court must apply the conflict-of-laws rules of the state in which it sits, first selecting the governing state and then applying that state's substantive law; a home-grown federal conflicts law would change outcomes merely because the case was filed federally, inviting forum shopping. Apply it in three steps: confirm diversity and a state-law claim, run the forum state's choice-of-law method (California uses governmental interest analysis with comparative impairment), then split substance from procedure (limitations travel with state law; service and the form of evidence follow federal rules). Transfer changes nothing: after a transfer under 28 U.S.C. § 1404(a), Van Dusen v. Barrack (1964) preserves the state and conflicts law the transferor court would have applied.
+
+### Español（初译待校）
+
+Resumen central: Klaxon Co. v. Stentor Electric Manufacturing Co., 313 U.S. 487 (1941), llena el vacío de Erie: un tribunal federal en diversidad debe aplicar las normas de conflicto del estado donde tiene su sede, elegir primero el estado rector y luego aplicar su derecho sustantivo; una ley federal propia de conflictos cambiaría resultados solo por haberse demandado en sede federal, invitando al forum shopping. Aplicación en tres pasos: confirmar diversidad y reclamación estatal, ejecutar el método de elección del estado del foro (California usa el análisis de interés gubernamental con comparación de perjuicios) y separar sustancia de procedimiento (la prescripción viaja con la ley estatal; la notificación y la forma de la prueba siguen las reglas federales). El traslado no cambia nada: tras un traslado bajo 28 U.S.C. § 1404(a), Van Dusen v. Barrack (1964) conserva la ley y las normas de conflicto que habría aplicado el tribunal de origen.
+
+### 한국어（初译待校）
+
+핵심 요약: Klaxon Co. v. Stentor Electric Manufacturing Co., 313 U.S. 487 (1941)은 Erie의 빈틈을 메웁니다. 연방 다양성 법원은 자신이 소재한 주의 충돌법 규칙을 적용해 먼저 준거 주를 고른 뒤 그 주의 실체법을 적용해야 합니다. 연방 고유의 충돌법을 만들면 연방 법원에 제소했다는 이유만으로 결과가 바뀌어 forum shopping을 부추깁니다. 적용은 세 단계입니다. 다양성 관할과 주법 청구를 확인하고, 법정지 주의 선택법 방법(캘리포니아는 정부 이익 분석에 비교 손상을 보탬)을 실행한 뒤, 실체와 절차를 나눕니다(시효는 주법을 따르고, 송달과 증거 형식은 연방 규칙을 따름). 이송은 아무것도 바꾸지 않습니다. 28 U.S.C. § 1404(a) 이송 후에도 Van Dusen v. Barrack (1964)에 따라 이송 전 법원이 적용했을 주법과 충돌법이 유지됩니다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: Klaxon Co. v. Stentor Electric Manufacturing Co., 313 U.S. 487 (1941), lấp khoảng trống của Erie — tòa liên bang xét xử theo thẩm quyền đa dạng phải áp dụng quy tắc xung đột của bang nơi tòa tọa lạc, trước hết chọn bang điều chỉnh rồi áp dụng luật nội dung của bang đó; một hệ quy tắc xung đột tự tạo của liên bang sẽ làm đổi kết quả chỉ vì vụ kiện được nộp ở tòa liên bang, mời gọi forum shopping. Áp dụng ba bước: xác nhận thẩm quyền đa dạng và yêu cầu theo luật bang, chạy phương pháp chọn luật của bang diễn đàn (California dùng phân tích lợi ích chính phủ bổ sung so sánh tổn hại), rồi tách nội dung khỏi thủ tục (thời hiệu đi theo luật bang; tống đạt và hình thức chứng cứ theo quy tắc liên bang). Chuyển vụ án không thay đổi gì: sau khi chuyển theo 28 U.S.C. § 1404(a), Van Dusen v. Barrack (1964) giữ nguyên luật bang và quy tắc xung đột mà tòa chuyển đi lẽ ra áp dụng.
+
+### हिन्दी（初译待校）
+
+मूल सारांश: Klaxon Co. v. Stentor Electric Manufacturing Co., 313 U.S. 487 (1941) Erie की खाई भरता है — संघीय diversity न्यायालय को उसी राज्य के conflict-of-laws नियम लागू करने होंगे जिसमें वह स्थित है, पहले governing राज्य चुनकर फिर उस राज्य का substantive कानून लागू करना होगा; संघीय स्व-निर्मित conflicts कानून केवल संघीय न्यायालय में वाद दायर होने से परिणाम बदल देगा और forum shopping को बढ़ावा देगा। तीन चरणों में लागू करें: diversity और राज्य-कानून दावा सुनिश्चित करें, मंच-राज्य की choice-of-law पद्धति चलाएँ (California governmental interest analysis के साथ comparative impairment अपनाता है), फिर substance और procedure अलग करें (सीमा-अवधि राज्य कानून के साथ चलती है; service और साक्ष्य का रूप संघीय नियमों से चलता है)। स्थानांतरण से कुछ नहीं बदलता: 28 U.S.C. § 1404(a) के तहत स्थानांतरण के बाद Van Dusen v. Barrack (1964) वही राज्य कानून और conflicts नियम बनाए रखता है जो स्थानांतरक न्यायालय लागू करता।
+
+*声明：个人学习笔记，不构成法律建议。（初译待校部分同此）*
