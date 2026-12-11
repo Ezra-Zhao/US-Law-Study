@@ -52,3 +52,20 @@ Marshall v. Barlow's, Inc., 436 U.S. 307 (1978) ने सामान्य व
 
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 > Note: Personal study notes only; not legal, tax, or medical advice.
+
+
+## 补译增量（2026-12-10 20:55轮）六语核心摘要
+
+中文：行政搜查的主线是 Camara v. Municipal Court, 387 U.S. 523 (1967) 与 See v. City of Seattle, 387 U.S. 541 (1967)——例行检查进住宅与商业场所同样要行政令状，但行政「相当理由」低于刑事标准，中立检查计划（区域、房龄、建筑类型）即可支撑发令；Marshall v. Barlow's, Inc., 436 U.S. 307 (1978) 把令状要求推到 OSHA 工作场所检查。例外是受严密监管行业（酒类、枪械、矿业等长期严密许可行业）可无令检查。加州坐标：州宪法与市政检查条例同向，检查被拒时走行政令状而非强行进入。
+
+English: The administrative-search line runs through Camara v. Municipal Court, 387 U.S. 523 (1967) and See v. City of Seattle, 387 U.S. 541 (1967) — routine inspections of homes and businesses alike require an administrative warrant, but administrative probable cause is lower than the criminal standard and a neutral inspection plan (area, age, type of building) can support issuance; Marshall v. Barlow's, Inc., 436 U.S. 307 (1978) extended the warrant requirement to OSHA workplace inspections. The exception is closely regulated industries (liquor, firearms, mining), where warrantless inspection is allowed. California coordinate: state constitutional and municipal inspection rules point the same way — if entry is refused, get the administrative warrant rather than forcing entry.
+
+Español (初译待校): La línea de los registros administrativos pasa por Camara v. Municipal Court, 387 U.S. 523 (1967) y See v. City of Seattle, 387 U.S. 541 (1967): las inspecciones rutinarias de viviendas y comercios requieren orden administrativa, pero la causa probable administrativa es menor que la penal y un plan neutral de inspección (zona, antigüedad, tipo de edificio) puede sustentarla; Marshall v. Barlow's, Inc., 436 U.S. 307 (1978) extendió la exigencia a las inspecciones laborales de OSHA. La excepción son las industrias estrechamente reguladas (licores, armas, minería), donde se admite la inspección sin orden. California sigue la misma dirección: ante la negativa de entrada, se obtiene la orden administrativa en lugar de forzar el acceso. (初译待校)
+
+한국어 (초역·검토 대기): 행정수색의 주선은 Camara v. Municipal Court, 387 U.S. 523 (1967)과 See v. City of Seattle, 387 U.S. 541 (1967)입니다. 주택과 사업장의 정기 점검 모두 행정영장이 필요하지만, 행정상의 상당한 이유는 형사 기준보다 낮고 중립적 점검 계획(지역, 연식, 건물 유형)으로 발부를 뒷받침할 수 있습니다. Marshall v. Barlow's, Inc., 436 U.S. 307 (1978)은 영장 요구를 OSHA 사업장 점검으로 넓혔습니다. 예외는 주류·총기·광업 등 엄격히 규제되는 업종으로, 영장 없는 점검이 허용됩니다. 캘리포니아 좌표도 같은 방향으로, 진입이 거부되면 강제 진입이 아니라 행정영장을 받습니다. (초역·검토 대기)
+
+Tiếng Việt (bản dịch sơ bộ): Tuyến khám xét hành chính chạy qua Camara v. Municipal Court, 387 U.S. 523 (1967) và See v. City of Seattle, 387 U.S. 541 (1967): kiểm tra định kỳ nhà ở và cơ sở kinh doanh đều cần lệnh khám hành chính, nhưng căn cứ hợp lý hành chính thấp hơn chuẩn hình sự và một kế hoạch kiểm tra trung lập (khu vực, tuổi nhà, loại công trình) có thể làm căn cứ cấp lệnh; Marshall v. Barlow's, Inc., 436 U.S. 307 (1978) mở rộng yêu cầu lệnh sang kiểm tra nơi làm việc của OSHA. Ngoại lệ là các ngành bị quản lý chặt (rượu, súng, khai khoáng), nơi kiểm tra không cần lệnh được phép. Tọa độ California cùng hướng: nếu bị từ chối cho vào, hãy xin lệnh hành chính thay vì ép vào. (bản dịch sơ bộ)
+
+हिन्दी (प्रारंभिक अनुवाद): प्रशासनिक तलाशी की मुख्य रेखा Camara v. Municipal Court, 387 U.S. 523 (1967) और See v. City of Seattle, 387 U.S. 541 (1967) से गुजरती है — घरों और व्यवसायों की नियमित जाँच दोनों के लिए प्रशासनिक वारंट चाहिए, परंतु प्रशासनिक संभाव्य कारण आपराधिक मानक से कम है और तटस्थ निरीक्षण योजना (क्षेत्र, आयु, भवन प्रकार) जारी करने का आधार बन सकती है; Marshall v. Barlow's, Inc., 436 U.S. 307 (1978) ने वारंट-आवश्यकता को OSHA कार्यस्थल निरीक्षणों तक बढ़ाया। अपवाद कठोर विनियमित उद्योग (शराब, आग्नेयास्त्र, खनन) हैं, जहाँ बिना वारंट निरीक्षण अनुमत है। California निर्देशांक भी उसी दिशा में है: प्रवेश से इनकार हो तो ज़बरदस्ती के बजाय प्रशासनिक वारंट लें। (प्रारंभिक अनुवाद)
+
+声明：本文为个人学习笔记，不构成法律建议。
