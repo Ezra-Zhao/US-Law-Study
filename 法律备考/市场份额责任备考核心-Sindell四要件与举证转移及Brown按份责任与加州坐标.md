@@ -45,3 +45,30 @@ Sindell स्वयं California सर्वोच्च न्याया�
 来源：Sindell v. Abbott Laboratories, 26 Cal.3d 588 (1980)；Brown v. Superior Court, 44 Cal.3d 1049 (1988)；Hymowitz v. Eli Lilly & Co., 73 N.Y.2d 487 (1989)；Summers v. Tice, 33 Cal.2d 80 (1948)。算例为虚构教学算例，份额与金额经本地复算（40＋25＋15＝80；1,000,000×80%＝800,000）。
 
 声明：个人学习笔记，不构成法律建议。
+
+
+## 补译增量（2026-12-11 05:55轮）
+
+### 中文
+
+核心摘要：Sindell v. Abbott Laboratories, 26 Cal.3d 588 (1980) 的市场份额责任只开一条窄门：产品完全同质（fungible）、原告无过错地查不出具体制造者、已起诉占有可观份额（substantial share）的生产者、被告确为相关时期的实际生产者——四项齐备，「是不是这一家造的」举证负担才转给被告，能证明自己不可能供应那批产品者免责（exculpation），不能者按市场份额比例赔偿。Brown v. Superior Court, 44 Cal.3d 1049 (1988) 收尾定性：责任是按份（several）而非连带，只诉到 80% 份额就最多拿回 80%，未诉的 20% 缺口由原告自担；且处方药设计缺陷不走严格责任，只问未警告已知或可知风险的过失。纽约 Hymowitz v. Eli Lilly & Co., 73 N.Y.2d 487 (1989) 采全国市场计份额、同守按份责任。
+
+### English
+
+Core summary: Market share liability under Sindell v. Abbott Laboratories, 26 Cal.3d 588 (1980), opens only a narrow gate: the product is fully fungible; the plaintiff, through no fault of her own, cannot identify the specific maker; she has sued producers holding a substantial share of the relevant market; and each defendant actually made the product in the relevant period. Only then does the burden on "did this firm make it" shift — a defendant that proves it could not have supplied the product is exculpated, and one that cannot pays in proportion to its market share. Brown v. Superior Court, 44 Cal.3d 1049 (1988), closed the doctrine's shape: liability is several, not joint, so suing makers holding 80% of the market recovers at most 80%, and the plaintiff bears the missing 20%; and a prescription drug's design defect is not judged under strict liability, only under negligence for failing to warn of known or knowable risks. New York's Hymowitz v. Eli Lilly & Co., 73 N.Y.2d 487 (1989), adopted market share liability on a national market while keeping liability several.
+
+### Español（初译待校）
+
+Resumen central: la responsabilidad por cuota de mercado de Sindell v. Abbott Laboratories, 26 Cal.3d 588 (1980), abre solo una puerta estrecha: el producto es totalmente fungible; el demandante, sin culpa suya, no puede identificar al fabricante concreto; ha demandado a productores con una porción sustancial (substantial share) del mercado relevante; y cada demandado fabricó efectivamente el producto en el período relevante. Solo entonces la carga sobre «si lo fabricó esta empresa» se traslada: quien pruebe que no pudo suministrar ese producto queda exculpado, y quien no pueda paga en proporción a su cuota. Brown v. Superior Court, 44 Cal.3d 1049 (1988), fijó el cierre: la responsabilidad es por cuotas (several), no solidaria, así que demandar al 80% del mercado recupera como máximo el 80% y el demandante soporta el 20% restante; y el defecto de diseño de un medicamento con receta no se juzga por responsabilidad estricta, sino por negligencia al no advertir riesgos conocidos o conocibles. Hymowitz v. Eli Lilly & Co., 73 N.Y.2d 487 (1989), de Nueva York, adoptó la cuota sobre el mercado nacional manteniendo la responsabilidad por cuotas.
+
+### 한국어（初译待校）
+
+핵심 요약: Sindell v. Abbott Laboratories, 26 Cal.3d 588 (1980)의 시장점유율 책임은 좁은 문 하나만 엽니다. 제품이 완전히 대체 가능(fungible)하고, 원고가 자기 과실 없이 구체적 제조사를 지목할 수 없으며, 관련 시장의 상당한 점유율(substantial share)을 가진 생산자들을 제소했고, 각 피고가 관련 시기에 실제로 그 제품을 생산했을 것 — 네 가지가 갖춰져야 '이 회사가 만들었는가'의 입증 부담이 넘어갑니다. 자기가 그 제품을 공급할 수 없었음을 증명하는 피고는 면책(exculpation)되고, 그렇지 못한 피고는 점유율 비율로 배상합니다. Brown v. Superior Court, 44 Cal.3d 1049 (1988)가 마무리를 정했습니다. 책임은 연대가 아니라 점유율별(several)이라 시장의 80%만 제소하면 최대 80%까지만 받고, 빠진 20%는 원고가 부담합니다. 또 처방약의 설계 결함은 엄격책임이 아니라, 알았거나 알 수 있었던 위험을 경고하지 않은 과실로만 판단합니다. 뉴욕의 Hymowitz v. Eli Lilly & Co., 73 N.Y.2d 487 (1989)는 전국 시장으로 점유율을 계산하면서도 점유율별 책임을 유지했습니다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: trách nhiệm theo thị phần trong Sindell v. Abbott Laboratories, 26 Cal.3d 588 (1980) chỉ mở một cánh cửa hẹp: sản phẩm hoàn toàn đồng nhất có thể thay thế (fungible); nguyên đơn không có lỗi mà vẫn không xác định được nhà sản xuất cụ thể; đã kiện các nhà sản xuất nắm phần đáng kể (substantial share) của thị trường liên quan; và mỗi bị đơn thực sự đã sản xuất sản phẩm đó trong thời kỳ liên quan. Chỉ khi đó gánh nặng về «có phải hãng này sản xuất» mới chuyển sang bị đơn — bị đơn chứng minh được mình không thể đã cung cấp sản phẩm sẽ được miễn trách (exculpation), bị đơn không chứng minh được trả theo tỷ lệ thị phần. Brown v. Superior Court, 44 Cal.3d 1049 (1988) chốt hình dạng của học thuyết: trách nhiệm là theo phần (several), không liên đới, nên kiện các hãng giữ 80% thị trường thì thu hồi tối đa 80%, và nguyên đơn gánh 20% còn thiếu; và khuyết tật thiết kế của thuốc kê đơn không xét theo trách nhiệm nghiêm ngặt, mà chỉ theo sơ suất vì không cảnh báo những rủi ro đã biết hoặc có thể biết. Hymowitz v. Eli Lilly & Co., 73 N.Y.2d 487 (1989) của New York áp dụng thị phần trên thị trường toàn quốc nhưng vẫn giữ trách nhiệm theo phần.
+
+### हिन्दी（初译待校）
+
+मुख्य सारांश: Sindell v. Abbott Laboratories, 26 Cal.3d 588 (1980) का बाज़ार-हिस्सा दायित्व केवल एक संकरा द्वार खोलता है: उत्पाद पूरी तरह समरूप (fungible) हो; वादी बिना अपने दोष के विशिष्ट निर्माता की पहचान न कर सके; उसने संबंधित बाज़ार का पर्याप्त हिस्सा (substantial share) रखने वाले उत्पादकों पर मुकदमा किया हो; और हर प्रतिवादी ने संबंधित अवधि में वास्तव में वह उत्पाद बनाया हो। तभी 'क्या यह इसी कंपनी ने बनाया था' का प्रमाण-भार उधर जाता है — जो सिद्ध कर दे कि वह वह उत्पाद आपूर्ति ही नहीं कर सकता था, वह दोषमुक्त (exculpation) होता है, और जो न कर सके वह अपने बाज़ार-हिस्से के अनुपात में देता है। Brown v. Superior Court, 44 Cal.3d 1049 (1988) ने अंतिम रूप दिया: दायित्व हिस्सों में (several) है, संयुक्त नहीं, इसलिए बाज़ार के 80% पर मुकदमा करने से अधिकतम 80% ही मिलेगा और बचा 20% अंतराल वादी स्वयं सहेगी; और पर्चे वाली दवा के डिज़ाइन दोष को कठोर दायित्व से नहीं, केवल ज्ञात या ज्ञात-योग्य खतरों की चेतावनी न देने की उपेक्षा से आँका जाता है। New York के Hymowitz v. Eli Lilly & Co., 73 N.Y.2d 487 (1989) ने राष्ट्रीय बाज़ार पर हिस्सा गिनते हुए भी हिस्सों-वाला दायित्व बनाए रखा।
