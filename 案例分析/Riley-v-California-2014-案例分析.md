@@ -71,3 +71,30 @@
 ### हिन्दी (प्रारंभिक अनुवाद, समीक्षा लंबित)
 
 ① Wurie मामले के तथ्य: 2007 में बोस्टन में पुलिस ने Wurie को कार में ड्रग्स बेचते हुए प्रतीत होते देखा; गिरफ़्तारी के बाद उन्होंने उसके फ़्लिप फ़ोन के बटन दबाकर «my house» लिखा नंबर पाया, उससे उसका पता उलटा खोजा, फिर वारंट लेकर उसके निवास की तलाशी ली और ड्रग्स व बंदूकें बरामद कीं। ② साक्ष्य-विनाश रोकने के कम हस्तक्षेपकारी उपायों में फ़ोन को फैराडे बैग (Faraday bag) में रखकर सिग्नल रोकते हुए वारंट की प्रतीक्षा करना शामिल है। दूरस्थ विलोपन (remote wipe) और स्वचालित एन्क्रिप्शन केवल मामला-दर-मामला आपात स्थिति तय करने के कारक हैं; उन्हें उलटकर बिना-वारंट तलाशी को सामान्य नियम बनाने का आधार नहीं बनाया जा सकता।
+
+## 补译增量（2026-12-11 03:55轮）：Riley 案六语核心摘要
+
+### 中文
+
+Riley v. California, 573 U.S. 373 (2014)：最高法院一致判决（Roberts 首席大法官执笔），警察在逮捕时搜查被捕者人身物品的规则（search incident to arrest）不及于手机数字内容，搜查手机原则上须先取得搜查令；理由为手机数据量与隐私深度与物理物品根本不同，且数字数据对警察人身安全不构成威胁。
+
+### English
+
+Riley v. California, 573 U.S. 373 (2014): in a unanimous opinion by Chief Justice Roberts, the Supreme Court held that the search-incident-to-arrest doctrine does not extend to the digital contents of a cell phone, and police generally must obtain a warrant before searching a phone; the reasoning was that the volume and depth of private data on a phone differ fundamentally from physical items, and digital data cannot harm an officer's physical safety.
+
+### Español（初译待校）
+
+Riley v. California, 573 U.S. 373 (2014): en fallo unánime redactado por el presidente Roberts, la Corte Suprema sostuvo que la doctrina del registro incidental al arresto no se extiende al contenido digital de un teléfono móvil y que, por regla general, la policía debe obtener una orden judicial antes de registrar un teléfono; el razonamiento fue que el volumen y la profundidad de los datos privados en un teléfono difieren fundamentalmente de los objetos físicos, y los datos digitales no pueden dañar la seguridad física del agente.
+
+### 한국어（初译待校）
+
+Riley v. California, 573 U.S. 373 (2014): Roberts 대법원장이 집필한 만장일치 판결에서 연방대법원은 체포 부수 수색(search incident to arrest) 법리가 휴대전화의 디지털 내용에는 미치지 않으며, 경찰은 원칙적으로 영장을 받은 뒤 휴대전화를 수색해야 한다고 판시했습니다. 이유는 휴대전화 데이터의 양과 사생활의 깊이가 물리적 물품과 근본적으로 다르고, 디지털 데이터는 경찰관의 신체 안전을 해칠 수 없기 때문입니다.
+
+### Tiếng Việt（初译待校）
+
+Riley v. California, 573 U.S. 373 (2014): trong phán quyết nhất trí do Chánh án Roberts chấp bút, Tòa Tối cao cho rằng học thuyết khám xét kèm bắt giữ (search incident to arrest) không mở rộng tới nội dung số của điện thoại di động, và cảnh sát nói chung phải có lệnh trước khi khám điện thoại; lý do là khối lượng và chiều sâu dữ liệu riêng tư trên điện thoại khác căn bản với vật phẩm vật lý, và dữ liệu số không thể gây hại an toàn thân thể của cảnh sát.
+
+### हिन्दी（初译待校）
+
+Riley v. California, 573 U.S. 373 (2014): मुख्य न्यायाधीश Roberts द्वारा लिखित सर्वसम्मत निर्णय में सर्वोच्च न्यायालय ने माना कि गिरफ्तारी के साथ तलाशी (search incident to arrest) का सिद्धांत मोबाइल फ़ोन की डिजिटल सामग्री तक नहीं फैलता, और पुलिस को सामान्यतः फ़ोन की तलाशी से पहले वारंट लेना होगा; तर्क यह था कि फ़ोन पर निजी डेटा की मात्रा व गहराई भौतिक वस्तुओं से मूलतः भिन्न है, और डिजिटल डेटा अधिकारी की शारीरिक सुरक्षा को हानि नहीं पहुँचा सकता।
+

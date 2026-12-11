@@ -65,3 +65,30 @@ Hai chi tiết bổ sung. Thứ nhất, quy mô hồ sơ mà chính phủ thu đ
 
 ### हिन्दी (प्रारंभिक अनुवाद, संशोधन अपेक्षित)
 दो पूरक विवरण। पहला, सरकार द्वारा प्राप्त रिकॉर्ड का आकार: 127 दिनों में 12,898 स्थान-बिंदु, प्रतिदिन औसतन लगभग 101 बिंदु, जो करीब चार महीनों की आवाजाही को फिर से बना सकते थे। दूसरा, निर्णय स्वयं को संकीर्ण कहता है: इसने सामान्य व्यावसायिक रिकॉर्डों पर Smith और Miller के तृतीय-पक्ष सिद्धांत को नहीं पलटा, और न ही वास्तविक-समय स्थान जानकारी या टावर डंप पर निर्णय दिया। इसने केवल यह निचली सीमा तय की कि कम से कम सात दिनों की ऐतिहासिक स्थान जानकारी प्राप्त करना एक तलाशी है। (प्रारंभिक अनुवाद)
+
+## 补译增量（2026-12-11 03:55轮）：Carpenter 案六语核心摘要
+
+### 中文
+
+Carpenter v. United States, 585 U.S. 296 (2018)：最高法院 5 比 4 判决，政府依《存储通信法》取得个人 7 天以上的历史手机基站位置记录（CSLI）构成第四修正案意义上的搜查，原则上须有基于相当理由的搜查令；判决对第三方原则作了限缩，但自称是狭窄裁判，不推翻 Smith 与 Miller 的一般框架。
+
+### English
+
+Carpenter v. United States, 585 U.S. 296 (2018): by a 5–4 vote, the Supreme Court held that the government's acquisition, under the Stored Communications Act, of seven days or more of a person's historical cell-site location information (CSLI) is a Fourth Amendment search that generally requires a warrant supported by probable cause; the decision narrows the third-party doctrine but describes itself as narrow and does not overturn the general framework of Smith and Miller.
+
+### Español（初译待校）
+
+Carpenter v. United States, 585 U.S. 296 (2018): por 5 votos contra 4, la Corte Suprema sostuvo que la obtención por el gobierno, bajo la Ley de Comunicaciones Almacenadas, de siete días o más de registros históricos de ubicación por celdas (CSLI) de una persona constituye un registro en el sentido de la Cuarta Enmienda y, por regla general, exige una orden basada en causa probable; la decisión limita la doctrina del tercero, pero se describe a sí misma como estrecha y no revoca el marco general de Smith y Miller.
+
+### 한국어（初译待校）
+
+Carpenter v. United States, 585 U.S. 296 (2018): 연방대법원은 5대 4로, 정부가 저장통신법에 따라 개인의 7일 이상의 과거 기지국 위치 기록(CSLI)을 취득하는 것은 제4수정헌법상의 수색에 해당하며 원칙적으로 상당한 이유에 기반한 영장이 필요하다고 판시했습니다. 이 판결은 제3자 법리를 축소했지만 스스로를 좁은 판결이라 설명하며 Smith와 Miller의 일반 틀을 뒤집지는 않았습니다.
+
+### Tiếng Việt（初译待校）
+
+Carpenter v. United States, 585 U.S. 296 (2018): với tỉ lệ 5–4, Tòa Tối cao phán rằng việc chính phủ thu thập, theo Đạo luật Truyền thông Lưu trữ, từ bảy ngày trở lên hồ sơ vị trí trạm phát sóng lịch sử (CSLI) của một người là hành vi khám xét theo Tu chính án thứ tư và nói chung cần lệnh dựa trên căn cứ xác đáng; phán quyết thu hẹp học thuyết bên thứ ba nhưng tự mô tả là hẹp và không lật đổ khung chung của Smith và Miller.
+
+### हिन्दी（初译待校）
+
+Carpenter v. United States, 585 U.S. 296 (2018): 5–4 मत से सर्वोच्च न्यायालय ने माना कि सरकार द्वारा संग्रहीत संचार अधिनियम के तहत किसी व्यक्ति के सात दिन या अधिक के ऐतिहासिक सेल-साइट स्थान अभिलेख (CSLI) प्राप्त करना चौथे संशोधन के अर्थ में तलाशी है और सामान्यतः संभाव्य कारण पर आधारित वारंट चाहिए; निर्णय तृतीय-पक्ष सिद्धांत को सीमित करता है, परंतु स्वयं को संकीर्ण बताता है और Smith व Miller के सामान्य ढांचे को नहीं पलटता।
+
