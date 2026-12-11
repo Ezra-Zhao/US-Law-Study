@@ -96,3 +96,32 @@ Bổ sung ①: HHI được định nghĩa là tổng các bình phương thị 
 ### हिन्दी (प्रारंभिक अनुवाद, समीक्षा लंबित)
 
 पूरक ①: HHI की परिभाषा बाज़ार की प्रत्येक फ़र्म की हिस्सेदारी (प्रतिशत) के वर्गों का योग है; संरचनात्मक धारणा लागू होने के बाद प्रतिवादी कम प्रवेश-बाधाओं, दक्षताओं, या असफल होती फ़र्म (failing firm) के बचाव जैसे प्रति-साक्ष्य से धारणा को उलट सकता है। पूरक ②: rule of reason के तीन-चरणीय बोझ-स्थानांतरण की पूरी सामग्री यह है: वादी पहले संबंधित बाज़ार में सारभूत प्रतिस्पर्धा-विरोधी प्रभाव सिद्ध करता है; प्रतिवादी फिर प्रतिस्पर्धा-समर्थक औचित्य प्रस्तुत करता है; अंत में वादी सिद्ध करता है कि वही लाभ कम प्रतिबंधात्मक तरीके से प्राप्त किया जा सकता था।
+
+
+---
+
+## 补译增量（2026-12-11 00:55轮）
+
+### 中文（核心摘要）
+
+反垄断的骨架是三部法：《谢尔曼法》（Sherman Act, 15 U.S.C. §§ 1–7）第 1 条管共谋限制贸易、第 2 条管垄断；《克莱顿法》（Clayton Act, 15 U.S.C. §§ 12–27）第 7 条管并购的事前审查。并购审查用 HHI（赫芬达尔—赫希曼指数，各企业市场份额百分比的平方和）衡量集中度：份额先定相关市场，再算交易前后 HHI 与增量，最后用合理原则（rule of reason）的三步举证转移检验净竞争效果。加州另有《卡特赖特法》（Cartwright Act，《商业与职业法典》第 16700 条以下）与之平行。
+
+### English (Core Summary)
+
+Antitrust rests on three statutes: Sherman Act § 1 (15 U.S.C. §§ 1–7) reaches conspiracies in restraint of trade and § 2 reaches monopolization, while Clayton Act § 7 (15 U.S.C. §§ 12–27) governs merger review. Merger analysis uses the HHI — the sum of the squares of each firm's market share in percentage points — to measure concentration: define the relevant market, compute pre- and post-merger HHI and the increase, then test the net competitive effect under the rule of reason's three-step burden shift. California's Cartwright Act (Business and Professions Code § 16700 et seq.) runs in parallel.
+
+### Español（初译待校）
+
+El derecho antimonopolio descansa en tres leyes: el § 1 de la Ley Sherman (15 U.S.C. §§ 1–7) sanciona las conspiraciones que restringen el comercio y el § 2 la monopolización, mientras el § 7 de la Ley Clayton (15 U.S.C. §§ 12–27) regula el control de fusiones. El análisis de fusiones usa el HHI — la suma de los cuadrados de las cuotas de mercado de cada empresa en puntos porcentuales — para medir la concentración: se define el mercado relevante, se calcula el HHI antes y después de la operación y su aumento, y luego se evalúa el efecto neto sobre la competencia con la regla de la razón (rule of reason) y su traslado de cargas en tres pasos. La Ley Cartwright de California (Código de Negocios y Profesiones § 16700 y ss.) corre en paralelo.
+
+### 한국어（初译待校）
+
+독점금지법의 골격은 세 법률입니다. 셔먼법(Sherman Act, 15 U.S.C. §§ 1–7) 제1조는 거래를 제한하는 공모를, 제2조는 독점화를 다루고, 클레이튼법(Clayton Act, 15 U.S.C. §§ 12–27) 제7조는 기업결합 심사를 규율합니다. 결합 분석은 각 기업 시장점유율(퍼센트)의 제곱합인 HHI로 집중도를 측정합니다. 관련 시장을 정하고, 결합 전후의 HHI와 증가분을 계산한 뒤, 합리성 원칙(rule of reason)의 3단계 입증책임 전환으로 순경쟁효과를 판단합니다. 캘리포니아의 카트라이트법(Cartwright Act, 사업·직업법전 제16700조 이하)도 병행합니다.
+
+### Tiếng Việt（初译待校）
+
+Luật chống độc quyền dựa trên ba đạo luật: § 1 của Đạo luật Sherman (15 U.S.C. §§ 1–7) xử lý âm mưu hạn chế thương mại và § 2 xử lý độc quyền hóa, trong khi § 7 của Đạo luật Clayton (15 U.S.C. §§ 12–27) điều chỉnh việc xem xét sáp nhập. Phân tích sáp nhập dùng HHI — tổng bình phương thị phần của từng doanh nghiệp tính theo điểm phần trăm — để đo mức tập trung: xác định thị trường liên quan, tính HHI trước và sau sáp nhập cùng mức tăng, rồi kiểm tra hiệu ứng cạnh tranh ròng theo nguyên tắc hợp lý (rule of reason) với ba bước chuyển gánh nặng chứng minh. Đạo luật Cartwright của California (Bộ luật Kinh doanh và Nghề nghiệp § 16700 trở đi) áp dụng song song.
+
+### हिन्दी（初译待校）
+
+अविश्वास (antitrust) का ढाँचा तीन कानूनों पर है: शर्मन अधिनियम (Sherman Act, 15 U.S.C. §§ 1–7) की § 1 व्यापार-प्रतिबंधक षड्यंत्रों को और § 2 एकाधिकार को संभालती है, जबकि क्लेटन अधिनियम (Clayton Act, 15 U.S.C. §§ 12–27) की § 7 विलय-समीक्षा को नियंत्रित करती है। विलय-विश्लेषण में HHI — प्रत्येक फ़र्म की बाज़ार-हिस्सेदारी (प्रतिशत अंकों में) के वर्गों का योग — से संकेंद्रण मापा जाता है: संबंधित बाज़ार तय करें, विलय-पूर्व व विलय-पश्चात HHI और वृद्धि निकालें, फिर rule of reason के तीन-चरणीय बोझ-स्थानांतरण से शुद्ध प्रतिस्पर्धा-प्रभाव परखें। कैलिफ़ोर्निया का कार्टराइट अधिनियम (Cartwright Act, व्यापार व व्यवसाय संहिता § 16700 आगे) समानांतर चलता है।
