@@ -41,3 +41,32 @@ Cuối cùng năm đó, Katz v. United States, 389 U.S. 347 (1967) (Tòa án T�
 
 ### हिन्दी（初译待校）
 उसी वर्ष बाद में Katz v. United States, 389 U.S. 347 (1967) (अमेरिकी सर्वोच्च न्यायालय) ने दूसरा आधा भाग दिया: चतुर्थ संशोधन "स्थानों को नहीं, लोगों को सुरक्षा देता है", इसलिए फ़ोन बूथ के बाहर सुनने का उपकरण लगाकर वार्ता अवरोधित करना भी तलाशी है, जिसका मापदंड गोपनीयता की युक्तियुक्त अपेक्षा है। विभाजन स्पष्ट है — Katz उत्तर देता है कि वायरटैपिंग तलाशी है या नहीं; Berger उत्तर देता है कि यदि वह तलाशी है तो वारंट को कौन-सी प्रक्रिया पूरी करनी होगी। कांग्रेस की विधायी प्रतिक्रिया 1968 के Omnibus Crime Control and Safe Streets Act का Title III थी, जो आज 18 U.S.C. §§ 2510–2522 है, और जिसने Berger की सूची को बिंदु-दर-बिंदु अपनाया: विशिष्टता सहित आवेदन, आवश्यकता का प्रदर्शन (सामान्य प्रक्रियाएँ आज़माई गईं या अनुपयुक्त), अधिकतम 30 दिन के आदेश, निष्पादन के दौरान न्यूनीकरण, समाप्ति के बाद परिणाम-रिपोर्ट, लक्षित व्यक्ति को बाद की सूचना (inventory), § 2515 में साक्ष्य-बहिष्करण, और § 2511 में आपराधिक निषेध व दंड। परीक्षा हेतु अंतर: Berger राज्य कानूनों के लिए संवैधानिक न्यूनतम सीमा तय करता है; Title III संघीय वायरटैप प्रक्रिया की प्रभावी संहिता है; Katz की गोपनीयता-अपेक्षा दहलीज़ के साथ ये तीनों आधुनिक वायरटैप कानून के स्तंभ हैं।
+
+
+---
+
+## 补译增量（2026-12-11 12:55轮）
+
+### 中文核心摘要
+
+Berger v. New York, 388 U.S. 41 (1967)，Clark 大法官执笔：纽约窃听令状法表面违宪。五项缺陷——无特别性要求、单次授权长达两个月、无目标达成即中止要求、无事后通知、续期无须结案报告——叠加起来等于一张空白搜查令。同年 Katz 回答「窃听是否搜查」，Berger 回答「令状须满足何种程序」；国会 1968 年 Title III（18 U.S.C. §§ 2510–2522）逐项接住这张清单：特别性、必要性、30 天上限、最小化、结案报告、事后 inventory 通知与 § 2515 证据排除。
+
+### English
+
+Berger v. New York, 388 U.S. 41 (1967), per Justice Clark: New York's eavesdropping-warrant statute was unconstitutional on its face. Five cumulative defects — no particularity requirement, authorizations lasting up to two months, no duty to terminate once the objective was achieved, no post-surveillance notice, and renewals without a return — added up to a blank warrant. Katz, the same year, answered whether wiretapping is a search; Berger answered what procedure a warrant for it must satisfy. Congress's Title III of 1968 (18 U.S.C. §§ 2510–2522) adopted the checklist item by item: particularity, necessity, a 30-day cap, minimization, a return, post-surveillance inventory notice, and exclusion under § 2515. *Personal study notes only; not legal advice.*
+
+### Español（初译待校）
+
+Berger v. New York, 388 U.S. 41 (1967), opinión del juez Clark: la ley neoyorquina de órdenes de escucha era inconstitucional en su faz. Cinco defectos acumulados — sin exigencia de particularidad, autorizaciones de hasta dos meses, sin deber de cesar al alcanzar el objetivo, sin notificación posterior y renovaciones sin informe de resultados — equivalían a una orden en blanco. Katz, el mismo año, respondió si la escucha es un registro; Berger respondió qué procedimiento debe cumplir la orden. El Título III de 1968 (18 U.S.C. §§ 2510–2522) adoptó la lista punto por punto: particularidad, necesidad, tope de 30 días, minimización, informe, notificación posterior (inventory) y exclusión en el § 2515.（初译待校）
+
+### 한국어（初译待校）
+
+Berger v. New York, 388 U.S. 41 (1967), Clark 대법관 집필: 뉴욕 도청 영장법은 표면적 위헌입니다. 특정성 요구 부재, 최장 2개월의 1회 허가, 목적 달성 시 중단 의무 부재, 사후 통지 부재, 결산 보고 없는 갱신이라는 다섯 결함이 겹쳐 백지 영장과 같았습니다. 같은 해 Katz는 도청이 수색인지를 답했고, Berger는 영장이 어떤 절차를 충족해야 하는지를 답했습니다. 의회의 1968년 Title III(18 U.S.C. §§ 2510–2522)는 이 목록을 항목별로 채택했습니다. 특정성, 필요성, 30일 상한, 최소화, 결산 보고, 사후 inventory 통지, § 2515의 증거배제가 그것입니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+Berger v. New York, 388 U.S. 41 (1967), do Thẩm phán Clark viết: đạo luật lệnh nghe lén của New York vi hiến trên bề mặt. Năm khiếm khuyết cộng dồn — không yêu cầu tính cụ thể, một lần cho phép kéo dài tới hai tháng, không có nghĩa vụ chấm dứt khi đã đạt mục tiêu, không có thông báo sau giám sát, và gia hạn không cần báo cáo kết quả — cộng lại thành một lệnh trắng. Katz, cùng năm, trả lời nghe lén có phải là khám xét hay không; Berger trả lời lệnh cho việc đó phải thỏa mãn thủ tục gì. Tiêu đề III năm 1968 của Quốc hội (18 U.S.C. §§ 2510–2522) tiếp nhận danh mục này từng mục một: tính cụ thể, tính cần thiết, trần 30 ngày, giảm thiểu, báo cáo kết quả, thông báo sau giám sát (inventory) và loại trừ chứng cứ tại § 2515. (初译待校)
+
+### हिन्दी（初译待校）
+
+Berger v. New York, 388 U.S. 41 (1967), न्यायमूर्ति Clark की राय: न्यूयॉर्क का छिपकर सुनने का वारंट कानून सतही रूप से असंवैधानिक था। पाँच संचयी दोष — विशिष्टता की कोई शर्त नहीं, दो महीने तक का एकल प्राधिकरण, उद्देश्य प्राप्त होते ही समाप्ति का कोई कर्तव्य नहीं, निगरानी के बाद कोई सूचना नहीं, और बिना परिणाम-रिपोर्ट के नवीनीकरण — मिलकर एक खाली वारंट बन गए। उसी वर्ष Katz ने उत्तर दिया कि वायरटैपिंग तलाशी है या नहीं; Berger ने उत्तर दिया कि उसके वारंट को कौन-सी प्रक्रिया पूरी करनी होगी। कांग्रेस के 1968 के Title III (18 U.S.C. §§ 2510–2522) ने इस सूची को बिंदु-दर-बिंदु अपनाया: विशिष्टता, आवश्यकता, 30 दिन की सीमा, न्यूनीकरण, परिणाम-रिपोर्ट, निगरानी के बाद inventory सूचना, और § 2515 में साक्ष्य-बहिष्करण। (初译待校)
