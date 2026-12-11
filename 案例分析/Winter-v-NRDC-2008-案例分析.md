@@ -73,3 +73,34 @@ Tuyên bố: Đây là ghi chú học tập cá nhân, không phải tư vấn p
 सर्वोच्च न्यायालय ने 5–4 से निर्णय पलट दिया। मुख्य न्यायाधीश रॉबर्ट्स की बहुमत राय ने ढांचे से शुरुआत की: प्रारंभिक निषेधाज्ञा एक "असाधारण उपाय" है, जो केवल स्पष्ट प्रदर्शन पर ही जारी हो सकती है, कभी अधिकार के रूप में नहीं। फिर चारों कारकों को प्रायिकता स्तर पर स्थिर किया गया: आवेदक को दिखाना होगा कि (1) गुणावगुण पर उसकी सफलता की संभावना है, (2) राहत न मिलने पर उसे अपूरणीय क्षति की संभावना है, (3) साम्या का संतुलन उसके पक्ष में झुकता है, और (4) निषेधाज्ञा लोकहित में है। न्यायालय ने "संभावना" दहलीज़ को स्पष्ट रूप से ठुकराया: अपूरणीय क्षति की मात्र संभावना असाधारण उपाय के लिए बहुत ढीला आधार है। तथ्यों पर लागू करें तो, NEPA दावे में बल मान लेने पर भी, नौसेना के प्रशिक्षण हित और बेड़े की तैयारी व राष्ट्रीय सुरक्षा का लोकहित भारी पड़ा, और ज़िला न्यायालय की कुछ शर्तें प्रशिक्षण को अत्यधिक सीमित करती थीं; बहुमत ने सैन्य पेशेवर विवेक के प्रति सम्मान की भी सलाह दी। न्यायमूर्ति गिन्सबर्ग की असहमति NEPA उल्लंघन की संभावना और पारिस्थितिक जोखिम के आधार पर एक सीमित निषेधाज्ञा बरकरार रखती। इसके बाद Winter, स्थगन पर Nken v. Holder (2009) के साथ मिलकर, प्रायिकता-आधारित चार-कारक ढांचे को संघीय अंतरिम राहत की साझा भाषा बना देता है। परीक्षा निष्कर्ष: "अपूरणीय क्षति की संभावना" पर टिका कोई भी विकल्प Winter के बाद गलत उत्तर है। (初译待校)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं और कानूनी सलाह नहीं हैं। (初译待校)
+
+
+---
+
+## 补译增量（2026-12-10 15:55轮）
+
+> 本篇原文小节标题采用译后标题排版、缺标准六语标记（Español／한국어／Tiếng Việt／हिन्दी），本轮在文末追加六语核心摘要补齐标准标记，原文未改动。
+
+### 中文主文
+
+核心摘要：Winter v. Natural Resources Defense Council, 555 U.S. 7 (2008)，最高法院 5 比 4、首席大法官 Roberts 执笔：初步禁令是非常救济，申请人必须证明四要素全部达到「很可能」（likelihood）——实体上很可能胜诉、很可能遭受不可弥补损害、衡平倾向申请人、禁令符合公共利益；第九巡回用的不可弥补损害「可能性」（possibility）门槛被明确否定。本案中海军在南加州海域的中频主动声呐训练涉及舰队战备与国家安全的公共利益，即便假设环保方的 NEPA 主张有力，砝码仍在海军一侧，地区法院附加的部分声呐限制条件被撤销。Ginsburg 大法官异议。
+
+### English
+
+Core summary: Winter v. Natural Resources Defense Council, 555 U.S. 7 (2008), decided 5–4 with Chief Justice Roberts writing: a preliminary injunction is an extraordinary remedy, and the movant must show all four factors at the level of likelihood — likely success on the merits, likely irreparable harm, a balance of equities tipping in its favor, and consistency with the public interest; the Ninth Circuit's mere "possibility" of irreparable harm standard was expressly rejected. On the facts, the Navy's mid-frequency active sonar training off Southern California implicated fleet readiness and national security, so even assuming a strong NEPA claim, the balance favored the Navy and several of the district court's sonar conditions were vacated. Justice Ginsburg dissented. *Personal study notes only; not legal advice.*
+
+### Español（初译待校）
+
+Resumen central: Winter v. Natural Resources Defense Council, 555 U.S. 7 (2008), resuelto 5 a 4 con opinión del presidente Roberts: la medida cautelar es un remedio extraordinario y el solicitante debe demostrar los cuatro factores en el nivel de probabilidad — probable éxito en el fondo, probable daño irreparable, un balance de equidades a su favor y conformidad con el interés público; el umbral de mera «posibilidad» de daño irreparable del Noveno Circuito fue rechazado expresamente. En los hechos, el entrenamiento de la Marina con sonar activo de frecuencia media frente al sur de California comprometía la preparación de la flota y la seguridad nacional, de modo que, aun suponiendo sólida la reclamación NEPA, la balanza favoreció a la Marina y varias condiciones impuestas al sonar fueron anuladas. La jueza Ginsburg disintió. *Notas personales de estudio; no constituyen asesoría legal.* (初译待校)
+
+### 한국어（初译待校）
+
+핵심 요약: Winter v. Natural Resources Defense Council, 555 U.S. 7 (2008)은 5대 4, Roberts 대법원장 집필로, 가처분은 특별한 구제이며 신청인은 네 요소 모두를 '우세한 가능성(likelihood)' 수준으로 보여야 한다고 했습니다 — 본안 승소 가능성, 회복 불가능한 손해의 가능성, 형평의 저울이 자기 쪽으로 기우는 것, 공익 부합입니다. 제9순회법원이 쓴 회복 불가능한 손해의 단순한 '가능성(possibility)' 문턱은 명시적으로 거부됐습니다. 사실관계에서 남부 캘리포니아 해역의 해군 중주파 능동 소나 훈련은 함대 준비태세와 국가안보와 연결되어, NEPA 청구에 힘이 있다고 가정해도 저울은 해군 쪽으로 기울었고 지방법원이 붙인 소나 조건 일부는 취소됐습니다. Ginsburg 대법관이 반대했습니다. *개인 학습 노트이며 법률 자문이 아닙니다.* (初译待校)
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: Winter v. Natural Resources Defense Council, 555 U.S. 7 (2008), phán quyết 5-4 do Chánh án Roberts chấp bút: lệnh cấm sơ bộ là biện pháp cứu trợ đặc biệt, và người xin lệnh phải chứng minh cả bốn yếu tố ở mức nhiều khả năng (likelihood) — nhiều khả năng thắng về nội dung, nhiều khả năng chịu thiệt hại không thể khắc phục, cán cân công bằng nghiêng về phía mình, và phù hợp lợi ích công cộng; ngưỡng "khả năng" (possibility) thuần túy về thiệt hại không thể khắc phục của Tòa Khu vực 9 bị bác bỏ rõ ràng. Trên sự kiện, việc Hải quân huấn luyện sonar chủ động tần số trung ngoài khơi Nam California gắn với sẵn sàng chiến đấu của hạm đội và an ninh quốc gia, nên ngay cả khi giả định yêu sách NEPA có sức nặng, cán cân vẫn nghiêng về Hải quân và một số điều kiện về sonar của tòa sơ thẩm bị hủy bỏ. Thẩm phán Ginsburg bất đồng. *Ghi chú học tập cá nhân, không phải tư vấn pháp lý.* (初译待校)
+
+### हिन्दी（初译待校）
+
+मूल सारांश: Winter v. Natural Resources Defense Council, 555 U.S. 7 (2008), 5–4 से निर्णीत, मुख्य न्यायाधीश Roberts की राय: प्रारंभिक निषेधाज्ञा एक असाधारण उपाय है, और आवेदक को चारों कारक प्रायिकता (likelihood) के स्तर पर दिखाने होंगे — गुणावगुण पर सफलता की संभावना, अपूरणीय क्षति की संभावना, साम्या संतुलन का अपने पक्ष में झुकना, और लोकहित से संगति; नौवें सर्किट की अपूरणीय क्षति की मात्र "संभावना" (possibility) वाली दहलीज़ स्पष्ट रूप से ठुकराई गई। तथ्यों में, दक्षिणी कैलिफ़ोर्निया तट पर नौसेना का मध्य-आवृत्ति सक्रिय सोनार प्रशिक्षण बेड़े की तैयारी और राष्ट्रीय सुरक्षा से जुड़ा था, इसलिए NEPA दावे में बल मान लेने पर भी संतुलन नौसेना के पक्ष में रहा और ज़िला न्यायालय की कई सोनार-शर्तें रद्द हुईं। न्यायमूर्ति Ginsburg असहमत रहीं। *केवल व्यक्तिगत अध्ययन नोट; यह कानूनी सलाह नहीं है।* (初译待校)
