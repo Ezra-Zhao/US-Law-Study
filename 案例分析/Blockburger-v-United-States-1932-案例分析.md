@@ -58,3 +58,32 @@ Blockburger v. United States, 284 U.S. 299 (1932) — 4 जनवरी 1932 क
 ### हिन्दी (初译待校)
 
 ① Harrison समूह: California Penal Code § 654 के बहु-दंड प्रतिबंध की प्रचलित व्याख्या People v. Harrison, 48 Cal.3d 321 (1989) है; जब एक ही कृत्य कई प्रावधानों में फँसे परंतु दंड केवल एक के तहत मिले, तो यह निर्णय प्रतिनिधि व्याख्या के रूप में उद्धृत होता है। ② Joyriding समूह: Brown v. Ohio में अभियुक्त पहले joyriding (अनधिकृत रूप से वाहन चलाने के हलके अपराध) में दोषी ठहरा, फिर अभियोजन ने उसी कृत्य पर वाहन-चोरी के भारी अपराध से पुनः आरोप लगाया, जिसे सर्वोच्च न्यायालय ने रोक दिया, क्योंकि अंतर्विष्ट अपराध के सभी तत्व पहले मुकदमे में सिद्ध हो चुके थे। *यह अध्ययन-टिप्पणी है, कानूनी सलाह नहीं।*
+
+
+---
+
+## 补译增量（2026-12-12 07:55轮）
+
+### 中文
+
+Blockburger 同一要素检验：同一行为能否以两个罪名各罚一次，看每个罪名是否都要求对方不要求的要素；Blockburger v. United States, 284 U.S. 299 (1932)。
+
+### English
+
+Blockburger same-elements test: cumulative punishment for one act turns on whether each offense requires an element the other does not; Blockburger v. United States, 284 U.S. 299 (1932).
+
+### Español
+
+Prueba de los mismos elementos de Blockburger: el castigo acumulado por un acto depende de si cada delito exige un elemento que el otro no exige; Blockburger v. United States, 284 U.S. 299 (1932).
+
+### 한국어（初译待校）
+
+Blockburger 동일 요소 검사: 하나의 행위에 대한 누적 처벌은 각 범죄가 상대방에 없는 요소를 요구하는지에 달려 있습니다; Blockburger v. United States, 284 U.S. 299 (1932).
+
+### Tiếng Việt（初译待校）
+
+Phép thử cùng yếu tố Blockburger: hình phạt cộng dồn cho một hành vi tùy thuộc mỗi tội có đòi một yếu tố mà tội kia không đòi hay không; Blockburger v. United States, 284 U.S. 299 (1932).
+
+### हिन्दी（初译待校）
+
+Blockburger समान-तत्व परीक्षण: एक कृत्य पर संचयी दंड इस पर निर्भर है कि प्रत्येक अपराध कोई ऐसा तत्व माँगता है जो दूसरा नहीं माँगता; Blockburger v. United States, 284 U.S. 299 (1932).
