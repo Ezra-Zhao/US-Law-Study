@@ -118,3 +118,27 @@ Español（初译待校）: Ake v. Oklahoma, 470 U.S. 68 (1985): si la salud men
 Tiếng Việt（初译待校）: Ake v. Oklahoma, 470 U.S. 68 (1985): khi tình trạng tâm thần của bị cáo nghèo là yếu tố quan trọng, thủ tục tố tụng hợp lệ đòi hỏi tiểu bang cung cấp chuyên gia tâm thần cho phía bào chữa.
 
 हिन्दी（初译待校）: Ake v. Oklahoma, 470 U.S. 68 (1985): जब निर्धन अभियुक्त की मानसिक स्थिति महत्वपूर्ण कारक हो, तो उचित प्रक्रिया के तहत राज्य को बचाव के लिए मनोचिकित्सा विशेषज्ञ देना होगा।
+
+---
+
+## 补译增量（2026-12-12 08:55轮）
+
+### 中文核心摘要
+Ake v. Oklahoma, 470 U.S. 68 (1985)：贫困被告的精神状态成为案件重要议题时，第十四修正案正当程序要求州提供精神科专家协助辩方；本案 8 比 1 撤销原判——定罪阶段无专家、量刑阶段检方专家却以未来危险性作证，基本公平的对抗制工具不能只给付得起的一方。
+
+### English Core Summary
+Ake v. Oklahoma, 470 U.S. 68 (1985): when an indigent defendant's mental condition is a significant factor, the Fourteenth Amendment's Due Process Clause requires the State to provide a psychiatric expert to assist the defense; the 8–1 Court vacated — the defense had no expert at trial while the prosecution's psychiatrist testified to future dangerousness at sentencing, and a basic tool of an adequate defense cannot turn on ability to pay.
+
+### Español（初译待校）
+Ake v. Oklahoma, 470 U.S. 68 (1985): cuando el estado mental de un acusado indigente es un factor significativo, la cláusula del debido proceso de la Decimocuarta Enmienda exige que el Estado proporcione un perito psiquiatra para asistir a la defensa; la Corte, por 8 a 1, anuló la condena —la defensa careció de perito en el juicio mientras el psiquiatra de la acusación declaró sobre peligrosidad futura en la fase de pena—: una herramienta básica de una defensa adecuada no puede depender de la capacidad de pago.
+
+### 한국어（初译待校）
+Ake v. Oklahoma, 470 U.S. 68 (1985): 빈곤한 피고인의 정신 상태가 사건의 중요한 쟁점이 될 때, 수정헌법 제14조의 적법절차 조항은 주가 변호를 도울 정신과 전문가를 제공하도록 요구합니다. 연방대법원은 8대 1로 원심을 파기했습니다. 재판 단계에서 변호 측에는 전문가가 없었는데 양형 단계에서는 검찰 측 정신과 의사가 장래 위험성을 증언했기 때문입니다. 적절한 변호의 기본 도구가 지급 능력에 따라 달라져서는 안 됩니다.
+
+### Tiếng Việt（初译待校）
+Ake v. Oklahoma, 470 U.S. 68 (1985): khi tình trạng tâm thần của bị cáo nghèo là một yếu tố quan trọng, Điều khoản Thủ tục Hợp lệ của Tu chính án thứ Mười bốn yêu cầu bang cung cấp chuyên gia tâm thần để hỗ trợ bào chữa; Tòa án với tỷ lệ 8–1 đã hủy bản án — phía bào chữa không có chuyên gia tại phiên tòa trong khi bác sĩ tâm thần của công tố lại làm chứng về nguy cơ trong tương lai ở giai đoạn tuyên án: một công cụ cơ bản của bào chữa đầy đủ không thể phụ thuộc vào khả năng chi trả.
+
+### हिन्दी（初译待校）
+Ake v. Oklahoma, 470 U.S. 68 (1985): जब निर्धन अभियुक्त की मानसिक स्थिति महत्वपूर्ण कारक हो, तो चौदहवें संशोधन का विधिवत प्रक्रिया खंड राज्य से रक्षा पक्ष की सहायता हेतु मनोचिकित्सक विशेषज्ञ उपलब्ध कराने की माँग करता है; न्यायालय ने 8–1 से निर्णय पलटा — विचारण में रक्षा पक्ष के पास कोई विशेषज्ञ नहीं था जबकि अभियोजन के मनोचिकित्सक ने सज़ा चरण में भावी ख़तरनाकता पर गवाही दी: पर्याप्त रक्षा का मूल उपकरण भुगतान-क्षमता पर निर्भर नहीं हो सकता।
+
+*声明：本增量为个人学习笔记，不构成法律建议。*
