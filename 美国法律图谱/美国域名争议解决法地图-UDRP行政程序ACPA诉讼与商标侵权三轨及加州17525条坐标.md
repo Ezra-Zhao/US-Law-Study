@@ -50,3 +50,19 @@ Ba đường ngang hoàn thiện bản đồ. Thứ nhất, tên miền mã qu�
 
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 > Note: Personal study notes only; not legal, tax, or medical advice.
+
+---
+
+## 补译增量（2026-12-11 20:55轮）
+
+中文核心摘要：UDRP 行政程序三要件缺一不可——域名与投诉人商标相同或混淆性近似、注册人对域名无权利或合法利益、域名系恶意注册且恶意使用；救济只有转移或注销、无金钱赔偿，裁决后 10 个工作日内注册人向有管辖权法院起诉可暂缓执行。诉讼轨是 ACPA（15 U.S.C. § 1125(d)）的网络抢注之诉，可判法定赔偿每域名 1,000–100,000 美元（§ 1117(d)）。
+
+English core summary: A UDRP complaint must prove all three elements — the domain is identical or confusingly similar to the complainant's mark, the registrant has no rights or legitimate interests, and the domain was registered and used in bad faith; remedies are only transfer or cancellation, with no damages, and a court filing within ten business days stays implementation. The litigation track is the ACPA cybersquatting action (15 U.S.C. § 1125(d)), with statutory damages of $1,000 to $100,000 per domain (§ 1117(d)).
+
+Resumen en español (初译待校): La UDRP exige tres elementos: dominio idéntico o confusamente similar a la marca, ausencia de derechos o intereses legítimos del registrante, y registro y uso de mala fe; el remedio es solo transferencia o cancelación, sin daños, y demandar en diez días hábiles suspende la ejecución. La vía judicial es la acción ACPA (15 U.S.C. § 1125(d)), con daños legales de 1.000 a 100.000 dólares por dominio (§ 1117(d)). (初译待校)
+
+한국어 핵심 요약 (초역, 교정 대기): UDRP는 세 요건을 모두 요구합니다—도메인이 상표와 동일하거나 혼동될 만큼 유사, 등록자에게 권리·정당한 이익 없음, 악의적 등록과 사용. 구제는 이전 또는 취소뿐이고 손해배상은 없으며, 10영업일 내 법원 제소 시 집행이 멈춥니다. 소송 트랙은 ACPA 사이버스쿼팅 소송(15 U.S.C. § 1125(d))으로 도메인당 1,000–100,000달러의 법정 손해배상(§ 1117(d))이 가능합니다. (초역, 교정 대기)
+
+Tóm tắt tiếng Việt (Bản dịch sơ bộ, chờ hiệu đính): UDRP đòi hỏi cả ba yếu tố: tên miền giống hoặc tương tự gây nhầm lẫn với nhãn hiệu, người đăng ký không có quyền hay lợi ích hợp pháp, và đăng ký cùng sử dụng với ý đồ xấu; biện pháp chỉ là chuyển nhượng hoặc hủy, không có bồi thường tiền, và kiện ra tòa trong mười ngày làm việc sẽ hoãn thi hành. Kênh kiện tụng là vụ kiện ACPA (15 U.S.C. § 1125(d)) với bồi thường theo luật định 1.000–100.000 đô la mỗi tên miền (§ 1117(d)). (Bản dịch sơ bộ)
+
+हिन्दी सारांश (प्रारंभिक अनुवाद, संशोधन लंबित): UDRP में तीनों तत्व चाहिए—डोमेन ट्रेडमार्क के समान या भ्रामक रूप से मिलता-जुलता हो, पंजीकर्ता के पास कोई अधिकार या वैध हित न हो, और डोमेन दुर्भावना से पंजीकृत व उपयोग हुआ हो; उपचार केवल हस्तांतरण या रद्दीकरण है, हर्जाना नहीं, और दस कार्यदिवसों में अदालत जाने से क्रियान्वयन रुकता है। मुकदमा मार्ग ACPA कार्रवाई (15 U.S.C. § 1125(d)) है, जिसमें प्रति डोमेन $1,000–$100,000 वैधानिक हर्जाना (§ 1117(d)) मिल सकता है। (प्रारंभिक अनुवाद)
