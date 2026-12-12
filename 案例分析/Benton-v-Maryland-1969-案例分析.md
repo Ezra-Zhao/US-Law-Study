@@ -64,3 +64,13 @@ Benton v. Maryland, 395 U.S. 784 (1969) (23 जून 1969; 7-2) ने कह�
 
 - प्रक्रियात्मक चरण: Maryland विशेष अपील न्यायालय ने 1 Md.App. 647 (1967) में Benton के दोहरी कार्यवाही तर्क को गुण-दोष पर खारिज किया था, उसके बाद ही मामला संघीय सर्वोच्च न्यायालय तक पहुँचा।
 - संपार्श्विक परिणामों के दो उदाहरण: कोई दोषसिद्धि भविष्य में किसी अन्य राज्य में आदतन अपराधी के रूप में दंड-वृद्धि में गिनी जा सकती है, और भविष्य में गवाही देते समय चरित्र पर प्रश्न उठाने के लिए उपयोग हो सकती है — इन्हीं जीवित नुकसानों के कारण बहुमत राय ने साथ चलने वाली सज़ा के सिद्धांत को क्षेत्राधिकार की बाधा नहीं माना।
+
+## 补译增量（2026-12-12 09:55轮）
+
+- 中文：Benton v. Maryland, 395 U.S. 784 (1969)：第五修正案双重危险条款经第十四修正案适用于各州，Benton 的窃盗罪在第一次审判已被判无罪，州不得就同一罪名再审；本案是选择性并入谱系与 Palko 标准被推翻的关键一环。
+- English: Benton v. Maryland, 395 U.S. 784 (1969): the Fifth Amendment Double Jeopardy Clause applies to the states through the Fourteenth Amendment; having been acquitted of larceny at his first trial, Benton could not be retried for the same offense—a key step in selective incorporation overruling Palko's approach.
+- Español（初译待校）：Benton v. Maryland, 395 U.S. 784 (1969): la cláusula contra la doble persecución de la Quinta Enmienda se aplica a los estados vía la Decimocuarta; absuelto de hurto en el primer juicio, Benton no podía ser juzgado de nuevo por el mismo delito.
+- 한국어（初译待校）：Benton v. Maryland, 395 U.S. 784 (1969): 수정헌법 제5조의 이중위험 조항은 제14조를 통해 주에 적용되며, 첫 재판에서 절도죄 무죄를 받은 Benton을 같은 범죄로 다시 재판할 수 없다.
+- Tiếng Việt（初译待校）：Benton v. Maryland, 395 U.S. 784 (1969): Điều khoản Nguy cơ Kép của Tu chính án thứ năm áp dụng cho các bang qua Tu chính án thứ mười bốn; đã được tha bổng về tội trộm cắp ở phiên đầu, Benton không thể bị xét xử lại về cùng tội danh.
+- हिन्दी（初译待校）：Benton v. Maryland, 395 U.S. 784 (1969): पाँचवें संशोधन का दोहरा-संकट खंड चौदहवें संशोधन के माध्यम से राज्यों पर लागू होता है; पहले मुकदमे में चोरी से बरी होने के बाद Benton पर उसी अपराध के लिए दोबारा मुकदमा नहीं चलाया जा सकता था।
+
