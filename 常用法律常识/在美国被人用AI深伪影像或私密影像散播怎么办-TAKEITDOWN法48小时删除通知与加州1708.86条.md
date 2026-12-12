@@ -73,3 +73,25 @@ Tuyên bố: Đây là ghi chú học tập cá nhân, không phải tư vấn p
 आपराधिक पक्ष में, TAKE IT DOWN Act डिजिटल जालसाज़ियों समेत असहमति वाली अंतरंग छवियों को जानबूझकर प्रकाशित करना अपराध बनाता है, और नाबालिगों के मामले में स्तर अधिक कठोर है; कैलिफ़ोर्निया दंड संहिता § 647(j)(4) हानि पहुँचाने के इरादे से अंतरंग छवियाँ बाँटने को अलग से हल्का अपराध मानती है। नागरिक पक्ष में कैलिफ़ोर्निया के दो द्वार हैं: सिविल संहिता § 1708.85 (AB 602, 2019) डिजिटल साधनों से बनाई या बाँटी गई यौन-स्पष्ट सामग्री को कवर करती है और चित्रित व्यक्ति को निषेधाज्ञा की राह देती है, जबकि § 1708.86 (SB 926, 2024) डिजिटल रूप से बनाई या बदली गई अंतरंग छवियों के जानबूझकर खुलासे को लक्षित कर वास्तविक और दंडात्मक हर्जाने का मार्ग खोलती है। चुनावी सामग्री अलग पटरी पर है: चुनाव संहिता § 20010 चुनाव से 60 दिनों के भीतर किसी उम्मीदवार के बारे में भौतिक रूप से भ्रामक ऑडियो या दृश्य मीडिया को सीमित करती है। व्यावहारिक क्रम: पहले प्लेटफ़ॉर्म से हटाकर नुकसान रोकें, फिर पुलिस रिपोर्ट और मुकदमे का निर्णय लें, और सूचना-अभिलेख व प्लेटफ़ॉर्म की प्रतिक्रिया को साक्ष्य में रखें। संघीय नागरिक-कारण विधेयक DEFIANCE Act इस नोट के लिखे जाने तक केवल लंबित प्रस्ताव था, लागू कानून नहीं — उसे वर्तमान कानून कहकर उद्धृत न करें। (初译待校)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं और कानूनी, कर या चिकित्सा सलाह नहीं हैं। (初译待校)
+
+---
+
+## 补译增量（2026-12-12 03:55轮）
+
+### 中文
+核心摘要：非合意私密影像与 AI 深伪影像的救济分两轨——联邦《TAKE IT DOWN 法》要求受覆盖平台在收到受害人有效通知后 48 小时内删除并尽力删除副本；加州《民法典》§1708.86 给私密影像被散播者民事诉因。先保全证据、再走平台通知与民事路径，两轨并行。
+
+### English
+Core summary: remedies for nonconsensual intimate imagery and AI deepfakes run on two rails — the federal TAKE IT DOWN Act requires covered platforms to remove reported material within 48 hours of a valid notice and to make reasonable efforts to remove copies, while California Civil Code section 1708.86 gives victims a civil cause of action. Preserve evidence first, then run the platform notice and the civil track in parallel.
+
+### Español
+Resumen central: los remedios contra las imágenes íntimas no consentidas y los deepfakes de IA corren por dos raíles: la ley federal TAKE IT DOWN exige a las plataformas cubiertas retirar el material en 48 horas desde una notificación válida y esforzarse razonablemente por eliminar las copias, mientras que el artículo 1708.86 del Código Civil de California otorga a las víctimas una acción civil. Primero preserve las pruebas; después avance en paralelo por la notificación a la plataforma y por la vía civil.
+
+### 한국어（初译待校）
+핵심 요약: 비동의 성적 이미지와 AI 딥페이크에 대한 구제는 두 궤도로 갑니다. 연방 《TAKE IT DOWN 법》은 적용 플랫폼이 유효한 통지를 받은 후 48시간 안에 자료를 삭제하고 사본 삭제에도 합리적 노력을 하도록 요구하고, 캘리포니아 《민법전》 제1708.86조는 피해자에게 민사 소송 원인을 줍니다. 먼저 증거를 보전하고, 플랫폼 통지와 민사 경로를 병행하십시오.
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: cứu trợ đối với hình ảnh riêng tư không đồng thuận và deepfake AI chạy trên hai ray — luật liên bang TAKE IT DOWN yêu cầu nền tảng thuộc diện phải gỡ bỏ tài liệu trong 48 giờ kể từ thông báo hợp lệ và nỗ lực hợp lý để xóa các bản sao, trong khi Bộ luật Dân sự California điều 1708.86 cho nạn nhân quyền khởi kiện dân sự. Trước hết bảo toàn bằng chứng, rồi chạy song song thông báo nền tảng và đường dân sự.
+
+### हिन्दी（初译待校）
+मूल सारांश: असहमति वाली अंतरंग छवियों और AI डीपफ़ेक के उपचार दो पटरियों पर चलते हैं — संघीय TAKE IT DOWN अधिनियम आवश्यक करता है कि आच्छादित प्लेटफ़ॉर्म वैध सूचना के 48 घंटों के भीतर सामग्री हटाएँ और प्रतियाँ हटाने का उचित प्रयास करें, जबकि कैलिफ़ोर्निया सिविल संहिता धारा 1708.86 पीड़ितों को सिविल वाद-कारण देती है। पहले साक्ष्य सुरक्षित करें, फिर प्लेटफ़ॉर्म सूचना और सिविल मार्ग समानांतर चलाएँ।
