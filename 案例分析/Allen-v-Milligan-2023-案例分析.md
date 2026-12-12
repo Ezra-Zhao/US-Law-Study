@@ -111,3 +111,17 @@ Bổ sung toàn bộ số liệu phân cực chủng tộc và quá trình khắ
 **हिन्दी (प्रारंभिक अनुवाद, समीक्षा लंबित)**
 
 Allen v. Milligan, 599 U.S. 1 (2023) के नस्लीय ध्रुवीकरण के पूरे आँकड़े और फ़ैसले के बाद का उपचार जोड़ा जाता है। पहला, ध्रुवीकरण के आँकड़े: तीन-न्यायाधीशों की अदालत ने माना कि वादियों ने 11 उदाहरण-मानचित्र पेश किए, जिनमें से हर एक पारंपरिक सीमा-निर्धारण मानकों का पालन करते हुए दूसरा अश्वेत-बहुमत वाला ज़िला बना सकता था, और मतदान-ध्रुवीकरण पर अश्वेत मतदाता औसतन 92.3% की दर से अपने पसंदीदा उम्मीदवारों का समर्थन करते थे, जबकि श्वेत मतदाताओं का अश्वेत-पसंदीदा उम्मीदवारों को समर्थन केवल 15.4% था, यानी अंतर लगभग 92.3 − 15.4 ≈ 76.9 प्रतिशत-अंक। दूसरा, वापसी के बाद का उपचार: जुलाई 2023 के विशेष सत्र में राज्य विधानसभा ने फिर एक ऐसा मानचित्र पारित किया जिसमें अश्वेत-बहुमत ज़िला फिर भी एक ही था (केवल एक अन्य ज़िले की अश्वेत मतदान-आयु जनसंख्या लगभग 42.5% तक बढ़ाई गई थी); अक्टूबर 2023 में तीन-न्यायाधीशों की अदालत ने उस मानचित्र को अपनाने से इनकार किया, विशेष विशेषज्ञ और मानचित्रकार नियुक्त किया, और दो अश्वेत-बहुमत ज़िलों वाला उपचार-मानचित्र 2024 के चुनाव में प्रयुक्त हुआ, जिसमें Alabama ने एक साथ दो अश्वेत संघीय प्रतिनिधि चुने।
+
+## 补译增量（2026-12-11 16:55轮）
+
+中文核心摘要：Allen v. Milligan, 599 U.S. 1 (2023)，5 比 4（Roberts 执笔）：维持《投票权法》第 2 条与 Gingles 前置条件框架，阿拉巴马州国会选区图很可能违法——州内应再划出一个非裔选民能选出其偏好候选人的选区；法院拒绝了州方要求第 2 条选区案件须以种族中立基准图为对照的主张。
+
+English summary: Allen v. Milligan, 599 U.S. 1 (2023), 5–4 (Roberts): the Court preserved Voting Rights Act § 2 and the Gingles framework, holding Alabama's congressional map likely unlawful because an additional district where Black voters could elect their preferred candidate was required; the Court rejected a race-neutral benchmark-map requirement.
+
+Español（初译待校）：Allen v. Milligan, 599 U.S. 1 (2023), 5 a 4 (Roberts): se mantiene el § 2 de la Ley de Derecho al Voto y el marco Gingles; el mapa congresional de Alabama era probablemente ilegal porque debía crearse otro distrito donde los votantes afroamericanos pudieran elegir a su candidato preferido.
+
+한국어（初译待校）: Allen v. Milligan, 599 U.S. 1 (2023), 5대 4(Roberts): 투표권법 제2조와 Gingles 틀이 유지됐고, 앨라배마 의회 선거구 지도는 흑인 유권자가 선호 후보를 선출할 수 있는 선거구를 하나 더 만들어야 해 위법 가능성이 높다고 했다.
+
+Tiếng Việt（初译待校）: Allen v. Milligan, 599 U.S. 1 (2023), 5–4 (Roberts): giữ nguyên § 2 của Đạo luật Quyền Bầu cử và khung Gingles; bản đồ khu vực quốc hội của Alabama nhiều khả năng vi phạm vì cần thêm một khu vực nơi cử tri da đen có thể bầu ứng viên họ ưa thích.
+
+हिन्दी（初译待校）: Allen v. Milligan, 599 U.S. 1 (2023), 5–4 (Roberts): Voting Rights Act § 2 और Gingles ढाँचा बरकरार रहा; Alabama का congressional नक्शा संभवतः अवैध था क्योंकि एक अतिरिक्त ज़िला आवश्यक था जहाँ अश्वेत मतदाता अपना पसंदीदा उम्मीदवार चुन सकें।

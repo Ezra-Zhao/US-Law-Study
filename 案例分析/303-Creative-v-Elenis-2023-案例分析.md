@@ -122,3 +122,17 @@ Tóm tắt cốt lõi: trong 303 Creative LLC v. Elenis, 600 U.S. 570 (2023), T�
 ### हिन्दी（初译待校）
 
 मूल सारांश: 303 Creative LLC v. Elenis, 600 U.S. 570 (2023) में सर्वोच्च न्यायालय ने न्यायमूर्ति Gorsuch की राय से 6–3 से निर्णय दिया कि पहला संशोधन Colorado को अपने भेदभाव-विरोधी कानून के बल पर किसी वेबसाइट डिज़ाइनर को ऐसे अभिव्यंजक विवाह-वेबसाइट बनाने के लिए विवश करने से रोकता है जिनका वह समर्थन नहीं करती; साथ ही, यह निर्णय केवल किसी अभिव्यंजक रचनाकार की सामग्री-रेखा की रक्षा करता है, पहचान-आधारित इनकार की नहीं, और तैयार माल बेचना या ग़ैर-अभिव्यंजक सेवाएँ देना सार्वजनिक-आवास कानूनों से अब भी विनियमित हो सकता है। यह खंड केवल लेख में पहले से मौजूद इन्हीं दो तथ्यों को दोहराता है, कोई नया आँकड़ा या प्रावधान नहीं जोड़ता।
+
+## 补译增量（2026-12-11 16:55轮）
+
+中文核心摘要：303 Creative LLC v. Elenis, 600 U.S. 570 (2023)，6 比 3（Gorsuch 执笔）：科罗拉多州反歧视法不得强迫网站设计师为同性婚礼制作其不同意的表达性网站——表达性服务受第一修正案言论自由保护，州不得强迫言论（compelled speech）；判决限于表达性产品，不否定公共营业场所法的一般效力。
+
+English summary: 303 Creative LLC v. Elenis, 600 U.S. 570 (2023), 6–3 (Gorsuch): Colorado's anti-discrimination law could not compel a website designer to create expressive wedding websites contrary to her beliefs; the First Amendment bars compelled speech for expressive services, without invalidating public-accommodations law generally.
+
+Español（初译待校）：303 Creative LLC v. Elenis, 600 U.S. 570 (2023), 6 a 3 (Gorsuch): la ley antidiscriminación de Colorado no puede obligar a una diseñadora web a crear sitios expresivos contrarios a sus convicciones; la Primera Enmienda prohíbe el discurso forzado en servicios expresivos.
+
+한국어（初译待校）: 303 Creative LLC v. Elenis, 600 U.S. 570 (2023), 6대 3(Gorsuch): 콜로라도 차별금지법은 웹 디자이너에게 신념에 반하는 표현적 웹사이트 제작을 강제할 수 없으며, 수정헌법 제1조는 표현 서비스의 강제 발언을 금지한다.
+
+Tiếng Việt（初译待校）: 303 Creative LLC v. Elenis, 600 U.S. 570 (2023), 6–3 (Gorsuch): luật chống phân biệt đối xử của Colorado không thể buộc nhà thiết kế web tạo các website mang tính biểu đạt trái với niềm tin của mình; Tu chính án thứ nhất cấm ép buộc phát ngôn đối với dịch vụ biểu đạt.
+
+हिन्दी（初译待校）: 303 Creative LLC v. Elenis, 600 U.S. 570 (2023), 6–3 (Gorsuch): Colorado का भेदभाव-विरोधी कानून किसी web designer को उसकी मान्यताओं के विरुद्ध अभिव्यंजक website बनाने पर बाध्य नहीं कर सकता; प्रथम संशोधन अभिव्यंजक सेवाओं में बाध्यकारी भाषण रोकता है।
