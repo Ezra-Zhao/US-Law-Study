@@ -82,3 +82,27 @@ This article is a personal study note, not legal advice.
 
 1. कार्य-सूत्र Chimel वाले लेख से जुड़ता है: पहले देखें कि गिरफ्तार व्यक्ति अभी यात्री-कक्ष तक पहुँच सकता है या नहीं; पहुँच सकता है तो पहले द्वार में जाएँ; नहीं पहुँच सकता तो देखें कि गिरफ़्तारी-अपराध वाहन में साक्ष्य छोड़ेगा या नहीं; छोड़ेगा तो दूसरे द्वार में जाएँ; दोनों द्वार न खुलें तो पहले खोज वारंट लें, या किसी अन्य अपवाद का रास्ता लें (जैसे संभाव्य कारण पर आधारित वाहन-अपवाद, या ज़ब्ती के बाद वाहन की सूची-तलाशी), और गिरफ़्तारी को ही पास न बनाएँ।
 2. बाद के मामलों ने अधिकतर दो द्वारों के किनारों को ही छुआ — उदाहरण के लिए, दूसरे द्वार में «मानने का कारण है» की साक्ष्य-सीमा कितनी ऊँची है, और पहले द्वार में यदि गिरफ्तार व्यक्ति को हथकड़ी तो लगी है पर गश्ती कार में बंद नहीं किया गया तो क्या वह नियंत्रित माना जाएगा — परंतु दो द्वारों का ढांचा स्वयं कभी पलटा नहीं गया।
+
+---
+
+## 补译增量（2026-12-11 17:55轮）
+
+> 本节为本篇核心要旨的六语摘要补译（后四语标初译待校），原文未改。
+
+### 中文
+Gant, 556 U.S. 332 (2009)，5 比 4，Stevens 执笔：逮捕附带搜查车辆乘客舱，只在被捕人未受控制且能伸手够到乘客舱，或有理由相信车内有与逮捕罪名相关的证据时才允许；Gant 已被铐进警车、逮捕罪名又是驾照类违法，两个门都不开，故搜车违宪。Belton 的明线被收回到 Chimel 的伸手范围逻辑之内。
+
+### English
+Gant, 556 U.S. 332 (2009), 5–4, Stevens: police may search the passenger compartment incident to arrest only if the arrestee is unsecured and within reaching distance, or if there is reason to believe evidence of the crime of arrest is in the vehicle; handcuffed in a patrol car and arrested for a license offense, Gant met neither gate, so the search was unconstitutional. Belton's bright line was pulled back inside Chimel's reaching-distance logic.
+
+### Español（初译待校）
+Gant, 556 U.S. 332 (2009), 5 a 4, Stevens: el registro del habitáculo como incidente al arresto solo procede si el arrestado no está asegurado y puede alcanzar el habitáculo, o si hay motivos para creer que en el vehículo hay prueba del delito del arresto; esposado en un patrullero y arrestado por una infracción de licencia, Gant no cumplía ninguna puerta y el registro fue inconstitucional.
+
+### 한국어（初译待校）
+Gant, 556 U.S. 332 (2009), 5대 4, Stevens 집필: 체포에 부수한 차량 객실 수색은 피체포자가 통제되지 않아 객실에 손이 닿을 수 있거나, 체포 범죄와 관련된 증거가 차 안에 있다고 믿을 이유가 있을 때만 허용된다; 순찰차에 수갑 찬 채 갇혔고 면허 위반으로 체포된 Gant는 어느 문도 열지 못해 수색은 위헌이었다.
+
+### Tiếng Việt（初译待校）
+Gant, 556 U.S. 332 (2009), 5–4, Stevens: khám khoang hành khách nhân việc bắt giữ chỉ được phép khi người bị bắt chưa bị khống chế và có thể với tới khoang xe, hoặc có lý do tin rằng trong xe có chứng cứ của tội bị bắt; bị còng trong xe tuần tra và bị bắt vì vi phạm giấy phép, Gant không qua cửa nào, nên việc khám xe vi hiến.
+
+### हिन्दी（初译待校）
+Gant, 556 U.S. 332 (2009), 5–4, Stevens: गिरफ़्तारी के अनुषंगी रूप में यात्री-कक्ष की तलाशी तभी संभव है जब गिरफ़्तार व्यक्ति असुरक्षित हो और कक्ष तक पहुँच सकता हो, या यह मानने का कारण हो कि वाहन में गिरफ़्तारी के अपराध का साक्ष्य है; गश्ती कार में हथकड़ी लगा Gant और लाइसेंस-अपराध की गिरफ़्तारी — दोनों द्वार बंद थे, अतः तलाशी असंवैधानिक थी।

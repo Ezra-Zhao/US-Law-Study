@@ -81,3 +81,27 @@ Atwater 不是无限授权。Welsh v. Wisconsin, 466 U.S. 740 (1984) 的线还�
 
 1. बुकिंग प्रक्रिया का विवरण: हथकड़ी लगने के बाद Atwater को थाने में जूते उतरवाने और निजी सामान जमा कराने की बुकिंग प्रक्रिया से भी गुज़रना पड़ा, केवल फ़ोटो ही नहीं हुआ था।
 2. पाँचवें सर्किट का क्रम: पाँचवें सर्किट में पहले एक पैनल ने Atwater के पक्ष में निर्णय दिया था, किंतु बाद में पूर्ण पीठ (en banc) की पुनः सुनवाई में वह पलटकर नगर सरकार की जीत हो गई, और मामला उसके बाद ही सुप्रीम कोर्ट पहुँचा।
+
+---
+
+## 补译增量（2026-12-11 17:55轮）
+
+> 本节为本篇核心要旨的六语摘要补译（后四语标初译待校），原文未改。
+
+### 中文
+Atwater v. City of Lago Vista, 532 U.S. 318 (2001)，5 比 4，Souter 执笔：警察有相当理由相信当事人犯了哪怕只罚罚款的轻微罪（本案为未系安全带），当面实施无令状羁押逮捕也不违反第四修正案；法院拒绝为「只罚罚款的轻罪」另设不得逮捕的宪法类别，个案衡平交给立法机关处理。Atwater 被铐走、搜身、拍拘留照并关押约一小时的经历，本身不改变这一明线。
+
+### English
+Atwater v. City of Lago Vista, 532 U.S. 318 (2001), 5–4, Souter: if an officer has probable cause to believe a person committed even a very minor, fine-only misdemeanor in the officer's presence (here, a seatbelt violation), a warrantless custodial arrest does not violate the Fourth Amendment; the Court refused to carve a no-arrest constitutional category for fine-only offenses, leaving case-by-case equity to legislatures. Atwater's handcuffing, search, mug shot, and roughly one hour in a cell did not move that bright line.
+
+### Español（初译待校）
+Atwater v. City of Lago Vista, 532 U.S. 318 (2001), 5 a 4, Souter: si un agente tiene causa probable de que una persona cometió en su presencia incluso una falta menor castigada solo con multa (aquí, el cinturón de seguridad), el arresto con custodia sin orden no viola la Cuarta Enmienda; la Corte se negó a crear una categoría constitucional de no arresto para esas faltas y dejó la equidad del caso a los legisladores.
+
+### 한국어（初译待校）
+Atwater v. City of Lago Vista, 532 U.S. 318 (2001), 5대 4, Souter 집필: 경찰관이 벌금만 부과되는 경미한 범죄(본건은 안전벨트 미착용)라도 눈앞에서 범했다고 믿을 상당한 이유가 있으면, 영장 없는 구금 체포는 수정헌법 제4조에 위반되지 않는다; 법원은 벌금형 전용 범죄에 대한 체포 금지 범주를 따로 만들기를 거부하고 개별 형평은 입법부에 맡겼다.
+
+### Tiếng Việt（初译待校）
+Atwater v. City of Lago Vista, 532 U.S. 318 (2001), 5–4, Souter: nếu cảnh sát có căn cứ hợp lý tin rằng một người đã phạm ngay trước mặt mình dù chỉ là tội nhẹ chỉ phạt tiền (ở đây là không thắt dây an toàn), việc bắt giữ giam giữ không lệnh không vi phạm Tu chính án thứ tư; Tòa từ chối tạo một hạng mục hiến định cấm bắt đối với tội chỉ phạt tiền, để phần công bằng từng trường hợp cho cơ quan lập pháp.
+
+### हिन्दी（初译待校）
+Atwater v. City of Lago Vista, 532 U.S. 318 (2001), 5–4, Souter: यदि अधिकारी के पास यह मानने का probable cause हो कि व्यक्ति ने उसकी उपस्थिति में केवल जुर्माने योग्य छोटा अपराध भी किया है (यहाँ seatbelt उल्लंघन), तो बिना वारंट custodial arrest चौथे संशोधन का उल्लंघन नहीं है; न्यायालय ने fine-only अपराधों के लिए no-arrest संवैधानिक श्रेणी बनाने से इनकार किया और मामला-दर-मामला न्याय विधायिका पर छोड़ा।
