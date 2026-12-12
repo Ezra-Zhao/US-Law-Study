@@ -73,3 +73,17 @@ Tuyên bố: ghi chép học tập cá nhân, không phải tư vấn pháp lý.
 Hillmon, 145 U.S. 285 (1892), ने आगे की ओर देखने वाला द्वार खोला: गायब होने से पहले Walters के पत्र, जिनमें उसने Hillmon के साथ यात्रा करने का इरादा लिखा था, यह सिद्ध करने में प्रयुक्त हो सकते थे कि उसने बाद में वैसा किया — आशय तत्कालीन अवस्था है और आचरण उसका अगला क्रम। Shepard, 290 U.S. 96 (1933) (न्यायमूर्ति Cardozo), ने पीछे की ओर देखने वाली रेखा खींची: मरती हुई पत्नी का कथन "Dr. Shepard ने मुझे ज़हर दिया है" अतीत के तथ्य के बारे में स्मृति और विश्वास था, जो उसके भय की अवस्था दिखाने के लिए नहीं बल्कि विषाक्तता को ही सिद्ध करने के लिए पेश किया गया था — परंतुक के ठीक भीतर और बहिष्कृत। दोनों मामलों को साथ पढ़ने से नियम 803(3) का पूरा आकार मिलता है: समय में आगे (अवस्था से आचरण) अनुमत है; पीछे (वर्णन से तथ्य) नहीं। कैलिफ़ोर्निया धारा 1250(b) भी याद किए गए तथ्य को सिद्ध करने पर स्पष्ट रोक लगाती है, संघीय परंतुक का दर्पण। (प्रारंभिक अनुवाद)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं, कानूनी सलाह नहीं।
+
+## 补译增量（2026-12-11 15:55轮）六语核心摘要
+
+**中文核心摘要**：FRE 第 803(3) 条收下陈述人当时存在的身心状态（意图、计划、痛苦、身体感觉）陈述；Hillmon 线允许以意图陈述推后续行为，Shepard 线禁止用记忆或信念陈述回头证明被记起的事实；加州《证据法典》第 1250 条是对应坐标，声明人的状态本身须成争议点等限制不可漏。
+
+**English**: FRE 803(3) admits statements of a declarant's then-existing state of mind or physical condition (intent, plan, pain, sensation). The Hillmon line lets intent statements support an inference of later conduct, while the Shepard line bars statements of memory or belief offered to prove the fact remembered; California Evidence Code § 1250 is the state counterpart, with its own relevance limits.
+
+**Español（初译待校）**: La FRE 803(3) admite declaraciones del estado mental o físico existente en ese momento; la línea Hillmon permite inferir la conducta posterior desde la intención, y la línea Shepard prohíbe usar recuerdos o creencias para probar el hecho recordado. La coordenada californiana es el § 1250 del Código de Pruebas.
+
+**한국어（初译待校）**: FRE 803(3)은 진술 당시의 심리·신체 상태(의도, 계획, 통증, 감각) 진술을 허용한다. Hillmon 노선은 의도 진술로 이후 행위를 추론하게 하고, Shepard 노선은 기억·신념 진술로 기억된 사실 자체를 증명하는 것을 막는다. 캘리포니아 좌표는 증거법전 §1250이다.
+
+**Tiếng Việt（初译待校）**: FRE 803(3) chấp nhận lời khai về trạng thái tinh thần hoặc thể chất đang tồn tại lúc đó (ý định, kế hoạch, đau đớn, cảm giác). Dòng Hillmon cho phép suy ra hành vi sau từ ý định, còn dòng Shepard cấm dùng lời khai về ký ức hay niềm tin để chứng minh sự việc được nhớ. Tọa độ California là § 1250 Bộ luật Chứng cứ.
+
+**हिन्दी（初译待校）**: FRE 803(3) उस समय विद्यमान मानसिक या शारीरिक अवस्था (इरादा, योजना, दर्द, संवेदना) के कथनों को स्वीकारता है। Hillmon रेखा इरादे से बाद के आचरण का अनुमान देती है, जबकि Shepard रेखा स्मृति या विश्वास के कथन से याद की गई बात को साबित करना रोकती है। California का समकक्ष Evidence Code § 1250 है।
