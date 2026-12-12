@@ -45,3 +45,32 @@ Việc thu hẹp của đa số diễn ra qua ba bước. Thứ nhất, § 1912(
 बहुमत का संकुचन तीन चरणों में हुआ। पहला, § 1912(f) "निरंतर अभिरक्षा (continued custody)" की रक्षा करता है: समाप्ति के लिए यह युक्तियुक्त संदेह से परे सिद्ध करना होता है कि निरंतर अभिरक्षा से गंभीर हानि की संभावना है, किंतु पिता के पास बच्ची की अभिरक्षा कभी थी ही नहीं, इसलिए "जारी रखने" के लिए कोई अभिरक्षा मौजूद नहीं थी और ऊँचा मानक लागू नहीं हुआ। दूसरा, § 1912(d) के सक्रिय प्रयासों का उद्देश्य "भारतीय परिवार के टूटने (breakup of the Indian family)" को रोकना है, किंतु पिता और बच्ची के बीच कभी कोई वास्तविक पारिवारिक या अभिरक्षा संबंध बना ही नहीं था, इसलिए टूटने के लिए कोई विद्यमान परिवार नहीं था और वह प्रावधान भी लागू नहीं हुआ। तीसरा, § 1915(a) की स्थानन वरीयताएँ तभी सक्रिय होती हैं जब कोई अन्य व्यक्ति गोद लेने का आवेदन करे; यहाँ दत्तक दंपति के अलावा किसी ने गोद लेने का आवेदन नहीं किया था, इसलिए वरीयताओं के क्रम लगाने के लिए कोई प्रतिस्पर्धी आवेदन नहीं था और उन्होंने इस दत्तक को नहीं रोका। न्यायमूर्ति Sotomayor के असहमति मत में न्यायमूर्ति Breyer, Kagan और Ginsburg शामिल हुए, और न्यायमूर्ति Scalia भी असहमत रहे; उनका तर्क था कि बहुमत ने ICWA को अत्यधिक संकीर्ण रूप से पढ़ा, जो भारतीय परिवारों और जनजातीय अस्तित्व की रक्षा के कांग्रेस के उद्देश्य के विपरीत है। परीक्षा निष्कर्ष: यह मामला ICWA को केवल उस पिता के मामले में सीमित करता है जिसने कभी अभिरक्षा का प्रयोग नहीं किया; यह अधिनियम के सामान्य ढाँचे को नहीं हटाता, और Haaland v. Brackeen (2023) ने बाद में ICWA की संवैधानिकता को बरकरार रखा है — इसलिए इस मामले को विशिष्ट प्रावधानों की सक्रियण शर्तों पर एक नज़ीर के रूप में देखें, न कि इस बात के प्रमाण के रूप में कि ICWA विफल हो गया है।
 
 > 个人学习笔记，不构成法律建议。
+
+
+---
+
+## 补译增量（2026-12-12 04:55轮）
+
+### 中文核心摘要
+
+Adoptive Couple v. Baby Girl, 570 U.S. 637 (2013)：生父是切罗基族登记成员，孩子符合《印第安儿童福利法》（ICWA）「印第安儿童」定义；但最高法院以 5–4 限缩解释三条文：§1912(f) 的「继续监护」终止亲权门槛不适用于从未有过监护权的生父；§1912(d) 的「积极努力防止家庭破裂」不适用于从未与孩子共同生活的一方；§1915(a) 的亲属优先安置也不适用于无人提出 competing 安置申请的情形。孩子最终由收养夫妇抚养。本案是 ICWA 适用范围的限缩先例，后续 Brackeen v. Haaland, 599 U.S. 255 (2023) 则整体维持了 ICWA 的合宪性。
+
+### English
+
+Adoptive Couple v. Baby Girl, 570 U.S. 637 (2013): the biological father was an enrolled Cherokee member and the child met the Indian Child Welfare Act (ICWA) definition of an "Indian child," yet a 5–4 Supreme Court read three provisions narrowly — §1912(f)'s "continued custody" standard for terminating parental rights does not apply to a father who never had custody; §1912(d)'s "active efforts to prevent the breakup of the Indian family" does not apply to a parent who never lived with the child; and §1915(a)'s placement preferences do not apply where no competing placement request exists. The child remained with the adoptive couple. The case is a narrowing precedent on ICWA's reach; Brackeen v. Haaland, 599 U.S. 255 (2023) later upheld ICWA's constitutionality overall.
+
+### Español
+
+Adoptive Couple v. Baby Girl, 570 U.S. 637 (2013): el padre biológico era miembro registrado de la Nación Cherokee y la niña encajaba en la definición de «niña indígena» de la ICWA, pero el Tribunal Supremo, por 5–4, interpretó restrictivamente tres preceptos: el estándar de «custodia continuada» del §1912(f) para extinguir la patria potestad no se aplica a un padre que nunca tuvo la custodia; los «esfuerzos activos para evitar la ruptura de la familia indígena» del §1912(d) no se aplican a quien nunca convivió con la niña; y las preferencias de colocación del §1915(a) no se aplican cuando no existe ninguna solicitud de colocación competidora. La niña quedó con la pareja adoptante. Es un precedente restrictivo sobre el alcance de la ICWA; Brackeen v. Haaland, 599 U.S. 255 (2023) mantuvo después la constitucionalidad general de la ley.
+
+### 한국어（初译待校）
+
+Adoptive Couple v. Baby Girl, 570 U.S. 637 (2013): 생부는 체로키족 등록 구성원이었고 아이는 인디언아동복지법(ICWA)의 '인디언 아동' 정의에 해당했지만, 연방대법원은 5대4로 세 조항을 좁게 해석했습니다. §1912(f)의 '계속된 양육' 친권 종료 기준은 양육권을 가져본 적 없는 부친에게 적용되지 않고, §1912(d)의 '인디언 가족 해체 방지를 위한 적극적 노력'은 아이와 함께 산 적 없는 부모에게 적용되지 않으며, §1915(a)의 친족 우선 배치는 경쟁하는 배치 신청이 없을 때 적용되지 않습니다. 아이는 입양 부부가 키우게 됐습니다. 본 판결은 ICWA 적용 범위를 좁힌 선례이고, 이후 Brackeen v. Haaland, 599 U.S. 255 (2023)는 ICWA의 합헌성을 전반적으로 유지했습니다.
+
+### Tiếng Việt（初译待校）
+
+Adoptive Couple v. Baby Girl, 570 U.S. 637 (2013): cha ruột là thành viên đã đăng ký của bộ tộc Cherokee và đứa trẻ đáp ứng định nghĩa "trẻ em bản địa" của Đạo luật Phúc lợi Trẻ em Bản địa (ICWA), nhưng Tòa Tối cao với tỷ lệ 5–4 đã đọc hẹp ba điều khoản — tiêu chuẩn "quyền nuôi dưỡng tiếp tục" của §1912(f) để chấm dứt quyền làm cha mẹ không áp dụng cho người cha chưa từng có quyền nuôi; "nỗ lực tích cực nhằm ngăn gia đình bản địa tan vỡ" của §1912(d) không áp dụng cho cha/mẹ chưa từng sống cùng trẻ; và ưu tiên sắp xếp của §1915(a) không áp dụng khi không có yêu cầu sắp xếp cạnh tranh nào. Đứa trẻ ở lại với cặp vợ chồng nhận nuôi. Đây là tiền lệ thu hẹp phạm vi ICWA; Brackeen v. Haaland, 599 U.S. 255 (2023) sau đó giữ nguyên tính hợp hiến tổng thể của ICWA.
+
+### हिन्दी（初译待校）
+
+Adoptive Couple v. Baby Girl, 570 U.S. 637 (2013): जैविक पिता चेरोकी राष्ट्र का पंजीकृत सदस्य था और बच्ची ICWA की "भारतीय बच्चा" परिभाषा में आती थी, फिर भी सर्वोच्च न्यायालय ने 5–4 से तीन प्रावधानों को संकीर्ण रूप से पढ़ा — §1912(f) का "निरंतर अभिरक्षा" मानक उस पिता पर लागू नहीं होता जिसने कभी अभिरक्षा रखी ही नहीं; §1912(d) के "भारतीय परिवार के विघटन को रोकने के सक्रिय प्रयास" उस माता-पिता पर लागू नहीं होते जो बच्चे के साथ कभी रहा ही नहीं; और §1915(a) की स्थापन-वरीयताएँ तब लागू नहीं होतीं जब कोई प्रतिस्पर्धी स्थापन अनुरोध मौजूद न हो। बच्ची दत्तक दंपति के पास रही। यह ICWA की पहुँच को सीमित करने वाला मिसाली निर्णय है; Brackeen v. Haaland, 599 U.S. 255 (2023) ने बाद में ICWA की संवैधानिकता को समग्र रूप से बरक़रार रखा।
