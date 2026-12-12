@@ -73,3 +73,29 @@ Tuyên bố: ghi chú học tập cá nhân, không phải tư vấn. (初译待
 मकान मालिक कुत्ते का मालिक नहीं है, इसलिए कैलिफ़ोर्निया की अदालतें धारा 3342 के कठोर दायित्व के बजाय लापरवाही लागू करती हैं। Uccello v. Laudenslayer, 118 Cal.App.3d 904 (1981) के ढाँचे के अनुसार, मकान मालिक किरायेदार के कुत्ते के लिए तभी उत्तरदायी हो सकता है जब उसे वास्तव में पता था कि कुत्ते की प्रवृत्ति ख़तरनाक है और उसके पास उसे हटाने या नियंत्रित करने की क्षमता थी — जैसे कुत्ते पर रोक लगाने वाला या हटाने की माँग का अधिकार सुरक्षित रखने वाला पट्टा, या उसी परिसर में रहने वाला मकान मालिक। हस्ताक्षर से पहले न जानना, सिर्फ़ यह सुनना कि परिसर में कुत्ता है, या पट्टे में कार्रवाई का अधिकार न होना आम तौर पर पर्याप्त नहीं है। व्यवहार में, पीड़ित को मकान मालिक की जानकारी के सबूत (पहले की शिकायतें, ईमेल, अन्य किरायेदारों के बयान) सहेजने चाहिए, और मकान मालिक को ख़तरनाक जानवरों की शिकायतों को दर्ज करके कार्रवाई करनी चाहिए। (初译待校)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं, सलाह नहीं हैं। (初译待校)
+
+## 补译增量（2026-12-11 19:55轮）
+
+### 中文核心摘要
+
+加州《民法典》第 3342 条对狗主实行严格责任：狗咬伤他人，狗主负责，不问狗此前是否有攻击史。房东不是狗主，原则上不担此责；只有房东实际知道该狗有危险倾向、且有能力控制或移除该风险时，才可能按普通过失担责。本摘要为补译核心，细节以正文为准。
+
+### English
+
+California Civil Code § 3342 makes the dog's owner strictly liable for bite injuries, regardless of the dog's prior history. A landlord is not the owner and is not liable under that statute; a landlord may face ordinary negligence liability only when the landlord actually knew of the dog's dangerous propensities and had the ability to control or remove the risk.
+
+### Español（初译待校）
+
+El § 3342 impone responsabilidad objetiva al dueño del perro por mordeduras, sin importar antecedentes. El arrendador no es el dueño: solo puede responder por negligencia ordinaria si conocía realmente la peligrosidad del perro y podía controlar o eliminar el riesgo.
+
+### 한국어（初译待校）
+
+§3342는 개의 과거 이력과 무관하게 개 주인에게 무과실책임을 지운다. 임대인은 주인이 아니므로 이 조항의 책임은 없으며, 개가 위험하다는 것을 실제로 알았고 위험을 통제하거나 제거할 수 있었을 때만 일반 과실 책임이 문제 된다.
+
+### Tiếng Việt（初译待校）
+
+§ 3342 quy trách nhiệm tuyệt đối cho chủ chó khi chó cắn người, bất kể tiền sử của chó. Chủ nhà không phải chủ chó nên không chịu trách nhiệm theo điều này; chỉ có thể chịu trách nhiệm sơ suất thông thường khi thực sự biết chó nguy hiểm và có khả năng kiểm soát hoặc loại bỏ rủi ro.
+
+### हिन्दी（初译待校）
+
+§ 3342 कुत्ते के काटने पर उसके मालिक पर strict liability लगाता है, कुत्ते के पिछले इतिहास से निरपेक्ष। मकान-मालिक मालिक नहीं है, इसलिए इस धारा के तहत उत्तरदायी नहीं; वह सामान्य लापरवाही के लिए तभी उत्तरदायी हो सकता है जब उसे कुत्ते के ख़तरनाक स्वभाव की वास्तविक जानकारी थी और जोखिम को नियंत्रित या हटाने की क्षमता थी।
