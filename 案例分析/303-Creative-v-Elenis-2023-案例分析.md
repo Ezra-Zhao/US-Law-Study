@@ -136,3 +136,24 @@ Español（初译待校）：303 Creative LLC v. Elenis, 600 U.S. 570 (2023), 6 
 Tiếng Việt（初译待校）: 303 Creative LLC v. Elenis, 600 U.S. 570 (2023), 6–3 (Gorsuch): luật chống phân biệt đối xử của Colorado không thể buộc nhà thiết kế web tạo các website mang tính biểu đạt trái với niềm tin của mình; Tu chính án thứ nhất cấm ép buộc phát ngôn đối với dịch vụ biểu đạt.
 
 हिन्दी（初译待校）: 303 Creative LLC v. Elenis, 600 U.S. 570 (2023), 6–3 (Gorsuch): Colorado का भेदभाव-विरोधी कानून किसी web designer को उसकी मान्यताओं के विरुद्ध अभिव्यंजक website बनाने पर बाध्य नहीं कर सकता; प्रथम संशोधन अभिव्यंजक सेवाओं में बाध्यकारी भाषण रोकता है।
+
+
+## 补译增量（2026-12-12 02:55轮）
+
+### 中文
+核心摘要：303 Creative LLC v. Elenis, 600 U.S. 570 (2023) 中，联邦最高法院以 6 比 3 裁定：科罗拉多州不得强迫网站设计师为同性婚礼制作表达性网站——州反歧视法不能强迫个人表达其不同意的言论，第一修正案的言论自由保护表达性创作；判决范围限于表达性服务，不等于一般公共营业场所可以拒绝服务。
+
+### English
+Core summary: In 303 Creative LLC v. Elenis, 600 U.S. 570 (2023), the Supreme Court held 6-3 that Colorado could not compel a website designer to create expressive wedding websites for same-sex weddings: a public-accommodations law may not compel speech the speaker disagrees with, and the First Amendment protects expressive creation. The holding is limited to expressive services and is not a general license for public businesses to refuse service.
+
+### Español（初译待校）
+Resumen: En 303 Creative LLC v. Elenis, 600 U.S. 570 (2023), la Corte Suprema decidió 6-3 que Colorado no podía obligar a una diseñadora web a crear sitios expresivos para bodas del mismo sexo: la ley antidiscriminación no puede compeler un discurso que la persona rechaza. El fallo se limita a servicios expresivos.
+
+### 한국어（初译待校）
+핵심 요약: 303 Creative LLC v. Elenis, 600 U.S. 570 (2023)에서 연방 대법원은 6대 3으로, 콜로라도주가 웹사이트 디자이너에게 동성 결혼식용 표현적 웹사이트 제작을 강제할 수 없다고 했습니다. 차별금지법이 동의하지 않는 발언을 강제할 수 없으며, 판결은 표현적 서비스에 한정됩니다.
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: Trong 303 Creative LLC v. Elenis, 600 U.S. 570 (2023), Tòa Tối cao phán quyết 6-3 rằng Colorado không thể ép một nhà thiết kế web tạo các trang web mang tính biểu đạt cho đám cưới đồng giới: luật chống phân biệt đối xử không thể cưỡng ép phát ngôn mà người nói không đồng ý. Phán quyết chỉ giới hạn ở dịch vụ mang tính biểu đạt.
+
+### हिन्दी（初译待校）
+मुख्य सार: 303 Creative LLC v. Elenis, 600 U.S. 570 (2023) में सर्वोच्च न्यायालय ने 6-3 से कहा कि कोलोराडो किसी वेबसाइट डिज़ाइनर को समलैंगिक विवाह के लिए अभिव्यंजक वेबसाइट बनाने पर मजबूर नहीं कर सकता: भेदभाव-विरोधी कानून असहमत भाषण को बाध्य नहीं कर सकता। निर्णय अभिव्यंजक सेवाओं तक सीमित है।

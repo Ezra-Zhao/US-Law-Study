@@ -71,3 +71,24 @@ Thứ nhất, con đường riêng trong ý kiến đồng tình của Thẩm ph
 ### हिन्दी (प्रारंभिक अनुवाद, समीक्षा प्रतीक्षित)
 
 पहला, न्यायमूर्ति Thomas के सहमति मत की अलग राह। बहुमत बाधा-विस्थापन (obstacle preemption) से गया, जबकि Thomas का मानना था कि FAA धारा 2 का अपवाद-खंड (savings clause) केवल उन्हीं प्रतिरक्षाओं को स्थान देता है जो मध्यस्थता समझौते के गठन से ही जुड़ी हों, जैसे धोखाधड़ी या दबाव, और इस मामले की अनुचितता (unconscionability) वाली प्रतिरक्षा उस श्रेणी में नहीं आती, इसलिए निष्कर्ष वही रहा कि समझौता प्रवर्तनीय है। दूसरा, तीन व्यावहारिक पड़ाव — मोबाइल फ़ोन, जिम या स्ट्रीमिंग जैसे अनुबंधों पर हस्ताक्षर करते समय पहले विवाद-समाधान वाला भाग खोलकर देखें कि मध्यस्थता खंड और सामूहिक-त्याग खंड वहाँ छिपे हैं या नहीं। छोटी सार्वभौमिक वसूली से सचमुच टकराने पर पहले देखें कि अनुबंध में लघु-दावा (small claims) अपवाद या मध्यस्थता से बाहर निकलने की समय-सीमा है या नहीं, यह न मान लें कि केवल एकल मध्यस्थता ही बची है। उत्तर लिखते समय तीनों खंड ज़रूरी हैं: पहले FAA धारा 2 और अपवाद-खंड, फिर बाधा-विस्थापन, और अंत में Discover Bank नियम को विस्थापित होने वाले विषय के रूप में रखें।
+
+
+## 补译增量（2026-12-12 02:55轮）
+
+### 中文
+核心摘要：AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011) 中，联邦最高法院以 5 比 4 裁定：《联邦仲裁法》第 2 条优先于加州 Discover Bank 规则——州法不得仅因仲裁条款禁止集体仲裁就认定其不可执行；含集体诉讼放弃的消费仲裁条款可以执行。本案是现代美国消费仲裁与集体放弃条款的枢纽判例。
+
+### English
+Core summary: In AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011), the Supreme Court held 5-4 that section 2 of the Federal Arbitration Act preempts California's Discover Bank rule: a state may not deem an arbitration clause unenforceable merely because it bars class arbitration, so a consumer arbitration clause with a class-action waiver is enforceable. The case is the pivot of modern U.S. consumer arbitration and class-waiver doctrine.
+
+### Español（初译待校）
+Resumen: En AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011), la Corte Suprema decidió 5-4 que la sección 2 de la Ley Federal de Arbitraje desplaza la regla Discover Bank de California: una cláusula arbitral de consumo con renuncia a acciones colectivas es ejecutable. Es el precedente pivote del arbitraje de consumo moderno.
+
+### 한국어（初译待校）
+핵심 요약: AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011)에서 연방 대법원은 5대 4로, 연방중재법 제2조가 캘리포니아의 Discover Bank 규칙에 우선한다고 했습니다. 집단중재를 금지한다는 이유만으로 중재 조항을 집행 불가로 볼 수 없으며, 집단소송 포기가 있는 소비자 중재 조항은 집행 가능합니다.
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: Trong AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011), Tòa Tối cao phán quyết 5-4 rằng mục 2 của Đạo luật Trọng tài Liên bang chiếm ưu thế hơn quy tắc Discover Bank của California: điều khoản trọng tài tiêu dùng kèm từ bỏ kiện tập thể vẫn có hiệu lực thi hành. Đây là tiền lệ trục của trọng tài tiêu dùng hiện đại tại Mỹ.
+
+### हिन्दी（初译待校）
+मुख्य सार: AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011) में सर्वोच्च न्यायालय ने 5-4 से कहा कि संघीय मध्यस्थता अधिनियम की धारा 2 कैलिफ़ोर्निया के Discover Bank नियम पर भारी है: केवल सामूहिक मध्यस्थता रोकने के कारण मध्यस्थता खंड अप्रवर्तनीय नहीं ठहराया जा सकता, इसलिए सामूहिक-वाद छूट वाला उपभोक्ता मध्यस्थता खंड प्रवर्तनीय है।
