@@ -119,3 +119,29 @@ Hãy biến việc ứng phó thành một danh sách để đánh dấu. Hôm n
 *개인 학습 노트이며 법률 자문이 아닙니다. 구체적인 사안은 자격 있는 변호사에게 상담하십시오. (초역, 원어민 감수 대기)*
 *Ghi chú học tập cá nhân, không cấu thành tư vấn pháp lý. Với trường hợp cụ thể, hãy tham vấn luật sư có giấy phép hành nghề. (bản dịch sơ bộ, chờ hiệu đính)*
 *यह व्यक्तिगत अध्ययन नोट है और कानूनी सलाह नहीं है। किसी विशिष्ट मामले के लिए लाइसेंस-प्राप्त वकील से परामर्श करें। (प्रारंभिक अनुवाद, मूल-भाषी समीक्षा लंबित)*
+
+## 补译增量（2026-12-11 21:55轮）
+
+### 中文主文
+
+核心摘要：身份被盗的止损顺序——先在 IdentityTheft.gov（FTC）生成报告与个人恢复计划，再向三大征信机构（Equifax、Experian、TransUnion）逐一放置信用冻结（credit freeze）：冻结免费、本人解冻免费，他人未经授权不得开新账户；欺诈警报（fraud alert）是另一层，初始警报一年、身份盗窃受害者可申请延至七年。向警方或 FTC 报案的报告是后续争议（错误账目、催收、税表冒领）的基础文书；税务身份被盗另走 IRS Form 14039。加州坐标：加州消费者可依州法向征信机构主张同样的冻结与争议权利，收到数据泄露通知时按通知上的期限优先处理免费监测与冻结。
+
+### English
+
+Core summary: stop-loss order — file at IdentityTheft.gov (FTC) for a report and recovery plan, then place a credit freeze with each bureau (Equifax, Experian, TransUnion): freezes are free to place and lift, and block unauthorized new accounts; a fraud alert is a separate layer (one year initially, up to seven years for identity-theft victims). The FTC/police report anchors later disputes; tax identity theft uses IRS Form 14039.
+
+### Español（初译待校）
+
+Resumen: presente la denuncia en IdentityTheft.gov (FTC), luego congele el crédito en cada agencia (gratis), y considere una alerta de fraude (un año; hasta siete para víctimas). El robo de identidad fiscal usa el Form 14039 del IRS.
+
+### 한국어（初译待校）
+
+핵심 요약: IdentityTheft.gov(FTC)에 신고해 복구 계획을 만들고, 세 신용평가기관 각각에 신용 동결(무료)을 건다. 사기 경보(fraud alert)는 별도 층이며 최초 1년, 피해자는 최대 7년이다. 세무 신분 도용은 IRS Form 14039를 쓴다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt: báo cáo tại IdentityTheft.gov (FTC), sau đó đóng băng tín dụng miễn phí tại cả ba cơ quan; cảnh báo gian lận là lớp riêng (một năm, tối đa bảy năm cho nạn nhân). Trộm danh tính thuế dùng Form 14039 của IRS.
+
+### हिन्दी（初译待校）
+
+सार: IdentityTheft.gov (FTC) पर रिपोर्ट करें, फिर तीनों ब्यूरो में मुफ़्त credit freeze लगाएँ; fraud alert अलग परत है (पहले एक वर्ष, पीड़ितों के लिए सात वर्ष तक)। Tax identity theft के लिए IRS Form 14039 है।
