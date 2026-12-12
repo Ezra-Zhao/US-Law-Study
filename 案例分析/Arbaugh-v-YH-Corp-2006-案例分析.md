@@ -81,3 +81,29 @@ Tòa Tối cao đã đảo ngược phán quyết của Tòa Khu vực 5 và chu
 सर्वोच्च न्यायालय ने Fifth Circuit का निर्णय पलटकर मामला वापस भेजा। न्यायमूर्ति Ginsburg का मत तीन चरणों में चलता है। पहला, स्थान: कर्मचारी-संख्या की शर्त Title VII के परिभाषा-खंड, § 2000e(b) में है, जो क्षेत्राधिकार के बारे में कुछ नहीं कहता, जबकि इस अधिनियम का क्षेत्राधिकार-प्रदान कहीं और, 42 U.S.C. § 2000e-5(f)(3) में है — कांग्रेस ने सीमा और शक्ति-प्रदान अलग-अलग प्रावधानों में रखे। दूसरा, परिणाम: यदि संख्या क्षेत्राधिकार-संबंधी होती, तो प्रतिवादी किसी भी समय पूर्ण हुए जूरी विचारण को पलट सकता था; ऐसा परिणाम कांग्रेस किसी परिभाषा-खंड में बिना कहे नहीं छिपाती। तीसरा, सामान्य नियम: संघीय वैधानिक सीमा तभी क्षेत्राधिकार-संबंधी है जब कांग्रेस स्पष्ट कहे; अन्यथा वह ग़ैर-क्षेत्राधिकार तत्व है जिसे वादी को सिद्ध करना है। निर्णय संख्या को महत्वहीन नहीं बनाता — वादी को अब भी सिद्ध करना है कि नियोक्ता योग्य है — परंतु असफलता का अर्थ है कि दावा असफल हुआ, न कि निर्णय शुरू से शून्य था, और प्रतिवादी को सामान्य समाप्ति-नियमों के तहत समय पर बिंदु उठाना होगा। वर्ष-गणना, पुनर्गणित: Title VII, Civil Rights Act of 1964 के साथ बना, इसलिए Arbaugh उसके 2006 − 1964 = 42 वर्ष बाद आया, और Boechler, P.C. v. Commissioner, 596 U.S. 199 (2022) Arbaugh के 2022 − 2006 = 16 वर्ष बाद भी वही स्पष्ट-कथन परीक्षण लागू कर रहा था। California के न्यायालय भी उसी भावना से सीमा-दर-सीमा वर्गीकरण करते हैं: FEHA की आकार-सीमा एक तत्व है, जबकि rule 8.104 की अपील-अवधि Hollister Convalescent Hospital v. Rico, 15 Cal.3d 660 (1975) के तहत क्षेत्राधिकार-संबंधी बनी रहती है। (प्रारंभिक अनुवाद, समीक्षा लंबित)
 
 *व्यक्तिगत अध्ययन नोट्स; कानूनी सलाह नहीं।*
+
+## 补译增量（2026-12-12 12:55轮）：Arbaugh v. Y&H Corp., 546 U.S. 500 (2006)——六语核心摘要
+
+### 中文核心摘要
+
+本轮增量收束一条明线规则：《民权法案》第七编把「雇主」定义为雇用 15 名以上雇员的人（42 U.S.C. § 2000e(b)），Arbaugh 在陪审团作出有利裁决之后，被告才提出雇主人数不足 15 人、法院自始无管辖权；最高法院（Ginsburg 执笔）拒绝这条翻盘路：国会没有把这项人数门槛标为管辖性要件，它就只是原告请求权的一个实体要素，应当在诉讼中按实体问题及时提出与证明，提晚了不能在裁决后当作管辖炸弹引爆。判别法从此有了亮线：成文法限制若未被国会清楚标为管辖性，法院就按非管辖性处理。
+
+### English core summary
+
+This increment distills the bright-line rule. Title VII defines an "employer" as a person employing 15 or more employees (42 U.S.C. § 2000e(b)). Only after the jury returned a verdict for Arbaugh did the defendant argue that the employer fell below 15 employees and that the court had lacked jurisdiction all along. The Supreme Court (Ginsburg, J.) rejected the move: because Congress did not rank the employee-numerosity requirement as jurisdictional, it is simply an element of the plaintiff's claim, to be raised and proved as a merits matter in the litigation; raised late, it cannot be detonated after judgment as a jurisdictional bomb. The test is now a bright line—if Congress does not clearly state that a statutory limitation is jurisdictional, courts treat it as nonjurisdictional.
+
+### Resumen central en español (初译待校)
+
+Este incremento resume la regla de línea clara. El Título VII define «empleador» como quien emplea a 15 o más empleados (42 U.S.C. § 2000e(b)). Solo después de que el jurado fallara a favor de Arbaugh, el demandado alegó que el empleador tenía menos de 15 empleados y que el tribunal había carecido de jurisdicción desde el inicio. La Corte Suprema (ponente Ginsburg) lo rechazó: como el Congreso no calificó el requisito numérico como jurisdiccional, es solo un elemento sustantivo de la pretensión, que debe alegarse y probarse a tiempo como cuestión de fondo; alegado tarde, no puede detonarse tras el fallo como una bomba jurisdiccional.（初译待校）
+
+### 한국어 핵심 요약 (初译待校)
+
+이번 증량은 명선(bright line) 규칙을 정리한다. 민권법 제7편은 '고용주'를 15명 이상의 종업원을 고용한 자로 정의한다(42 U.S.C. § 2000e(b)). Arbaugh에게 유리한 배심 평결이 나온 뒤에야 피고는 고용주가 15명에 못 미쳐 법원에 처음부터 관할이 없었다고 주장했다. 연방대법원(Ginsburg 대법관 집필)은 이를 받아들이지 않았다: 의회가 인원 요건을 관할 요건으로 명시하지 않았으므로 그것은 원고 청구의 실체적 요소일 뿐, 소송 중에 실체 문제로 제때 제기하고 증명해야 하며, 판결이 난 뒤 관할 폭탄처럼 터뜨릴 수 없다.（초역, 교정 대기）
+
+### Tóm tắt cốt lõi tiếng Việt (初译待校)
+
+Phần tăng này gói lại quy tắc ranh giới rõ ràng. Title VII định nghĩa «người sử dụng lao động» là người thuê từ 15 nhân viên trở lên (42 U.S.C. § 2000e(b)). Chỉ sau khi bồi thẩm đoàn ra phán quyết có lợi cho Arbaugh, bị đơn mới viện rằng chủ lao động có dưới 15 nhân viên và tòa án đã thiếu thẩm quyền ngay từ đầu. Tòa án Tối cao (thẩm phán Ginsburg viết) bác bỏ: vì Quốc hội không xếp yêu cầu về số nhân viên là điều kiện thẩm quyền, nó chỉ là một yếu tố nội dung của yêu cầu khởi kiện, phải nêu và chứng minh kịp thời như một vấn đề thực chất; nêu muộn thì không thể cho nổ sau phán quyết như một quả bom thẩm quyền.（Bản dịch sơ bộ）
+
+### हिन्दी मूल सारांश (初译待校)
+
+यह वृद्धि bright-line नियम को समेटती है। Title VII «employer» को 15 या अधिक कर्मचारी रखने वाले व्यक्ति के रूप में परिभाषित करता है (42 U.S.C. § 2000e(b))। Arbaugh के पक्ष में jury verdict आने के बाद ही प्रतिवादी ने कहा कि employer के पास 15 से कम कर्मचारी थे और न्यायालय के पास शुरू से jurisdiction नहीं था। सर्वोच्च न्यायालय (Ginsburg, J.) ने इसे ठुकराया: Congress ने संख्या-शर्त को jurisdictional नहीं ठहराया, इसलिए वह केवल दावे का एक substantive element है, जिसे मुकदमे में समय पर merits प्रश्न के रूप में उठाना और सिद्ध करना होता है; देर से उठाकर उसे निर्णय के बाद jurisdictional बम की तरह नहीं फोड़ा जा सकता। (प्रारंभिक अनुवाद)

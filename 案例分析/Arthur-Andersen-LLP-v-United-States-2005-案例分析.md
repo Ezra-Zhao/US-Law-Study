@@ -43,3 +43,29 @@ Tòa án Tối cao nhất trí hủy bản án kết tội, với ý kiến do C
 ---
 
 声明：本文为个人学习笔记，不构成法律建议；具体事项请咨询持牌律师。 / Disclaimer: Personal study notes only; not legal advice.
+
+## 补译增量（2026-12-12 12:55轮）：Arthur Andersen LLP v. United States, 544 U.S. 696 (2005)——六语核心摘要
+
+### 中文核心摘要
+
+本轮增量收束「腐败说服」的两道门。安然事件中，安达信按文件保留政策提醒员工并销毁文件，被以 18 U.S.C. § 1512(b) 的「明知地……腐败地说服他人」销毁文件罪名定罪；陪审团指示却允许在被告并无违法意识、甚至行为本身不违法时也定罪。最高法院（首席大法官 Rehnquist 执笔，一致）撤销定罪：其一，「腐败地说服」要求行为人意识到自己的行为是错的，仅劝人依法行使沉默权或按常规政策处理文件不算；其二，§ 1512(b) 的妨碍须与某个特定的官方程序有联结（nexus）——被预见的那个程序必须具体，而不是泛泛地「将来可能有调查」。文件保留政策本身不是犯罪，把政策执行等同于腐败说服，会让正常的文档管理都悬在罪名之下。
+
+### English core summary
+
+This increment distills the two gates inside "corrupt persuasion." In the Enron affair, Arthur Andersen reminded employees of its document-retention policy and documents were destroyed; the firm was convicted under 18 U.S.C. § 1512(b) of knowingly corruptly persuading another person in connection with document destruction. The jury instructions, however, permitted conviction even without consciousness of wrongdoing and even if the conduct was lawful. The Supreme Court (Chief Justice Rehnquist, for a unanimous Court) reversed: first, "corruptly persuades" requires consciousness of wrongdoing—advising someone to lawfully withhold documents or to follow an ordinary retention policy is not enough; second, obstruction under § 1512(b) needs a nexus to a particular official proceeding—the proceeding contemplated must be specific, not a vague sense that an investigation might someday come. A document-retention policy is not itself a crime, and equating policy compliance with corrupt persuasion would leave ordinary document management hanging under a criminal charge.
+
+### Resumen central en español (初译待校)
+
+Este incremento resume las dos puertas de la «persuasión corrupta». En el caso Enron, Arthur Andersen recordó a sus empleados su política de retención de documentos y se destruyeron documentos; la firma fue condenada bajo el 18 U.S.C. § 1512(b) por persuadir corruptamente y a sabiendas a otra persona en relación con la destrucción de documentos. Pero las instrucciones al jurado permitían condenar aun sin conciencia de ilicitud e incluso si la conducta era lícita. La Corte Suprema (presidente Rehnquist, por unanimidad) revocó: primero, «persuadir corruptamente» exige conciencia de que se actúa mal—aconsejar retener lícitamente documentos o seguir una política ordinaria de retención no basta; segundo, la obstrucción del § 1512(b) necesita un nexo con un procedimiento oficial concreto, no la vaga idea de que algún día podría haber una investigación. Una política de retención no es en sí un delito.（初译待校）
+
+### 한국어 핵심 요약 (初译待校)
+
+이번 증량은 '부패한 설득(corrupt persuasion)'의 두 관문을 정리한다. 엔론 사태에서 아서 앤더슨은 직원들에게 문서 보존 정책을 상기시켰고 문서가 파기되었으며, 회사는 18 U.S.C. § 1512(b)의 '알면서 부패하게 타인을 설득'하여 문서를 파기하게 한 혐의로 유죄를 받았다. 그러나 배심 지시는 위법성의 인식이 없어도, 행위가 합법이어도 유죄가 가능하게 되어 있었다. 연방대법원(Rehnquist 대법원장 집필, 만장일치)은 유죄를 뒤집었다: 첫째, '부패하게 설득한다'는 것은 자기 행위가 잘못임을 인식할 것을 요구하며, 합법적으로 문서를 내지 말라고 조언하거나 통상의 보존 정책을 따르는 것만으로는 부족하다. 둘째, § 1512(b)의 방해는 특정한 공식 절차와의 연결(nexus)이 필요하고, 예상되는 절차는 막연한 '언젠가 조사가 있을지 모른다'가 아니라 구체적이어야 한다. 문서 보존 정책 자체는 범죄가 아니다.（초역, 교정 대기）
+
+### Tóm tắt cốt lõi tiếng Việt (初译待校)
+
+Phần tăng này gói lại hai cánh cửa của «thuyết phục một cách đồi bại» (corrupt persuasion). Trong vụ Enron, Arthur Andersen nhắc nhân viên về chính sách lưu giữ tài liệu và tài liệu bị tiêu hủy; hãng bị kết án theo 18 U.S.C. § 1512(b) vì cố ý thuyết phục đồi bại người khác liên quan đến việc tiêu hủy tài liệu. Thế nhưng hướng dẫn cho bồi thẩm đoàn cho phép kết án ngay cả khi không có ý thức về tính sai trái, và ngay cả khi hành vi là hợp pháp. Tòa án Tối cao (Chánh án Rehnquist viết, nhất trí) đã hủy bản án: thứ nhất, «thuyết phục đồi bại» đòi hỏi ý thức rằng hành vi của mình là sai—khuyên ai đó giữ lại tài liệu một cách hợp pháp hoặc tuân theo chính sách lưu giữ thông thường thì chưa đủ; thứ hai, cản trở theo § 1512(b) cần một mối liên kết (nexus) với một thủ tục chính thức cụ thể, chứ không phải cảm giác mơ hồ rằng một ngày nào đó có thể có điều tra. Bản thân chính sách lưu giữ tài liệu không phải là tội phạm.（Bản dịch sơ bộ）
+
+### हिन्दी मूल सारांश (初译待校)
+
+यह वृद्धि «corrupt persuasion» के दो द्वार समेटती है। Enron प्रकरण में Arthur Andersen ने कर्मचारियों को दस्तावेज़-धारण नीति याद दिलाई और दस्तावेज़ नष्ट हुए; फ़र्म को 18 U.S.C. § 1512(b) के तहत जानबूझकर भ्रष्ट रूप से किसी अन्य व्यक्ति को दस्तावेज़ नष्ट करने के लिए मनाने का दोषी ठहराया गया। पर jury instructions बिना ग़लत होने की चेतना के, और व्यवहार वैध होने पर भी, दोषसिद्धि की अनुमति देते थे। सर्वोच्च न्यायालय (मुख्य न्यायाधीश Rehnquist, सर्वसम्मत) ने दोषसिद्धि पलटी: पहला, «corruptly persuades» में अपने व्यवहार के ग़लत होने की चेतना आवश्यक है—किसी को वैध रूप से दस्तावेज़ रोकने या सामान्य धारण नीति मानने की सलाह देना पर्याप्त नहीं; दूसरा, § 1512(b) के अवरोध को किसी विशिष्ट आधिकारिक कार्यवाही से nexus चाहिए, न कि धुंधला अनुमान कि कभी जाँच हो सकती है। दस्तावेज़-धारण नीति अपने आप में अपराध नहीं है। (प्रारंभिक अनुवाद)
