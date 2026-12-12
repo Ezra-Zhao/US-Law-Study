@@ -73,3 +73,31 @@ Tuyên bố: Đây là ghi chú học tập cá nhân, không phải tư vấn p
 राज्यों के बीच का अंतर इस मानचित्र का सबसे व्यावहारिक हिस्सा है। राज्य मोटे तौर पर तीन समूहों में बँटते हैं: स्पष्ट-कानून वाले राज्य (शुल्क मनोरंजन के लिए न्यूयॉर्क की धारा 5-326, तथा निर्माण या रोज़गार जैसे क्षेत्रों के विशेष प्रतिबंध), जहाँ कोई प्रारूपण छूट को नहीं बचा सकता; नज़ीर-स्पेक्ट्रम वाले राज्य (कैलिफ़ोर्निया प्रतिमान है, Tunkl और घोर लापरवाही की लाल रेखा से मामला-दर-मामला निर्णय), जहाँ वैधता सेवा और दोष के स्तर पर निर्भर है; और व्यापक प्रवर्तन वाले राज्य, जो वयस्कों के स्वैच्छिक मनोरंजन की स्पष्ट छूटों का नियमित सम्मान करते हैं। इसलिए कैलिफ़ोर्निया बिंदु दो-निर्देशांक वाला है: क्षैतिज अक्ष Tunkl जनहित की तीव्रता है, ऊर्ध्वाधर अक्ष दोष का स्तर — जितना ऊपर और दाईं ओर (सेवा उतनी आवश्यक, दोष उतना भारी), छूट उतनी कमज़ोर। बहु-राज्य संचालक (जिम, मनोरंजन स्थल) एक ही टेम्पलेट पूरे देश में नहीं चला सकता; वही खंड कैलिफ़ोर्निया में मान्य और न्यूयॉर्क में शून्य हो सकता है। व्यक्तिगत उपयोग: पहले अपने राज्य का समूह पहचानें, फिर अपनी छूट को कैलिफ़ोर्निया-शैली निर्देशांकों पर रखकर स्वयं जाँचें, और याद रखें कि मानचित्र केवल दिशा देता है — वास्तविक मामले तथ्यों और स्थानीय नज़ीर पर ही टिकते हैं। (初译待校)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं और कानूनी सलाह नहीं हैं। (初译待校)
+
+---
+
+## 补译增量（2026-12-12 05:55轮）：六语核心摘要
+
+### 中文
+
+本图的核心一句话：免责协议按红线、谱系、文书三层读。红线层：欺诈与故意不可免（加州《民法典》第 1668 条），重大过失经 City of Santa Barbara (2007) 在加州同样不可免，纽约《一般义务法》第 5-326 条对收费娱乐场所一刀切无效。谱系层：普通疏忽的免责效力沿 Tunkl 六要素的公共利益光谱滑动。文书层：是否明写「疏忽」、是否显著、主体与范围是否写清，大量案件输在文书而非理据。
+
+### English
+
+Core line: read a release in three layers — red lines, spectrum, paper. Red lines: fraud and intentional conduct are never releasable (California Civil Code section 1668), gross negligence is likewise unreleasable in California after City of Santa Barbara (2007), and New York General Obligations Law section 5-326 categorically voids releases by paid recreation venues. Spectrum: releases of ordinary negligence slide along the Tunkl six-factor public-interest spectrum. Paper: whether "negligence" is named, whether the clause was conspicuous, and whether parties and scope are spelled out — many cases are lost on drafting, not doctrine.
+
+### Español
+
+Línea central: la liberación se lee en tres capas — líneas rojas, espectro y papel. Líneas rojas: el fraude y la conducta intencional nunca son liberables (Código Civil de California §1668), la negligencia grave tampoco tras City of Santa Barbara (2007), y el §5-326 de la Ley de Obligaciones Generales de Nueva York anula categóricamente las liberaciones de los recintos recreativos de pago. Espectro: la liberación de la negligencia ordinaria se desplaza según el espectro de interés público de los seis factores de Tunkl. Papel: si se nombra la «negligencia», si la cláusula era visible y si partes y alcance están especificados — muchos casos se pierden en la redacción, no en la doctrina. (初译待校)
+
+### 한국어（初译待校）
+
+핵심 한 줄: 면책 합의는 레드라인, 스펙트럼, 문서의 세 층으로 읽습니다. 레드라인: 사기와 고의 행위는 면책할 수 없고(캘리포니아 민법전 제1668조), 중과실도 City of Santa Barbara (2007) 이후 캘리포니아에서 면책할 수 없으며, 뉴욕 일반의무법 제5-326조는 유료 레저 시설의 면책을 전면 무효화합니다. 스펙트럼: 통상 과실의 면책 효력은 Tunkl 여섯 요소의 공익 스펙트럼 위를 미끄러집니다. 문서: '과실'을 명시했는지, 조항이 눈에 띄었는지, 당사자와 범위가 특정됐는지가 관건으로, 많은 사건이 법리가 아니라 문구에서 집니다.
+
+### Tiếng Việt（初译待校）
+
+Câu cốt lõi: thỏa thuận miễn trừ được đọc theo ba lớp — lằn ranh đỏ, phổ, và văn bản. Lằn ranh đỏ: gian lận và hành vi cố ý không bao giờ miễn trừ được (Bộ luật Dân sự California §1668), sơ suất nghiêm trọng cũng vậy tại California sau vụ City of Santa Barbara (2007), và §5-326 Luật Nghĩa vụ Chung của New York vô hiệu toàn bộ miễn trừ của các cơ sở giải trí thu phí. Phổ: miễn trừ cho sơ suất thông thường trượt theo phổ lợi ích công cộng sáu yếu tố của Tunkl. Văn bản: có ghi rõ chữ «sơ suất» không, điều khoản có nổi bật không, và chủ thể cùng phạm vi có được ghi rõ không — nhiều vụ thua ở khâu soạn thảo chứ không phải ở lý thuyết.
+
+### हिन्दी（初译待校）
+
+मूल पंक्ति: छूट-समझौते को तीन परतों में पढ़ें — लाल रेखाएँ, वर्णक्रम, काग़ज़। लाल रेखाएँ: धोखाधड़ी और जानबूझकर किया गया आचरण कभी छूट योग्य नहीं (कैलिफ़ोर्निया सिविल संहिता धारा 1668), गंभीर लापरवाही भी City of Santa Barbara (2007) के बाद कैलिफ़ोर्निया में छूट योग्य नहीं, और न्यूयॉर्क सामान्य दायित्व विधि धारा 5-326 शुल्क-युक्त मनोरंजन स्थलों की छूटों को सर्वथा शून्य करती है। वर्णक्रम: साधारण लापरवाही की छूट Tunkl के छह-कारक लोकहित वर्णक्रम पर फिसलती है। काग़ज़: क्या «लापरवाही» नाम से लिखी है, क्या खंड सुस्पष्ट था, और क्या पक्ष व दायरा स्पष्ट हैं — कई मामले सिद्धांत पर नहीं, मसौदे पर हारते हैं।
