@@ -87,3 +87,15 @@ Cần ghi ranh giới sau này: Williams v. Illinois, 567 U.S. 50 (2012), phán 
 参考依据：《美国法典》第 6 修正案对质条款；Bullcoming v. New Mexico, 564 U.S. 647 (2011)；Melendez-Diaz v. Massachusetts, 557 U.S. 305 (2009)；Crawford v. Washington, 541 U.S. 36 (2004)；Williams v. Illinois, 567 U.S. 50 (2012)；《加州证据法典》（California Evidence Code）第 1200 条。
 
 声明：个人学习笔记，不构成法律建议。 / Disclaimer: Personal study notes only; not legal advice. / Descargo: notas personales de estudio; no constituyen asesoría legal. / 면책: 개인 학습 노트이며 법률 자문이 아닙니다. / Tuyên bố: ghi chú học tập cá nhân, không phải tư vấn pháp lý. / अस्वीकरण: व्यक्तिगत अध्ययन नोट्स, कानूनी सलाह नहीं।
+
+
+---
+
+## 补译增量（2026-12-12 13:55轮）
+
+- 中文核心摘要：Bullcoming v. New Mexico, 564 U.S. 647 (2011) 守住 Melendez-Diaz 的底线：血液酒精化验报告是证言性陈述，出具报告的分析师未出庭时，不能由另一名未参与、未观察该次检验的分析师同事代为出庭转述；替代证人通道被封死，检方要么让实际检验者出庭接受交叉询问，要么不用这份报告。
+- English core summary: Bullcoming v. New Mexico, 564 U.S. 647 (2011), holds the Melendez-Diaz line: a blood-alcohol laboratory report is testimonial, and the certifying analyst's absence cannot be cured by a surrogate analyst who neither performed nor observed the test; the prosecution must call the testing analyst for cross-examination or forgo the report.
+- Español（初译待校）: Bullcoming v. New Mexico, 564 U.S. 647 (2011), mantiene la línea de Melendez-Diaz: el informe de laboratorio de alcohol en sangre es testimonial y no puede suplirse con un analista sustituto que ni realizó ni observó el análisis.（初译待校）
+- 한국어（초역, 교정 대기）: Bullcoming v. New Mexico, 564 U.S. 647 (2011)은 Melendez-Diaz 노선을 지킨다. 혈중알코올 검사 보고서는 증언적 진술이며, 검사를 수행하거나 참관하지 않은 대체 분석가의 출석으로 치유되지 않는다.（초역, 교정 대기）
+- Tiếng Việt（初译待校）: Bullcoming v. New Mexico, 564 U.S. 647 (2011), giữ đường lối Melendez-Diaz: báo cáo xét nghiệm nồng độ cồn trong máu là lời khai mang tính chứng ngôn, không thể thay bằng nhà phân tích khác không thực hiện cũng không quan sát xét nghiệm.（Bản dịch sơ bộ）
+- हिन्दी（初译待校）: Bullcoming v. New Mexico, 564 U.S. 647 (2011), Melendez-Diaz रेखा को बनाए रखता है: रक्त-अल्कोहल प्रयोगशाला रिपोर्ट testimonial है, और परीक्षण न करने व न देखने वाले surrogate विश्लेषक से उसकी पूर्ति नहीं होती। (प्रारंभिक अनुवाद)
