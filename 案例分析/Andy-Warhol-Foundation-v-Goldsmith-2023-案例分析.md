@@ -97,3 +97,24 @@ Trong dòng án lệ sử dụng hợp lý, vụ này vạch đường mức đ�
 उचित उपयोग की परंपरा में यह मामला Campbell के चारों ओर मात्रा की रेखा खींचता है: Campbell ने रूपांतरकारी परीक्षण गढ़ा और पैरोडी गीत को पहला कारक दिया; Google LLC v. Oracle America, Inc., 593 U.S. 1 (2021) ने नए मंच के लिए कार्यात्मक कोड की प्रतिलिपि को पहला कारक दिया, और Warhol चेतावनी देता है कि Google की «नई अभिव्यक्ति» को कला के समान-उद्देश्य वाणिज्यिक उपयोग पर निर्यात न किया जाए। तीन व्यावहारिक परिणाम: पहला, उचित उपयोग चुनौतीगत विशिष्ट उपयोग को परखता है, पूरी कृति की कलात्मक गुणवत्ता को नहीं; दूसरा, «समान उद्देश्य + वाणिज्यिक उपयोग» पहले कारक के तहत सबसे ख़तरनाक संयोजन है, और शैली या रंग-पैलेट बदलने से यह स्वतः नहीं पलटता; तीसरा, वास्तविक रूप से भिन्न उद्देश्य — आलोचना, पैरोडी, शिक्षण और समाचार रिपोर्टिंग § 107 की प्रस्तावना में सूचीबद्ध दिशाएँ हैं — अब भी कारक-दर-कारक तौले जाते हैं, और यह मामला वह दरवाज़ा बंद नहीं करता। कैलिफ़ोर्निया निर्देशांक: कॉपीराइट संघीय विधि है, 17 U.S.C. § 301 समकक्ष अधिकार देने वाले राज्य नियमों को प्रतिस्थापित करता है, और उचित उपयोग का कोई कैलिफ़ोर्निया संस्करण नहीं है; कैलिफ़ोर्निया के संघीय न्यायालयों (और नौवें सर्किट) के मामले § 107 के उन्हीं चार कारकों पर चलते हैं, और California Civil Code § 980 केवल अप्रकाशित कृतियों जैसी अवशिष्ट भूमि को कवर करता है — यह कोई अलग उचित-उपयोग बचाव नहीं देता।
 
 *व्यक्तिगत अध्ययन नोट्स मात्र; विधिक सलाह नहीं। स्रोत: Andy Warhol Foundation for the Visual Arts, Inc. v. Goldsmith, 598 U.S. 508 (2023) (No. 21-869, बहस 12 अक्टूबर 2022, निर्णय 18 मई 2023); 17 U.S.C. §§ 106, 107, 301; Campbell v. Acuff-Rose Music, Inc., 510 U.S. 569 (1994); Google LLC v. Oracle America, Inc., 593 U.S. 1 (2021); 382 F. Supp. 3d 312 (S.D.N.Y. 2019); 11 F.4th 26 (2d Cir. 2021).*
+
+
+## 补译增量（2026-12-12 22:55轮）
+
+### 中文核心摘要
+Andy Warhol Foundation v. Goldsmith, 598 U.S. 508 (2023)：最高法院 7 比 2（Sotomayor 执笔）认定，Warhol 基金会把基于 Goldsmith 摄影作品的 Prince 系列图像许可给杂志封面使用，与原作共享实质相同的商业目的与性质，合理使用第一要素不支持基金会；转换性不是只要有新意义或新信息就足够，还要与使用目的的chính đáng性一并衡量。本增量只补核心摘要，原文未改。
+
+### English
+Andy Warhol Foundation v. Goldsmith, 598 U.S. 508 (2023): the Supreme Court held, 7-2 (Sotomayor, J.), that the Foundation's licensing of a Prince-series image based on Goldsmith's photograph for a magazine cover shared substantially the same commercial purpose and character as the original, so the first fair-use factor did not favour the Foundation; transformativeness is not established merely by new meaning or message and must be weighed with the justification for the use. Summary increment only; original text unchanged.
+
+### Español (初译待校)
+Andy Warhol Foundation v. Goldsmith, 598 U.S. 508 (2023): la Corte Suprema decidió, 7 a 2 (ponente Sotomayor), que la licencia de la Fundación de una imagen de la serie Prince basada en la fotografía de Goldsmith para una portada de revista compartía sustancialmente el mismo propósito y carácter comercial que la obra original, por lo que el primer factor del uso legítimo no favorecía a la Fundación; lo transformador no se establece solo por un nuevo significado o mensaje y debe ponderarse con la justificación del uso. (初译待校)
+
+### 한국어 (初译待校)
+Andy Warhol Foundation v. Goldsmith, 598 U.S. 508 (2023): 대법원은 7대 2(Sotomayor 대법관)로, 재단이 Goldsmith의 사진을 바탕으로 한 Prince 시리즈 이미지를 잡지 표지에 라이선스한 것은 원작과 실질적으로 같은 상업적 목적과 성격을 공유하므로 공정사용 첫 요소가 재단에 유리하지 않다고 판시했습니다. 변형성은 새 의미나 메시지만으로 성립하지 않고 사용의 정당성과 함께 형량해야 합니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+Andy Warhol Foundation v. Goldsmith, 598 U.S. 508 (2023): Tòa Tối cao phán quyết 7-2 (thẩm phán Sotomayor viết) rằng việc Quỹ cấp phép hình ảnh loạt Prince dựa trên ảnh của Goldsmith cho bìa tạp chí có cùng mục đích và tính chất thương mại về cơ bản với tác phẩm gốc, nên yếu tố đầu tiên của sử dụng hợp lý không ủng hộ Quỹ; tính biến đổi không chỉthành lập bởi ý nghĩa hay thông điệp mới mà phải cân nhắc cùng lý dochính đáng của việc sử dụng. (初译待校)
+
+### हिन्दी (初译待校)
+Andy Warhol Foundation v. Goldsmith, 598 U.S. 508 (2023): सर्वोच्च न्यायालय ने 7-2 से (न्यायमूर्ति Sotomayor) निर्णय दिया कि फ़ाउंडेशन द्वारा Goldsmith की फ़ोटोग्राफ़ पर आधारित Prince शृंखला छवि को पत्रिका आवरण हेतु लाइसेंस देना मूल कृति के साथ सारतः समान वाणिज्यिक उद्देश्य व स्वरूप साझा करता था, इसलिए उचित उपयोग का पहला कारक फ़ाउंडेशन के पक्ष में नहीं था; रूपांतरणशीलता केवल नए अर्थ या संदेश से स्थापित नहीं होती और उपयोग के औचित्य के साथ तौली जानी चाहिए। (初译待校)

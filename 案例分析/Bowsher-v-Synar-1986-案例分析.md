@@ -132,3 +132,24 @@ Bowsher से चार नियम निकलते हैं। पहल�
 *यह लेख एक व्यक्तिगत अध्ययन नोट है और कानूनी सलाह नहीं है।*
 
 （Español 为译稿；한국어·Tiếng Việt·हिन्दी 为初译待校。）
+
+
+## 补译增量（2026-12-12 22:55轮）
+
+### 中文核心摘要
+Bowsher v. Synar, 478 U.S. 714 (1986)：最高法院认定 Gramm-Rudman-Hollings 法把自动削赤的最终报告权交给可由国会以联合决议免职的主计长，等于国会保留了对执行法律官员的控制，违反三权分立；报告程序无效后，法案预置的后备程序（联合委员会报告、两院通过、总统签署）生效。本增量只补核心摘要，原文未改。
+
+### English
+Bowsher v. Synar, 478 U.S. 714 (1986): the Supreme Court held that the Gramm-Rudman-Hollings Act's assignment of final sequestration reporting authority to the Comptroller General — an officer removable by Congress by joint resolution — left Congress in control of an officer executing the laws, violating separation of powers; with the reporting provisions invalid, the Act's fallback procedure (joint committee report, passage by both Houses, presidential signature) took effect. Summary increment only; original text unchanged.
+
+### Español (初译待校)
+Bowsher v. Synar, 478 U.S. 714 (1986): la Corte Suprema sostuvo que la asignación por la ley Gramm-Rudman-Hollings de la autoridad final de informe sobre el secuestro de gastos al Contralor General — un funcionario destituible por el Congreso mediante resolución conjunta — dejaba al Congreso en control de un funcionario que ejecuta las leyes, en violación de la separación de poderes; al caer las disposiciones de informe, entró en vigor el procedimiento de reserva de la propia ley (informe de comité conjunto, aprobación de ambas cámaras y firma presidencial). (初译待校)
+
+### 한국어 (初译待校)
+Bowsher v. Synar, 478 U.S. 714 (1986): 대법원은 Gramm-Rudman-Hollings 법이 자동 삭감의 최종 보고권을 의회가 합동결의로 해임할 수 있는 회계감사원장에게 맡긴 것은 의회가 법률을 집행하는 공직자에 대한 통제를 유지한 것으로 권력분립에 위배된다고 판시했습니다. 보고 절차가 무효가 된 뒤에는 법이 미리 둔 예비 절차(합동위원회 보고, 양원 통과, 대통령 서명)가 효력을 가졌습니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+Bowsher v. Synar, 478 U.S. 714 (1986): Tòa Tối cao phán quyết rằng việc Đạo luật Gramm-Rudman-Hollings giao quyền báo cáo cuối cùng về cắt giảm tự động cho Tổng Kiểm toán — viên chức Quốc hội có thể bãi nhiệm bằng nghị quyết chung — khiến Quốc hội giữ quyền kiểm soát một viên chức thi hành luật, vi phạm phân chia quyền lực; sau khi điều khoản báo cáo vô hiệu, thủ tục dự phòng của chính đạo luật (báo cáo ủy ban chung, hai viện thông qua, Tổng thống ký) có hiệu lực. (初译待校)
+
+### हिन्दी (初译待校)
+Bowsher v. Synar, 478 U.S. 714 (1986): सर्वोच्च न्यायालय ने माना कि Gramm-Rudman-Hollings अधिनियम द्वारा अंतिम कटौती रिपोर्टिंग प्राधिकार महा-नियंत्रक को देना — जो कांग्रेस द्वारा संयुक्त संकल्प से हटाया जा सकने वाला अधिकारी है — कांग्रेस को कानून लागू करने वाले अधिकारी पर नियंत्रण बनाए रखता है, जो शक्तियों के पृथक्करण का उल्लंघन है; रिपोर्टिंग प्रावधानों के अमान्य होने पर अधिनियम की पूर्व-निर्धारित वैकल्पिक प्रक्रिया (संयुक्त समिति रिपोर्ट, दोनों सदनों से पारित, राष्ट्रपति के हस्ताक्षर) प्रभावी हुई। (初译待校)
