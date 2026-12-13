@@ -39,3 +39,28 @@ Hãy ghi đội hình chính xác: ý kiến đa số của Thẩm phán Powell 
 
 ## हिन्दी 2 (मतदान, सीमाएँ और बाद के निर्देशांक)（初译待校）
 संरचना ठीक-ठीक दर्ज करें: न्यायमूर्ति Powell के बहुमत मत में आठ न्यायाधीश थे, न्यायमूर्ति White ने अलग सहमति लिखी, और एकमात्र असहमत न्यायमूर्ति Rehnquist थे — जो गुण-दोष तक पहुँचे ही नहीं, केवल यह तर्क दिया कि Chambers ने राज्य न्यायालयों में संवैधानिक प्रश्न ठीक से प्रस्तुत नहीं किया था। सीमाएँ भी उतनी ही ठीक दर्ज करें: मामले ने hearsay नियमों को सामान्यतः असंवैधानिक नहीं ठहराया और प्रतिवादियों को जो चाहें प्रस्तुत करने का खुला पास भी नहीं दिया। इसका आधार अधिक संकीर्ण है — जहाँ बाहर किया गया बचाव-साक्ष्य विश्वसनीयता की पर्याप्त गारंटियाँ रखता हो और बचाव के लिए निर्णायक हो, वहाँ राज्य के साक्ष्य-नियमों को यांत्रिक रूप से लागू करके निष्पक्ष सुनवाई को खोखला नहीं किया जा सकता। Holmes v. South Carolina, 547 U.S. 319 (2006) ने बाद में इस रेखा को इस प्रकार कहा: बचाव-साक्ष्य को बाहर करने वाले नियम मनमाने या अपने वैध उद्देश्यों के अनुपात से बाहर नहीं हो सकते। कैलिफ़ोर्निया निर्देशांक: साक्ष्य संहिता § 1230 हित के विरुद्ध कथनों — दंडात्मक हित सहित — के लिए hearsay अपवाद पहले से मान्यता देती है, जो उस समय के मिसिसिपी के अंतर से भिन्न है; किंतु Chambers का उचित-प्रक्रिया आधार कैलिफ़ोर्निया में भी लागू होता है — किसी नियम का पालन करना संवैधानिक होना नहीं है, और किसी व्यक्तिगत मामले में यांत्रिक प्रयोग को संघीय संविधान फिर भी उलट सकता है।
+
+
+---
+
+## 补译增量（2026-12-13 03:55轮）
+
+### 中文核心摘要
+Chambers v. Mississippi, 410 U.S. 284 (1973)，美国联邦最高法院，Powell 法官执笔，8 比 1。被告 Leon Chambers 因谋杀警察 Aaron Liberty 被判无期；另一人 Gable McDonald 曾书面自白后翻供，又曾向三位朋友口头认罪。密西西比两道规则叠加关门：传闻规则排除了三份口头认罪（该州当时不承认对刑事利益不利陈述的传闻例外），voucher 规则又禁止 Chambers 弹劾自己叫来的证人 McDonald。最高法院的裁定刻意收窄——只在本案事实与情境下，两道规则的合并适用剥夺了被告呈上可靠无罪证据的机会，违反第十四修正案正当程序，撤销定罪。
+
+### English Core Summary
+Chambers v. Mississippi, 410 U.S. 284 (1973), U.S. Supreme Court, Powell, J., 8 to 1. Leon Chambers was sentenced to life for murdering police officer Aaron Liberty; Gable McDonald had confessed in writing, then recanted, and had also confessed orally to three friends. Two Mississippi rules combined to shut the defense out: the hearsay rule excluded the three oral confessions (the state then recognized no declaration-against-penal-interest exception), and the voucher rule barred Chambers from impeaching McDonald, his own witness. The holding was deliberately narrow — on these facts, the combined application of the two rules denied the defendant a chance to present reliable exculpatory evidence, violating Fourteenth Amendment due process; the conviction was reversed.
+
+### Español (初译待校)
+Chambers v. Mississippi, 410 U.S. 284 (1973), Tribunal Supremo de EE. UU., opinión de Powell, 8 a 1. Leon Chambers fue condenado a cadena perpetua por asesinar al policía Aaron Liberty; Gable McDonald había confesado por escrito, luego se retractó, y también había confesado oralmente ante tres amigos. Dos reglas de Misisipi se combinaron para cerrar la defensa: la regla del hearsay excluyó las tres confesiones orales (el estado no reconocía entonces la excepción de declaración contra el interés penal) y la regla voucher impidió a Chambers impugnar a McDonald, su propio testigo. La decisión fue deliberadamente estrecha: en estos hechos, la aplicación combinada de ambas reglas negó al acusado presentar prueba exculpatoria fiable, violando el debido proceso de la Decimocuarta Enmienda; la condena fue revocada. (初译待校)
+
+### 한국어 (初译待校)
+Chambers v. Mississippi, 410 U.S. 284 (1973), 미국 연방대법원, Powell 대법관 집필, 8대 1. Leon Chambers는 경찰 Aaron Liberty 살해로 종신형을 받았고, Gable McDonald는 서면으로 자백했다가 번복했으며 세 친구에게 구두로도 자백한 바 있었습니다. 미시시피의 두 규칙이 겹쳐 방어의 문을 닫았습니다. 전문법칙은 세 건의 구두 자백을 배제했고(당시 그 주는 형사상 불이익 진술 예외를 인정하지 않았습니다), voucher 규칙은 Chambers가 자기 증인 McDonald를 탄핵하는 것을 막았습니다. 판결은 의도적으로 좁게 나왔습니다. 이 사실관계에서 두 규칙의 결합 적용은 피고인이 신뢰할 수 있는 무죄 증거를 제시할 기회를 빼앗아 수정헌법 제14조 적법절차를 위반했고, 유죄판결은 파기됐습니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+Chambers v. Mississippi, 410 U.S. 284 (1973), Tòa Tối cao Hoa Kỳ, Thẩm phán Powell viết, tỉ lệ 8–1. Leon Chambers bị kết án chung thân vì giết cảnh sát Aaron Liberty; Gable McDonald từng thú tội bằng văn bản rồi rút lại, và cũng từng thú tội bằng miệng với ba người bạn. Hai quy tắc của Mississippi chồng lên nhau đóng cửa bên bào chữa: quy tắc tin đồn loại trừ ba lời thú tội bằng miệng (bang này khi đó không thừa nhận ngoại lệ về tuyên bố bất lợi cho lợi ích hình sự), và quy tắc voucher cấm Chambers chất vấn McDonald, nhân chứng của chính mình. Phán quyết được thu hẹp có chủ ý — trên các tình tiết này, việc áp dụng kết hợp hai quy tắc đã tước đi cơ hội trình bày bằng chứng minh oan đáng tin cậy của bị cáo, vi phạm thủ tục công bằng của Tu chính án 14; bản án bị hủy. (初译待校)
+
+### हिन्दी (初译待校)
+Chambers v. Mississippi, 410 U.S. 284 (1973), अमेरिकी सुप्रीम कोर्ट, न्यायमूर्ति Powell, 8–1. Leon Chambers को पुलिस अधिकारी Aaron Liberty की हत्या पर आजीवन कारावास हुआ; Gable McDonald ने लिखित इकबाल किया, फिर पलट गया, और तीन दोस्तों से मौखिक इकबाल भी किया था। मिसिसिपी के दो नियम मिलकर बचाव का द्वार बंद कर गए: hearsay नियम ने तीनों मौखिक इकबाल बाहर कर दिए (राज्य तब दंड-हित-विरुद्ध कथन अपवाद नहीं मानता था), और voucher नियम ने Chambers को अपने ही गवाह McDonald की विश्वसनीयता को चुनौती देने (impeach) से रोक दिया। निर्णय जानबूझकर संकरा था — इन तथ्यों पर, दोनों नियमों के संयुक्त प्रयोग ने प्रतिवादी को विश्वसनीय दोषमुक्ति-साक्ष्य पेश करने का अवसर छीन लिया, जो चौदहवें संशोधन की सम्यक प्रक्रिया का उल्लंघन है; सज़ा रद्द हुई। (初译待校)
+
+声明：个人学习笔记，不构成法律建议。 Personal study notes, not legal advice.

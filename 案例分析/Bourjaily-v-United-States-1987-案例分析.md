@@ -121,3 +121,28 @@ Hai tọa độ về sau hoàn thiện bức tranh. Ở phía đối chất, l�
 *来源：Bourjaily v. United States, 483 U.S. 171 (1987)（Supreme Court of the United States，1987-06-23 判决，Chief Justice Rehnquist 执笔多数意见，Blackmun 大法官异议、Brennan 与 Marshall 大法官加入）；Federal Rules of Evidence, Rules 104(a)、801(d)(2)(C)–(E)（含 1997 年修正句）；Crawford v. Washington, 541 U.S. 36 (2004)；California Evidence Code § 1223；21 U.S.C. §§ 841(a)(1)、846。*
 
 *个人学习笔记，不构成法律建议。*
+
+
+---
+
+## 补译增量（2026-12-13 03:55轮）
+
+### 中文核心摘要
+Bourjaily v. United States, 483 U.S. 171 (1987)，美国联邦最高法院，1987 年 6 月 23 日判决，首席大法官 Rehnquist 执笔，6 比 3（Blackmun 异议，Brennan、Marshall 加入）。共谋者 Lonardo 在录音中指明『我的伙计』Bourjaily 会来接可卡因，Bourjaily 在停车场取货时被捕。争点是 FRE 第 801(d)(2)(E) 条同谋者陈述的基础事实（共谋存在、双方成员身份、推进共谋）怎么证：法院答——按第 104 条 (a) 款以优势证据裁定，且法官可以把被争议的陈述本身一并纳入考量，即所谓自举（bootstrapping）被允许。后来的刹车：1997 年修正第 801(d)(2) 条明文，陈述内容可考虑、但单凭陈述本身不足以证明基础事实。
+
+### English Core Summary
+Bourjaily v. United States, 483 U.S. 171 (1987), U.S. Supreme Court, decided June 23, 1987, Rehnquist, C.J., 6 to 3 (Blackmun, J., dissenting, joined by Brennan and Marshall, JJ.). Co-conspirator Lonardo said on tape that 'my guy' Bourjaily would pick up the cocaine; Bourjaily was arrested at the parking-lot pickup. The question was how the FRE 801(d)(2)(E) foundation facts — a conspiracy existed, both men were members, the statements furthered it — are proved: the Court answered that the judge decides them by a preponderance under Rule 104(a) and may consider the challenged statements themselves, i.e., bootstrapping is permitted. The later brake: the 1997 amendment to Rule 801(d)(2) provides that the statement's contents may be considered but do not alone suffice to prove the foundation facts.
+
+### Español (初译待校)
+Bourjaily v. United States, 483 U.S. 171 (1987), Tribunal Supremo de EE. UU., 23 de junio de 1987, opinión del presidente Rehnquist, 6 a 3 (disenso de Blackmun, con Brennan y Marshall). El co-conspirador Lonardo dijo en una grabación que «su hombre», Bourjaily, recogería la cocaína; Bourjaily fue detenido en la recogida en el aparcamiento. La cuestión era cómo se prueban los hechos base del § 801(d)(2)(E) de las FRE —existencia de la conspiración, membresía de ambos y declaraciones en su promoción—: el Tribunal respondió que el juez los decide por preponderancia bajo la Regla 104(a) y puede considerar las propias declaraciones impugnadas, es decir, se permite el bootstrapping. El freno posterior: la enmienda de 1997 a la Regla 801(d)(2) dispone que el contenido de la declaración puede considerarse, pero por sí solo no basta para probar los hechos base. (初译待校)
+
+### 한국어 (初译待校)
+Bourjaily v. United States, 483 U.S. 171 (1987), 미국 연방대법원, 1987년 6월 23일 판결, Rehnquist 대법원장 집필, 6대 3(Blackmun 반대, Brennan·Marshall 합류). 공모자 Lonardo는 녹음에서 '내 사람' Bourjaily가 코카인을 가져갈 것이라고 말했고, Bourjaily는 주차장 인수 현장에서 체포됐습니다. 쟁점은 FRE 제801조(d)(2)(E)의 기초 사실(공모 존재, 양쪽의 구성원 지위, 공모 추진)을 어떻게 증명하는가였습니다. 법원은 법관이 제104조(a)에 따라 우세한 증거로 결정하며, 다투어지는 진술 자체도 함께 고려할 수 있다, 즉 자력구제식 부트스트래핑(bootstrapping)이 허용된다고 답했습니다. 이후의 제동: 1997년 개정 제801조(d)(2)는 진술 내용을 고려할 수는 있으나 그 자체만으로는 기초 사실을 증명하기에 부족하다고 명시했습니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+Bourjaily v. United States, 483 U.S. 171 (1987), Tòa Tối cao Hoa Kỳ, phán quyết ngày 23 tháng 6 năm 1987, Chánh án Rehnquist viết, tỉ lệ 6–3 (Thẩm phán Blackmun bất đồng, với Brennan và Marshall tham gia). Đồng phạm Lonardo nói trong băng ghi âm rằng 'người của tôi' Bourjaily sẽ đến lấy cocaine; Bourjaily bị bắt tại bãi đỗ xe khi đến nhận hàng. Vấn đề là các sự kiện nền của Điều 801(d)(2)(E) FRE — âm mưu tồn tại, cả hai là thành viên, lời nói nhằm thúc đẩy âm mưu — được chứng minh thế nào: Tòa trả lời rằng thẩm phán quyết định chúng theo tiêu chuẩn chứng cứ chiếm ưu thế theo Quy tắc 104(a) và có thể xem xét chính các tuyên bố đang bị tranh cãi, tức bootstrapping được phép. Phanh sau này: sửa đổi năm 1997 đối với Quy tắc 801(d)(2) quy định nội dung tuyên bố có thể được xem xét nhưng tự nó không đủ để chứng minh các sự kiện nền. (初译待校)
+
+### हिन्दी (初译待校)
+Bourjaily v. United States, 483 U.S. 171 (1987), अमेरिकी सुप्रीम कोर्ट, 23 जून 1987, मुख्य न्यायाधीश Rehnquist, 6–3 (Blackmun असहमत, Brennan और Marshall साथ)। सह-षड्यंत्रकारी Lonardo ने रिकॉर्डिंग में कहा कि 'मेरा आदमी' Bourjaily कोकीन लेने आएगा; Bourjaily पार्किंग-लॉट पिकअप पर गिरफ़्तार हुआ। प्रश्न था कि FRE 801(d)(2)(E) के आधार-तथ्य — षड्यंत्र का अस्तित्व, दोनों की सदस्यता, षड्यंत्र को आगे बढ़ाने वाले बयान — कैसे सिद्ध हों: न्यायालय ने कहा कि जज नियम 104(a) के तहत preponderance से तय करता है और विवादित बयानों को स्वयं भी विचार में ले सकता है, अर्थात bootstrapping अनुमत है। बाद का ब्रेक: नियम 801(d)(2) के 1997 संशोधन के अनुसार बयान की सामग्री विचारणीय है, किंतु अकेले वह आधार-तथ्यों को सिद्ध करने के लिए पर्याप्त नहीं। (初译待校)
+
+声明：个人学习笔记，不构成法律建议。 Personal study notes, not legal advice.
