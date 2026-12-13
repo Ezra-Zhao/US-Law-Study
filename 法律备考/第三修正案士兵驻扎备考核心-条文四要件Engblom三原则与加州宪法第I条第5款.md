@@ -96,3 +96,23 @@ Thứ nhất, chi tiết về cánh cửa đồng ý trong thời bình: trong t
 
 ### हिन्दी (初译待校)
 मुख्य बिंदु: Engblom v. Carey, 677 F.2d 957 (2d Cir. 1982) के तीन सिद्धांत। 1979 की घटना में, जब न्यूयॉर्क के गवर्नर ने सुधार-अधिकारियों की हड़ताल के दौरान नेशनल गार्ड को बुलाकर जेलों का संचालन सौंपा, हड़ताली अधिकारियों को उनके सुविधा-आवासों से निकाला और गार्डकर्मियों को वहाँ ठहराया, द्वितीय सर्किट ने 1982 में तीन सिद्धांत स्थापित किए। पहला, नेशनल गार्ड के सदस्य भी तीसरे संशोधन के अर्थ में «सैनिक» हैं, इसलिए संरक्षण केवल संघीय सेना तक सीमित नहीं है। दूसरा, तीसरा संशोधन चौदहवें संशोधन के माध्यम से राज्यों पर भी लागू होता है, इसलिए किसी राज्य द्वारा अपने ही गार्ड की तैनाती भी इस प्रावधान के दायरे में आती है। तीसरा, «स्वामी» केवल पूर्ण स्वामित्वधारक नहीं है; प्रवेश पर सामान्य नियंत्रण रखने वाला किरायेदार भी इसमें शामिल है, इसलिए वादी अधिकारी किरायेदार के रूप में संरक्षण के द्वार को पार कर गए। वापसी पर प्रतिवादी अंततः सीमित उन्मुक्ति से जीत गए, किंतु तीनों सिद्धांत बने रहे और आज भी इस प्रावधान के एकमात्र आधुनिक मापदंड हैं। (初译待校)
+
+## 补译增量（2026-12-12 17:55轮）
+
+### 中文
+核心摘要：第三修正案禁止和平时期未经房主同意在民宅驻军，战时须依法律规定的方式；Engblom v. Carey, 677 F.2d 957 (2d Cir. 1982) 是其现代坐标——第二巡回法院承认国民警卫队队员可构成「士兵」、租户对住所的权益可受保护，但本案因州长动员的合法性等理由未支持原告主张；加州宪法第 I 条第 5 款为州层镜像。（个人学习笔记，不构成法律建议。）
+
+### English
+Core summary: The Third Amendment bars quartering soldiers in private homes in peacetime without the owner's consent, and in wartime only as prescribed by law; Engblom v. Carey, 677 F.2d 957 (2d Cir. 1982), is its modern coordinate—the Second Circuit accepted that National Guardsmen can be 'soldiers' and that tenants' possessory interests can be protected, though the plaintiffs' claim failed on other grounds; article I, section 5 of the California Constitution is the state-level mirror. (Study notes only; not legal advice.)
+
+### Español（初译待校）
+Resumen central: la Tercera Enmienda prohíbe alojar soldados en casas privadas en tiempo de paz sin el consentimiento del propietario, y en tiempo de guerra solo según lo prescriba la ley; Engblom v. Carey, 677 F.2d 957 (2d Cir. 1982), es su coordenada moderna: el Segundo Circuito aceptó que los miembros de la Guardia Nacional pueden ser «soldados» y que los intereses posesorios de los inquilinos pueden estar protegidos, aunque la demanda fracasó por otros motivos; el artículo I, § 5 de la Constitución de California es el espejo estatal. (Notas de estudio; no es asesoría legal.)（初译待校）
+
+### 한국어（初译待校）
+핵심 요약: 수정헌법 제3조는 평시에 소유자 동의 없이 민가에 군인을 주둔시키는 것을 금지하고, 전시에는 법률이 정한 방식으로만 허용합니다. Engblom v. Carey, 677 F.2d 957 (2d Cir. 1982)가 현대적 좌표입니다. 제2순회법원은 주방위군 대원이 '군인'이 될 수 있고 임차인의 점유 이익도 보호될 수 있다고 인정했지만, 원고의 청구는 다른 이유로 실패했습니다. 캘리포니아 헌법 제I조 제5항이 주 차원의 거울입니다. (학습 노트이며 법률 자문이 아닙니다.)（초역, 교정 대기）
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: Tu chính án thứ Ba cấm đóng quân trong nhà riêng vào thời bình nếu không có sự đồng ý của chủ sở hữu, và vào thời chiến chỉ theo cách luật định; Engblom v. Carey, 677 F.2d 957 (2d Cir. 1982) là tọa độ hiện đại của nó — Tòa Phúc thẩm Khu vực 2 chấp nhận rằng lính Vệ binh Quốc gia có thể là 'quân nhân' và quyền chiếm hữu của người thuê có thể được bảo vệ, dù yêu cầu của nguyên đơn thất bại vì lý do khác; Điều I, § 5 của Hiến pháp California là bản gương cấp bang. (Ghi chú học tập; không phải tư vấn pháp lý.)（Bản dịch sơ bộ）
+
+### हिन्दी（初译待校）
+मुख्य सारांश: तीसरा संशोधन शांतिकाल में मालिक की सहमति के बिना निजी घरों में सैनिकों को ठहराना प्रतिबंधित करता है, और युद्धकाल में केवल कानून द्वारा निर्धारित तरीके से अनुमति देता है; Engblom v. Carey, 677 F.2d 957 (2d Cir. 1982) इसका आधुनिक निर्देशांक है — द्वितीय सर्किट ने स्वीकार किया कि नेशनल गार्ड के सदस्य 'सैनिक' हो सकते हैं और किरायेदारों के कब्ज़ा हित संरक्षित हो सकते हैं, हालाँकि वादी का दावा अन्य आधारों पर विफल रहा; कैलिफ़ोर्निया संविधान का अनुच्छेद I, § 5 राज्य-स्तरीय दर्पण है। (अध्ययन नोट्स; कानूनी सलाह नहीं।) (प्रारंभिक अनुवाद)
