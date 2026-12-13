@@ -66,3 +66,25 @@ Nguồn gốc là mục 34 của Đạo luật Tư pháp 1789 (sau được biê
 ### हिन्दी (प्रारंभिक अनुवाद, संशोधन प्रतीक्षित)
 
 मूल 1789 के न्यायपालिका अधिनियम की धारा 34 है (बाद में 28 U.S.C. §1652 के रूप में संहिताबद्ध): राज्य कानून संघीय अदालतों के निर्णय नियम होंगे, जब तक संघीय संविधान, संधि या कानून अन्यथा न कहे; आज से 2026 − 1789 = 237 वर्ष। पहली व्याख्या Swift v. Tyson, 41 U.S. (16 Pet.) 1 (1842) ने दी: राज्य कानून का अर्थ केवल लिखित कानून और स्थानीय प्रथा है, और सामान्य वाणिज्यिक प्रश्नों पर संघीय अदालतें अपना सामान्य कानून कह सकती हैं—इससे संघीय न्यायाधीशों ने वाणिज्यिक क्षेत्र में लगभग एक शताब्दी तक कानून बनाया। दूसरी व्याख्या Erie Railroad Co. v. Tompkins, 304 U.S. 64 (1938) ने दी, Swift के ठीक 1938 − 1842 = 96 वर्ष बाद: Swift की व्याख्या असंवैधानिक थी और अदालत-चयन से प्रणालीगत अन्याय बनाती थी, संघीय सामान्य सामान्य कानून अस्तित्व में नहीं है, और राज्य निर्णय-कानून भी राज्य कानून है। इस वंशावली की परिभाषा एक वाक्य में याद रखें: Erie किसी नए नियम का जन्म नहीं, बल्कि §1652 को उसके शाब्दिक विस्तार में वापस पढ़ना है।
+
+## 补译增量（2026-12-13 01:55轮）
+
+### 中文核心摘要
+Erie 谱系一句话收口：1789 年《司法法》第 34 条（28 U.S.C. § 1652）被 Swift v. Tyson (1842) 读出联邦一般普通法、被 Erie v. Tompkins, 304 U.S. 64 (1938) 推翻，两案相距 96 年；Klaxon 把受理州的冲突法规则也纳入，联邦法院在 diversity 案件中实体问题用州法、程序问题用联邦法。
+
+### English Core Summary
+Erie in one line: § 34 of the Judiciary Act of 1789 (28 U.S.C. § 1652) was read by Swift v. Tyson (1842) to allow a federal general common law and overruled by Erie v. Tompkins, 304 U.S. 64 (1938), 96 years later; Klaxon extends the rule to the forum state's choice-of-law rules, so in diversity cases substance follows state law and procedure follows federal law.
+
+### Español (初译待校)
+Resumen de Erie: el § 34 de la Ley Judicial de 1789 (28 U.S.C. § 1652) fue leído por Swift v. Tyson (1842) como permiso para un derecho común federal general y fue derogado por Erie v. Tompkins, 304 U.S. 64 (1938), 96 años después; Klaxon lo extiende a las normas de conflicto del estado del foro: en diversidad, el fondo sigue la ley estatal y el procedimiento la federal. (初译待校)
+
+### 한국어 (初译待校)
+Erie 요약: 1789년 사법법 제34조(28 U.S.C. § 1652)는 Swift v. Tyson(1842)에서 연방 일반 보통법의 근거로 읽혔으나 96년 뒤 Erie v. Tompkins, 304 U.S. 64(1938)가 이를 뒤집었습니다. Klaxon은 법정지 주의 국제사법 규칙까지 넓혀, diversity 사건에서 실체는 주법, 절차는 연방법을 따릅니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+Tóm tắt Erie: Điều 34 Đạo luật Tư pháp 1789 (28 U.S.C. § 1652) được Swift v. Tyson (1842) đọc thành căn cứ cho thông luật liên bang chung và bị Erie v. Tompkins, 304 U.S. 64 (1938) lật đổ 96 năm sau; Klaxon mở rộng tới quy tắc xung đột luật của bang nơi xét xử: trong các vụ diversity, nội dung theo luật bang, thủ tục theo luật liên bang. (初译待校)
+
+### हिन्दी (初译待校)
+Erie सारांश: 1789 के न्यायपालिका अधिनियम की §34 (28 U.S.C. § 1652) को Swift v. Tyson (1842) ने संघीय सामान्य कॉमन लॉ का आधार पढ़ा और 96 वर्ष बाद Erie v. Tompkins, 304 U.S. 64 (1938) ने उसे पलट दिया; Klaxon इसे मंच-राज्य के कानून-संघर्ष नियमों तक बढ़ाता है: diversity मामलों में सार राज्य कानून और प्रक्रिया संघीय कानून से चलती है। (初译待校)
+
+声明：个人学习笔记，不构成法律/税务/医疗建议。

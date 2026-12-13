@@ -110,3 +110,25 @@ California का बिंदु अमान्यकरण, मरम्म�
 声明：个人学习笔记，不构成法律建议。六语对照，西班牙语为学习译稿，韩、越、印三语为初译待校。
 
 Disclaimer: Personal study notes, not legal advice.
+
+## 补译增量（2026-12-13 01:55轮）
+
+### 中文核心摘要
+Apprendi 规则收口：除前科外，凡把刑罚顶过法定最高刑（Apprendi, 530 U.S. 466 (2000)；Blakely 重定义法定最高刑）或抬起强制最低刑（Alleyne, 570 U.S. 99 (2013)）的事实，都是要素、须陪审团排除合理怀疑认定；Erlinger (2024) 把不同场合的前科认定也收进陪审团，谱系 2000–2024 共 24 年。
+
+### English Core Summary
+The Apprendi rule in one line: other than a prior conviction, any fact that raises the penalty above the statutory maximum (Apprendi, 530 U.S. 466 (2000); Blakely's redefinition) or raises a mandatory minimum (Alleyne, 570 U.S. 99 (2013)) is an element for the jury to find beyond a reasonable doubt; Erlinger (2024) also gives the jury the separate-occasions question for priors — a 24-year lineage, 2000–2024.
+
+### Español (初译待校)
+Resumen de Apprendi: salvo antecedentes, todo hecho que eleve la pena sobre el máximo legal (Apprendi, 530 U.S. 466 (2000); la redefinición de Blakely) o eleve un mínimo obligatorio (Alleyne, 570 U.S. 99 (2013)) es un elemento que el jurado debe declarar probado más allá de duda razonable; Erlinger (2024) también da al jurado la cuestión de las ocasiones separadas de los antecedentes: un linaje de 24 años, 2000–2024. (初译待校)
+
+### 한국어 (初译待校)
+Apprendi 요약: 전과를 빼고, 형을 법정 최고형 위로 올리는 사실(Apprendi, 530 U.S. 466(2000), Blakely의 재정의)이나 강제 최저형을 올리는 사실(Alleyne, 570 U.S. 99(2013))은 요소로서 배심원이 합리적 의심 없이 인정해야 합니다. Erlinger(2024)는 전과의 별개 기회 문제도 배심원에게 주었습니다. 2000–2024년, 24년의 계보입니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+Tóm tắt Apprendi: ngoài tiền án, mọi sự kiện nâng hình phạt vượt mức tối đa theo luật (Apprendi, 530 U.S. 466 (2000); định nghĩa lại của Blakely) hoặc nâng mức tối thiểu bắt buộc (Alleyne, 570 U.S. 99 (2013)) đều là yếu tố để bồi thẩm đoàn xác định vượt quá nghi ngờ hợp lý; Erlinger (2024) cũng giao cho bồi thẩm đoàn câu hỏi về các dịp riêng biệt của tiền án — một dòng dài 24 năm, 2000–2024. (初译待校)
+
+### हिन्दी (初译待校)
+Apprendi सारांश: पूर्व दोषसिद्धि को छोड़कर, जो भी तथ्य सज़ा को वैधानिक अधिकतम से ऊपर (Apprendi, 530 U.S. 466 (2000); Blakely की पुनर्परिभाषा) या अनिवार्य न्यूनतम को ऊपर (Alleyne, 570 U.S. 99 (2013)) ले जाए, वह तत्व है जिसे जूरी को उचित संदेह से परे सिद्ध करना होगा; Erlinger (2024) पूर्व अपराधों के अलग-अलग अवसरों का प्रश्न भी जूरी को देता है — 2000–2024, 24 वर्षों की परंपरा। (初译待校)
+
+声明：个人学习笔记，不构成法律/税务/医疗建议。
