@@ -59,3 +59,26 @@ Common law के ऊपर अधिकांश राज्यों ने �
 来源：Armory v. Delamirie (1722) 1 Strange 505；Hannah v. Peel [1945] KB 509；Benjamin v. Lindner Aviation, Inc., 534 N.W.2d 400 (Iowa 1995)；加州《民法典》第 2080、2080.1、2080.2、2080.3 条；加州《刑法典》第 485 条；加州《民事诉讼法典》第 1500 条起。加州条文写入前已先经 leginfo 一手文本核对（2026-11-27）。
 
 声明：个人学习笔记，不构成法律建议。
+
+
+---
+
+## 补译增量（2026-12-13 09:55轮）
+
+### 中文核心摘要（复核增量）
+本篇复核要点：失物先分三类——真丢失（lost）拾得人对除真失主外一切人优先，源头判例 Armory v. Delamirie (1722) 1 Strange 505；放错地方（mislaid）归场所所有人保管，代表判例 Benjamin v. Lindner Aviation, Inc., 534 N.W.2d 400 (Iowa 1995)；抛弃（abandoned）拾得人直接取得。加州坐标：《民法典》第 2080 条课拾得人保管与合理努力寻主义务，第 2080.1 条要求价值 100 美元以上者交警察机关，明知失主而据为己有触《刑法典》第 485 条盗窃线。定性先行，类别错则权利全错。
+
+### English Core Summary
+Review points: found property falls into three categories — truly lost property, where the finder prevails against everyone except the true owner (Armory v. Delamirie (1722) 1 Strange 505); mislaid property, held by the premises owner for the owner's return (Benjamin v. Lindner Aviation, Inc., 534 N.W.2d 400 (Iowa 1995)); and abandoned property, which the finder takes outright. California coordinates: Civil Code § 2080 imposes safekeeping and a duty of reasonable efforts to find the owner; § 2080.1 requires property valued at $100 or more to be turned over to law enforcement; knowingly appropriating lost property is theft under Penal Code § 485. Categorize first — a wrong category voids everything downstream.
+
+### Español (初译待校)
+Puntos de repaso: los bienes hallados se dividen en tres categorías —perdidos de verdad (lost), donde el hallador prevalece frente a todos salvo el dueño verdadero (Armory v. Delamirie (1722) 1 Strange 505); dejados por olvido (mislaid), que custodia el dueño del lugar (Benjamin v. Lindner Aviation, Inc., 534 N.W.2d 400 (Iowa 1995)); y abandonados, que el hallador adquiere directamente—. Coordenadas de California: el § 2080 del Código Civil impone custodia y esfuerzos razonables para hallar al dueño; el § 2080.1 exige entregar a la policía los bienes de 100 dólares o más; apropiarse a sabiendas de un bien perdido es hurto según el § 485 del Código Penal. Primero la calificación: si la categoría es errónea, todo lo demás también. (初译待校)
+
+### 한국어 (初译待校)
+복핵 요점: 습득물은 세 가지로 나뉩니다. 진정 분실물(lost)은 진정한 소유자를 제외한 모든 이에게 습득자가 우선하고(Armory v. Delamirie (1722) 1 Strange 505), 잘못 둔 물건(mislaid)은 장소 소유자가 보관하며(Benjamin v. Lindner Aviation, Inc., 534 N.W.2d 400 (Iowa 1995)), 포기된 물건은 습득자가 곧바로 취득합니다. 캘리포니아 좌표: 민법전 제2080조는 보관과 소유자를 찾기 위한 합리적 노력 의무를, 제2080.1조는 100달러 이상 물건을 경찰에 인도할 것을 요구하고, 소유자를 알면서 자기 것으로 하면 형법전 제485조 절도선이 작동합니다. 정성이 먼저이며, 범주가 틀리면 권리 전체가 틀어집니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+Điểm ôn tập: tài sản nhặt được chia ba loại — thất lạc thật (lost), người nhặt thắng mọi người trừ chủ thật sự (Armory v. Delamirie (1722) 1 Strange 505); để quên (mislaid), do chủ địa điểm giữ hộ (Benjamin v. Lindner Aviation, Inc., 534 N.W.2d 400 (Iowa 1995)); và bị từ bỏ (abandoned), người nhặt lấy hẳn. Tọa độ California: Điều 2080 Bộ luật Dân sự buộc người nhặt phải giữ gìn và nỗ lực hợp lý tìm chủ; Điều 2080.1 yêu cầu nộp cho cảnh sát tài sản trị giá từ 100 đô la trở lên; biết chủ mà chiếm giữ là trộm cắp theo Điều 485 Bộ luật Hình sự. Định tính trước — sai loại thì sai toàn bộ quyền lợi. (初译待校)
+
+### हिन्दी (初译待校)
+पुनरावलोकन बिंदु: पाई गई संपत्ति तीन श्रेणियों में बँटती है — वास्तव में खोई (lost), जहाँ पाने वाला सच्चे मालिक को छोड़ सब पर भारी पड़ता है (Armory v. Delamirie (1722) 1 Strange 505); रखकर भूली गई (mislaid), जिसे स्थान का मालिक रखता है (Benjamin v. Lindner Aviation, Inc., 534 N.W.2d 400 (Iowa 1995)); और परित्यक्त, जिसे पाने वाला सीधे ले लेता है। कैलिफ़ोर्निया निर्देशांक: नागरिक संहिता § 2080 सुरक्षा व मालिक खोजने के उचित प्रयास का कर्तव्य देती है; § 2080.1 के तहत 100 डॉलर या अधिक मूल्य की संपत्ति पुलिस को देनी होती है; मालिक जानते हुए हड़पना दंड संहिता § 485 के तहत चोरी है। पहले श्रेणी तय करें — श्रेणी ग़लत तो सारे अधिकार ग़लत। (初译待校)
