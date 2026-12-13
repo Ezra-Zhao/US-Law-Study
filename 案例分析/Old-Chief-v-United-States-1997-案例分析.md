@@ -109,3 +109,24 @@ California का पड़ाव California साक्ष्य संहि�
 *来源：Old Chief v. United States, 519 U.S. 172 (1997)（Supreme Court of the United States，Souter 大法官执笔，5 比 4）；Federal Rules of Evidence, Rule 403；18 U.S.C. § 922(g)(1)；California Evidence Code § 352。*
 
 *个人学习笔记，不构成法律建议。*
+
+
+## 补译增量（2026-12-12 23:55轮）
+
+### 中文
+核心摘要：Old Chief v. United States, 519 U.S. 172 (1997) 以 5 比 4 裁定：在重罪人持枪案（18 U.S.C. § 922(g)(1)）中，被告提出承认前科重罪人身份、检察官仍坚持提出前罪的名称与性质时，地区法院依 FRE 第 403 条拒绝该证据属于滥用裁量——被告的承认使身份要素获得与前罪细节相当的证明力，而前罪名称带来的不公平偏见明显超过其边际证明价值；判决同时划清边界：一般情形下检察官有权以叙事完整的方式证明案件，403 的让步逻辑主要限于远离案件行为本身的身份类要素。
+
+### English
+Core summary: Old Chief v. United States, 519 U.S. 172 (1997), held 5-4 that in a felon-in-possession case (18 U.S.C. § 922(g)(1)), where the defendant offered to stipulate to felon status, the district court abused its discretion under FRE 403 by admitting the name and nature of the prior offense: the stipulation gave the status element evidentiary value equivalent to the detail, while the unfair prejudice of the prior crime's name substantially outweighed its marginal probative worth. The Court also marked the limit: prosecutors generally retain the right to prove their case with narrative completeness, and the stipulation logic chiefly concerns status elements remote from the charged conduct.
+
+### Español (初译待校)
+Resumen central: Old Chief v. United States, 519 U.S. 172 (1997), resolvió por 5 a 4 que en un caso de delincuente en posesión de arma (18 U.S.C. § 922(g)(1)), cuando el acusado ofreció estipular su condición de delincuente, el tribunal de distrito abusó de su discreción bajo la Regla 403 al admitir el nombre y la naturaleza del delito anterior: la estipulación daba al elemento de condición un valor probatorio equivalente al detalle, mientras el perjuicio injusto del nombre del delito anterior superaba sustancialmente su escaso valor adicional. La Corte también marcó el límite: en general la fiscalía conserva el derecho de probar su caso con integridad narrativa, y la lógica de la estipulación se aplica sobre todo a elementos de condición alejados de la conducta imputada. (初译待校)
+
+### 한국어 (初译待校)
+핵심 요약: Old Chief v. United States, 519 U.S. 172 (1997)는 5대 4로, 중죄인 총기 소지 사건(18 U.S.C. § 922(g)(1))에서 피고인이 중죄인 신분을 인정하겠다고 제안했는데도 검사가 전과 범죄의 명칭과 성격을 제출하고 법원이 FRE 제403조 하에 이를 받아들인 것은 재량 남용이라고 판시했습니다. 인정이 신분 요소에 세부 내용과 동등한 증명력을 주는 반면, 전과 명칭의 불공평한 편견은 그 한계적 증명 가치를 현저히 초과한다는 것입니다. 동시에 법원은 경계도 그었습니다: 일반적으로 검사는 서사의 완결성을 갖춰 사건을 증명할 권리가 있고, 인정 논리는 주로 기소 행위 자체와 떨어진 신분 요소에 적용됩니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+Tóm tắt cốt lõi: Old Chief v. United States, 519 U.S. 172 (1997), phán quyết 5-4 rằng trong vụ người có tiền án sở hữu súng (18 U.S.C. § 922(g)(1)), khi bị cáo đề nghị thừa nhận tình trạng có tiền án, việc tòa sơ thẩm theo Quy tắc 403 vẫn chấp nhận tên và tính chất của tội trước là lạm dụng quyền tùy nghi: sự thừa nhận cho yếu tố tình trạng giá trị chứng minh ngang với chi tiết, trong khi thành kiến bất công từ tên tội trước vượt xa giá trị chứng minh bổ sung ít ỏi của nó. Tòa cũng vạch ranh giới: nói chung bên công tố vẫn có quyền chứng minh vụ án với tính trọn vẹn của câu chuyện, và logic thừa nhận chủ yếu áp dụng cho các yếu tố tình trạng xa rời hành vi bị buộc tội. (初译待校)
+
+### हिन्दी (初译待校)
+मुख्य सार: Old Chief v. United States, 519 U.S. 172 (1997) ने 5-4 से तय किया कि अपराधी द्वारा हथियार रखने के मामले (18 U.S.C. § 922(g)(1)) में, जहाँ प्रतिवादी ने अपराधी-दर्जा स्वीकार करने का प्रस्ताव दिया था, जिला अदालत का FRE 403 के तहत पिछले अपराध का नाम व प्रकृति स्वीकार करना विवेक का दुरुपयोग था: स्वीकृति दर्जा-तत्व को विवरण के बराबर प्रमाण-मूल्य देती थी, जबकि पिछले अपराध के नाम का अनुचित पूर्वाग्रह उसके सीमांत प्रमाण-मूल्य से कहीं अधिक था। न्यायालय ने सीमा भी खींची: सामान्यतः अभियोजन को कथा की पूर्णता के साथ अपना मामला साबित करने का अधिकार रहता है, और स्वीकृति का तर्क मुख्यतः आरोपित आचरण से दूर के दर्जा-तत्वों पर लागू होता है। (初译待校)
