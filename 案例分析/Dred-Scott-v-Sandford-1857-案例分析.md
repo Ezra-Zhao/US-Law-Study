@@ -96,3 +96,26 @@ Phán quyết định «chấm dứt» tranh cãi về nô lệ nhưng lại th�
 ---
 
 > 个人学习笔记，不构成法律建议。判例：Dred Scott v. Sandford, 60 U.S. (19 How.) 393 (1857)；Scott v. Emerson, 15 Mo. 576 (1852)；Strader v. Graham, 51 U.S. 82 (1851)。修正案：U.S. Const. amend. XIII (1865)、amend. XIV § 1 (1868)。后四语（西／韩／越／印）为初译待校。
+
+
+---
+
+## 补译增量（2026-12-13 13:55轮）
+
+### 中文（核心摘要）
+Dred Scott v. Sandford, 60 U.S. (19 How.) 393 (1857)：Taney 首席法官执笔的 7 比 2 多数意见认定非洲裔不是宪法意义上的公民、Scott 无多元管辖起诉资格，却又继续判实体，宣布《密苏里妥协》的领地禁奴条款超越国会权力并违反第五修正案正当程序。该判决后被内战及第十三修正案（1865，废奴）与第十四修正案第 1 条（1868，出生公民权）逐项推翻，是「法院在无管辖权时越界判实体」的反面教材。
+
+### English (core summary)
+Dred Scott v. Sandford, 60 U.S. (19 How.) 393 (1857): Chief Justice Taney's 7–2 majority held that people of African descent were not citizens within the meaning of the Constitution and that Scott therefore could not sue in diversity — yet went on to reach the merits, striking down the Missouri Compromise's territorial ban on slavery as beyond Congress's power and a violation of Fifth Amendment due process. The decision was undone piece by piece by the Civil War, the Thirteenth Amendment (1865, abolishing slavery), and Section 1 of the Fourteenth Amendment (1868, birthright citizenship), and remains the canonical warning against a court deciding merits it had no jurisdiction to reach.
+
+### Español (初译待校)
+Dred Scott v. Sandford, 60 U.S. (19 How.) 393 (1857): la mayoría de 7 a 2, redactada por el presidente Taney, sostuvo que las personas de ascendencia africana no eran ciudadanos en el sentido de la Constitución y que Scott no podía demandar por diversidad, pero aun así entró al fondo y anuló la prohibición territorial de la esclavitud del Compromiso de Misuri por exceder el poder del Congreso y violar el debido proceso de la Quinta Enmienda. El fallo fue deshecho pieza a pieza por la Guerra Civil, la Decimotercera Enmienda (1865, abolición de la esclavitud) y la sección 1 de la Decimocuarta Enmienda (1868, ciudadanía por nacimiento), y sigue siendo la advertencia clásica contra un tribunal que decide el fondo sin tener jurisdicción.
+
+### 한국어 (초역 대기/初译待校)
+Dred Scott v. Sandford, 60 U.S. (19 How.) 393 (1857): Taney 대법원장이 쓴 7 대 2 다수 의견은 아프리카계 사람이 헌법상 시민이 아니어서 Scott에게 다양성 관할 소송 자격이 없다고 하면서도 본안으로 들어가, 《미주리 타협》의 준주 노예제 금지 조항이 의회의 권한을 넘고 수정헌법 제5조 적법절차를 위반한다고 선언했습니다. 이 판결은 남북전쟁과 제13차 수정헌법(1865, 노예제 폐지), 제14차 수정헌법 제1조(1868, 출생 시민권)에 의해 조목조목 무효가 되었으며, 관할권이 없는 법원이 본안을 판단하는 것에 대한 대표적 반면교사입니다.
+
+### Tiếng Việt (初译待校)
+Dred Scott v. Sandford, 60 U.S. (19 How.) 393 (1857): ý kiến đa số 7–2 do Chánh án Taney chấp bút cho rằng người gốc Phi không phải công dân theo nghĩa của Hiến pháp và Scott không có quyền kiện theo đa dạng công dân, nhưng vẫn đi vào nội dung, tuyên bố điều khoản cấm nô lệ ở lãnh thổ của Thỏa hiệp Missouri vượt quá quyền của Quốc hội và vi phạm trình tự hợp lệ của Tu chính án thứ năm. Phán quyết bị tháo gỡ từng phần bởi Nội chiến, Tu chính án thứ mười ba (1865, bãi bỏ nô lệ) và Mục 1 của Tu chính án thứ mười bốn (1868, quyền công dân theo nơi sinh), và vẫn là lời cảnh báo kinh điển về việc tòa án quyết định nội dung khi không có thẩm quyền.
+
+### हिन्दी (初译待校)
+Dred Scott v. Sandford, 60 U.S. (19 How.) 393 (1857): मुख्य न्यायाधीश Taney द्वारा लिखित 7–2 बहुमत राय ने कहा कि अफ़्रीकी वंश के लोग संविधान के अर्थ में नागरिक नहीं थे और Scott विविधता के आधार पर वाद नहीं कर सकते थे, फिर भी वह गुण-दोष में गई और मिसौरी समझौते के क्षेत्रीय दासप्रथा-प्रतिबंध को कांग्रेस की शक्ति से बाहर और पाँचवें संशोधन की यथोचित प्रक्रिया का उल्लंघन घोषित कर दिया। यह निर्णय गृहयुद्ध, तेरहवें संशोधन (1865, दासप्रथा उन्मूलन) और चौदहवें संशोधन की धारा 1 (1868, जन्मसिद्ध नागरिकता) द्वारा बिंदु-दर-बिंदु समाप्त कर दिया गया, और यह उस न्यायालय के विरुद्ध मानक चेतावनी बना हुआ है जो क्षेत्राधिकार के बिना गुण-दोष तय करता है।

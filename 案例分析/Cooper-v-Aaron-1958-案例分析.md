@@ -61,3 +61,26 @@ Lập luận chỉ có ba bước, mỗi bước đứng trên bước trước.
 तर्क केवल तीन चरणों का है, हर चरण पिछले पर खड़ा है। पहला, अनुच्छेद VI संविधान को «देश का सर्वोच्च कानून» कहता है और तीनों प्रकार के राज्य अधिकारी — विधायी, कार्यपालिका, न्यायिक — उसका समर्थन करने की शपथ लेते हैं। दूसरा, Marbury पद तय करता है: 1803 से यह स्थिर सिद्धांत है कि «संघीय न्यायपालिका संविधान के कानून की व्याख्या में सर्वोच्च है», और न्यायालय ने ज़ोर दिया कि यह सिद्धांत «हमारी संवैधानिक व्यवस्था की स्थायी और अनिवार्य विशेषता के रूप में सम्मानित» रहा है, इस मामले के लिए गढ़ा नहीं गया। तीसरा, Brown पर उतरना: चूँकि Brown सर्वोच्च न्यायालय की चौदहवें संशोधन की व्याख्या है, उसे सर्वोच्च कानून का दर्जा मिलता है, और अपनी प्रतिद्वंद्वी व्याख्या के बल पर पालन से इनकार करने वाले Arkansas अधिकारी संविधान से ही «युद्ध» कर रहे हैं, अपनी शपथ के विरुद्ध — «कोई राज्य विधायक, कार्यपालिका या न्यायिक अधिकारी संविधान का समर्थन करने की अपनी प्रतिज्ञा तोड़े बिना संविधान से युद्ध नहीं कर सकता»। सीमाएँ भी स्पष्ट करें: Cooper न्यायालय की हर उक्ति को संविधान नहीं बनाता; यह मामलों में दी गई संवैधानिक व्याख्याओं की शक्ति को स्थिर करता है। विभागवाद बौद्धिक इतिहास से मिटा नहीं — Dred Scott पर Lincoln का रुख़ उस बहस का आरंभ-बिंदु बना रहता है — किंतु अधिकारियों की खुली अवज्ञा के कानूनी आधार के रूप में Cooper के बाद द्वार बंद हो गया। बाद के दो निर्देशांक: यह मामला न्यायिक सर्वोच्चता का मानक उद्धरण बन गया, और Brown II, 349 U.S. 294 (1955) के साथ पढ़ने पर ही पूर्ण होता है — Brown II की «पूरी विचारशील गति» ने क्रियान्वयन की रफ़्तार तय की, जबकि Cooper ने फ़र्श तय किया: सामुदायिक शत्रुता देरी का उचित कारण नहीं है, और किसी व्याख्या से असहमति तो बिल्कुल नहीं।
 
 > 声明：个人学习笔记，不构成法律建议。／ Disclaimer: personal study notes, not legal advice.
+
+
+---
+
+## 补译增量（2026-12-13 13:55轮）
+
+### 中文（核心摘要）
+Cooper v. Aaron, 358 U.S. 1 (1958)：最高法院一致裁定（九位法官逐一签名）阿肯色州官员必须服从 Brown v. Board of Education, 347 U.S. 483 (1954) 的宪法解释，不得以自己的不同解释拒不执行；小石城学区以社区敌意为由推迟融合两年半的申请也不成立。推理三件套：宪法第六条最高法地位＋Marbury 以来的司法阐释至上＋州官员的拥护宪法宣誓。
+
+### English (core summary)
+Cooper v. Aaron, 358 U.S. 1 (1958): the Supreme Court held unanimously — in an opinion individually signed by all nine Justices — that Arkansas officials were bound by Brown v. Board of Education, 347 U.S. 483 (1954), and could not refuse compliance on the strength of their own rival reading of the Constitution; the Little Rock district's bid to postpone desegregation for two and a half years on grounds of community hostility also failed. The reasoning rests on Article VI supremacy, the federal judiciary's supremacy in constitutional exposition since Marbury, and state officers' oath to support the Constitution.
+
+### Español (初译待校)
+Cooper v. Aaron, 358 U.S. 1 (1958): el Tribunal Supremo resolvió por unanimidad —con una opinión firmada individualmente por los nueve jueces— que los funcionarios de Arkansas estaban obligados por Brown v. Board of Education, 347 U.S. 483 (1954), y no podían negarse a cumplir alegando su propia interpretación de la Constitución; tampoco prosperó el intento del distrito de Little Rock de posponer la desegregación dos años y medio por la hostilidad comunitaria. El razonamiento combina la supremacía del Artículo VI, la primacía judicial en la exposición constitucional desde Marbury y el juramento de los funcionarios estatales de sostener la Constitución.
+
+### 한국어 (초역 대기/初译待校)
+Cooper v. Aaron, 358 U.S. 1 (1958): 대법원은 아홉 명의 대법관 전원이 각자 서명한 의견으로 만장일치 판결을 내려, 아칸소주 공무원이 Brown v. Board of Education, 347 U.S. 483 (1954)에 구속되며 자기 헌법 해석을 내세워 집행을 거부할 수 없다고 했습니다. 지역사회의 적대감을 이유로 통합을 2년 반 미루려던 리틀록 학군의 신청도 받아들여지지 않았습니다. 논거는 제6조의 최고법 지위, Marbury 이래 헌법 해석에서 연방 사법부의 우위, 그리고 주 공무원의 헌법 지지 서약 세 가지입니다.
+
+### Tiếng Việt (初译待校)
+Cooper v. Aaron, 358 U.S. 1 (1958): Tòa Tối cao phán quyết nhất trí — với bản ý kiến được cả chín thẩm phán ký tên riêng — rằng quan chức Arkansas bị ràng buộc bởi Brown v. Board of Education, 347 U.S. 483 (1954), và không thể từ chối tuân thủ dựa trên cách hiểu Hiến pháp của riêng họ; yêu cầu của học khu Little Rock xin hoãn xóa bỏ phân tách hai năm rưỡi vì thù địch cộng đồng cũng không thành. Lập luận gồm ba phần: vị thế luật tối cao của Điều VI, quyền tối thượng của tư pháp liên bang trong giải thích hiến pháp kể từ Marbury, và lời thề ủng hộ Hiến pháp của quan chức bang.
+
+### हिन्दी (初译待校)
+Cooper v. Aaron, 358 U.S. 1 (1958): सर्वोच्च न्यायालय ने सर्वसम्मति से — नौ के नौ न्यायाधीशों द्वारा अलग-अलग हस्ताक्षरित राय में — कहा कि Arkansas के अधिकारी Brown v. Board of Education, 347 U.S. 483 (1954) से बाध्य थे और संविधान की अपनी व्याख्या के बल पर पालन से इनकार नहीं कर सकते थे; सामुदायिक शत्रुता के आधार पर एकीकरण को ढाई वर्ष टालने का Little Rock ज़िले का प्रयास भी असफल रहा। तर्क तीन आधारों पर है: अनुच्छेद VI की सर्वोच्चता, Marbury के बाद से संवैधानिक व्याख्या में संघीय न्यायपालिका की प्रधानता, और राज्य अधिकारियों की संविधान-समर्थन की शपथ।
