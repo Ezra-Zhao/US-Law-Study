@@ -290,3 +290,32 @@ Repaso de los errores más caros: (1) la regla de 120 horas es el § 2-104 del U
 ## 免责声明
 
 本仓库为个人学习笔记，不构成法律建议（personal study notes only, not legal advice）。具体个案请咨询有执业资格的律师。
+
+---
+
+## 补译增量（2026-12-12 18:55轮）
+
+### 中文摘要
+
+本篇的核心是 UPC 无遗嘱继承的分档顺序：配偶先按 § 2-102 分档取份额，继承人须比被继承人多活 120 小时（§ 2-104），后裔内部按每一代人头均分（§ 2-106）。加州对照在遗嘱认证法典第 6401 至 6403 条，共同财产全归配偶、个人财产按二分之一或三分之一分配。记住「先分配偶、再排顺位、120 小时是硬门」这三句，全篇骨架就立住了。
+
+### English Summary
+
+The core of this article is the tiered order of UPC intestacy: the spouse takes first under a tiered share in section 2-102, an heir must survive the decedent by 120 hours under section 2-104, and descendants take per capita at each generation under section 2-106. The California counterpart sits in Probate Code sections 6401 to 6403, where community property passes entirely to the spouse and separate property is divided at one-half or one-third. Hold on to three lines — spouse first, then the order of takers, and 120 hours as a hard gate — and the whole structure stands.
+
+### Español（初译待校）
+
+El núcleo de este artículo es el orden escalonado de la sucesión intestada del UPC: el cónyuge toma primero según la cuota por niveles del § 2-102, el heredero debe sobrevivir al causante por 120 horas según el § 2-104, y los descendientes reciben per cápita en cada generación según el § 2-106. La contrapartida californiana está en los §§ 6401 a 6403 del Probate Code, donde el bien común pasa entero al cónyuge y el privativo se divide en un medio o un tercio. Retenga tres ideas: primero el cónyuge, después el orden de llamamientos, y las 120 horas como puerta dura.（初译待校）
+
+### 한국어（初译待校）
+
+이 글의 핵심은 UPC 무유언 상속의 단계적 순서입니다. 배우자가 § 2-102의 단계별 몫으로 먼저 가져가고, 상속인은 § 2-104에 따라 피상속인보다 120시간 더 생존해야 하며, 후손은 § 2-106에 따라 세대별 균분으로 받습니다. 캘리포니아 대응 규정은 Probate Code §§ 6401–6403에 있으며, 공동재산은 전부 배우자에게 가고 개인재산은 2분의 1 또는 3분의 1로 나뉩니다. 「배우자 먼저, 다음 순위, 120시간은 단단한 문」이라는 세 줄을 잡으면 전체 구조가 섭니다.（初译待校）
+
+### Tiếng Việt（初译待校）
+
+Cốt lõi của bài này là thứ tự phân bậc trong thừa kế không di chúc của UPC: người phối ngẫu nhận trước theo phần phân bậc tại Điều 2-102, người thừa kế phải sống lâu hơn người chết 120 giờ theo Điều 2-104, và hậu duệ nhận chia đều theo từng thế hệ theo Điều 2-106. Đối chiếu California nằm ở các Điều 6401 đến 6403 của Probate Code, nơi tài sản chung thuộc trọn về phối ngẫu và tài sản riêng được chia một phần hai hoặc một phần ba. Nắm ba ý — phối ngẫu trước, rồi đến thứ tự người nhận, và 120 giờ là cánh cổng cứng — là nắm được toàn bộ khung.（初译待校）
+
+### हिन्दी（初译待校）
+
+इस लेख का सार UPC की वसीयत-रहित उत्तराधिकार व्यवस्था का चरणबद्ध क्रम है: पति-पत्नी पहले धारा 2-102 के चरणबद्ध हिस्से से लेता है, उत्तराधिकारी को धारा 2-104 के तहत मृतक से 120 घंटे अधिक जीना होता है, और वंशज धारा 2-106 के तहत प्रत्येक पीढ़ी में प्रति-व्यक्ति समान भाग लेते हैं। California का प्रतिरूप Probate Code धारा 6401 से 6403 में है, जहाँ सामुदायिक संपत्ति पूरी तरह पति-पत्नी को जाती है और पृथक संपत्ति आधी या एक-तिहाई बँटती है। तीन पंक्तियाँ पकड़ें — पहले पति-पत्नी, फिर लेने वालों का क्रम, और 120 घंटे एक कठोर द्वार — और पूरा ढाँचा खड़ा हो जाता है।（初译待校）
+
