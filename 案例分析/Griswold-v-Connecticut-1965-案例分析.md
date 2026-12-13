@@ -144,3 +144,19 @@ Kho lưu trữ này chỉ chứa ghi chép học tập cá nhân và không cấ
 यह भंडार केवल व्यक्तिगत अध्ययन नोटों के लिए है और कानूनी सलाह नहीं है। निजता और गर्भनिरोध से जुड़े अधिकारों का दायरा संघीय और राज्य नज़ीरों की प्रगति के साथ बदल सकता है; आधिकारिक पाठों और लाइसेंसधारी वकील की राय लें। प्रारंभिक अनुवाद के रूप में चिह्नित भाग समीक्षा के अधीन हैं।
 
 > 补译注记（2026-11-09 07:55 轮）：韩／越／印三语各补 2 项细节增量至与中文主文对齐——第二节票型与意见阵容整链（7 比 2、Douglas 执笔与各份意见的加入关系）、第四节加州衔接整链（1972 年修宪把 privacy 明文写入 art. I, § 1、Hill 确认州宪法隐私权约束私人主体、联邦与州两条引用线分工）；增量只取中文主文已有事实、不新增事实，纯增量原段未删。
+
+## 补译增量（2026-12-12 16:55轮）
+
+**中文：** Griswold v. Connecticut, 381 U.S. 479 (1965) 以 7 比 2（Douglas 执笔）撤销定罪：康涅狄格州 1879 年禁令（§ 53-32）连同从犯条款 § 54-196 罚提供避孕建议者，Griswold 与 Buxton 各被罚 100 美元。法院认定婚姻隐私位于权利法案保障的半影（penumbras）之内，州不得把已婚夫妇使用避孕药具入罪。
+
+**English:** In Griswold v. Connecticut, 381 U.S. 479 (1965), the Supreme Court held 7–2 (Douglas, J.) that Connecticut's 1879 ban (§ 53-32), applied through the accessory statute § 54-196 to advisers fined $100 each, was unconstitutional. Marital privacy lies within the penumbras of the Bill of Rights, so the State may not criminalize married couples' use of contraceptives.
+
+**Español:** En Griswold v. Connecticut, 381 U.S. 479 (1965), la Corte Suprema decidió por 7 a 2 (opinión de Douglas) que la prohibición de Connecticut de 1879 (§ 53-32), aplicada mediante la norma de complicidad § 54-196 a quienes aconsejaban —multados con 100 dólares cada uno—, era inconstitucional. La privacidad matrimonial se halla en las penumbras de la Carta de Derechos, por lo que el Estado no puede criminalizar el uso de anticonceptivos por parejas casadas.
+
+**한국어（初译待校）:** Griswold v. Connecticut, 381 U.S. 479 (1965)에서 연방대법원은 7대 2(Douglas 대법관 작성)로, 조언자에게까지 § 54-196 공범 조항을 적용한 코네티컷주의 1879년 금지법(§ 53-32)은 위헌이라고 판결했습니다. 부부의 사생활은 권리장전의 반영(penumbras) 안에 있어, 주는 기혼 부부의 피임 사용을 범죄로 만들 수 없습니다.
+
+**Tiếng Việt（初译待校）:** Trong Griswold v. Connecticut, 381 U.S. 479 (1965), Tòa án Tối cao phán quyết 7–2 (thẩm phán Douglas viết ý kiến) rằng lệnh cấm năm 1879 của Connecticut (§ 53-32), áp dụng qua điều khoản đồng phạm § 54-196 đối với người tư vấn — mỗi người bị phạt 100 đô la — là vi hiến. Quyền riêng tư hôn nhân nằm trong vùng penumbras của Tuyên ngôn Nhân quyền, nên tiểu bang không thể hình sự hóa việc vợ chồng sử dụng biện pháp tránh thai.
+
+**हिन्दी（初译待校）:** Griswold v. Connecticut, 381 U.S. 479 (1965) में सर्वोच्च न्यायालय ने 7–2 से (Douglas, J.) कहा कि Connecticut का 1879 का प्रतिबंध (§ 53-32), जिसे § 54-196 सहायक-उपबंध द्वारा सलाह देने वालों पर — प्रत्येक पर 100 डॉलर जुर्माना — लागू किया गया था, असंवैधानिक है। वैवाहिक निजता अधिकार-पत्र की penumbras के भीतर है, इसलिए राज्य विवाहित दंपतियों के गर्भनिरोधक उपयोग को अपराध नहीं बना सकता।
+
+*声明：个人学习笔记，不构成法律建议。*
