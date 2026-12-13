@@ -310,3 +310,28 @@ Sullivan ने केवल सार्वजनिक अधिकारी �
 本篇为个人学习笔记，不构成法律建议。具体案件请咨询有执业资格的律师。
 
 This article is a personal study note and does not constitute legal advice. / Este artículo es una nota personal de estudio y no constituye asesoría legal. La versión en español es una traducción de estudio, pendiente de revisión por un hablante nativo.
+
+
+---
+
+## 补译增量（2026-12-13 04:55轮）
+
+### 中文核心摘要
+New York Times Co. v. Sullivan, 376 U.S. 254 (1964)，美国联邦最高法院，Brennan 法官执笔。1960 年《纽约时报》刊登民权募款广告「倾听他们正在升起的声音」，未点名任何官员；蒙哥马利市警察局长 Sullivan 以广告中数处小错为由在阿拉巴马州法院赢得 50 万美元诽谤赔偿（州法下官员无须证明实际损害、报社须自证真实）。最高法院全员一致推翻：宪法要求公职官员就其公务行为的诽谤性虚假陈述索赔时，必须证明被告有「实际恶意」（actual malice）——即明知虚假或轻率漠视真假；批评政府的言论须有「呼吸空间」。此案后规则扩及公众人物，私人原告一侧则由 Gertz v. Robert Welch, Inc., 418 U.S. 323 (1974) 另设过错与损害框架。
+
+### English Core Summary
+New York Times Co. v. Sullivan, 376 U.S. 254 (1964), U.S. Supreme Court, Brennan, J., unanimous. In 1960 the Times ran the civil-rights fundraising advertisement 'Heed Their Rising Voices,' which named no official; Montgomery police commissioner Sullivan won a $500,000 libel verdict in Alabama on minor errors in the ad (under state law an official needed no proof of actual injury and the paper had to prove truth). The Supreme Court reversed unanimously: the Constitution requires a public official suing over a defamatory falsehood about official conduct to prove 'actual malice' — knowledge of falsity or reckless disregard of truth — because debate on public issues needs 'breathing space.' The rule later extended to public figures, while Gertz v. Robert Welch, Inc., 418 U.S. 323 (1974) built a separate fault-and-damages framework for private plaintiffs.
+
+### Español (初译待校)
+New York Times Co. v. Sullivan, 376 U.S. 254 (1964), Tribunal Supremo de EE. UU., opinión de Brennan, unánime. En 1960 el Times publicó el anuncio de recaudación por los derechos civiles «Heed Their Rising Voices», que no nombraba a ningún funcionario; el comisario de policía de Montgomery, Sullivan, ganó un veredicto de 500.000 dólares por difamación en Alabama apoyándose en errores menores del anuncio (bajo la ley estatal el funcionario no necesitaba probar daño real y el periódico debía probar la verdad). El Tribunal Supremo revocó por unanimidad: la Constitución exige que el funcionario público que demanda por una falsedad difamatoria sobre su conducta oficial pruebe «malicia real» (actual malice) —conocimiento de la falsedad o desprecio temerario por la verdad—, porque el debate público necesita «espacio para respirar». La regla se extendió luego a las figuras públicas, mientras Gertz v. Robert Welch, Inc., 418 U.S. 323 (1974) construyó un marco separado de culpa y daños para demandantes privados. (初译待校)
+
+### 한국어 (初译待校)
+New York Times Co. v. Sullivan, 376 U.S. 254 (1964), 미국 연방대법원, Brennan 대법관 집필, 만장일치. 1960년 뉴욕타임스는 어떤 공무원도 지명하지 않은 민권 모금 광고 'Heed Their Rising Voices'를 실었고, 몽고메리 경찰국장 Sullivan은 광고의 사소한 오류를 근거로 앨라배마에서 50만 달러 명예훼손 평결을 얻었습니다(주법상 공무원은 실제 손해를 증명할 필요가 없고 신문이 진실을 입증해야 했습니다). 대법원은 만장일치로 뒤집었습니다. 공무원이 공적 행위에 관한 명예훼손적 허위 진술로 소송하려면 '실제 악의'(actual malice) — 허위임을 알았거나 진위에 대한 무모한 무관심 — 를 증명해야 하며, 공공 쟁점에 대한 토론에는 '호흡 공간'이 필요하다는 것입니다. 이 규칙은 이후 공적 인물로 확장됐고, 사인 원고 측에서는 Gertz v. Robert Welch, Inc., 418 U.S. 323 (1974)가 별도의 과실·손해 틀을 세웠습니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+New York Times Co. v. Sullivan, 376 U.S. 254 (1964), Tòa Tối cao Hoa Kỳ, Thẩm phán Brennan viết, nhất trí. Năm 1960, tờ Times đăng quảng cáo gây quỹ dân quyền 'Heed Their Rising Voices' không nêu tên quan chức nào; ủy viên cảnh sát Montgomery là Sullivan thắng kiện phỉ báng 500.000 đô tại Alabama dựa trên vài lỗi nhỏ trong quảng cáo (theo luật bang, quan chức không cần chứng minh thiệt hại thực tế và tờ báo phải chứng minh sự thật). Tòa Tối cao nhất trí đảo ngược: Hiến pháp yêu cầu quan chức công quyền kiện về phát biểu sai sự thật mang tính phỉ báng liên quan đến công vụ phải chứng minh 'ác ý thực sự' (actual malice) — biết là sai hoặc coi thường sự thật một cách liều lĩnh — vì tranh luận về vấn đề công cộng cần 'không gian để thở'. Quy tắc này sau đó mở rộng sang nhân vật công chúng, còn Gertz v. Robert Welch, Inc., 418 U.S. 323 (1974) xây một khung lỗi và thiệt hại riêng cho nguyên đơn tư nhân. (初译待校)
+
+### हिन्दी (初译待校)
+New York Times Co. v. Sullivan, 376 U.S. 254 (1964), अमेरिकी सुप्रीम कोर्ट, न्यायमूर्ति Brennan, सर्वसम्मत। 1960 में Times ने नागरिक-अधिकार धन-संग्रह विज्ञापन 'Heed Their Rising Voices' छापा, जिसमें किसी अधिकारी का नाम नहीं था; मोंटगोमरी पुलिस आयुक्त Sullivan ने विज्ञापन की छोटी त्रुटियों पर अलबामा में 500,000 डॉलर का मानहानि-निर्णय जीत लिया (राज्य कानून में अधिकारी को वास्तविक क्षति सिद्ध नहीं करनी थी और अख़बार को सत्य सिद्ध करना था)। सुप्रीम कोर्ट ने सर्वसम्मति से पलट दिया: संविधान माँग करता है कि सरकारी आचरण पर मानहानिकारक असत्य कथन के लिए मुकदमा करने वाला लोक अधिकारी 'वास्तविक दुर्भावना' (actual malice) — असत्य का ज्ञान या सत्य के प्रति लापरवाह उपेक्षा — सिद्ध करे, क्योंकि सार्वजनिक मुद्दों पर बहस को 'साँस लेने की जगह' चाहिए। यह नियम बाद में सार्वजनिक हस्तियों तक फैला, जबकि Gertz v. Robert Welch, Inc., 418 U.S. 323 (1974) ने निजी वादियों के लिए अलग दोष-व-क्षति ढाँचा बनाया। (初译待校)
+
+声明：个人学习笔记，不构成法律建议。 Personal study notes, not legal advice.
