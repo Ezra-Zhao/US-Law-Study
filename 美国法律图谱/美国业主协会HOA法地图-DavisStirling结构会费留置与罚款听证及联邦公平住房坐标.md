@@ -73,3 +73,29 @@ Tuyên bố: ghi chú học tập cá nhân, không phải tư vấn chuyên mô
 मानचित्र का धन-अक्ष दो रेखाओं में है। मूल्यांकन रेखा: नियमित व विशेष मूल्यांकन संघ की जीवनरेखा हैं, और बकाया माँग, ग्रहणाधिकार व नीलामी का पूरा रास्ता चल सकता है (कैलिफ़ोर्निया में नागरिक संहिता § 5650, 5660 व 5700; टेक्सास संपत्ति संहिता § 209.0091 की न्यायिक नीलामी-अपेक्षा जैसे अंतर-राज्य अंतर राज्य-दर-राज्य जाँचने होंगे)। जुर्माना रेखा: अनुशासनात्मक जुर्माने कई राज्यों में जानबूझकर मूल्यांकन से अलग रखे गए हैं — कैलिफ़ोर्निया § 5725 जुर्मानों को ग्रहणाधिकार बनने से रोकती है और § 5855 जुर्माने से पहले सुनवाई माँगती है। प्रक्रियात्मक अक्ष पर बैठकों व अभिलेखों के पारदर्शिता-नियम जुड़ते हैं (कैलिफ़ोर्निया खुली बैठक विधि § 4900 आदि और अभिलेख-निरीक्षण § 5200 आदि)। संघीय परत केवल तीन बिंदु तय करती है: निष्पक्ष आवास अधिनियम § 3604 (भेदभाव व उचित सुविधा), FDCPA (जब तीसरा पक्ष वसूले), और दिवाला संहिता का स्वचालित स्थगन (स्वामी के दिवाला दाख़िल करने पर ग्रहणाधिकार-प्रवर्तन जम जाता है)। कैलिफ़ोर्निया में एक वाक्य में: Davis-Stirling प्रक्रिया अपनाएँ, धन की दो रेखाएँ अलग रखें, और भेदभाव के मुद्दे संघीय मार्ग पर भेजें। (初译待校)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं, पेशेवर सलाह नहीं। (初译待校)
+
+## 补译增量（2026-12-12 21:55轮）
+
+### 中文核心摘要
+
+本篇核心：加州业主协会受 Davis-Stirling 法（《民法典》第 4000 条起）规制：会费与特别摊派有上限与表决门，罚款前须按第 5855 条听证，留置与止赎受第 5700 条起程序约束，业主可按第 5200 条起查阅记录，争议先走第 5900 条起的内部争议解决与 ADR。联邦层《公平住房法》约束歧视与合理便利。记住顺序：先程序、后实体——程序瑕疵常是业主最强的抗辩。
+
+### English Core Summary
+
+Core: California HOAs are governed by the Davis-Stirling Act (Civil Code § 4000 et seq.): assessments and special assessments have caps and voting gates, fines require a § 5855 hearing first, lien and foreclosure follow § 5700 et seq., owners may inspect records under § 5200 et seq., and disputes start with internal dispute resolution and ADR under § 5900 et seq. Federal Fair Housing law overlays discrimination and reasonable-accommodation duties. Sequence matters: procedure first, merits second—procedural defects are often the owner's strongest defense.
+
+### Español（初译待校）
+
+En California las HOA se rigen por la Ley Davis-Stirling (Código Civil § 4000 y siguientes): cuotas con límites y votación, audiencia previa a multas (§ 5855), gravamen y ejecución según § 5700 y siguientes, inspección de registros (§ 5200) y resolución interna de disputas (§ 5900). Primero el procedimiento, luego el fondo.
+
+### 한국어（初译待校）
+
+캘리포니아 HOA는 Davis-Stirling법(민법 §4000 이하)의 규율을 받습니다: 회비 상한과 표결, 벌금 전 §5855 청문, §5700 이하의 유치권·압류, §5200 기록 열람, §5900 내부 분쟁 해결. 순서는 절차가 먼저, 실체가 다음입니다.
+
+### Tiếng Việt（初译待校）
+
+Tại California, HOA chịu Đạo luật Davis-Stirling (Bộ luật Dân sự §4000 trở đi): phí có trần và biểu quyết, điều trần trước khi phạt (§5855), quyền lưu giữ và tịch thu theo §5700 trở đi, xem hồ sơ (§5200) và giải quyết tranh chấp nội bộ (§5900). Trước thủ tục, sau nội dung.
+
+### हिन्दी（初译待校）
+
+कैलिफ़ोर्निया में HOA Davis-Stirling अधिनियम (सिविल कोड §4000) से शासित हैं: शुल्क पर सीमा व मतदान, जुर्माने से पहले §5855 सुनवाई, §5700 से ग्रहणाधिकार व फ़ोरक्लोज़र, §5200 रिकॉर्ड निरीक्षण और §5900 आंतरिक विवाद समाधान। पहले प्रक्रिया, फिर सार।
