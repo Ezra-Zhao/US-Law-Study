@@ -153,3 +153,23 @@ Plessy के बाद लगभग छह दशकों तक "अलग �
 *Bài viết này là ghi chú học tập cá nhân, không phải tư vấn pháp lý. Với trường hợp cụ thể, hãy tham khảo luật sư có giấy phép và căn cứ vào văn bản chính thức. (bản dịch sơ bộ·待校)*
 
 *यह लेख व्यक्तिगत अध्ययन नोट है और कानूनी सलाह नहीं है। विशिष्ट मामले के लिए लाइसेंसधारी वकील से परामर्श करें और आधिकारिक पाठों को ही आधार मानें। (प्रारंभिक अनुवाद·待校)*
+
+## 补译增量（2026-12-13 02:55轮）
+
+### 中文
+核心摘要：路易斯安那州 1890 年《分车法》要求铁路提供「平等但分开」的车厢，串错车厢可处 25 美元罚款或 20 天监禁；最高法院在 Plessy v. Ferguson, 163 U.S. 537 (1896) 以 7 比 1（Brown 执笔、Brewer 未参与）维持该法，认定第十四修正案只保障法律与政治平等、不保障「社会平等」，设施平等即可。Harlan 独自异议，主张宪法色盲、不容忍公民间等级；1954 年 Brown v. Board of Education, 347 U.S. 483 在公立教育领域否定其前提，Plessy 本人迟至 2022 年才获身后赦免。
+
+### English
+Core summary: Louisiana's Separate Car Act of 1890 required railroads to provide "equal but separate" cars, with a $25 fine or 20 days in jail for entering the car assigned to the other race. In Plessy v. Ferguson, 163 U.S. 537 (1896), the Supreme Court upheld the Act 7–1 (Brown writing; Brewer not participating), holding that the Fourteenth Amendment secures legal and political equality, not "social equality," so equal facilities sufficed. Harlan dissented alone, arguing the Constitution is color-blind and tolerates no classes among citizens; Brown v. Board of Education, 347 U.S. 483 (1954), rejected the premise in public education, and Plessy himself received a posthumous pardon only in 2022.
+
+### Español (初译待校)
+Resumen central: la Separate Car Act de Luisiana de 1890 exigía vagones «iguales pero separados», con multa de 25 dólares o 20 días de cárcel por entrar en el vagón asignado a la otra raza. En Plessy v. Ferguson, 163 U.S. 537 (1896), el Tribunal Supremo confirmó la ley por 7 a 1 (opinión de Brown; Brewer no participó), sosteniendo que la Decimocuarta Enmienda garantiza la igualdad jurídica y política, no la «igualdad social», de modo que bastaban instalaciones iguales. Harlan disintió solo, afirmando que la Constitución es ciega al color y no tolera clases entre ciudadanos; Brown v. Board of Education, 347 U.S. 483 (1954), rechazó la premisa en la educación pública, y el propio Plessy solo recibió un indulto póstumo en 2022. (初译待校)
+
+### 한국어 (初译待校)
+핵심 요약: 루이지애나주 1890년 분리 객차법은 철도에 「평등하지만 분리된」 객차를 요구했고, 다른 인종 객차에 들어가면 25달러 벌금 또는 20일 구금에 처했습니다. 연방대법원은 Plessy v. Ferguson, 163 U.S. 537 (1896)에서 7대 1(Brown 집필, Brewer 불참)로 이 법을 유지하며, 수정헌법 제14조가 보장하는 것은 법적·정치적 평등이지 「사회적 평등」이 아니므로 시설이 평등하면 충분하다고 했습니다. Harlan은 홀로 반대하며 헌법은 색맹이고 시민 사이의 계급을 용납하지 않는다고 했습니다. 1954년 Brown v. Board of Education, 347 U.S. 483이 공교육에서 그 전제를 부정했고, Plessy 본인은 2022년에야 사후 사면을 받았습니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+Tóm tắt cốt lõi: Đạo luật Toa riêng năm 1890 của Louisiana buộc đường sắt cung cấp toa «bình đẳng nhưng tách biệt», vào toa dành cho chủng tộc khác có thể bị phạt 25 đô la hoặc 20 ngày tù. Trong vụ Plessy v. Ferguson, 163 U.S. 537 (1896), Tòa Tối cao giữ nguyên đạo luật với tỉ lệ 7–1 (Brown chấp bút; Brewer không tham gia), cho rằng Tu chính án 14 bảo đảm bình đẳng pháp lý và chính trị, không phải «bình đẳng xã hội», nên tiện nghi ngang nhau là đủ. Harlan một mình phản đối, lập luận Hiến pháp mù màu và không dung thứ giai cấp giữa các công dân; vụ Brown v. Board of Education, 347 U.S. 483 (1954) đã bác bỏ tiền đề này trong giáo dục công lập, và bản thân Plessy chỉ được ân xá sau khi mất vào năm 2022. (初译待校)
+
+### हिन्दी (初译待校)
+मूल सारांश: लुइज़ियाना के 1890 के Separate Car Act ने रेलवे से «बराबर लेकिन अलग» डिब्बे माँगे, और दूसरे वर्ग के डिब्बे में जाने पर $25 जुर्माना या 20 दिन की कैद थी। Plessy v. Ferguson, 163 U.S. 537 (1896) में सुप्रीम कोर्ट ने कानून को 7–1 से बरकरार रखा (Brown ने राय लिखी; Brewer ने भाग नहीं लिया) और कहा कि चौदहवाँ संशोधन कानूनी व राजनीतिक समानता देता है, «सामाजिक समानता» नहीं, इसलिए सुविधाएँ बराबर होना ही काफ़ी है। Harlan अकेले असहमत हुए — संविधान रंग-अंधा है और नागरिकों के बीच वर्ग सहन नहीं करता। Brown v. Board of Education, 347 U.S. 483 (1954) ने सार्वजनिक शिक्षा में इस आधार को ख़ारिज किया, और Plessy को स्वयं मरणोपरांत क्षमा 2022 में ही मिली। (初译待校)

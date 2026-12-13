@@ -92,3 +92,23 @@ Bài viết này là ghi chép học tập cá nhân, không phải tư vấn ph
 यह लेख व्यक्तिगत अध्ययन नोट है, कानूनी सलाह नहीं। (प्रारंभिक अनुवाद·待校)
 
 *六语对照：中文主文，English 次之，Español·한국어·Tiếng Việt·हिन्दी 为初译待校。*
+
+## 补译增量（2026-12-13 02:55轮）
+
+### 中文
+核心摘要：纽约州 1895 年《面包房法》把面包房雇员的工时上限设为每周 60 小时、每日 10 小时；最高法院在 Lochner v. New York, 198 U.S. 45 (1905) 以 5 比 4（Peckham 执笔）认定该上限侵犯第十四修正案正当程序保护的契约自由，判其无效，理由是面包师工作不构成需要治安权干预的健康问题。Holmes 异议留下名言：第十四修正案并没有把 Spencer 的《社会静学》写进宪法。「洛克纳时代」（约 1897–1937）以实体正当程序审查经济立法，终结于 West Coast Hotel Co. v. Parrish, 300 U.S. 379 (1937)。
+
+### English
+Core summary: New York's Bakeshop Act of 1895 capped bakery employees' hours at 60 per week and 10 per day. In Lochner v. New York, 198 U.S. 45 (1905), the Supreme Court held 5–4 (Peckham writing) that the cap violated the liberty of contract protected by the Fourteenth Amendment's Due Process Clause and was void, reasoning that baking was not unhealthy enough to justify police-power intervention. Holmes's dissent left the famous line that the Fourteenth Amendment does not enact Mr. Herbert Spencer's Social Statics. The "Lochner era" (roughly 1897–1937) of substantive-due-process review of economic regulation ended with West Coast Hotel Co. v. Parrish, 300 U.S. 379 (1937).
+
+### Español (初译待校)
+Resumen central: la Ley de Panaderías de Nueva York de 1895 limitaba el trabajo de los empleados de panaderías a 60 horas semanales y 10 diarias. En Lochner v. New York, 198 U.S. 45 (1905), el Tribunal Supremo decidió por 5 a 4 (opinión de Peckham) que el límite violaba la libertad de contrato protegida por la cláusula de debido proceso de la Decimocuarta Enmienda y era nulo, porque el oficio de panadero no era tan insalubre como para justificar la intervención del poder de policía. La disidencia de Holmes dejó la frase célebre de que la Decimocuarta Enmienda no promulga los Social Statics del señor Herbert Spencer. La «era Lochner» (aprox. 1897–1937) de control de la regulación económica mediante el debido proceso sustantivo terminó con West Coast Hotel Co. v. Parrish, 300 U.S. 379 (1937). (初译待校)
+
+### 한국어 (初译待校)
+핵심 요약: 1895년 뉴욕주 제빵소법은 제빵소 근로자의 근로시간을 주 60시간, 하루 10시간으로 제한했습니다. 연방대법원은 Lochner v. New York, 198 U.S. 45 (1905)에서 5대 4(Peckham 집필)로 이 상한이 수정헌법 제14조 적법절차가 보호하는 계약의 자유를 침해해 무효라고 했으며, 제빵 일은 경찰권 개입을 정당화할 만큼 해롭지 않다는 이유를 들었습니다. Holmes의 반대의견은 「수정헌법 제14조는 Herbert Spencer 씨의 《사회정학》을 제정한 것이 아니다」라는 유명한 문장을 남겼습니다. 실체적 적법절차로 경제 규제를 심사하던 「로크너 시대」(약 1897–1937)는 West Coast Hotel Co. v. Parrish, 300 U.S. 379 (1937)로 끝났습니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+Tóm tắt cốt lõi: Đạo luật Tiệm bánh New York năm 1895 giới hạn giờ làm của nhân viên tiệm bánh ở mức 60 giờ mỗi tuần và 10 giờ mỗi ngày. Trong vụ Lochner v. New York, 198 U.S. 45 (1905), Tòa Tối cao phán quyết 5–4 (Peckham chấp bút) rằng giới hạn này vi phạm quyền tự do hợp đồng được Điều khoản Tố tụng Hợp lệ của Tu chính án 14 bảo vệ nên vô hiệu, với lý do nghề làm bánh không độc hại đến mức biện minh cho sự can thiệp bằng quyền cảnh sát. Ý kiến phản đối của Holmes để lại câu nổi tiếng rằng Tu chính án 14 không ban hành cuốn Social Statics của ông Herbert Spencer. «Thời kỳ Lochner» (khoảng 1897–1937), khi tòa dùng tố tụng hợp lệ thực chất để xét quy định kinh tế, kết thúc bằng vụ West Coast Hotel Co. v. Parrish, 300 U.S. 379 (1937). (初译待校)
+
+### हिन्दी (初译待校)
+मूल सारांश: न्यूयॉर्क के 1895 के Bakeshop Act ने बेकरी कर्मचारियों के घंटे सप्ताह में 60 और दिन में 10 तक सीमित किए। Lochner v. New York, 198 U.S. 45 (1905) में सुप्रीम कोर्ट ने 5–4 से (Peckham ने राय लिखी) कहा कि यह सीमा चौदहवें संशोधन की देय प्रक्रिया धारा द्वारा संरक्षित संविदा-स्वतंत्रता का उल्लंघन करती है और शून्य है, क्योंकि बेकिंग इतनी अस्वास्थ्यकर नहीं थी कि police power का हस्तक्षेप उचित ठहरे। Holmes की असहमति ने प्रसिद्ध वाक्य छोड़ा कि चौदहवाँ संशोधन Mr. Herbert Spencer की Social Statics को अधिनियमित नहीं करता। आर्थिक नियमन की substantive due process समीक्षा का «Lochner युग» (लगभग 1897–1937) West Coast Hotel Co. v. Parrish, 300 U.S. 379 (1937) के साथ समाप्त हुआ। (प्रारंभिक अनुवाद·待校)
