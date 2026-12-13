@@ -59,3 +59,17 @@ O'Connor, J. ने 5-4 बहुमत में कहा कि आमने-
 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 
 Disclaimer: personal study notes only; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-13 07:55轮）
+
+**中文核心摘要**：Maryland v. Craig, 497 U.S. 836 (1990)：以 5 比 4 维持马里兰州单向闭路电视程序与定罪，O'Connor 执笔——对质条款的面对面偏好不是绝对权利；当个案认定（如儿童面对被告作证将受严重情绪困扰）显示必要性、且证词可靠性有其他保障（宣誓、交叉询问、陪审团观察神态）时，儿童证人可经单向闭路电视作证、看不见被告而被告看得见她。个人学习笔记，不构成法律建议。
+
+**English**: Maryland v. Craig, 497 U.S. 836 (1990), upheld 5-4 (O'Connor, J.) Maryland's one-way closed-circuit television procedure and the conviction: the Confrontation Clause's face-to-face preference is not absolute; where a case-specific finding of necessity (serious emotional distress from testifying in the defendant's presence) is made and reliability is otherwise assured (oath, cross-examination, jury observation of demeanor), a child witness may testify by one-way CCTV without seeing the defendant, who can see her. Study notes; not legal advice.
+
+**Español（初译待校）**: Maryland v. Craig, 497 U.S. 836 (1990), confirmó por 5 a 4 (O'Connor) el procedimiento de televisión unidireccional de Maryland y la condena: la preferencia de confrontación cara a cara no es absoluta; con una constatación de necesidad en el caso concreto (grave angustia emocional) y garantías de fiabilidad (juramento, contrainterrogatorio, observación del comportamiento), la menor puede testificar sin ver al acusado, que sí la ve.
+
+**한국어（初译待校）**: Maryland v. Craig, 497 U.S. 836 (1990): 5대 4로 메릴랜드의 일방향 CCTV 절차와 유죄를 유지(O'Connor 집필) — 대면 선호는 절대적 권리가 아니며, 개案 필요성 인정(피고인 면전 증언 시 심각한 정서적 고통)과 신뢰성 보장(선서, 반대신문, 태도 관찰)이 있으면 아동 증인은 피고인을 보지 못한 채 증언할 수 있고 피고인은 아동을 볼 수 있다.
+
+**Tiếng Việt（初译待校）**: Maryland v. Craig, 497 U.S. 836 (1990), giữ nguyên 5-4 (O'Connor) thủ tục truyền hình mạch kín một chiều của Maryland và bản án: ưu tiên đối chất trực diện không phải quyền tuyệt đối; khi có xác định cần thiết theo từng vụ (đau khổ cảm xúc nghiêm trọng) và độ tin cậy được bảo đảm khác (tuyên thệ, thẩm vấn chéo, quan sát thái độ), trẻ có thể làm chứng mà không thấy bị cáo, trong khi bị cáo thấy trẻ.
+
+**हिन्दी（初译待校）**: Maryland v. Craig, 497 U.S. 836 (1990) में 5-4 से (O'Connor) मैरीलैंड की एक-तरफ़ा CCTV प्रक्रिया और दोषसिद्धि बरकरार रही: आमने-सामने टकराव की वरीयता निरपेक्ष अधिकार नहीं है; मामले-विशिष्ट आवश्यकता (गंभीर भावनात्मक पीड़ा) और विश्वसनीयता की अन्य गारंटियों (शपथ, प्रति-परीक्षण, आचरण अवलोकन) के साथ बाल गवाह प्रतिवादी को देखे बिना गवाही दे सकती है, जबकि प्रतिवादी उसे देख सकता है।

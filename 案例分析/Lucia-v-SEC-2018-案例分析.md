@@ -64,3 +64,17 @@ Freytag v. Commissioner, 501 U.S. 868 (1991) के अनुसरण में
 
 ---
 *个人学习笔记，不构成法律建议。*
+
+## 补译增量（2026-12-13 07:55轮）
+
+**中文核心摘要**：Lucia v. SEC, 585 U.S. 237 (2018)：2018 年 6 月 21 日以 7 比 2 推翻哥伦比亚特区巡回法院，Kagan 执笔——SEC 行政法官是行使重大职权的下级官员，须由委员会（部门首长）依任命条款任命，由工作人员选任不合宪；说理沿用 Freytag v. Commissioner, 501 U.S. 868 (1991)。救济为由另一位已合宪任命的 ALJ 重新听证（原法官 Elliot 已形成既定看法）。个人学习笔记，不构成法律建议。
+
+**English**: Lucia v. SEC, 585 U.S. 237 (2018), decided June 21, 2018, reversing the D.C. Circuit 7-2 (Kagan, J.): SEC administrative law judges are inferior officers exercising significant authority and must be appointed by the Commission as head of department, not selected by staff, following Freytag v. Commissioner, 501 U.S. 868 (1991). The remedy was a fresh hearing before a different, constitutionally appointed ALJ. Study notes; not legal advice.
+
+**Español（初译待校）**: Lucia v. SEC, 585 U.S. 237 (2018), 21 de junio de 2018, revocó al Circuito de D.C. por 7 a 2 (Kagan): los jueces administrativos de la SEC son funcionarios inferiores con autoridad significativa y deben ser nombrados por la Comisión como jefa del departamento, no seleccionados por el personal, según Freytag (1991). Remedio: nueva audiencia ante otro ALJ constitucionalmente nombrado.
+
+**한국어（初译待校）**: Lucia v. SEC, 585 U.S. 237 (2018): 2018년 6월 21일 7대 2로 D.C. 순회법원을 파기(Kagan 집필) — SEC 행정법판사는 중대한 권한을 행사하는 하급 공무원이므로 직원이 아닌 부처장인 위원회가 임명조항에 따라 임명해야 하며, Freytag v. Commissioner, 501 U.S. 868 (1991)를 따른다. 구제는 합헌적으로 임명된 다른 ALJ 앞에서의 재심리다.
+
+**Tiếng Việt（初译待校）**: Lucia v. SEC, 585 U.S. 237 (2018), phán quyết ngày 21/6/2018, đảo ngược Tòa khu vực D.C. với tỉ lệ 7-2 (Kagan): thẩm phán hành chính của SEC là viên chức cấp dưới có thẩm quyền đáng kể, phải do Ủy ban — người đứng đầu bộ — bổ nhiệm theo Điều khoản Bổ nhiệm, không phải do nhân viên lựa chọn, theo Freytag (1991). Biện pháp khắc phục: phiên điều trần mới trước một ALJ khác được bổ nhiệm hợp hiến.
+
+**हिन्दी（初译待校）**: Lucia v. SEC, 585 U.S. 237 (2018), 21 जून 2018 को 7-2 से D.C. सर्किट पलटा गया (Kagan): SEC के प्रशासनिक विधि न्यायाधीश महत्वपूर्ण अधिकार प्रयोग करने वाले अधीनस्थ अधिकारी हैं, अतः उन्हें कर्मचारी नहीं, विभागाध्यक्ष के रूप में आयोग नियुक्त करे, Freytag v. Commissioner, 501 U.S. 868 (1991) अनुसार। उपाय: किसी अन्य संवैधानिक रूप से नियुक्त ALJ के समक्ष नई सुनवाई।
