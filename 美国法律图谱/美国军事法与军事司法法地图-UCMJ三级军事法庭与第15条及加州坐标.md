@@ -82,3 +82,25 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 면책: 개인 학습 노트이며 법률·세무·의료 조언이 아닙니다. (초역, 교정 대기)
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. (Bản dịch sơ bộ, chờ hiệu đính)
 अस्वीकरण: यह व्यक्तिगत अध्ययन नोट है; कानूनी, कर या चिकित्सा सलाह नहीं है। (प्रारंभिक अनुवाद, समीक्षा लंबित)
+
+---
+
+## 补译增量（2026-12-13 06:55轮）
+
+### 中文
+核心摘要：UCMJ（10 U.S.C. §§ 801–946a）以现役军人为核心；指挥官先以第 15 条（§ 815）非司法惩罚处理轻微违纪，不算刑事定罪；军事法庭分简易、特别（最高 1 年）、普通（依罪名法定上限、可至死刑）三级；上诉经各军种刑事上诉法院、CAAF（5 名文职法官），联邦最高法院可依 28 U.S.C. § 1259 以调卷令审查；加州州国民警卫队联邦服役受 UCMJ、州现役服役走《军事与退伍军人法典》§ 150 以下的州框架。本节为补译增量，原文段落未改动。
+
+### English
+Core summary: The UCMJ (10 U.S.C. §§ 801–946a) centers on active-duty members; commanders first handle minor offenses by Article 15 (§ 815) nonjudicial punishment, which is not a criminal conviction; courts-martial run in three tiers — summary, special (up to one year), and general (up to each offense's statutory maximum, including death); appeals go through the service Courts of Criminal Appeals and the CAAF (five civilian judges), with Supreme Court certiorari review under 28 U.S.C. § 1259; in California, the National Guard in federal service sits under the UCMJ, while state active duty follows the state framework from Military and Veterans Code § 150. This supplement is unchanged-original back-translation; the original paragraphs are untouched.
+
+### Español（初译待校）
+Resumen: el UCMJ (10 U.S.C. §§ 801–946a) se centra en el personal en activo; el comandante trata primero las faltas menores con el castigo no judicial del Artículo 15 (§ 815), que no es condena penal; los consejos de guerra tienen tres niveles —sumario, especial (hasta un año) y general (hasta el máximo legal, incluida la muerte)—; la apelación pasa por las Cortes de Apelaciones Penales de cada rama y la CAAF (cinco jueces civiles), con revisión por certiorari según 28 U.S.C. § 1259; en California, la Guardia Nacional en servicio federal queda bajo el UCMJ y en servicio estatal bajo el marco desde el § 150 del Código Militar y de Veteranos. (初译待校)
+
+### 한국어（初译待校）
+핵심 요약: UCMJ(10 U.S.C. §§ 801–946a)는 현역 군인이 중심이며, 지휘관은 경미한 위반을 먼저 제15조(§ 815) 비사법적 징계로 처리하는데 이는 형사 유죄판결이 아닙니다. 군사재판은 약식·특별(최대 1년)·일반(법정 최고형, 사형 포함) 3단계이고, 상소는 각 군 형사상소법원과 민간 법관 5명의 CAAF를 거치며 대법원은 28 U.S.C. § 1259에 따라 상고허가로 심사할 수 있습니다. 캘리포니아 주방위군은 연방 복무 시 UCMJ, 주 현역 복무 시 군사·재향군인법전 § 150 이하의 주 체계를 따릅니다. (초역, 교정 대기)
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: UCMJ (10 U.S.C. §§ 801–946a) lấy quân nhân tại ngũ làm trung tâm; chỉ huy trước hết xử lý vi phạm nhẹ bằng kỷ luật phi tư pháp theo Điều 15 (§ 815), không phải án hình sự; tòa quân sự có ba cấp — tóm tắt, đặc biệt (tối đa một năm) và tổng quát (đến mức tối đa theo luật, kể cả tử hình); kháng cáo qua các Tòa Phúc thẩm Hình sự quân chủng và CAAF (năm thẩm phán dân sự), Tòa án Tối cao xét lại bằng certiorari theo 28 U.S.C. § 1259; tại California, Vệ binh Quốc gia khi phục vụ liên bang chịu UCMJ, khi phục vụ bang thì theo khung bang từ § 150 Bộ luật Quân sự và Cựu chiến binh. (Bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी（初译待校）
+मुख्य सार: UCMJ (10 U.S.C. §§ 801–946a) सक्रिय-ड्यूटी सैनिकों पर केंद्रित है; कमांडर छोटे अपराधों को पहले अनुच्छेद 15 (§ 815) की गैर-न्यायिक सज़ा से निपटाता है, जो आपराधिक दोषसिद्धि नहीं है; कोर्ट-मार्शल तीन स्तरों में हैं — summary, special (अधिकतम एक वर्ष) और general (वैधानिक अधिकतम तक, मृत्युदंड सहित); अपील सेवा Courts of Criminal Appeals और CAAF (पाँच नागरिक न्यायाधीश) से होकर जाती है, और सर्वोच्च न्यायालय 28 U.S.C. § 1259 के तहत certiorari से समीक्षा कर सकता है; California में National Guard संघीय सेवा में UCMJ के अधीन है, राज्य सक्रिय ड्यूटी पर Military and Veterans Code § 150 से शुरू राज्य ढाँचा लागू होता है। (प्रारंभिक अनुवाद, समीक्षा लंबित)
