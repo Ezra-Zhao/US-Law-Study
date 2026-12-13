@@ -43,3 +43,23 @@ Phán quyết: Tòa án Tối cao giữ nguyên bản án. Ý kiến đa số c�
 ---
 
 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。 / Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-13 10:55轮）
+
+### 中文核心摘要
+Brogan v. United States, 522 U.S. 398 (1998)：工会官员对上门询问的联邦探员说了一句虚假的「没有」，被依 18 U.S.C. § 1001 定罪；最高法院拒绝承认「免责性否认」（exculpatory no）抗辩——Scalia 执笔的多数意见按条文字面读法，§ 1001 (a)(2) 的「任何实质性虚假陈述」涵盖单纯否认，所谓「残酷三难」不改变文本。备考要点：面对联邦探员，沉默（援引第五修正案）与说谎是两条完全不同的路，后者本身即成罪。
+
+### English
+Brogan v. United States, 522 U.S. 398 (1998): a union official's false "no" to federal agents questioning him at his home supported a conviction under 18 U.S.C. § 1001; the Supreme Court rejected the "exculpatory no" doctrine — Justice Scalia's majority read the text literally, holding that "any materially false statement" in § 1001(a)(2) covers a bare denial, and the claimed "cruel trilemma" does not rewrite the statute. Exam point: facing federal agents, silence (invoking the Fifth Amendment) and lying are entirely different paths; the lie is itself the crime.
+
+### Español (初译待校)
+Brogan v. United States, 522 U.S. 398 (1998): el falso «no» de un dirigente sindical a agentes federales que lo interrogaban en su casa sustentó una condena bajo 18 U.S.C. § 1001; el Tribunal Supremo rechazó la doctrina del «no exculpatorio» —la mayoría del juez Scalia leyó el texto literalmente: «cualquier declaración materialmente falsa» del § 1001(a)(2) abarca la simple negación, y el alegado «trilema cruel» no reescribe la ley. Punto de examen: ante agentes federales, callar (invocar la Quinta Enmienda) y mentir son caminos totalmente distintos; la mentira es en sí el delito.
+
+### 한국어 (초역·검토 대기)
+Brogan v. United States, 522 U.S. 398 (1998): 집으로 찾아온 연방 요원들에게 거짓으로 '아니오'라고 답한 노조 간부가 18 U.S.C. § 1001로 유죄 판결을 받았고, 대법원은 '면책적 부인'(exculpatory no) 항변을 받아들이지 않았다. Scalia 대법관의 다수 의견은 조문을 문자 그대로 읽어 § 1001(a)(2)의 '중대한 허위 진술 일체'에는 단순 부인도 포함되며, 이른바 '잔혹한 삼중 딜레마'가 조문을 바꾸지는 못한다고 했다. 시험 포인트: 연방 요원 앞에서는 침묵(수정헌법 제5조 원용)과 거짓말이 완전히 다른 길이며, 거짓말 자체가 범죄이다.
+
+### Tiếng Việt (bản dịch sơ bộ)
+Brogan v. United States, 522 U.S. 398 (1998): lời "không" sai sự thật của một cán bộ công đoàn nói với đặc vụ liên bang đến hỏi tại nhà đã đủ cho bản án theo 18 U.S.C. § 1001; Tòa Tối cao bác bỏ học thuyết "phủ nhận minh oan" (exculpatory no) — ý kiến đa số của Thẩm phán Scalia đọc văn bản theo nghĩa đen: "bất kỳ tuyên bố sai sự thật trọng yếu nào" trong § 1001(a)(2) bao gồm cả lời phủ nhận đơn thuần, và "thế tiến thoái tam nan tàn nhẫn" được nêu ra không viết lại được đạo luật. Điểm thi: trước đặc vụ liên bang, im lặng (viện dẫn Tu chính án thứ Năm) và nói dối là hai con đường hoàn toàn khác nhau; lời nói dối tự nó là tội.
+
+### हिन्दी (प्रारंभिक अनुवाद)
+Brogan v. United States, 522 U.S. 398 (1998): घर पर पूछताछ करने आए संघीय एजेंटों से यूनियन अधिकारी का झूठा 'नहीं' 18 U.S.C. § 1001 के तहत दोषसिद्धि के लिए पर्याप्त रहा; सर्वोच्च न्यायालय ने 'निर्दोषकारी इनकार' (exculpatory no) सिद्धांत को ठुकरा दिया — न्यायमूर्ति Scalia की बहुमत राय ने पाठ को शाब्दिक रूप से पढ़ा: § 1001(a)(2) का 'कोई भी सारभूत झूठा कथन' साधारण इनकार को भी समेटता है, और कथित 'क्रूर त्रिविधा' कानून को फिर से नहीं लिखती। परीक्षा-बिंदु: संघीय एजेंटों के सामने चुप्पी (पाँचवाँ संशोधन) और झूठ बोलना बिल्कुल अलग रास्ते हैं; झूठ स्वयं अपराध है।

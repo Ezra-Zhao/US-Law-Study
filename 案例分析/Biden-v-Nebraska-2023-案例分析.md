@@ -116,3 +116,23 @@ Ba đường kẻ trước khi dùng vụ này. Thứ nhất, phân công với 
 *개인 학습 노트이며 법률 자문이 아닙니다. 구체적인 사안은 자격 있는 변호사에게 상담하십시오. (초역, 원어민 감수 대기)*
 *Ghi chú học tập cá nhân, không cấu thành tư vấn pháp lý. Với trường hợp cụ thể, hãy tham vấn luật sư có giấy phép hành nghề. (bản dịch sơ bộ, chờ hiệu đính)*
 *यह व्यक्तिगत अध्ययन नोट है और कानूनी सलाह नहीं है। किसी विशिष्ट मामले के लिए लाइसेंस-प्राप्त वकील से परामर्श करें। (प्रारंभिक अनुवाद, मूल-भाषी समीक्षा लंबित)*
+
+## 补译增量（2026-12-13 10:55轮）
+
+### 中文核心摘要
+Biden v. Nebraska, 600 U.S. 477 (2023)，6 比 3，Roberts 首席法官执笔：HEROES Act（20 U.S.C. § 1098bb）授权教育部长在紧急状态下「豁免或修改」学贷规则，不等于授权一次性免除约 4,300 万借款人、每人 10,000 美元（佩尔助学金领取者 20,000 美元）的数千亿美元债务；「修改」只容小修，不能改写计划本身，且涉重大经济与政治问题时国会必须明说（重大问题原则）。同日姊妹案 Brown 以无起诉资格全体一致驳回，构成本案的资格对照。
+
+### English
+Biden v. Nebraska, 600 U.S. 477 (2023), decided 6-3 with Chief Justice Roberts writing: the HEROES Act (20 U.S.C. § 1098bb) power to "waive or modify" student-loan rules during an emergency does not authorize one-stroke cancellation of hundreds of billions of dollars for some 43 million borrowers ($10,000 each, $20,000 for Pell recipients); "modify" permits modest adjustments, not a rewrite of the program, and on questions of major economic and political significance Congress must speak clearly (major questions doctrine). The companion case Brown was dismissed the same day, unanimously, for lack of standing.
+
+### Español (初译待校)
+Biden v. Nebraska, 600 U.S. 477 (2023), 6 a 3, con opinión del presidente Roberts: la facultad de la HEROES Act (20 U.S.C. § 1098bb) de «eximir o modificar» reglas de préstamos estudiantiles en emergencia no autoriza cancelar de una vez cientos de miles de millones para unos 43 millones de prestatarios (10.000 dólares cada uno, 20.000 para beneficiarios Pell); «modificar» permite ajustes modestos, no reescribir el programa, y en cuestiones de gran trascendencia económica y política el Congreso debe hablar con claridad (doctrina de las cuestiones mayores). El caso hermano Brown se desestimó el mismo día, por unanimidad, por falta de legitimación.
+
+### 한국어 (초역·검토 대기)
+Biden v. Nebraska, 600 U.S. 477 (2023), 6대 3, Roberts 대법원장 집필: HEROES Act(20 U.S.C. § 1098bb)가 비상 시 학자금 대출 규칙을 '면제하거나 수정할' 권한을 준다고 해서 약 4,300만 명의 차입자에게 1인당 10,000달러(Pell 수혜자 20,000달러), 수천억 달러의 빚을 한 번에 탕감할 권한까지 주는 것은 아니다. '수정'은 소폭 조정만 허용하고 제도 자체를 다시 쓰는 것은 허용하지 않으며, 중대한 경제·정치적 문제에서는 의회가 명확히 말해야 한다(중대 문제 원칙). 같은 날 자매 사건 Brown은 원고적격 없음으로 만장일치 기각되어 본 사건과 자격 대조를 이룬다.
+
+### Tiếng Việt (bản dịch sơ bộ)
+Biden v. Nebraska, 600 U.S. 477 (2023), phán quyết 6–3, Chánh án Roberts viết ý kiến đa số: quyền "miễn hoặc sửa đổi" quy tắc vay sinh viên trong tình trạng khẩn cấp theo HEROES Act (20 U.S.C. § 1098bb) không cho phép xóa một lần hàng trăm tỷ đô la nợ cho khoảng 43 triệu người vay (10.000 đô la mỗi người, 20.000 cho người nhận Pell); "sửa đổi" chỉ cho phép điều chỉnh nhỏ, không viết lại cả chương trình, và với các vấn đề có ý nghĩa kinh tế, chính trị lớn, Quốc hội phải nói rõ (học thuyết vấn đề lớn). Vụ chị em Brown bị bác cùng ngày, nhất trí, vì không có tư cách khởi kiện.
+
+### हिन्दी (प्रारंभिक अनुवाद)
+Biden v. Nebraska, 600 U.S. 477 (2023), 6–3, मुख्य न्यायाधीश Roberts की राय: HEROES Act (20 U.S.C. § 1098bb) के तहत आपातकाल में छात्र-ऋण नियमों को 'छोड़ने या बदलने' की शक्ति लगभग 4.3 करोड़ उधारकर्ताओं के सैकड़ों अरब डॉलर के ऋण (प्रत्येक को $10,000, Pell पाने वालों को $20,000) को एक झटके में रद्द करने का अधिकार नहीं देती; 'बदलना' मामूली समायोजन ही देता है, कार्यक्रम को फिर से लिखना नहीं, और बड़े आर्थिक व राजनीतिक महत्व के प्रश्नों पर कांग्रेस को स्पष्ट कहना होगा (प्रमुख-प्रश्न सिद्धांत)। उसी दिन सहयोगी मामला Brown सर्वसम्मति से अधिकार-क्षेत्र (standing) के अभाव में ख़ारिज हुआ।
