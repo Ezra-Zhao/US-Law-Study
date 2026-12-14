@@ -44,3 +44,26 @@ Phán quyết áp dụng chuẩn tiếp xúc tối thiểu lấy bị đơn làm
 
 ---
 *声明：本文为个人学习笔记，不构成法律建议。案例：Bristol-Myers Squibb Co. v. Superior Court, 582 U.S. 255 (2017)。*
+
+
+---
+
+## 补译增量（2026-12-13 17:55轮）
+
+### 中文
+核心摘要：百时美施贵宝在特拉华注册、总部在纽约，在加州销售波立维（Plavix）。600 多名原告在加州提起群体诉讼，其中仅 86 人是加州居民，其余 500 多人的购药与服药都发生在外州。美国最高法院 2017 年以 8–1（Alito 大法官执笔，Sotomayor 大法官单独异议）推翻加州最高法院：特别管辖必须逐索赔检验与审判地的关联，被告在审判地向他人卖同一种药，不能替非居民原告在外州发生的索赔补上关联。
+
+### English
+Core summary: Bristol-Myers Squibb, incorporated in Delaware and headquartered in New York, sold Plavix in California. More than 600 plaintiffs sued in California, but only 86 were California residents; the other 500-plus bought and took the drug in other states. In 2017 the U.S. Supreme Court reversed the California Supreme Court 8–1 (opinion by Justice Alito; Justice Sotomayor alone in dissent): specific jurisdiction is tested claim by claim, and a defendant's sales of the same drug to others in the forum cannot supply the missing forum link for nonresident claims that arose elsewhere.
+
+### Español (初译待校)
+Resumen esencial: Bristol-Myers Squibb, constituida en Delaware y con sede en Nueva York, vendía Plavix en California. Más de 600 demandantes demandaron en California, pero solo 86 eran residentes; los otros más de 500 compraron y tomaron el fármaco en otros estados. En 2017 la Corte Suprema de EE. UU. revocó a la Corte Suprema de California por 8–1 (opinión del juez Alito; la jueza Sotomayor disintió sola): la jurisdicción específica se examina reclamación por reclamación, y que el demandado venda el mismo fármaco a terceros en el foro no crea el vínculo que falta para reclamaciones de no residentes surgidas en otros estados.
+
+### 한국어 (初译待校)
+핵심 요약: 델라웨어 설립, 뉴욕 본사의 브리스톨-마이어스 스퀴브는 캘리포니아에서 플라빅스를 판매했습니다. 600명이 넘는 원고가 캘리포니아에서 소송을 냈지만 캘리포니아 거주자는 86명뿐이었고, 나머지 500명 이상은 다른 주에서 약을 사서 복용했습니다. 2017년 연방대법원은 8대1(Alito 대법관 집필, Sotomayor 대법관 단독 반대)로 캘리포니아 대법원을 뒤집었습니다. 특별관할은 청구별로 법정지와의 연관을 따져야 하며, 피고가 법정지에서 타인에게 같은 약을 팔았다는 사실로는 타주에서 발생한 비거주자 청구의 연관을 채울 수 없습니다.
+
+### Tiếng Việt (初译待校)
+Tóm tắt cốt lõi: Bristol-Myers Squibb, thành lập tại Delaware và trụ sở tại New York, bán Plavix tại California. Hơn 600 nguyên đơn kiện tại California, nhưng chỉ 86 người là cư dân California; hơn 500 người còn lại mua và dùng thuốc ở bang khác. Năm 2017, Tòa Tối cao Hoa Kỳ đảo ngược Tòa Tối cao California với tỷ lệ 8–1 (thẩm phán Alito viết ý kiến; thẩm phán Sotomayor bất đồng một mình): thẩm quyền riêng phải xét theo từng khiếu nại, và việc bị đơn bán cùng loại thuốc cho người khác tại diễn đàn không thể bổ sung mối liên hệ còn thiếu cho các khiếu nại của người không cư dân phát sinh ở nơi khác.
+
+### हिन्दी (初译待校)
+मूल सारांश: डेलावेयर में निगमित और न्यूयॉर्क मुख्यालय वाली Bristol-Myers Squibb कैलिफ़ोर्निया में Plavix बेचती थी। 600 से अधिक वादियों ने कैलिफ़ोर्निया में मुकदमा किया, परंतु केवल 86 कैलिफ़ोर्निया निवासी थे; शेष 500 से अधिक ने दवा अन्य राज्यों में खरीदी और ली थी। 2017 में अमेरिकी सर्वोच्च न्यायालय ने 8–1 से (न्यायमूर्ति Alito का मत; न्यायमूर्ति Sotomayor अकेली असहमत) कैलिफ़ोर्निया सर्वोच्च न्यायालय को उलट दिया: विशिष्ट क्षेत्राधिकार दावा-दर-दावा परखा जाता है, और प्रतिवादी द्वारा मंच में दूसरों को वही दवा बेचना, अन्यत्र उत्पन्न गैर-निवासी दावों के लिए गायब मंच-संबंध पूरा नहीं करता।
