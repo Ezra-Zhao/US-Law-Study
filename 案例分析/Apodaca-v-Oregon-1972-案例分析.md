@@ -92,3 +92,34 @@ Hồi kết đến vào năm 2020. Ramos v. Louisiana, 590 U.S. 83 (2020), tuyê
 > Lưu ý: Đây là ghi chép học tập cá nhân, không phải tư vấn pháp lý.（初译待校）
 > सूचना: यह व्यक्तिगत अध्ययन टिप्पणी है, कानूनी सलाह नहीं।（初译待校）
 > 出处：Apodaca v. Oregon, 406 U.S. 404 (1972)（美国最高法院，1972 年 5 月 22 日宣判）；Johnson v. Louisiana, 406 U.S. 356 (1972)；Marks v. United States, 430 U.S. 188 (1977)；Ramos v. Louisiana, 590 U.S. 83 (2020)；Edwards v. Vannoy, 593 U.S. 255 (2021)；U.S. Const. amends. VI, XIV；Or. Const. art. I, § 11 (as amended 1934)；Cal. Const. art. I, § 16。
+
+
+---
+
+## 补译增量（2026-12-14 07:55轮）
+
+> 本节为本轮存量补译：不改动原文，仅在文末追加本篇核心要点的六语核心摘要，供六语对照检索与复习。
+
+### 中文核心摘要
+
+Apodaca v. Oregon, 406 U.S. 404 (1972)（美国最高法院）：俄勒冈州允许州刑事陪审团以 10 比 2 的非一致裁决定罪，最高法院以分裂判决维持——相对多数意见认为陪审团一致裁决根本不是第六修正案陪审权的内容，Powell 法官的协同意见则认为一致性是联邦陪审权的组成部分、但经第十四修正案并入各州时只带入核心、不必逐字相同。没有单一理由获得五票，本案因此长期根基不稳。2020 年 Ramos v. Louisiana, 590 U.S. 83 (2020) 明确推翻 Apodaca，认定第六修正案的一致裁决要求经第十四修正案以同一内容适用于各州；Edwards v. Vannoy, 593 U.S. 255 (2021) 又认定 Ramos 不溯及联邦附带审查。加州宪法第 I 条第 16 款本身即要求刑事裁决一致，本案对加州实务无直接改变，价值在方法论：一个没有多数理由的判决如何被后案称量并最终推翻。
+
+### English Core Summary
+
+Apodaca v. Oregon, 406 U.S. 404 (1972) (U.S. Supreme Court): Oregon allowed 10-to-2 non-unanimous state criminal jury verdicts, and a fractured Supreme Court upheld the practice — the plurality reasoned that unanimity is not part of the Sixth Amendment jury right at all, while Justice Powell's concurrence held that unanimity is part of the federal right but was incorporated against the states only in its core, not jot-for-jot. No single rationale commanded five votes, leaving the precedent unstable. Ramos v. Louisiana, 590 U.S. 83 (2020) expressly overruled Apodaca, holding the Sixth Amendment unanimity requirement applies to the states through the Fourteenth Amendment with the same content; Edwards v. Vannoy, 593 U.S. 255 (2021) then held Ramos non-retroactive on federal collateral review. Article I, § 16 of the California Constitution itself requires unanimous criminal verdicts, so the case changed nothing in California practice; its value is methodological — how a judgment without a majority rationale is weighed, and finally overruled, by a later Court.
+
+### Español — Resumen central (初译待校)
+
+Apodaca v. Oregon, 406 U.S. 404 (1972) (Corte Suprema de EE. UU.): Oregón permitía veredictos penales estatales no unánimes por 10 a 2, y una Corte fracturada lo mantuvo: la pluralidad sostuvo que la unanimidad ni siquiera forma parte del derecho a jurado de la Sexta Enmienda, mientras la concurrencia del juez Powell afirmó que la unanimidad sí integra el derecho federal, pero que al incorporarse frente a los estados por la Decimocuarta Enmienda solo viajó su núcleo, no cada elemento punto por punto. Ninguna fundamentación reunió cinco votos, y el precedente quedó inestable. Ramos v. Louisiana, 590 U.S. 83 (2020) revocó expresamente Apodaca al declarar que la exigencia de unanimidad de la Sexta Enmienda se aplica a los estados por la Decimocuarta con el mismo contenido; Edwards v. Vannoy, 593 U.S. 255 (2021) declaró luego Ramos no retroactivo en revisión colateral federal. La sección 16 del artículo I de la Constitución de California exige por sí misma veredictos penales unánimes, así que el caso no cambió la práctica californiana; su valor es metodológico: cómo un fallo sin mayoría razonada es pesado —y finalmente revocado— por un tribunal posterior. (初译待校)
+
+### 한국어 — 핵심 요약 (初译待校)
+
+Apodaca v. Oregon, 406 U.S. 404 (1972)(미국 연방대법원): 오리건주는 주 형사 배심이 10대 2의 비만장일치 평결로 유죄를 선고할 수 있게 했고, 분열된 대법원이 이를 유지했습니다. 복수 의견은 만장일치가 수정헌법 제6조의 배심권 내용 자체에 포함되지 않는다고 했고, Powell 대법관의 동의의견은 만장일치가 연방 권리의 일부이지만 제14조를 통해 주에 병입될 때는 핵심만 옮겨질 뿐 글자 하나하나까지 옮겨지지는 않는다고 했습니다. 어떤 단일 이유도 다섯 표를 얻지 못해 이 선례는 불안정하게 남았습니다. Ramos v. Louisiana, 590 U.S. 83 (2020)는 Apodaca를 명시적으로 뒤집어, 제6조의 만장일치 요구가 제14조를 통해 동일한 내용으로 주에도 적용된다고 판시했고, Edwards v. Vannoy, 593 U.S. 255 (2021)는 Ramos가 연방 부수적 심사에서 소급하지 않는다고 했습니다. 캘리포니아 헌법 제I조 제16항 자체가 형사 평결의 만장일치를 요구하므로 이 사건은 캘리포니아 실무를 바꾸지 않았고, 그 가치는 방법론에 있습니다. 다수 이유가 없는 판결이 후대의 법원에 의해 어떻게 저울질되고 마침내 뒤집히는지를 보여줍니다. (初译待校)
+
+### Tiếng Việt — Tóm tắt cốt lõi (初译待校)
+
+Apodaca v. Oregon, 406 U.S. 404 (1972) (Tòa Tối cao Hoa Kỳ): Oregon cho phép phán quyết hình sự cấp bang không nhất trí theo tỉ lệ 10–2, và một Tòa Tối cao chia rẽ đã giữ nguyên — nhóm đa số tương đối cho rằng tính nhất trí thậm chí không nằm trong quyền xét xử bồi thẩm của Tu chính án thứ Sáu, trong khi ý kiến đồng tình của Thẩm phán Powell cho rằng tính nhất trí là một phần của quyền liên bang nhưng khi được áp dụng cho các bang qua Tu chính án thứ Mười bốn thì chỉ mang theo hạt nhân, không phải từng chữ một. Không lý do đơn lẻ nào đạt năm phiếu, nên tiền lệ này luôn bấp bênh. Ramos v. Louisiana, 590 U.S. 83 (2020) đã minh thị lật lại Apodaca, phán quyết rằng yêu cầu nhất trí của Tu chính án thứ Sáu áp dụng cho các bang qua Tu chính án thứ Mười bốn với cùng nội dung; Edwards v. Vannoy, 593 U.S. 255 (2021) sau đó tuyên bố Ramos không hồi tố trong xét lại phụ trợ liên bang. Chính Điều I, khoản 16 Hiến pháp California đã đòi phán quyết hình sự phải nhất trí, nên vụ án không thay đổi gì trong thực tiễn California; giá trị của nó nằm ở phương pháp luận — cách một phán quyết không có đa số lý do được tòa án đời sau cân đo và cuối cùng lật lại. (初译待校)
+
+### हिन्दी — मुख्य सारांश (初译待校)
+
+Apodaca v. Oregon, 406 U.S. 404 (1972) (अमेरिकी सर्वोच्च न्यायालय): Oregon राज्य आपराधिक जूरी के 10–2 गैर-सर्वसम्मत निर्णयों की अनुमति देता था, और एक विभाजित सर्वोच्च न्यायालय ने उसे बनाए रखा — बहुलता राय ने कहा कि सर्वसम्मति छठे संशोधन के जूरी-अधिकार का भाग ही नहीं है, जबकि न्यायमूर्ति Powell की सहमति ने कहा कि सर्वसम्मति संघीय अधिकार का भाग है, परंतु चौदहवें संशोधन द्वारा राज्यों पर लागू होते समय केवल उसका सार गया, अक्षरशः हर तत्व नहीं। किसी एक तर्क को पाँच मत नहीं मिले, इसलिए यह पूर्वनिर्णय अस्थिर रहा। Ramos v. Louisiana, 590 U.S. 83 (2020) ने Apodaca को स्पष्ट रूप से पलट दिया और ठहराया कि छठे संशोधन की सर्वसम्मति-आवश्यकता चौदहवें संशोधन के माध्यम से राज्यों पर उसी सामग्री के साथ लागू होती है; Edwards v. Vannoy, 593 U.S. 255 (2021) ने फिर Ramos को संघीय संपार्श्विक समीक्षा में गैर-भूतलक्षी घोषित किया। California संविधान का अनुच्छेद I, धारा 16 स्वयं आपराधिक निर्णयों की सर्वसम्मति माँगता है, इसलिए इस मामले ने California व्यवहार में कुछ नहीं बदला; इसका मूल्य कार्यप्रणाली में है — बहुमत-तर्क रहित निर्णय को बाद का न्यायालय कैसे तौलता है और अंततः कैसे पलटता है। (初译待校)
