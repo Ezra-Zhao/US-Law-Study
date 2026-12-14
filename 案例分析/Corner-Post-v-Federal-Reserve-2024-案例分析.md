@@ -95,3 +95,15 @@ Cách dùng sai phổ biến nhất là đọc phán quyết như thể Quy đ�
 本文为个人学习笔记，不构成法律建议。This is a personal study note, not legal advice. Esta es una nota de estudio personal, no asesoría legal. 개인 학습 노트이며 법률 자문이 아닙니다. Đây là ghi chép học tập cá nhân, không phải tư vấn pháp lý. यह व्यक्तिगत अध्ययन नोट है, कानूनी सलाह नहीं।
 
 *Español、한국어、Tiếng Việt、हिन्दी 为初译待校。*
+
+
+---
+
+## 补译增量（2026-12-13 23:55轮）
+
+- 中文：Corner Post, Inc. v. Board of Governors of the Federal Reserve System, 603 U.S. 799 (2024)，6 比 3，Barrett 执笔：APA 之诉的六年时效（28 U.S.C. §2401(a)）自原告受机构行为损害时起算，而非自规则公布时起算；2018 年才开业的商家 2021 年起诉 2011 年 Regulation II（12 C.F.R. Part 235）交换费规则不算迟到，本案只定时效起算、不判规则实体合法与否。
+- English: Corner Post, Inc. v. Board of Governors of the Federal Reserve System, 603 U.S. 799 (2024), decided 6–3 with Justice Barrett writing: the six-year APA limitations period of 28 U.S.C. §2401(a) runs from when the plaintiff is injured by agency action, not from when the rule issued; a business that opened in 2018 could timely sue in 2021 over the 2011 Regulation II interchange-fee rule (12 C.F.R. Part 235), and the case decided accrual only, not the rule's substantive validity.
+- Español (初译待校): Corner Post, Inc. v. Board of Governors of the Federal Reserve System, 603 U.S. 799 (2024), 6 a 3, con opinión de Barrett: el plazo de seis años de 28 U.S.C. §2401(a) corre desde que el demandante sufre el perjuicio por la acción administrativa, no desde la publicación de la regla; un negocio abierto en 2018 pudo demandar en 2021 contra la regla de comisiones de 2011 (Regulation II, 12 C.F.R. Parte 235), y el caso solo fijó el cómputo inicial, no la validez sustantiva.
+- 한국어 (初译待校): Corner Post, Inc. v. Board of Governors of the Federal Reserve System, 603 U.S. 799 (2024), 6대 3, Barrett 집필: 28 U.S.C. §2401(a)의 6년 시효는 규칙 공포 시가 아니라 원고가 기관 행위로 피해를 입은 때부터 기산한다. 2018년에 개업한 사업자가 2021년에 2011년 Regulation II(12 C.F.R. Part 235) 수수료 규칙을 다툰 것은 늦지 않았고, 본안은 기산점만 정했을 뿐 규칙의 실체적 적법성은 판단하지 않았다.
+- Tiếng Việt (初译待校): Corner Post, Inc. v. Board of Governors of the Federal Reserve System, 603 U.S. 799 (2024), 6–3, thẩm phán Barrett viết: thời hiệu sáu năm của 28 U.S.C. §2401(a) tính từ khi nguyên đơn bị hành vi của cơ quan gây thiệt hại, không phải từ khi quy tắc ban hành; một cơ sở mở cửa năm 2018 kiện vào năm 2021 về quy tắc phí năm 2011 (Regulation II, 12 C.F.R. Part 235) là kịp thời, và vụ án chỉ định điểm khởi tính, không phán về tính hợp lệ nội dung.
+- हिन्दी (初译待校): Corner Post, Inc. v. Board of Governors of the Federal Reserve System, 603 U.S. 799 (2024), 6–3, Barrett द्वारा लिखित: 28 U.S.C. §2401(a) की छह-वर्षीय सीमा उस समय से चलती है जब वादी को एजेंसी कार्रवाई से हानि पहुँचती है, नियम के जारी होने से नहीं; 2018 में खुला व्यवसाय 2021 में 2011 के Regulation II (12 C.F.R. Part 235) शुल्क नियम को समय पर चुनौती दे सका, और मामले ने केवल accrual तय किया, नियम की मूल वैधता नहीं।
