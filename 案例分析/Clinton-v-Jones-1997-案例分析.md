@@ -51,3 +51,27 @@ Nixon v. Fitzgerald, 457 U.S. 731 (1982) से तुलना करें: �
 ---
 
 *个人学习笔记，不构成法律/税务/医疗建议。Personal study notes only; not legal, tax, or medical advice.*
+
+---
+
+## 补译增量（2026-12-13 16:55轮）
+
+### 中文核心摘要
+Clinton v. Jones, 520 U.S. 681 (1997)：联邦最高法院一致裁定（Stevens 执笔），在任总统对任职前非官方行为的民事损害赔偿诉讼不享有暂缓豁免，案件可以推进；地区法院只须在排期等个案管理中对总统职务给予适当照顾，不能一律推迟到离任后。与 Nixon v. Fitzgerald, 457 U.S. 731 (1982) 的分工在于：官方行为外缘内有绝对民事豁免，非官方行为不在其内；豁免的功能分析源自 United States v. Nixon, 418 U.S. 683 (1974)。本案后续：Jones 案于 1998 年以 85 万美元和解；Trump v. Vance, 591 U.S. 786 (2020) 在州刑事传票语境沿同一线拒绝总统绝对暂缓豁免。
+
+### English Core Summary
+Clinton v. Jones, 520 U.S. 681 (1997): the Supreme Court unanimously held (Stevens, J.) that a sitting President has no temporary immunity from a civil damages action over unofficial, pre-presidency conduct, and the case may proceed; the district court need only show appropriate deference to the office in scheduling and case management, rather than staying everything until the President leaves office. The division of labor with Nixon v. Fitzgerald, 457 U.S. 731 (1982): absolute civil immunity covers acts within the outer perimeter of official responsibility, not unofficial acts; the functional analysis traces to United States v. Nixon, 418 U.S. 683 (1974). Aftermath: the Jones suit settled in 1998 for $850,000, and Trump v. Vance, 591 U.S. 786 (2020) refused absolute presidential immunity from a state criminal subpoena on the same line.
+
+### Español (初译待校)
+Clinton v. Jones, 520 U.S. 681 (1997): el Tribunal Supremo decidió por unanimidad (opinión de Stevens) que el presidente en ejercicio no goza de inmunidad temporal frente a una acción civil de daños por conducta no oficial anterior a su mandato, y el caso puede avanzar; el tribunal de distrito solo debe mostrar la deferencia debida al cargo en la calendarización y gestión del caso, sin suspenderlo todo hasta que deje el cargo. Reparto con Nixon v. Fitzgerald, 457 U.S. 731 (1982): la inmunidad civil absoluta cubre los actos dentro del perímetro exterior de la responsabilidad oficial, no los actos no oficiales; el análisis funcional procede de United States v. Nixon, 418 U.S. 683 (1974). Después: el caso Jones se transó en 1998 por 850.000 dólares, y Trump v. Vance, 591 U.S. 786 (2020) rechazó la inmunidad absoluta del presidente frente a una citación penal estatal en la misma línea.
+
+### 한국어 (초역·검토 대기)
+Clinton v. Jones, 520 U.S. 681 (1997): 대법원은 전원일치로(Stevens 대법관 집필) 현직 대통령이 취임 전 비공식 행위에 대한 민사 손해배상 소송에서 일시 면책을 누리지 못하며 사건은 진행될 수 있다고 판시했다. 지방법원은 일정 조정 등 사건 관리에서 대통령직에 적절한 배려를 보이면 될 뿐, 퇴임까지 전면 중단할 수는 없다. Nixon v. Fitzgerald, 457 U.S. 731 (1982)와의 분업: 절대 민사 면책은 공식 책임의 외곽 범위 내 행위에 미칠 뿐 비공식 행위에는 미치지 않으며, 기능 분석은 United States v. Nixon, 418 U.S. 683 (1974)에서 온다. 후일담: Jones 사건은 1998년 85만 달러에 합의했고, Trump v. Vance, 591 U.S. 786 (2020)는 주 형사 소환장에 대한 대통령의 절대 면책을 같은 선상에서 부정했다.
+
+### Tiếng Việt (bản dịch sơ bộ)
+Clinton v. Jones, 520 U.S. 681 (1997): Tòa Tối cao nhất trí (Thẩm phán Stevens viết) rằng Tổng thống đương nhiệm không có miễn trừ tạm thời đối với vụ kiện dân sự đòi bồi thường về hành vi không chính thức trước nhiệm kỳ, và vụ kiện có thể tiến hành; tòa sơ thẩm chỉ cần thể hiện sự tôn trọng thích đáng đối với chức vụ khi xếp lịch và quản lý vụ án, chứ không được hoãn mọi thứ cho đến khi Tổng thống rời nhiệm sở. Phân chia với Nixon v. Fitzgerald, 457 U.S. 731 (1982): miễn trừ dân sự tuyệt đối bao phủ hành vi trong vòng ngoài của trách nhiệm chính thức, không bao phủ hành vi không chính thức; phân tích chức năng bắt nguồn từ United States v. Nixon, 418 U.S. 683 (1974). Diễn biến sau: vụ Jones dàn xếp năm 1998 với 850.000 đô la, và Trump v. Vance, 591 U.S. 786 (2020) đã bác miễn trừ tuyệt đối của Tổng thống trước trát đòi hình sự của bang theo cùng một đường hướng.
+
+### हिन्दी (प्रारंभिक अनुवाद)
+Clinton v. Jones, 520 U.S. 681 (1997): सर्वोच्च न्यायालय ने सर्वसम्मति से (Stevens, J.) निर्णय दिया कि पदस्थ राष्ट्रपति को पद-पूर्व अनौपचारिक आचरण पर दीवानी क्षतिपूर्ति वाद से अस्थायी उन्मुक्ति नहीं है और मामला आगे बढ़ सकता है; ज़िला न्यायालय को केवल समय-निर्धारण और केस-प्रबंधन में पद का उचित सम्मान करना है, पद छोड़ने तक सब कुछ स्थगित नहीं करना है। Nixon v. Fitzgerald, 457 U.S. 731 (1982) से विभाजन: पूर्ण दीवानी उन्मुक्ति आधिकारिक दायित्व की बाहरी परिधि के भीतर के कृत्यों को ढकती है, अनौपचारिक कृत्यों को नहीं; कार्यात्मक विश्लेषण United States v. Nixon, 418 U.S. 683 (1974) से आता है। बाद में: Jones मामला 1998 में $850,000 में निपटा, और Trump v. Vance, 591 U.S. 786 (2020) ने राज्य आपराधिक समन के विरुद्ध पूर्ण राष्ट्रपति उन्मुक्ति को उसी परंपरा में अस्वीकार किया।
+
+*个人学习笔记，不构成法律建议。Personal study notes; not legal advice.*
