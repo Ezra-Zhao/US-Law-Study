@@ -80,3 +80,26 @@ Nhánh danh nghĩa quyền chức vụ dễ sai nhất. Evans (1992) định r�
 
 *व्यक्तिगत अध्ययन टिप्पणियाँ। (初译待校)*
 
+
+
+---
+
+## 补译增量（2026-12-14 08:55轮）
+
+### 中文
+核心摘要：Hobbs 法住在 18 U.S.C. § 1951，(a) 款把妨碍商业的抢劫与敲诈一并入罪，法定刑上限 20 年；分界看财产怎么交出——违背意志夺取是 (b)(1) 的抢劫，经同意交出、但同意被暴力恐惧或「官权名义」诱使的是 (b)(2) 的敲诈。Evans v. United States, 504 U.S. 255 (1992) 说官权名义一支不要求检方证明官员主动索取，被动收下、且知道是换官方行为的，就够了。Sekhar v. United States, 570 U.S. 729 (2013) 给敲诈的对象加了门：必须是可转让财产，逼人作内部决定不算。加州落点是《刑法典》第 518 条的敲诈定义与第 519 条的恐惧类型。
+
+### English
+Core summary: The Hobbs Act, 18 U.S.C. § 1951, punishes robbery and extortion affecting commerce under subsection (a), with a 20-year maximum. The dividing line is how property changes hands: taking against the victim's will is robbery under (b)(1); surrender with consent induced by wrongful force, fear, or "under color of official right" is extortion under (b)(2). Evans v. United States, 504 U.S. 255 (1992) holds the official-right prong requires no proof of affirmative inducement — passive acceptance, knowing the payment is in return for official action, suffices. Sekhar v. United States, 570 U.S. 729 (2013) adds a gate on the object: it must be transferable property, so coercing an internal decision is not extortion. California's landing point is Penal Code § 518's definition of extortion and § 519's catalog of threats.
+
+### Español（初译待校）
+Resumen central: la Ley Hobbs, 18 U.S.C. § 1951, castiga en su inciso (a) el robo y la extorsión que afectan el comercio, con un máximo de 20 años. La línea divisoria es cómo cambia de manos el bien: tomarlo contra la voluntad de la víctima es robo según (b)(1); entregarlo con un consentimiento inducido por fuerza ilícita, miedo o «al amparo del cargo oficial» (under color of official right) es extorsión según (b)(2). Evans v. United States, 504 U.S. 255 (1992) establece que la rama oficial no exige probar inducción activa: basta la aceptación pasiva sabiendo que el pago es a cambio de actos oficiales. Sekhar v. United States, 570 U.S. 729 (2013) añade una puerta sobre el objeto: debe ser propiedad transferible, de modo que forzar una decisión interna no es extorsión. El aterrizaje en California es la definición de extorsión del § 518 del Código Penal y el catálogo de amenazas del § 519.
+
+### 한국어（初译待校）
+핵심 요약: Hobbs법은 18 U.S.C. § 1951에 있으며, (a)항은 통상에 영향을 주는 강도와 공갈을 처벌하고 법정형 상한은 20년이다. 경계는 재산이 어떻게 넘어가느냐다. 의사에 반해 빼앗으면 (b)(1)의 강도, 폭력·공포 또는 '공직 권한의 외관'(under color of official right)으로 유도된 동의로 넘기면 (b)(2)의 공갈이다. Evans v. United States, 504 U.S. 255 (1992)는 공직형 공갈에서 검사가 공무원의 적극적 유도를 입증할 필요가 없고, 공식 행위의 대가임을 알면서 수동적으로 받아도 충분하다고 했다. Sekhar v. United States, 570 U.S. 729 (2013)는 대상에 문턱을 더했다. 양도 가능한 재산이어야 하며, 내부 결정을 강요하는 것은 공갈이 아니다. 캘리포니아 좌표는 형법전 § 518의 공갈 정의와 § 519의 위협 유형 목록이다.
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: Đạo luật Hobbs, 18 U.S.C. § 1951, tại khoản (a) trừng phạt cướp và tống tiền ảnh hưởng đến thương mại, mức tối đa 20 năm. Ranh giới nằm ở cách tài sản chuyển tay: lấy ngược ý muốn của nạn nhân là cướp theo (b)(1); giao nộp với sự đồng ý bị dụ dỗ bởi vũ lực trái phép, sợ hãi hoặc "dưới danh nghĩa chức vụ" (under color of official right) là tống tiền theo (b)(2). Evans v. United States, 504 U.S. 255 (1992) phán rằng nhánh chức vụ không đòi hỏi chứng minh sự dụ dỗ chủ động — chấp nhận thụ động, biết khoản tiền là để đổi lấy hành vi công vụ, là đủ. Sekhar v. United States, 570 U.S. 729 (2013) thêm một cổng về đối tượng: phải là tài sản có thể chuyển nhượng, nên ép buộc một quyết định nội bộ không phải tống tiền. Điểm đáp California là định nghĩa tống tiền tại § 518 Bộ luật Hình sự và danh mục đe dọa tại § 519.
+
+### हिन्दी（初译待校）
+मुख्य सार: Hobbs Act, 18 U.S.C. § 1951, उपधारा (a) में वाणिज्य को प्रभावित करने वाली लूट और ज़बरन वसूली को दंडित करता है, अधिकतम 20 वर्ष। विभाजन-रेखा यह है कि संपत्ति हाथ कैसे बदलती है: पीड़ित की इच्छा के विरुद्ध लेना (b)(1) के तहत लूट है; ग़लत बल, भय या «पद के अधिकार के आवरण» (under color of official right) से प्रेरित सहमति से सौंपना (b)(2) के तहत ज़बरन वसूली है। Evans v. United States, 504 U.S. 255 (1992) कहता है कि पद-वाली शाखा में सक्रिय प्रलोभन सिद्ध करना आवश्यक नहीं — यह जानते हुए निष्क्रिय स्वीकृति कि भुगतान आधिकारिक कार्य के बदले है, पर्याप्त है। Sekhar v. United States, 570 U.S. 729 (2013) वस्तु पर एक द्वार जोड़ता है: वह हस्तांतरणीय संपत्ति होनी चाहिए, इसलिए किसी आंतरिक निर्णय के लिए मजबूर करना ज़बरन वसूली नहीं है। California का निर्देशांक Penal Code § 518 की ज़बरन वसूली-परिभाषा और § 519 की धमकियों की सूची है।
