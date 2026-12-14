@@ -67,3 +67,31 @@ Este artículo es una nota de estudio personal y no constituye asesoría legal. 
 Bài viết này là ghi chép học tập cá nhân, không phải tư vấn pháp lý. (bản dịch sơ bộ, chờ hiệu đính)
 
 यह लेख व्यक्तिगत अध्ययन नोट है, कानूनी सलाह नहीं है। (प्रारंभिक अनुवाद, समीक्षा लंबित)
+
+---
+
+## 补译增量（2026-12-14 14:55轮）
+
+### 中文
+
+Wong Sun v. United States, 371 U.S. 471 (1963) 的核心是「毒树之果」与衰减：非法逮捕后取得的口头陈述与随后缴获的毒品，须看因果链是否被中间因素冲淡；被告获释后自愿返回所作的陈述因链条衰减而可采，另一被告的毒品证据则被排除。
+
+### English
+
+Wong Sun v. United States, 371 U.S. 471 (1963) turns on the fruit of the poisonous tree and attenuation: statements and narcotics obtained after unlawful arrests are tested for whether intervening factors purged the taint; one defendant's voluntary post-release statement was admissible as attenuated, while the other's narcotics were suppressed.
+
+### Español (初译待校)
+
+Wong Sun v. United States, 371 U.S. 471 (1963) trata del «fruto del árbol envenenado» y la atenuación: las declaraciones y la droga obtenidos tras detenciones ilegales se examinan según si factores intermedios purgaron la contaminación; la declaración voluntaria posterior a la liberación fue admisible por atenuación y la droga del otro acusado se excluyó.
+
+### 한국어 (初译待校)
+
+Wong Sun v. United States, 371 U.S. 471 (1963)의 핵심은 '독수 열매'와 희석(attenuation)입니다. 위법 체포 뒤 얻은 진술과 마약은 중간 요인으로 오염이 희석됐는지가 관건이며, 석방 후 자발적으로 돌아와 한 진술은 희석돼 채택됐고 다른 피고인의 마약 증거는 배제됐습니다.
+
+### Tiếng Việt (初译待校)
+
+Wong Sun v. United States, 371 U.S. 471 (1963) xoay quanh «quả của cây độc» và sự suy giảm liên hệ (attenuation): lời khai và ma túy thu được sau bắt giữ trái luật được xét xem yếu tố trung gian có làm phai ô nhiễm không; lời khai tự nguyện sau khi được thả được chấp nhận vì đã suy giảm, còn ma túy của bị cáo kia bị loại.
+
+### हिन्दी (初译待校)
+
+Wong Sun v. United States, 371 U.S. 471 (1963) का केंद्र «poisonous tree का फल» और attenuation है: अवैध गिरफ्तारी के बाद मिले बयान और narcotics परखे जाते हैं कि बीच के कारकों ने दाग मिटाया या नहीं; रिहाई के बाद स्वेच्छा से दिया बयान attenuation से ग्राह्य हुआ, दूसरे अभियुक्त की drugs बाहर हुईं।

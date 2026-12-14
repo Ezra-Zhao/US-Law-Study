@@ -48,3 +48,31 @@ Lập luận của ý kiến tương đối đa số là một buổi trình di�
 
 个人学习笔记，不构成法律建议。
 Personal study notes, not legal advice.
+
+---
+
+## 补译增量（2026-12-14 14:55轮）
+
+### 中文
+
+Yates v. United States, 574 U.S. 528 (2015) 以复数意见把《萨班斯-奥克斯利法》第 1519 条的「有形物」（tangible object）限缩为用于记录或保存信息的物件，渔民把 undersized 石斑鱼扔回海里不属该条；解释工具包括同类词列（noscitur a sociis）与避免过宽的刑事涵盖。
+
+### English
+
+Yates v. United States, 574 U.S. 528 (2015), in a plurality opinion, read 'tangible object' in Sarbanes-Oxley section 1519 as an object used to record or preserve information, so a fisherman who threw undersized grouper back into the sea fell outside it; the tools were noscitur a sociis and avoidance of overbroad criminal coverage.
+
+### Español (初译待校)
+
+Yates v. United States, 574 U.S. 528 (2015), en opinión plural, limitó el «objeto tangible» del § 1519 de Sarbanes-Oxley a los objetos usados para registrar o conservar información; el pescador que devolvió al mar meros de talla insuficiente quedó fuera. Herramientas: noscitur a sociis y evitar una cobertura penal excesiva.
+
+### 한국어 (初译待校)
+
+Yates v. United States, 574 U.S. 528 (2015)은 다수의견으로 Sarbanes-Oxley법 제1519조의 '유형물(tangible object)'을 정보의 기록·보존에 쓰이는 물건으로 좁혔고, 기준 미달의 그루퍼를 바다에 버린 어부는 해당하지 않았습니다. 해석 도구는 동류 열거(noscitur a sociis)와 과도한 형사 적용의 회피입니다.
+
+### Tiếng Việt (初译待校)
+
+Yates v. United States, 574 U.S. 528 (2015), theo ý kiến đa số tương đối, thu hẹp «vật thể hữu hình» trong Mục 1519 của Sarbanes-Oxley thành vật dùng để ghi hoặc lưu thông tin; ngư dân ném cá mú chưa đủ cỡ xuống biển không thuộc điều này. Công cụ giải thích: noscitur a sociis và tránh bao phủ hình sự quá rộng.
+
+### हिन्दी (初译待校)
+
+Yates v. United States, 574 U.S. 528 (2015) ने plurality opinion में Sarbanes-Oxley § 1519 के «tangible object» को सूचना record या preserve करने वाली वस्तु तक सीमित किया; छोटे आकार की grouper मछली समुद्र में फेंकने वाला मछुआरा इसके बाहर रहा। उपकरण: noscitur a sociis और अत्यधिक विस्तृत आपराधिक कवरेज से बचना।
