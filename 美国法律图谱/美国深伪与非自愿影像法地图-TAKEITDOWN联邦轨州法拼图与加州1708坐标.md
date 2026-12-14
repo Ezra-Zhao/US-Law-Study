@@ -73,3 +73,23 @@ Tuyên bố: Đây là ghi chú học tập cá nhân, không phải tư vấn p
 कैलिफ़ोर्निया मानचित्र पर चार टुकड़ों में है। आपराधिक टुकड़ा दंड संहिता § 647(j)(4) है — निजी रहने के लिए बनाई गई छवि को हानि के इरादे से बाँटना हल्का अपराध है। नागरिक टुकड़ा एक, सिविल संहिता § 1708.85 (AB 602, 2019), डिजिटल रूप से बनाई या बाँटी गई यौन-स्पष्ट सामग्री को कवर करता है, जिसमें मुकदमा और निषेधाज्ञा उपलब्ध है। नागरिक टुकड़ा दो, § 1708.86 (SB 926, 2024), डिजिटल रूप से बनाई या बदली गई अंतरंग छवियों के जानबूझकर खुलासे को लक्षित करता है। चुनावी टुकड़ा चुनाव संहिता § 20010 है, जो चुनाव से 60 दिनों के भीतर उम्मीदवार के बारे में भौतिक रूप से भ्रामक मीडिया को सीमित करता है। क्षैतिज अक्ष के दूसरे सिरे पर प्लेटफ़ॉर्म दायित्व की सीमा है: Communications Decency Act की धारा 230 लंबे समय से उपयोगकर्ता सामग्री के लिए प्लेटफ़ॉर्मों को ढाल देती रही है, और TAKE IT DOWN Act उसे निरस्त नहीं करता — वह FTC द्वारा लागू किया जाने वाला अलग सूचना-और-हटाने का कर्तव्य जोड़ता है। पढ़ते समय परतें अलग रखें: किसने पोस्ट किया, यह धारा 230 तय करती है; सूचना के बाद प्लेटफ़ॉर्म ने क्या किया, यह नया कानून तय करता है। पहला संशोधन पूरे मानचित्र की छत है: राजनीतिक भाषण को लक्षित डीपफ़ेक सीमाएँ सबसे कठोर अभिव्यक्ति-स्वतंत्रता जाँच झेलती हैं, जबकि असहमति वाली अंतरंग छवियाँ — सहमति के अभाव और मज़बूत निजता हितों के कारण — नियमन के लिए कहीं अधिक स्थान छोड़ती हैं। (初译待校)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं और कानूनी, कर या चिकित्सा सलाह नहीं हैं। (初译待校)
+
+
+## 补译增量（2026-12-13 15:55轮）
+
+本段为 2026-12-13 15:55 轮补译增量：为原文追加六语核心摘要，原文未改。
+
+### English
+TAKE IT DOWN Act, Pub. L. No. 119-12 (2025) criminalizes knowing publication of nonconsensual intimate imagery including AI forgeries and requires covered platforms to remove flagged material within 48 hours of a valid notice, enforced by the FTC; there is no general federal deepfake statute and the DEFIANCE Act civil bill remained unpassed, so civil claims and election-window rules live mainly in state law, with California Civil Code section 1708.86 supplying a state civil cause of action for sexually explicit digital forgeries.
+
+### Español (初译待校)
+La ley TAKE IT DOWN (Pub. L. No. 119-12, 2025) penaliza la publicación consciente de imágenes íntimas no consentidas, incluidas las falsificaciones por IA, y exige a las plataformas cubiertas retirar el material en 48 horas tras un aviso válido, con ejecución por la FTC; no existe una ley federal general sobre deepfakes y el proyecto civil DEFIANCE Act seguía sin aprobarse, de modo que las reclamaciones civiles y las reglas electorales viven sobre todo en el derecho estatal, con el art. 1708.86 del Código Civil de California como acción civil estatal por falsificaciones digitales sexualmente explícitas.
+
+### 한국어 (초역·검토 대기)
+TAKE IT DOWN법(Pub. L. No. 119-12, 2025)은 AI 위조를 포함한 비동의 친밀 이미지의 고의 게시를 범죄로 정하고, 적용 대상 플랫폼이 유효한 통지를 받은 뒤 48시간 안에 삭제하도록 요구하며 FTC가 집행한다. 연방 차원의 일반 딥페이크법은 없고 민사 법안 DEFIANCE Act는 미통과 상태이므로, 민사 청구와 선거 기간 규칙은 주로 주법에 있고, 캘리포니아 민법전 제1708.86조가 성적 디지털 위조에 대한 주 민사 소권을 제공한다.
+
+### Tiếng Việt (bản dịch sơ bộ)
+Đạo luật TAKE IT DOWN (Pub. L. No. 119-12, 2025) hình sự hóa việc cố ý đăng hình ảnh thân mật không đồng thuận, kể cả hình giả do AI tạo, và buộc các nền tảng thuộc diện phải gỡ bỏ trong 48 giờ kể từ thông báo hợp lệ, do FTC thực thi; không có luật deepfake liên bang tổng quát và dự luật dân sự DEFIANCE vẫn chưa được thông qua, nên khiếu kiện dân sự và quy tắc cửa sổ bầu cử chủ yếu nằm ở luật bang, với Điều 1708.86 Bộ luật Dân sự California cung cấp quyền khởi kiện dân sự cấp bang cho hình giả kỹ thuật số khiêu dâm.
+
+### हिन्दी (प्रारंभिक अनुवाद)
+TAKE IT DOWN अधिनियम (Pub. L. No. 119-12, 2025) AI जालसाज़ी समेत असहमति वाली अंतरंग छवियों के जानबूझकर प्रकाशन को अपराध बनाता है और कवर किए गए प्लेटफ़ॉर्मों से वैध सूचना के 48 घंटों के भीतर सामग्री हटाने को कहता है, जिसका प्रवर्तन FTC करता है; कोई सामान्य संघीय डीपफ़ेक कानून नहीं है और दीवानी विधेयक DEFIANCE Act पारित नहीं हुआ था, इसलिए दीवानी दावे और चुनाव-अवधि नियम मुख्यतः राज्य कानून में रहते हैं, और कैलिफ़ोर्निया नागरिक संहिता धारा 1708.86 यौन स्पष्ट डिजिटल जालसाज़ी के लिए राज्य दीवानी कार्रवाई का अधिकार देती है।

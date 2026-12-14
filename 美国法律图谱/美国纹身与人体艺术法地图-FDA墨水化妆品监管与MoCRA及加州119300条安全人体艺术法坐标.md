@@ -73,3 +73,23 @@ Tuyên bố: ghi chú học tập cá nhân, không phải tư vấn. (初译待
 कैलिफ़ोर्निया की व्यवस्था सुरक्षित शारीरिक कला अधिनियम (Safe Body Art Act, AB 300, 2011 में अधिनियमित, 1 जुलाई 2012 से प्रभावी) है, जो स्वास्थ्य और सुरक्षा संहिता § 119300 और आगे में संहिताबद्ध है और टैटू, स्थायी प्रसाधन, दाग़ना (branding) और शरीर छेदन को कवर करता है (कान छेदन के अलग नियम हैं)। इसकी संरचना व्यक्ति और स्थान का दोहरा पंजीकरण है: व्यवसायी को अपने कार्य-क्षेत्र की काउंटी के पर्यावरण स्वास्थ्य विभाग में पंजीकरण कराना होता है, सुविधा के पास काउंटी स्वास्थ्य परमिट होना चाहिए, और संचालन में संक्रमण-नियंत्रण योजना, एकल-उपयोग सुइयाँ, नसबंदी रिकॉर्ड, ग्राहक की सूचित सहमति और बाद की देखभाल के निर्देश, तथा रक्तजनित रोगजनकों का प्रशिक्षण शामिल है। आयु-रेखा दंड विधि में है: कैलिफ़ोर्निया दंड संहिता § 653 के अनुसार 18 वर्ष से कम आयु के व्यक्ति को टैटू करना दुष्कर्म (misdemeanor) है और माता-पिता की सहमति इसे ठीक नहीं करती — यह छेदन से भिन्न है, जहाँ माता-पिता की उपस्थिति या नोटरीकृत सहमति नाबालिगों के लिए अपवाद बनाती है। (初译待校)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं, सलाह नहीं हैं। (初译待校)
+
+
+## 补译增量（2026-12-13 15:55轮）
+
+本段为 2026-12-13 15:55 轮补译增量：为原文追加六语核心摘要，原文未改。
+
+### English
+Federal law reaches tattooing mainly through ink as a cosmetic: the FDA oversees tattoo inks under the FDCA as amended by MoCRA facility and product rules, but there is no federal licensing of tattoo artists; the operative layer is state and county law, and in California the Safe Body Art Act (Health and Safety Code section 119300 et seq.) requires practitioner registration, facility permits, and bloodborne-pathogen training, while Penal Code section 653 makes tattooing a person under 18 a misdemeanor that parental consent cannot cure.
+
+### Español (初译待校)
+El derecho federal alcanza el tatuaje sobre todo por la tinta como cosmético: la FDA supervisa las tintas bajo la FDCA según la enmienda MoCRA, pero no existe licencia federal de tatuadores; la capa operativa es estatal y de condado, y en California la Safe Body Art Act (Código de Salud y Seguridad, art. 119300 y ss.) exige registro de practicantes, permisos de establecimientos y formación en patógenos sanguíneos, mientras el art. 653 del Código Penal convierte tatuar a un menor de 18 años en delito menor que el consentimiento parental no puede curar.
+
+### 한국어 (초역·검토 대기)
+연방 차원에서 문신은 주로 잉크를 화장품으로 보는 경로로 닿는다. FDA는 MoCRA로 개정된 FDCA 아래 문신 잉크를 관리하지만 문신 시술자에 대한 연방 면허는 없다. 실제로 작동하는 층은 주와 카운티 법이며, 캘리포니아에서는 안전 신체예술법(건강·안전법전 제119300조 이하)이 시술자 등록, 시설 허가, 혈액매개 병원체 교육을 요구하고, 형법전 제653조는 18세 미만에 대한 문신을 부모 동의로도 치유되지 않는 경죄로 정한다.
+
+### Tiếng Việt (bản dịch sơ bộ)
+Luật liên bang chạm tới xăm chủ yếu qua mực xăm như mỹ phẩm: FDA quản lý mực xăm theo FDCA đã sửa đổi bởi MoCRA, nhưng không có giấy phép liên bang cho thợ xăm; lớp vận hành thực tế là luật bang và quận, và ở California, Đạo luật Nghệ thuật Thân thể An toàn (Bộ luật Sức khỏe và An toàn Điều 119300 trở đi) yêu cầu đăng ký người hành nghề, giấy phép cơ sở và đào tạo về tác nhân lây qua đường máu, trong khi Điều 653 Bộ luật Hình sự quy định xăm cho người dưới 18 tuổi là tội nhẹ mà sự đồng ý của cha mẹ không thể chữa khỏi.
+
+### हिन्दी (प्रारंभिक अनुवाद)
+संघीय कानून टैटू तक मुख्यतः स्याही को प्रसाधन मानकर पहुँचता है: FDA MoCRA द्वारा संशोधित FDCA के तहत टैटू स्याही की निगरानी करता है, पर टैटू कलाकारों का कोई संघीय लाइसेंस नहीं है; कार्यशील परत राज्य और काउंटी कानून है, और कैलिफ़ोर्निया में Safe Body Art Act (स्वास्थ्य व सुरक्षा संहिता धारा 119300 आगे) अभ्यासी पंजीकरण, प्रतिष्ठान परमिट और रक्तजनित रोगाणु प्रशिक्षण माँगता है, जबकि दंड संहिता धारा 653 18 वर्ष से कम आयु के व्यक्ति को टैटू करना ऐसा दुष्कर्म बनाती है जिसे माता-पिता की सहमति भी ठीक नहीं कर सकती।
