@@ -63,3 +63,12 @@ Thuộc rõ dòng thời gian: Gibbs (1966) tạo ra quyền tùy nghi công b�
 ---
 
 > 个人学习笔记，不构成法律建议。/ Personal study notes; not legal advice.
+
+## 补译增量（2026-12-14 13:55轮）
+
+- 中文核心摘要：Carnegie Mellon University v. Cohill, 484 U.S. 343 (1988)：联邦诉求早期退出、只剩州法诉求时，地区法院有裁量权依 Gibbs 的司法经济、便利、公平与礼让因素选择发回州法院而非必须驳回；1990 年《司法改进法》把这套裁量成文化为 28 U.S.C. § 1367(c)–(d)。
+- English: Cohill, 484 U.S. 343 (1988): when federal claims drop out early, a district court may remand remaining state claims rather than dismiss them, weighing the Gibbs factors of judicial economy, convenience, fairness, and comity — discretion later codified at 28 U.S.C. § 1367(c)–(d).
+- Español: Cohill, 484 U.S. 343 (1988): cuando las pretensiones federales desaparecen temprano, el tribunal de distrito puede devolver las estatales al tribunal estatal en lugar de desestimarlas, ponderando los factores de Gibbs — economía judicial, conveniencia, equidad y cortesía — discreción luego codificada en 28 U.S.C. § 1367(c)–(d).
+- 한국어（初译待校）: Cohill, 484 U.S. 343 (1988): 연방 청구가 조기에 사라지면 지방법원은 주법 청구를 기각하는 대신 주법원으로 환송할 재량이 있으며, Gibbs의 사법 경제·편의·공정·예양 요소를 따집니다. 이 재량은 후에 28 U.S.C. §1367(c)–(d)로 성문화되었습니다.
+- Tiếng Việt（初译待校）: Cohill, 484 U.S. 343 (1988): khi các yêu cầu liên bang rút sớm, tòa quận có quyền tùy nghi chuyển các yêu cầu bang còn lại về tòa bang thay vì bác bỏ, cân nhắc các yếu tố Gibbs — kinh tế tư pháp, thuận tiện, công bằng và lễ nhượng — quyền tùy nghi sau đó được thành văn tại 28 U.S.C. § 1367(c)–(d).
+- हिन्दी（初译待校）: Cohill, 484 U.S. 343 (1988): जब संघीय दावे जल्दी समाप्त हो जाएँ, तो ज़िला न्यायालय शेष राज्य दावों को ख़ारिज करने के बजाय राज्य न्यायालय को वापस भेज सकता है, Gibbs कारकों — न्यायिक मितव्ययता, सुविधा, निष्पक्षता और शिष्टाचार — को तौलकर; यह विवेक बाद में 28 U.S.C. §1367(c)–(d) में संहिताबद्ध हुआ।

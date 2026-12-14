@@ -56,3 +56,12 @@ Tọa độ phán quyết: Cantero v. Bank of America, 602 U.S. 205 (2024), số
 
 *声明：个人学习笔记，不构成法律建议。*
 *Personal study notes; not legal advice.*
+
+## 补译增量（2026-12-14 13:55轮）
+
+- 中文核心摘要：Cantero v. Bank of America, 602 U.S. 205 (2024)：纽约《一般义务法》第 5-601 条要求房贷托管账户付至少 2% 利息；最高法院一致撤销第二巡回的一刀切类别检验，抢占须按 Barnett Bank 标准逐项衡量州法是否「阻止或显著干扰」国民银行权力，发回重审，未直接裁定纽约法被抢占。
+- English: Cantero v. Bank of America, 602 U.S. 205 (2024): New York's 2% escrow-interest law was not held preempted; the Court vacated the Second Circuit's categorical test and required a Barnett-style, provision-by-provision assessment of whether the state law prevents or significantly interferes with national bank powers.
+- Español: Cantero v. Bank of America, 602 U.S. 205 (2024): la ley neoyorquina de interés del 2% en cuentas de depósito en garantía no fue declarada desplazada; el Tribunal anuló la prueba categórica del Segundo Circuito y exigió una evaluación según Barnett sobre si la ley estatal impide o interfiere significativamente con las facultades de los bancos nacionales.
+- 한국어（初译待校）: Cantero v. Bank of America, 602 U.S. 205 (2024): 뉴욕의 에스크로 이자 2% 법은 선점 판정을 받지 않았고, 대법원은 제2순회법원의 범주적 검사를 파기하며 Barnett 기준으로 주법이 국립은행 권한을 저지하거나 중대하게 방해하는지 조항별로 평가하라고 환송했습니다.
+- Tiếng Việt（初译待校）: Cantero v. Bank of America, 602 U.S. 205 (2024): luật lãi ký quỹ 2% của New York không bị tuyên bố truất quyền; Tòa tối cao hủy bài kiểm tra phân loại của Tòa phúc thẩm khu vực 2 và yêu cầu đánh giá theo Barnett, từng điều khoản, xem luật bang có ngăn cản hoặc can thiệp đáng kể vào quyền của ngân hàng quốc gia hay không.
+- हिन्दी（初译待校）: Cantero v. Bank of America, 602 U.S. 205 (2024): न्यूयॉर्क के 2% एस्क्रो ब्याज कानून को अधिक्रमित नहीं ठहराया गया; सर्वोच्च न्यायालय ने द्वितीय सर्किट की श्रेणीगत परीक्षा रद्द कर Barnett मानक के अनुसार प्रावधान-दर-प्रावधान मूल्यांकन का निर्देश दिया कि क्या राज्य कानून राष्ट्रीय बैंक की शक्तियों को रोकता या सार्थक रूप से बाधित करता है।
