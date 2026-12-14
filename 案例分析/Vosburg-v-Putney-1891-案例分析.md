@@ -45,3 +45,23 @@ Câu trả lời của tòa có hai lớp. Lớp thứ nhất điều chỉnh ý
 来源：Vosburg v. Putney, 80 Wis. 523, 50 N.W. 403 (Wis. 1891)（1891 年 11 月 17 日判决；案发 1889 年 2 月 20 日）；Smith v. Leech Brain & Co Ltd [1962] 2 QB 405。年差 1962－1891＝71、2026－1891＝135 与赔额差 2,800－2,500＝300 均经本地复算。
 
 声明：个人学习笔记，不构成法律建议。
+
+## 补译增量（2026-12-14 12:55轮）
+
+### 中文核心摘要
+Vosburg v. Putney, 80 Wis. 523, 50 N.W. 403 (Wis. 1891)：故意侵权的意图只问「有没有意图作出那个接触」，不问「有没有意图造成那个结果」；接触本身违法时，行为人按被害人实际的身体状况承担后果——这就是后来所称的鸡蛋壳头骨规则（eggshell skull rule），《重述》第二版第 461 条与第三版第 31 条承接了它。本次上诉中威斯康星州最高法院因专家假设提问漏掉关键事实而撤销 2,500 美元判决并发回：规则成立、该判决未保住，两件事要分开记。
+
+### English
+Vosburg v. Putney, 80 Wis. 523, 50 N.W. 403 (Wis. 1891): battery intent asks only whether the actor intended the contact, not the resulting harm; where the contact itself is unlawful, the actor takes the victim as found — the line later called the eggshell skull rule, carried into Restatement (Second) § 461 and Restatement (Third) § 31. On this appeal the Wisconsin Supreme Court reversed the $2,500 judgment and remanded because an expert hypothetical omitted essential facts: the rule stood, that judgment did not.
+
+### Español (初译待校)
+Vosburg v. Putney, 80 Wis. 523, 50 N.W. 403 (Wis. 1891): la intención de la agresión solo pregunta si se quiso el contacto, no el resultado; si el contacto mismo es ilícito, el autor asume a la víctima tal como la encuentra —la regla luego llamada del cráneo de cáscara de huevo, recogida en los Restatements § 461 (segundo) y § 31 (tercero)—. En esta apelación el Tribunal Supremo de Wisconsin revocó el fallo de 2.500 dólares y devolvió el caso porque una pregunta hipotética a un perito omitió hechos esenciales: la regla quedó en pie, ese fallo no.
+
+### 한국어 (初译待校)
+Vosburg v. Putney, 80 Wis. 523, 50 N.W. 403 (Wis. 1891): 폭행의 의도는 결과를 의도했는지가 아니라 접촉을 의도했는지를 묻는다. 접촉 자체가 위법이면 행위자는 피해자를 있는 그대로 받아들인다 — 훗날 달걀껍질 두개골 규칙이라 불린 선으로, 《리스테이트먼트》 제2판 § 461과 제3판 § 31이 이어받았다. 이 상소에서는 전문가에 대한 가정적 질문이 핵심 사실을 빠뜨려 위스콘신주 대법원이 2,500달러 판결을 취소하고 환송했다. 규칙은 섰고, 그 판결은 서지 못했다.
+
+### Tiếng Việt (初译待校)
+Vosburg v. Putney, 80 Wis. 523, 50 N.W. 403 (Wis. 1891): ý định trong hành hung chỉ hỏi có ý định thực hiện sự tiếp xúc hay không, không hỏi có ý định gây ra kết quả hay không; khi bản thân sự tiếp xúc là bất hợp pháp, người gây hại chịu trách nhiệm với nạn nhân đúng như thể chất vốn có của họ — quy tắc về sau gọi là quy tắc sọ trứng, được Restatement (Second) § 461 và Restatement (Third) § 31 tiếp nhận. Ở lần kháng cáo này, Tòa Tối cao Wisconsin hủy bản án 2.500 đô la và trả lại xét xử lại vì câu hỏi giả định cho chuyên gia đã bỏ sót sự kiện cốt yếu: quy tắc đứng vững, bản án đó thì không.
+
+### हिन्दी (初译待校)
+Vosburg v. Putney, 80 Wis. 523, 50 N.W. 403 (Wis. 1891): मारपीट का आशय केवल यह पूछता है कि संपर्क का आशय था या नहीं, परिणाम का नहीं; जहाँ संपर्क स्वयं अवैध हो, वहाँ कर्ता पीड़ित को जैसा पाता है वैसा ही लेता है — यही बाद में eggshell skull नियम कहलाया, जिसे Restatement (Second) § 461 और Restatement (Third) § 31 ने अपनाया। इस अपील में Wisconsin सर्वोच्च न्यायालय ने 2,500 डॉलर का निर्णय इसलिए रद्द करके मामला लौटाया कि विशेषज्ञ से पूछा गया काल्पनिक प्रश्न आवश्यक तथ्य छोड़ गया था: नियम खड़ा रहा, वह निर्णय नहीं रहा।

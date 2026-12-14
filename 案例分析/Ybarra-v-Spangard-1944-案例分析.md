@@ -69,3 +69,23 @@ California सर्वोच्च न्यायालय ने Ybarra क�
 来源：Ybarra v. Spangard, 25 Cal.2d 486 (1944)；Byrne v. Boadle (1863) 159 Eng. Rep. 299；Cal. Evid. Code § 646(b)；Brown v. Poway Unified School Dist. (1993) 4 Cal.4th 820；Restatement (Second) of Torts § 328D。年差 1944－1863＝81 经本地复算。
 
 声明：个人学习笔记，不构成法律建议。
+
+## 补译增量（2026-12-14 12:55轮）
+
+### 中文核心摘要
+Ybarra v. Spangard, 25 Cal.2d 486 (1944)：事理自明（res ipsa loquitur）三要件——事故通常非因过失不会发生、致害工具或过程在被告控制之下、原告无自愿行为参与；加州最高法院把「专属控制」读成对病人身体与整个过程的整体控制，使全身麻醉下受伤的病人可对整个医疗团队主张 res ipsa，各被告再各自举证自清。加州后来以《证据法典》第 646 条 (b) 款把该推定法典化为影响举证提出责任的推定；谱系上接 Byrne v. Boadle (1863) 159 Eng. Rep. 299。
+
+### English
+Ybarra v. Spangard, 25 Cal.2d 486 (1944): res ipsa loquitur has three elements — the accident ordinarily does not occur absent negligence, the instrumentality or process was under the defendants' control, and the plaintiff did nothing voluntarily to contribute. The California Supreme Court read "exclusive control" as control over the patient's body and the whole process, so a patient injured under general anesthesia could invoke res ipsa against the entire medical team, leaving each defendant to exculpate himself. California later codified the inference at Evidence Code § 646(b) as a presumption affecting the burden of producing evidence; the lineage runs back to Byrne v. Boadle (1863) 159 Eng. Rep. 299.
+
+### Español (初译待校)
+Ybarra v. Spangard, 25 Cal.2d 486 (1944): la res ipsa loquitur exige tres elementos —el accidente no ocurre ordinariamente sin negligencia, el instrumento o proceso estaba bajo control de los demandados y el demandante no contribuyó con acto voluntario—. El Tribunal Supremo de California leyó el «control exclusivo» como control conjunto sobre el cuerpo del paciente y todo el proceso, de modo que un paciente lesionado bajo anestesia general puede invocar la res ipsa frente a todo el equipo médico, y cada demandado puede luego exculparse. California codificó después la inferencia en el Evidence Code § 646(b) como presunción que afecta a la carga de aportar prueba; la genealogía llega hasta Byrne v. Boadle (1863) 159 Eng. Rep. 299.
+
+### 한국어 (初译待校)
+Ybarra v. Spangard, 25 Cal.2d 486 (1944): res ipsa loquitur의 세 요건은 사고가 통상 과실 없이는 발생하지 않을 것, 위해 도구나 과정이 피고들의 지배 아래 있었을 것, 원고의 자발적 기여가 없을 것이다. 캘리포니아주 대법원은 「전속적 지배」를 환자의 몸과 과정 전체에 대한 지배로 읽어, 전신마취 중 다친 환자가 의료팀 전체를 상대로 res ipsa를 원용할 수 있게 했고, 각 피고는 스스로 무과실을 입증하면 된다. 캘리포니아는 이후 《증거법전》 § 646(b)에 이 추론을 증거 제출 부담에 영향을 주는 추정으로 법전화했다. 계보는 Byrne v. Boadle (1863) 159 Eng. Rep. 299까지 거슬러 올라간다.
+
+### Tiếng Việt (初译待校)
+Ybarra v. Spangard, 25 Cal.2d 486 (1944): res ipsa loquitur có ba yếu tố — tai nạn thông thường không xảy ra nếu không có bất cẩn, phương tiện hay quy trình gây hại nằm dưới sự kiểm soát của các bị đơn, và nguyên đơn không có hành vi tự nguyện góp phần. Tòa Tối cao California đọc "kiểm soát độc quyền" thành sự kiểm soát tổng thể đối với cơ thể bệnh nhân và toàn bộ quy trình, nên bệnh nhân bị thương dưới gây mê toàn thân có thể viện dẫn res ipsa đối với cả ê-kíp y tế, và mỗi bị đơn sau đó tự đưa chứng cứ minh oan. California về sau pháp điển hóa suy luận này tại Điều 646(b) Bộ luật Chứng cứ thành một suy đoán ảnh hưởng đến gánh nặng đưa ra chứng cứ; dòng dõi bắt đầu từ Byrne v. Boadle (1863) 159 Eng. Rep. 299.
+
+### हिन्दी (初译待校)
+Ybarra v. Spangard, 25 Cal.2d 486 (1944): res ipsa loquitur के तीन तत्व हैं — दुर्घटना सामान्यतः लापरवाही के बिना नहीं होती, हानिकारक साधन या प्रक्रिया प्रतिवादियों के नियंत्रण में थी, और वादी का कोई स्वैच्छिक योगदान नहीं था। California सर्वोच्च न्यायालय ने "अनन्य नियंत्रण" को मरीज़ के शरीर और संपूर्ण प्रक्रिया पर समग्र नियंत्रण के रूप में पढ़ा, जिससे सामान्य बेहोशी में घायल मरीज़ पूरी चिकित्सा-टीम के विरुद्ध res ipsa का सहारा ले सकता है, और हर प्रतिवादी फिर स्वयं को निर्दोष सिद्ध कर सकता है। California ने बाद में इस अनुमान को Evidence Code § 646(b) में साक्ष्य-प्रस्तुति के भार को प्रभावित करने वाली उपधारणा के रूप में संहिताबद्ध किया; वंशावली Byrne v. Boadle (1863) 159 Eng. Rep. 299 तक जाती है।
