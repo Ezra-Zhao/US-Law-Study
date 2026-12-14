@@ -59,3 +59,26 @@ Ba điểm dễ sai: đọc Brendlin thành hành khách có thể xuống xe v�
 
 ### हिन्दी（初译待校）
 तीन आम गलतियाँ: Brendlin को ऐसे पढ़ना कि यात्री उतरकर चला जा सकता है (बिल्कुल उल्टा है; निर्णय इसी आधार पर है कि यात्री जा नहीं सकता और जब्त है); मामले को ऐसे पढ़ना कि रोक और तलाशियाँ सभी अवैध ठहराई गईं (गलत; न्यायालय ने केवल अधिकार का द्वार खोला — रोक की अवैधता वह आधार थी जो राज्य ने मान ली थी, और तलाशियों के परिणाम वापस भेजने के बाद के लिए छोड़े गए); और यात्री के अधिकार को ऐसा पढ़ना कि उसे केवल चालक ही उठा सकता है (गलत; यात्री स्वतंत्र रूप से जब्त व्यक्ति है और अपना दमन प्रस्ताव स्वयं दायर कर सकता है)। कैलिफ़ोर्निया निर्देशांक: रोक को चुनौती देने का प्रक्रियात्मक मार्ग Penal Code धारा 1538.5 के तहत दमन प्रस्ताव है, जिसे यात्री जब्त व्यक्ति के रूप में अपनी हैसियत से दायर करता है, चालक के कदम उठाने की प्रतीक्षा किए बिना; रोक की वैधता की सीमा अब भी Terry v. Ohio, 392 U.S. 1 (1968) की युक्तियुक्त संदेह और यातायात उल्लंघन से संभाव्य कारण के दो स्तर हैं, और Brendlin केवल यह तय करता है कि प्रश्न कौन पूछ सकता है। बाद के दो टुकड़े तस्वीर पूरी करते हैं: अधिकारी यात्री को कार से बाहर निकलने का आदेश दे सकते हैं, Maryland v. Wilson, 519 U.S. 408 (1997); और रोक को असंबंधित पूछताछ से उसके कार्य-क्षेत्र से आगे नहीं बढ़ाया जा सकता, Rodriguez v. United States, 575 U.S. 431 (2015)। स्मरण-पंक्ति: कार रुकते ही उसमें बैठे सभी जब्त हैं — और यात्री भी पूछ सकता है कि रोक वैध थी या नहीं। स्रोत: Brendlin v. California, 551 U.S. 249 (2007); Florida v. Bostick, 501 U.S. 429 (1991); California v. Hodari D., 499 U.S. 621 (1991); Maryland v. Wilson, 519 U.S. 408 (1997); Rodriguez v. United States, 575 U.S. 431 (2015); Terry v. Ohio, 392 U.S. 1 (1968); Cal. Penal Code § 1538.5। व्यक्तिगत अध्ययन नोट; यह कानूनी सलाह नहीं है।
+
+
+---
+
+## 补译增量（2026-12-14 06:55轮）
+
+### 中文核心摘要
+Brendlin v. California, 551 U.S. 249 (2007)，最高法院一致判决（Souter 执笔）：交通拦停扣押车内每一名乘员，包括乘客。检验标准是：在全部情境下，一个理性的人是否会相信自己可以拒绝警察的接触、离开现场——乘客困在被拦下的车里，通常不会觉得自己能自行离去。Brendlin 因此有资格挑战拦停本身的合宪性；州方已承认拦车无合法依据，案件发回处理压制问题。本案与 Maryland v. Wilson, 519 U.S. 408 (1997)（拦停中可命乘客下车）、Arizona v. Johnson, 555 U.S. 323 (2009)（拦停对乘客亦构成扣押、合法拦停中可依法拍搜乘客）一线，构成乘客权利的基础判例。
+
+### English Core Summary
+Brendlin v. California, 551 U.S. 249 (2007), a unanimous Supreme Court decision (Souter, J.), holds that a traffic stop seizes every occupant of the vehicle, passengers included. The test is whether, in view of all the circumstances, a reasonable person would believe he was free to decline the officers' requests or otherwise terminate the encounter; a passenger trapped in a stopped car ordinarily would not feel free to leave. Brendlin therefore had standing to challenge the stop itself, whose lawfulness the State had conceded, and the case was remanded on suppression.
+
+### Resumen central en español (初译待校)
+Brendlin v. California, 551 U.S. 249 (2007), decisión unánime (ponente Souter): una parada de tráfico detiene a todos los ocupantes del vehículo, incluidos los pasajeros. La prueba es si una persona razonable creería que puede rechazar las peticiones policiales o poner fin al encuentro; un pasajero atrapado en un coche detenido normalmente no se sentiría libre de marcharse. Brendlin podía, por tanto, impugnar la propia parada, cuya ilegalidad el Estado ya había reconocido.
+
+### 한국어 핵심 요약 (초역·검토 대기)
+Brendlin v. California, 551 U.S. 249 (2007, Souter 대법관의 만장일치 의견)에 따르면 교통 단속으로 차량이 정차하면 동승자를 포함한 모든 탑승자가 압수·구금(seizure) 상태에 놓인다. 기준은 모든 사정을 종합할 때 합리적인 사람이라면 경찰의 요구를 거부하거나 그 자리에서 떠날 수 있다고 믿을 수 있는지이며, 정차된 차 안의 동승자는 보통 떠날 수 있다고 느끼지 못한다. 따라서 Brendlin은 단속 자체의 합헌성을 다툴 자격이 있었고, 주는 단속의 위법성을 이미 인정한 상태였다.
+
+### Tóm tắt cốt lõi bằng tiếng Việt (bản dịch sơ bộ, chờ hiệu đính)
+Brendlin v. California, 551 U.S. 249 (2007), phán quyết nhất trí của Tòa Tối cao (Thẩm phán Souter): việc dừng xe giao thông là sự khống chế đối với mọi người trên xe, kể cả hành khách. Tiêu chuẩn là liệu một người hợp lý, xét toàn bộ hoàn cảnh, có tin rằng mình được tự do từ chối yêu cầu của cảnh sát hay chấm dứt cuộc tiếp xúc hay không; hành khách mắc kẹt trong chiếc xe bị dừng thường sẽ không cảm thấy được tự do rời đi. Do đó Brendlin có quyền thách thức tính hợp hiến của chính việc dừng xe, điều mà tiểu bang đã thừa nhận là không có căn cứ hợp pháp.
+
+### हिन्दी में मुख्य सारांश (प्रारंभिक अनुवाद, समीक्षा लंबित)
+Brendlin v. California, 551 U.S. 249 (2007), सर्वोच्च न्यायालय का सर्वसम्मत निर्णय (न्यायाधीश Souter): यातायात रोक वाहन के प्रत्येक सवार को, यात्रियों समेत, «सीज़» (seize) करती है। कसौटी यह है कि सभी परिस्थितियों में क्या कोई विवेकशील व्यक्ति यह मानेगा कि वह पुलिस के अनुरोध ठुकरा सकता है या मुलाकात समाप्त कर सकता है; रुकी हुई कार में फँसा यात्री सामान्यतः जाने के लिए स्वतंत्र महसूस नहीं करेगा। इसलिए Brendlin को रोक की संवैधानिकता को चुनौती देने का अधिकार था, जिसकी अवैधता राज्य पहले ही स्वीकार कर चुका था।

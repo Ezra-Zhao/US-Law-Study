@@ -43,3 +43,26 @@ Tòa Tối cao giữ cáo trạng có hiệu lực. Ý kiến của Thẩm phán
 सर्वोच्च न्यायालय ने अभियोग को वैध रखा। न्यायमूर्ति Black की राय ने दो कारण दिए। पहला ऐतिहासिक था: ग्रैंड जूरी अपनी कॉमन-लॉ जड़ों से कभी तकनीकी साक्ष्य-नियमों से बँधी नहीं रही, और पाँचवें संशोधन ने मुकदमे के साक्ष्य-नियम ग्रैंड जूरी कक्ष में नहीं लाए। दूसरा परिणाम-आधारित था: यदि प्रतिवादी साक्ष्य-अपर्याप्तता पर मुकदमे से पहले अभियोग को चुनौती दे सकें, तो हर संघीय आपराधिक मामला ग्रैंड जूरी अभिलेख पर मिनी-मुकदमे से शुरू होगा, जिससे देरी होगी और छँटाई का सीमित कार्य बिगड़ेगा। न्यायालय ने एक छोटा द्वार खुला छोड़ा: उसने बिल्कुल बिना साक्ष्य वाले अभियोग की वैधता पर निर्णय नहीं दिया। बाद की परंपरा में Costello, United States v. Calandra, 414 U.S. 338 (1974) (अवैध साक्ष्य का बहिष्करण नहीं), Bank of Nova Scotia v. United States, 487 U.S. 250 (1988) (ख़ारिज करने के लिए हानि सिद्ध करनी होगी) और United States v. Williams, 504 U.S. 36 (1992) (निर्दोष-समर्थक साक्ष्य पेश करने का कर्तव्य नहीं) के साथ संघीय ग्रैंड जूरी की 'कम-समीक्षा' चौकड़ी बनाता है; कैलिफ़ोर्निया का विरोधाभास दंड संहिता धारा 939.71 का वैधानिक निर्दोष-साक्ष्य सूचना कर्तव्य है। परीक्षा-उपयोग: 'केवल सुनी-सुनाई अभियोग / निर्दोष साक्ष्य छिपाया' प्रश्न में पहले Costello और Williams से संघीय ख़ारिज-द्वार बंद करें, फिर कैलिफ़ोर्निया कानून में 939.71 का रास्ता खोजें।
 
 声明：本文为个人学习笔记，不构成法律建议。
+
+
+---
+
+## 补译增量（2026-12-14 06:55轮）
+
+### 中文核心摘要
+Costello v. United States, 350 U.S. 359 (1956)：一份表面有效的大陪审团起诉书，不能仅因其背后的证据全部是传闻、或证据不充分而被法院撤销。第五修正案的大陪审团条款不要求起诉证据达到审判的可采性标准；若允许法院逐案审查起诉证据的资格与分量，将造成审前程序的严重拖延，并把大陪审团降格为法院的附庸。本案与大陪审团备考深挖（Costello 传闻起诉不可审查）同源：大陪审团在证据门前享有宽泛独立性，例外极窄（如基于种族歧视的挑选、检察官不当行为的个别救济），一般性的「证据不够格」不在其列。
+
+### English Core Summary
+Costello v. United States, 350 U.S. 359 (1956) holds that a facially valid grand jury indictment may not be dismissed merely because it rests entirely on hearsay or on otherwise incompetent or insufficient evidence. The Fifth Amendment's Grand Jury Clause imposes no trial-style admissibility standard at the charging stage; routine judicial review of the competency of grand jury evidence would invite intolerable pretrial delay and reduce the grand jury to an appendage of the court. Exceptions are narrow — for example, discrimination in grand juror selection — but the general incompetence of the evidence is not one of them.
+
+### Resumen central en español (初译待校)
+Costello v. United States, 350 U.S. 359 (1956): una acusación formalmente válida de un gran jurado no puede anularse solo porque la prueba que la sustenta sea enteramente de oídas o insuficiente. La Cláusula del Gran Jurado de la Quinta Enmienda no impone en la fase de acusación el estándar de admisibilidad del juicio; revisar de forma rutinaria la calidad de la prueba del gran jurado causaría retrasos intolerables y lo subordinaría al tribunal. Las excepciones son estrechas, como la discriminación en la selección de los grandes jurados.
+
+### 한국어 핵심 요약 (초역·검토 대기)
+Costello v. United States, 350 U.S. 359 (1956)에 따르면, 표면상 유효한 대배심 공소장은 그 근거 증거가 전부 전문이거나 자격·분량이 부족하다는 이유만으로 기각할 수 없다. 수정헌법 제5조 대배심 조항은 기소 단계에 재판식 증거능력 기준을 부과하지 않으며, 대배심 증거의 자격을 일상적으로 심사하면 재판 전 지연이 감당할 수 없이 커지고 대배심이 법원의 부속물로 전락한다. 예외는 대배심원 선정에서의 차별처럼 좁은 경우뿐이다.
+
+### Tóm tắt cốt lõi bằng tiếng Việt (bản dịch sơ bộ, chờ hiệu đính)
+Costello v. United States, 350 U.S. 359 (1956): một bản cáo trạng hợp lệ về hình thức của đại bồi thẩm đoàn không thể bị hủy chỉ vì toàn bộ bằng chứng phía sau là tin đồn hoặc không đủ năng lực chứng cứ. Điều khoản Đại Bồi Thẩm của Tu chính án V không áp đặt tiêu chuẩn được chấp nhận như tại phiên tòa cho giai đoạn truy tố; việc tòa án thường xuyên xem xét chất lượng bằng chứng của đại bồi thẩm đoàn sẽ gây trì hoãn không thể chấp nhận và biến đại bồi thẩm đoàn thành phụ thuộc của tòa án. Các ngoại lệ rất hẹp, chẳng hạn phân biệt đối xử trong việc lựa chọn thành viên đại bồi thẩm đoàn.
+
+### हिन्दी में मुख्य सारांश (प्रारंभिक अनुवाद, समीक्षा लंबित)
+Costello v. United States, 350 U.S. 359 (1956): ग्रैंड जूरी का सतही रूप से वैध अभियोग केवल इसलिए खारिज नहीं किया जा सकता कि उसके पीछे का साक्ष्य पूरी तरह सुनवाई-आधारित (hearsay) या अपर्याप्त है। पाँचवें संशोधन का ग्रैंड जूरी खंड आरोप-चरण में मुकदमे जैसी ग्राह्यता का मानक नहीं लगाता; ग्रैंड जूरी साक्ष्य की गुणवत्ता की नियमित न्यायिक समीक्षा असहनीय पूर्व-परीक्षण देरी पैदा करेगी और ग्रैंड जूरी को न्यायालय का अंग बना देगी। अपवाद संकीर्ण हैं, जैसे ग्रैंड जूरी सदस्यों के चयन में भेदभाव।
