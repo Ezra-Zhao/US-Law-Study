@@ -59,3 +59,23 @@ Tòa Tối cao nhất trí giữ nguyên, thẩm phán Sotomayor viết ý kiế
 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 
 Disclaimer: personal study notes only; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-14 00:55轮）
+
+### 中文核心摘要
+本篇核心规则：联邦证据规则第 606(b) 条的「不得弹劾裁决」规则禁止陪审员就评议期间的陈述作证来攻击裁决，其法定例外只有三类——外来信息（extraneous prejudicial information）、外部影响（outside influence）、裁决书表格错误（mistake on the verdict form）。Warger v. Shauers, 574 U.S. 40 (2014)（Sotomayor 执笔、一致判决）认定：想用陪审长的评议发言证明其在遴选（voir dire）时不诚实，同样被 606(b) 挡住，因为陪审长的人生经历既不是外来信息也不是外部影响；McDonough 框架只规定主张新审的实体门槛，从未开过用评议证言取证的门。遴选不诚实仍可挑战，但证据必须来自评议室之外。
+
+### English
+Core rule of this article: Federal Rule of Evidence 606(b)'s no-impeachment rule bars a juror from testifying about statements made during deliberations to attack a verdict, subject to only three exceptions — extraneous prejudicial information, an outside influence, and a mistake on the verdict form. In Warger v. Shauers, 574 U.S. 40 (2014) (Sotomayor, J., for a unanimous Court), using the foreperson's deliberation statements to prove she had been dishonest at voir dire was likewise barred, because her life experience was neither extraneous information nor an outside influence; the McDonough standard governs the merits of a new-trial claim but never authorized deliberation testimony as the means of proof. Voir dire dishonesty remains challengeable, but the evidence must come from outside the deliberation room.
+
+### Español (初译待校)
+Regla central de este artículo: la regla de no impugnación de la Regla Federal de Evidencia 606(b) prohíbe que un jurado declare sobre manifestaciones hechas durante las deliberaciones para atacar el veredicto, con solo tres excepciones: información externa perjudicial, influencia externa y error en el formulario del veredicto. En Warger v. Shauers, 574 U.S. 40 (2014) (Sotomayor, por unanimidad), también quedó bloqueado usar las palabras de la presidenta del jurado en deliberaciones para probar su deshonestidad en el voir dire, porque su experiencia de vida no era información externa ni influencia externa; el estándar de McDonough regula el fondo, no abre la puerta a ese testimonio. La deshonestidad en el voir dire sigue siendo impugnable, pero con prueba obtenida fuera de la sala de deliberaciones.
+
+### 한국어 (初译待校)
+본 글의 핵심 규칙: 연방증거규칙 제606(b)조의 「평결 탄핵 금지」 규칙은 배심원이 평의 중 발언에 대해 증언해 평결을 공격하는 것을 금지하며, 예외는 셋뿐이다. 외부의 편견적 정보, 외부 영향, 평결 양식의 기재 오류이다. Warger v. Shauers, 574 U.S. 40 (2014)(Sotomayor 대법관, 만장일치)는 배심장의 평의 발언으로 voir dire에서의 부정직을 증명하려는 시도 역시 차단된다고 했다. 배심장의 삶의 경험은 외부 정보도 외부 영향도 아니기 때문이다. McDonough 기준은 재심 청구의 실체 요건일 뿐 평의 증언이라는 증명 수단을 허용한 적이 없다. voir dire 부정직은 여전히 다툴 수 있으나 증거는 평의실 밖에서 가져와야 한다.
+
+### Tiếng Việt (初译待校)
+Quy tắc cốt lõi của bài này: quy tắc cấm bác bỏ phán quyết tại Điều 606(b) Quy tắc Chứng cứ Liên bang cấm bồi thẩm viên làm chứng về những phát biểu trong nghị án để tấn công phán quyết, chỉ với ba ngoại lệ: thông tin bên ngoài gây thiên kiến, ảnh hưởng bên ngoài, và lỗi trên mẫu phán quyết. Trong Warger v. Shauers, 574 U.S. 40 (2014) (Thẩm phán Sotomayor, nhất trí), việc dùng lời nói trong nghị án của trưởng bồi thẩm để chứng minh bà không trung thực khi voir dire cũng bị chặn, vì kinh nghiệm sống của bà không phải thông tin bên ngoài cũng không phải ảnh hưởng bên ngoài; chuẩn McDonough chỉ đặt ngưỡng thực chất cho yêu cầu xét xử lại, chưa từng cho phép lấy lời khai nghị án làm chứng cứ. Sự không trung thực khi voir dire vẫn có thể bị thách thức, nhưng chứng cứ phải đến từ ngoài phòng nghị án.
+
+### हिन्दी (初译待校)
+इस लेख का मूल नियम: Federal Rule of Evidence 606(b) की no-impeachment rule किसी जूरर को विचार-विमर्श के दौरान दिए कथनों पर गवाही देकर निर्णय पर हमला करने से रोकती है, जिसके केवल तीन अपवाद हैं — बाहरी पक्षपाती जानकारी, बाहरी प्रभाव, और verdict form की गलती। Warger v. Shauers, 574 U.S. 40 (2014) (Sotomayor, J., सर्वसम्मत) में, foreperson के विचार-विमर्श कथनों से उसकी voir dire बेईमानी साबित करना भी रोक दिया गया, क्योंकि उसका जीवन-अनुभव न बाहरी जानकारी था न बाहरी प्रभाव; McDonough मानक केवल नए मुक़दमे के वास्तविक मानदंड तय करता है, ऐसी गवाही की अनुमति नहीं देता। voir dire की बेईमानी अब भी चुनौती योग्य है, किंतु प्रमाण विचार-विमर्श कक्ष के बाहर से आना चाहिए।

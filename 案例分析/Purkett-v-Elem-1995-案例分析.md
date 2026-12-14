@@ -43,3 +43,23 @@ Bằng cách hạ thấp bước hai, Purkett biến bước ba thành chiến t
 ---
 
 *声明：个人学习笔记，不构成法律建议。Disclaimer: personal study notes, not legal advice. Descargo: notas personales de estudio, no constituyen asesoría legal. 면책: 개인 학습 노트이며 법률 자문이 아닙니다. Tuyên bố: ghi chú học tập cá nhân, không phải tư vấn pháp lý. अस्वीकरण: व्यक्तिगत अध्ययन नोट्स, कानूनी सलाह नहीं।*
+
+## 补译增量（2026-12-14 00:55轮）
+
+### 中文核心摘要
+本篇核心规则：Batson 三步检验的第二步只是「提出责任」（burden of production）而非说服责任。Purkett v. Elem, 514 U.S. 765 (1995)（per curiam）认定：行使无因回避的一方在第二步只需给出表面上种族中立的解释，该解释不必有说服力、甚至不必貌似可信（本案中检方以候选陪审员的长发、胡须等外貌为由即已过关）；解释是否只是歧视的借口（pretext）、是否存在故意歧视，全部留到第三步由审判法院结合比较陪审员分析、提问差异与排除历史判断。联邦路径下第三步因此成为 Batson 诉讼的真正战场；加州《民事诉讼法典》第 231.7 条则改采客观标准、不要求证明故意歧视，形成对照。
+
+### English
+Core rule of this article: step two of the Batson framework is a burden of production only, not of persuasion. Purkett v. Elem, 514 U.S. 765 (1995) (per curiam) held that the party exercising a peremptory strike need only offer a race-neutral explanation on its face at step two; the explanation need not be persuasive or even plausible — the prosecutor's appearance-based reasons (long hair, a beard, a goatee) sufficed. Whether the explanation is a pretext for purposeful discrimination is decided entirely at step three by the trial court, weighing comparative juror analysis, disparate questioning, and strike history. Step three is therefore the real battleground under the federal path, while California Code of Civil Procedure § 231.7 instead applies an objective standard that does not require proof of purposeful discrimination.
+
+### Español (初译待校)
+Regla central de este artículo: el paso dos del marco Batson es solo una carga de producción, no de persuasión. Purkett v. Elem, 514 U.S. 765 (1995) (per curiam) sostuvo que quien ejerce una recusación sin causa solo debe ofrecer en el paso dos una explicación facialmente neutral respecto de la raza; no necesita ser persuasiva ni siquiera plausible —bastaron las razones de apariencia del fiscal (cabello largo, barba, perilla)—. Si la explicación es un pretexto de discriminación intencional se decide por completo en el paso tres, con análisis comparativo de jurados, interrogatorio desigual e historial de recusaciones. En California, el § 231.7 del Código de Procedimiento Civil aplica en cambio un estándar objetivo que no exige probar discriminación intencional.
+
+### 한국어 (初译待校)
+본 글의 핵심 규칙: Batson 3단계 틀의 2단계는 설득 책임이 아니라 단순한 「제시 책임」이다. Purkett v. Elem, 514 U.S. 765 (1995)(per curiam)는 이유 없는 기피를 행사한 측이 2단계에서는 표면상 인종 중립적인 설명만 제시하면 되며, 그 설명이 설득력이 있거나 그럴듯할 필요까지는 없다고 했다(검사의 장발·수염 등 외모 사유로 충분했다). 그 설명이 고의적 차별의 구실인지는 비교 배심원 분석, 차별적 신문, 기피 이력을 종합해 3단계에서 재판법원이 전부 판단한다. 따라서 연방 경로에서 3단계가 실제 전장이며, 캘리포니아 《민사소송법전》 제231.7조는 고의적 차별의 증명을 요구하지 않는 객관적 기준을 채택해 대조를 이룬다.
+
+### Tiếng Việt (初译待校)
+Quy tắc cốt lõi của bài này: bước hai của khung Batson chỉ là gánh nặng đưa ra (burden of production), không phải gánh nặng thuyết phục. Purkett v. Elem, 514 U.S. 765 (1995) (per curiam) phán rằng bên thực hiện quyền loại trừ không cần lý do chỉ cần đưa ra ở bước hai một lời giải thích trung lập về chủng tộc trên bề mặt; lời giải thích không cần có sức thuyết phục, thậm chí không cần hợp lý — lý do về ngoại hình của công tố viên (tóc dài, râu, ria dê) đã đủ. Việc lời giải thích có phải là cái cớ cho phân biệt đối xử có chủ đích hay không được quyết toàn bộ ở bước ba bởi tòa xét xử, dựa trên phân tích so sánh bồi thẩm viên, cách hỏi không đồng đều và lịch sử loại trừ. Ở California, § 231.7 Bộ luật Tố tụng Dân sự thay vào đó áp dụng tiêu chuẩn khách quan, không đòi hỏi chứng minh phân biệt đối xử có chủ đích.
+
+### हिन्दी (初译待校)
+इस लेख का मूल नियम: Batson ढाँचे का दूसरा चरण केवल प्रस्तुति-भार (burden of production) है, मनाने का भार नहीं। Purkett v. Elem, 514 U.S. 765 (1995) (per curiam) ने कहा कि बिना-कारण चुनौती देने वाले पक्ष को दूसरे चरण में केवल सतही रूप से नस्ल-तटस्थ स्पष्टीकरण देना होता है; उसका विश्वसनीय या युक्तिसंगत होना आवश्यक नहीं — अभियोजक के रूप-रंग आधारित कारण (लंबे बाल, दाढ़ी, बकरी-दाढ़ी) पर्याप्त थे। स्पष्टीकरण जानबूझकर भेदभाव का बहाना है या नहीं, यह पूरी तरह तीसरे चरण में विचारण न्यायालय तुलनात्मक जूरर विश्लेषण, असमान पूछताछ और चुनौती-इतिहास तौलकर तय करता है। कैलिफ़ोर्निया की नागरिक प्रक्रिया संहिता §231.7 इसके विपरीत वस्तुनिष्ठ मानक अपनाती है, जिसमें जानबूझकर भेदभाव सिद्ध करना आवश्यक नहीं।
