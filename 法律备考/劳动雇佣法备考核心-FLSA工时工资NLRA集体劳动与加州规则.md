@@ -181,3 +181,24 @@ Title VII, 42 U.S.C. §2000e आगे, नस्ल, रंग, धर्म, �
 ---
 
 声明：个人学习笔记，不构成法律建议。 / Disclaimer: Personal study notes only; not legal advice.
+
+
+## 补译增量（2026-12-14 01:55轮）
+
+### 中文核心摘要
+本篇核心框架：劳动雇佣法分三条线——FLSA 工时工资线、NLRA 集体劳动关系线、加州州法线。FLSA 最低工资在 29 U.S.C. § 206：联邦每小时 7.25 美元，自 2009 年 7 月 24 日起未再上调，州法更高时从高；加班在 § 207(a)：非豁免雇员单周超 40 小时部分按正常时薪不低于 1.5 倍支付，且以单个工作周为计算单位、不得跨周平均。NLRA 线管员工协同行动与雇主、工会的不当劳动行为，执法机关是 NLRB。加州线不是联邦的复制：按日计加班、餐休规则与更高的州最低工资是高频考点，联邦结论与加州结论不可混用。
+
+### English
+Core framework of this article: employment law runs on three lines — the FLSA wage-and-hour line, the NLRA collective-labor line, and the California line. The FLSA minimum wage sits at 29 U.S.C. § 206: $7.25 per hour federally, unchanged since July 24, 2009, with any higher state standard controlling. Overtime sits at § 207(a): a nonexempt employee must receive at least 1.5 times the regular rate for hours over 40 in a single workweek, and workweeks may not be averaged. The NLRA line governs employees' concerted activity and employer and union unfair labor practices, enforced by the NLRB. The California line is not a copy of the federal one: daily overtime, meal-and-rest rules and a higher state minimum wage are the frequent exam traps, and federal and California conclusions may not be interchanged.
+
+### Español (初译待校)
+Marco central de este artículo: el derecho laboral corre en tres líneas — la línea de salarios y horas de la FLSA, la línea de relaciones colectivas de la NLRA y la línea de California. El salario mínimo de la FLSA está en 29 U.S.C. § 206: 7,25 dólares por hora a nivel federal, sin cambios desde el 24 de julio de 2009, y cualquier estándar estatal mayor manda. Las horas extra están en § 207(a): el empleado no exento debe recibir al menos 1,5 veces la tarifa regular por las horas sobre 40 en una sola semana laboral, y las semanas no pueden promediarse. La línea NLRA rige la actividad concertada de los empleados y las prácticas laborales injustas de empleadores y sindicatos, con ejecución por la NLRB. La línea de California no es copia de la federal: horas extra diarias, reglas de comida y descanso y un salario mínimo estatal mayor son las trampas frecuentes de examen, y las conclusiones federales y californianas no se intercambian.
+
+### 한국어 (初译待校)
+본 글의 핵심 골격: 노동고용법은 세 줄기로 나뉩니다. FLSA 임금·근로시간 줄기, NLRA 집단노동관계 줄기, 캘리포니아주 줄기입니다. FLSA 최저임금은 29 U.S.C. § 206에 있으며 연방 기준 시간당 7.25달러로 2009년 7월 24일 이후 오르지 않았고, 주 기준이 더 높으면 그쪽이 적용됩니다. 초과근무는 § 207(a)로, 비면제 근로자는 단일 근로주에 40시간을 넘는 부분에 대해 통상시급의 1.5배 이상을 받아야 하며, 근로주를 평균낼 수 없습니다. NLRA 줄기는 근로자의 단결 활동과 사용자·노조의 부당노동행위를 다루고 집행 기관은 NLRB입니다. 캘리포니아 줄기는 연방의 복사가 아닙니다. 일 단위 초과근무, 식사·휴식 규칙, 더 높은 주 최저임금이 빈출 함정이며 연방 결론과 캘리포니아 결론을 섞어 쓰면 안 됩니다.
+
+### Tiếng Việt (初译待校)
+Khung cốt lõi của bài này: luật lao động chạy trên ba tuyến — tuyến lương và giờ làm FLSA, tuyến quan hệ lao động tập thể NLRA, và tuyến California. Lương tối thiểu FLSA nằm tại 29 U.S.C. § 206: 7,25 đô la một giờ ở cấp liên bang, không đổi kể từ ngày 24 tháng 7 năm 2009, và tiêu chuẩn bang nào cao hơn sẽ thắng. Làm thêm giờ nằm tại § 207(a): nhân viên không được miễn trừ phải nhận ít nhất 1,5 lần mức lương thường cho số giờ vượt 40 trong một tuần làm việc duy nhất, và không được bình quân các tuần. Tuyến NLRA chi phối hoạt động phối hợp của nhân viên và các hành vi lao động bất công của chủ lao động và công đoàn, do NLRB thực thi. Tuyến California không phải bản sao của liên bang: làm thêm theo ngày, quy tắc bữa ăn và nghỉ, và lương tối thiểu bang cao hơn là những bẫy thi thường gặp, và kết luận liên bang với California không được hoán đổi.
+
+### हिन्दी (初译待校)
+इस लेख का मूल ढाँचा: श्रम-रोज़गार कानून तीन रेखाओं पर चलता है — FLSA वेतन व घंटे रेखा, NLRA सामूहिक श्रम रेखा, और कैलिफ़ोर्निया रेखा। FLSA न्यूनतम वेतन 29 U.S.C. § 206 में है: संघीय स्तर पर प्रति घंटा $7.25, 24 जुलाई 2009 से अपरिवर्तित, और कोई उच्चतर राज्य मानक हो तो वही लागू होता है। ओवरटाइम § 207(a) में है: गैर-छूट प्राप्त कर्मचारी को एकल कार्य-सप्ताह में 40 घंटे से अधिक पर नियमित दर का कम से कम 1.5 गुणा मिलना चाहिए, और कार्य-सप्ताहों का औसत नहीं निकाला जा सकता। NLRA रेखा कर्मचारियों की सामूहिक गतिविधि और नियोक्ता व यूनियन के अनुचित श्रम व्यवहारों को संभालती है, प्रवर्तन NLRB करता है। कैलिफ़ोर्निया रेखा संघीय की नकल नहीं है: दैनिक ओवरटाइम, भोजन व विश्राम नियम और उच्चतर राज्य न्यूनतम वेतन परीक्षा के आम जाल हैं, और संघीय व कैलिफ़ोर्निया निष्कर्ष आपस में बदले नहीं जा सकते।
