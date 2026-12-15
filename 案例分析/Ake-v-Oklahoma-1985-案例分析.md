@@ -176,3 +176,19 @@ Tiếng Việt（初译待校）: Ake v. Oklahoma, 470 U.S. 68 (1985): khi bị 
 
 **हिन्दी मुख्य सारांश (प्रारंभिक अनुवाद):** Ake v. Oklahoma, 470 U.S. 68 (1985): जब निर्धन अभियुक्त की मानसिक स्थिति महत्वपूर्ण प्रश्न हो, राज्य को बचाव हेतु मनोचिकित्सक विशेषज्ञ देना होगा; उचित प्रक्रिया पर्याप्त बचाव के मूल साधन माँगती है।
 
+
+---
+
+## 补译增量（2026-12-15 04:55轮）
+
+**中文核心摘要**：Ake v. Oklahoma, 470 U.S. 68 (1985)，美国联邦最高法院，1985 年 2 月 26 日判决，Marshall 大法官执笔、8 比 1。当贫困被告的精神状态成为案件的重要问题时，第十四修正案正当程序要求州为辩护提供精神科专家的协助——无论是受审能力、作案时精神状态，还是量刑阶段的未来危险性，辩方都不能在检方有专家时赤手空拳。本案确立的「基本辩护工具」标准源于 Gideon 与 Douglas 一线：形式上给了律师还不够，辩护所需的关键专业工具同样在公平审判的账上。
+
+**English core summary**: Ake v. Oklahoma, 470 U.S. 68 (1985), U.S. Supreme Court, decided February 26, 1985, 8–1, opinion by Justice Marshall. When an indigent defendant's mental condition is a significant factor in the case, the Fourteenth Amendment's Due Process Clause requires the State to provide psychiatric assistance to the defense — on competence, on mental state at the time of the offense, and on future dangerousness at sentencing alike; the defense cannot be left empty-handed while the prosecution fields experts. The case's "basic tools of an adequate defense" standard descends from Gideon and Douglas: appointing counsel in form is not enough if the key professional tools a defense needs are missing.
+
+**Resumen en español（初译待校）**: Ake v. Oklahoma, 470 U.S. 68 (1985), Corte Suprema de EE. UU., 26 de febrero de 1985, 8–1, opinión del juez Marshall. Cuando el estado mental de un acusado indigente es un factor significativo del caso, la Cláusula del Debido Proceso de la Decimocuarta Enmienda exige que el Estado proporcione asistencia psiquiátrica a la defensa —tanto sobre la capacidad para ser juzgado como sobre el estado mental al momento del delito y la peligrosidad futura en la fase de pena—; la defensa no puede quedar con las manos vacías mientras la acusación presenta peritos. Su estándar de «herramientas básicas de una defensa adecuada» desciende de Gideon y Douglas: nombrar abogado en la forma no basta si faltan las herramientas profesionales clave. (初译待校)
+
+**한국어 핵심 요약（初译待校）**: Ake v. Oklahoma, 470 U.S. 68 (1985), 연방대법원, 1985년 2월 26일 선고, Marshall 대법관 집필, 8대 1. 빈곤 피고인의 정신 상태가 사건의 중요한 요소일 때 수정헌법 제14조의 적법절차는 주가 변호를 위한 정신과 전문가의 조력을 제공하도록 요구합니다. 수심 능력, 범행 당시의 정신 상태, 양형 단계의 미래 위험성 어느 쪽에서도 검찰이 전문가를 내세우는 동안 변호 측만 빈손일 수는 없습니다. 본 판결의 «적절한 변호의 기본 도구» 기준은 Gideon과 Douglas의 계보를 잇습니다. 형식상 변호인을 선임하는 것만으로는 부족하고, 변호에 필요한 핵심 전문 도구가 빠져 있으면 공정한 재판이 아닙니다. (初译待校)
+
+**Tóm tắt tiếng Việt（初译待校）**: Ake v. Oklahoma, 470 U.S. 68 (1985), Tòa Tối cao Hoa Kỳ, tuyên ngày 26 tháng 2 năm 1985, tỉ lệ 8–1, do thẩm phán Marshall chấp bút. Khi tình trạng tâm thần của bị cáo nghèo là một yếu tố quan trọng của vụ án, Điều khoản Tố tụng Hợp lệ của Tu chính án thứ Mười bốn yêu cầu bang cung cấp sự hỗ trợ của chuyên gia tâm thần cho phía bào chữa — về năng lực ra tòa, về trạng thái tâm thần khi phạm tội, và về nguy hiểm tương lai ở giai đoạn tuyên án cũng vậy; phía bào chữa không thể tay trắng trong khi phía buộc tội có chuyên gia. Chuẩn «công cụ cơ bản của một sự bào chữa đầy đủ» của vụ án này nối dòng Gideon và Douglas: chỉ định luật sư về hình thức là chưa đủ nếu thiếu các công cụ chuyên môn then chốt mà việc bào chữa cần. (初译待校)
+
+**हिन्दी 핵심 सारांश（初译待校）**: Ake v. Oklahoma, 470 U.S. 68 (1985), अमेरिकी सर्वोच्च न्यायालय, 26 फ़रवरी 1985 को निर्णीत, न्यायमूर्ति Marshall की राय, 8–1। जब निर्धन अभियुक्त की मानसिक स्थिति मामले का महत्वपूर्ण कारक हो, तो चौदहवें संशोधन का उचित प्रक्रिया खंड राज्य से माँग करता है कि वह बचाव पक्ष को मनोचिकित्सक विशेषज्ञ की सहायता दे — विचारण-क्षमता पर हो, अपराध के समय की मानसिक स्थिति पर हो, या सज़ा चरण में भविष्य के ख़तरे पर हो; अभियोजन के पास विशेषज्ञ हों तो बचाव पक्ष खाली हाथ नहीं रह सकता। इस मामले का «पर्याप्त बचाव के मूल साधन» मानक Gideon व Douglas की परंपरा से आता है: केवल औपचारिक रूप से वकील नियुक्त करना पर्याप्त नहीं, यदि बचाव के लिए आवश्यक प्रमुख पेशेवर साधन ही अनुपस्थित हों। (初译待校)
