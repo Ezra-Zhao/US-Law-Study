@@ -59,3 +59,30 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. (初译待校 / Bản dịch sơ bộ, chờ hiệu đính)
 
 अस्वीकरण: व्यक्तिगत अध्ययन नोट्स; यह कानूनी, कर या चिकित्सा सलाह नहीं है। (初译待校 / प्रारंभिक अनुवाद, समीक्षा लंबित)
+
+
+## 补译增量（2026-12-15 07:55轮）
+
+### 中文核心摘要
+
+Fernandez v. California, 571 U.S. 292 (2014)，美国联邦最高法院判决，Alito 大法官执笔，6 比 3 维持搜查有效。核心规则：Georgia v. Randolph, 547 U.S. 103 (2006) 的「在场同住人明确反对压过另一同住人同意」以反对者在场为前提；反对者因合法逮捕被带走、不在场后，在场同住人的自愿同意即有效，反对不产生永久否决权。本案事实锚点：Walter Fernandez 在门口明确反对无令状搜查，因涉嫌家暴被依法逮捕带走；约一小时后警方返回，另一同住人 Roxanne Rojas 同意搜查并查获涉案证据。例外边界：若警方无客观依据、为绕开反对而操纵移除反对者，结论可不同；Ginsburg 大法官异议担忧该规则削弱 Randolph 并激励先带走反对者。备考三案连读：Matlock（共同准入权）→ Randolph（在场反对优先）→ Fernandez（合法移除后同意有效）。
+
+### English Core Summary
+
+Fernandez v. California, 571 U.S. 292 (2014), U.S. Supreme Court, opinion by Justice Alito, 6–3, search upheld. Core rule: Georgia v. Randolph, 547 U.S. 103 (2006) — a physically present co-tenant's express objection overrides another co-tenant's consent — is keyed to the objector's presence; once the objector has been lawfully arrested and removed, the voluntary consent of the co-tenant who remains is valid, and the earlier objection creates no perpetual veto. Fact anchor: Walter Fernandez expressly objected at the door to a warrantless search and was lawfully arrested on suspicion of domestic violence; about an hour later officers returned, and the other resident, Roxanne Rojas, consented to a search that produced incriminating evidence. Boundary: the result may differ if police, lacking an objective basis, manipulate a removal to evade an objection; Justice Ginsburg's dissent warned the rule weakens Randolph and may incentivize removing objectors first. Exam trilogy: Matlock (common authority) → Randolph (present objection prevails) → Fernandez (consent valid after lawful removal).
+
+### Español — 初译待校
+
+Fernandez v. California, 571 U.S. 292 (2014), Corte Suprema de EE. UU., opinión del juez Alito, 6 a 3, registro validado. Regla central: Georgia v. Randolph, 547 U.S. 103 (2006) —la objeción expresa de un cotitular presente prevalece sobre el consentimiento de otro— se ancla en la presencia del objetor; una vez que este ha sido arrestado legalmente y retirado, el consentimiento voluntario del cotitular que permanece es válido, y la objeción anterior no crea un veto perpetuo. Ancla fáctica: Walter Fernandez se opuso expresamente en la puerta a un registro sin orden y fue arrestado legalmente por sospecha de violencia doméstica; cerca de una hora después los agentes volvieron y la otra residente, Roxanne Rojas, consintió un registro que halló pruebas incriminatorias. Límite: el resultado puede variar si la policía, sin base objetiva, manipula la remoción para eludir la objeción; la disidencia de la jueza Ginsburg advirtió que la regla debilita Randolph y puede incentivar retirar primero a quien objeta. Trilogía de examen: Matlock (autoridad común) → Randolph (objeción presente prevalece) → Fernandez (consentimiento válido tras remoción legal). (初译待校)
+
+### 한국어 — 初译待校
+
+Fernandez v. California, 571 U.S. 292 (2014), 연방대법원, Alito 대법관 집필, 6대 3으로 수색 유효. 핵심 규칙: Georgia v. Randolph, 547 U.S. 103 (2006)의 '현장에 있는 동거인의 명시적 반대가 다른 동거인의 동의에 우선한다'는 규칙은 반대자의 현장 존재를 전제로 합니다. 반대자가 적법한 체포로 연행되어 현장에 없게 되면, 남아 있는 동거인의 자발적 동의가 유효하고, 앞선 반대는 영구적 거부권을 만들지 않습니다. 사실 앵커: Walter Fernandez는 현관에서 영장 없는 수색에 명시적으로 반대했고 가정폭력 혐의로 적법하게 체포·연행됐습니다. 약 한 시간 뒤 경찰이 돌아오자 다른 거주자 Roxanne Rojas가 수색에 동의했고 유죄 증거가 발견됐습니다. 경계: 객관적 근거 없이 반대를 피하려고 제거를 조작한 경우 결론이 달라질 수 있고, Ginsburg 대법관의 반대의견은 이 규칙이 Randolph를 약화시키고 반대자를 먼저 연행할 유인을 만든다고 경고했습니다. 시험용 3부작: Matlock(공동 접근 권한) → Randolph(현장 반대 우선) → Fernandez(적법한 연행 후 동의 유효). (初译待校)
+
+### Tiếng Việt — 初译待校
+
+Fernandez v. California, 571 U.S. 292 (2014), Tòa Tối cao Hoa Kỳ, do thẩm phán Alito chấp bút, tỉ lệ 6–3, việc khám xét được giữ hiệu lực. Quy tắc cốt lõi: Georgia v. Randolph, 547 U.S. 103 (2006) — phản đối rõ ràng của người đồng cư có mặt sẽ thắng sự đồng ý của người đồng cư kia — gắn với sự có mặt của người phản đối; một khi người phản đối đã bị bắt hợp pháp và đưa đi, sự đồng ý tự nguyện của người đồng cư còn lại là hợp lệ, và phản đối trước đó không tạo ra quyền phủ quyết vĩnh viễn. Mỏ neo sự kiện: Walter Fernandez phản đối rõ ràng tại cửa việc khám xét không lệnh và bị bắt hợp pháp vì nghi bạo lực gia đình; khoảng một giờ sau cảnh sát quay lại, và cư dân còn lại, Roxanne Rojas, đồng ý khám xét, qua đó tìm thấy tang chứng buộc tội. Ranh giới: kết quả có thể khác nếu cảnh sát, không có căn cứ khách quan, thao túng việc đưa đi để né tránh phản đối; ý kiến bất đồng của thẩm phán Ginsburg cảnh báo quy tắc này làm suy yếu Randolph và có thể khuyến khích việc đưa người phản đối đi trước. Bộ ba cho kỳ thi: Matlock (quyền chung) → Randolph (phản đối có mặt thắng) → Fernandez (đồng ý hợp lệ sau khi đưa đi hợp pháp). (初译待校)
+
+### हिन्दी — 初译待校
+
+Fernandez v. California, 571 U.S. 292 (2014), अमेरिकी सर्वोच्च न्यायालय, न्यायमूर्ति Alito की राय, 6–3 से तलाशी वैध ठहरी। मूल नियम: Georgia v. Randolph, 547 U.S. 103 (2006) — उपस्थित सह-निवासी की स्पष्ट आपत्ति दूसरे सह-निवासी की सहमति पर भारी होती है — आपत्तिकर्ता की उपस्थिति पर आधारित है; एक बार आपत्तिकर्ता वैध रूप से गिरफ़्तार कर हटाया जाए, तो शेष सह-निवासी की स्वैच्छिक सहमति वैध है, और पूर्व आपत्ति कोई स्थायी वीटो नहीं बनाती। तथ्य-आधार: Walter Fernandez ने दरवाज़े पर बिना वारंट तलाशी का स्पष्ट विरोध किया और घरेलू हिंसा के संदेह में वैध रूप से गिरफ़्तार हुआ; लगभग एक घंटे बाद पुलिस लौटी और दूसरी निवासी Roxanne Rojas ने तलाशी की सहमति दी, जिससे दोषसिद्ध साक्ष्य मिला। सीमा: यदि पुलिस वस्तुनिष्ठ आधार के बिना आपत्ति से बचने के लिए हटाने की चाल चले, तो परिणाम भिन्न हो सकता है; न्यायमूर्ति Ginsburg की असहमति ने चेतावनी दी कि यह नियम Randolph को कमज़ोर करता है और आपत्तिकर्ताओं को पहले हटाने का प्रोत्साहन दे सकता है। परीक्षा-त्रयी: Matlock (साझा अधिकार) → Randolph (उपस्थित आपत्ति भारी) → Fernandez (वैध हटाने के बाद सहमति वैध)। (初译待校)
