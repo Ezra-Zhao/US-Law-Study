@@ -57,3 +57,32 @@ Tòa án Tối cao phán quyết 5–4, với ý kiến đa số của Thẩm ph
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议。具体事项请咨询持牌专业人士。
 >
 > Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+---
+
+## 补译增量（2026-12-15 05:55轮）
+
+### 中文
+
+核心摘要（本轮增量）：County of Riverside v. McLaughlin, 500 U.S. 44 (1991)，美国联邦最高法院，O'Connor 大法官执笔，5 比 4。本案给 Gerstein v. Pugh, 420 U.S. 103 (1975) 的「迅速」司法可能原因裁定标出了小时数：把裁定与提讯合并办理的司法辖区，一般在无证逮捕后 48 小时内提供裁定即合宪；超过 48 小时，举证责任转到政府一侧，须证明紧急情况或善意的特殊情形；为多收集证据或出于恶意而拖延，无论多久都违宪。Scalia 大法官异议主张回到「无不合理延迟」的普通法标准。加州坐标：《刑法典》第 825 条同样要求逮捕后 48 小时内送治安法官，遇周日与节假日顺延。本轮仅在文末追加本段六语核心摘要，原文未改。
+
+### English
+
+Core summary (this round's increment): County of Riverside v. McLaughlin, 500 U.S. 44 (1991), U.S. Supreme Court, opinion by Justice O'Connor, 5–4. The case put an hour count on the "prompt" judicial probable-cause determination required by Gerstein v. Pugh, 420 U.S. 103 (1975): a jurisdiction that combines the determination with arraignment generally complies if it provides the determination within 48 hours of a warrantless arrest; beyond 48 hours the burden shifts to the government to show an emergency or a bona fide extraordinary circumstance; and delay meant to gather more evidence, or delay from ill will, is unconstitutional at any length. Justice Scalia, dissenting, would have returned to the common-law standard of no unreasonable delay. California coordinate: Penal Code section 825 likewise requires presentment before a magistrate within 48 hours, with Sundays and holidays extending the count. This round appends only this six-language summary at the end; the original text is unchanged.
+
+### Español — 初译待校
+
+Resumen central (incremento de esta ronda): County of Riverside v. McLaughlin, 500 U.S. 44 (1991), Corte Suprema de EE. UU., opinión de la jueza O'Connor, 5 a 4. El caso puso un número de horas a la determinación judicial «pronta» de causa probable exigida por Gerstein v. Pugh, 420 U.S. 103 (1975): una jurisdicción que combina la determinación con la lectura de cargos cumple en general si la ofrece dentro de las 48 horas del arresto sin orden; más allá de 48 horas la carga pasa al gobierno, que debe mostrar una emergencia o una circunstancia extraordinaria de buena fe; y la demora destinada a reunir más prueba, o la demora de mala fe, es inconstitucional dure lo que dure. El juez Scalia, en disidencia, habría vuelto al estándar del common law de ausencia de demora irrazonable. Coordenada de California: la sección 825 del Código Penal exige igualmente la comparecencia ante un magistrado en 48 horas, con extensión por domingos y feriados. Esta ronda solo añade este resumen en seis lenguas al final; el texto original no se modifica. (初译待校)
+
+### 한국어 — 初译待校
+
+핵심 요약(이번 라운드 증분): County of Riverside v. McLaughlin, 500 U.S. 44 (1991), 연방대법원, O'Connor 대법관 집필, 5대 4. 본 판결은 Gerstein v. Pugh, 420 U.S. 103 (1975)가 요구한 '신속한' 사법적 상당한 이유 판정에 시간 수를 붙였습니다. 판정을 기소인부절차와 결합해 처리하는 관할이라도 영장 없는 체포 후 48시간 이내에 판정을 제공하면 일반적으로 합헌이고, 48시간을 넘기면 정부가 긴급 상황이나 선의의 특별한 사정을 입증할 부담을 지며, 증거를 더 모으려는 목적이나 악의에 의한 지연은 길이에 관계없이 위헌입니다. Scalia 대법관은 반대의견에서 '불합리한 지연 금지'라는 보통법 기준으로 돌아가야 한다고 했습니다. 캘리포니아 좌표: 형법전 제825조도 체포 후 48시간 이내 치안판사 앞 출석을 요구하며, 일요일과 공휴일은 기간이 연장됩니다. 이번 라운드는 말미에 이 여섯 언어 핵심 요약만 추가했고 원문은 바꾸지 않았습니다. (初译待校)
+
+### Tiếng Việt — 初译待校
+
+Tóm tắt cốt lõi (phần bổ sung vòng này): County of Riverside v. McLaughlin, 500 U.S. 44 (1991), Tòa Tối cao Hoa Kỳ, do thẩm phán O'Connor chấp bút, tỉ lệ 5–4. Vụ án đã gắn một con số giờ cho yêu cầu xác định nguyên nhân hợp lý "nhanh chóng" của Gerstein v. Pugh, 420 U.S. 103 (1975): khu vực tài phán gộp việc xác định với phiên buộc tội thường tuân thủ nếu cung cấp việc xác định trong vòng 48 giờ kể từ khi bắt giữ không lệnh; quá 48 giờ, gánh nặng chuyển sang chính phủ, phải chứng minh tình trạng khẩn cấp hoặc hoàn cảnh đặc biệt thiện chí; và chậm trễ nhằm thu thập thêm chứng cứ, hoặc chậm trễ vì ác ý, là vi hiến dù dài bao lâu. Thẩm phán Scalia, trong ý kiến bất đồng, chủ trương trở lại chuẩn thông luật là không chậm trễ vô lý. Tọa độ California: mục 825 của Bộ luật Hình sự cũng yêu cầu đưa người bị bắt ra trước magistrate trong 48 giờ, với ngày Chủ nhật và ngày lễ được kéo dài thời hạn. Vòng này chỉ thêm bản tóm tắt sáu ngôn ngữ này ở cuối; nguyên văn không thay đổi. (初译待校)
+
+### हिन्दी — 初译待校
+
+मूल सारांश (इस चक्र की वृद्धि): County of Riverside v. McLaughlin, 500 U.S. 44 (1991), अमेरिकी सर्वोच्च न्यायालय, न्यायमूर्ति O'Connor की राय, 5–4। इस मामले ने Gerstein v. Pugh, 420 U.S. 103 (1975) द्वारा अपेक्षित "त्वरित" न्यायिक संभावित-कारण निर्धारण को घंटों की संख्या दी: जो क्षेत्राधिकार निर्धारण को अभियोग-पठन के साथ जोड़ता है, वह सामान्यतः अनुपालन करता है यदि निर्धारण बिना वारंट गिरफ्तारी के 48 घंटों के भीतर दिया जाए; 48 घंटों से आगे बोझ सरकार पर आ जाता है कि वह आपात स्थिति या सद्भावपूर्ण असाधारण परिस्थिति दिखाए; और अधिक साक्ष्य जुटाने के लिए की गई देरी, या दुर्भावना से की गई देरी, कितनी भी लंबी हो, असंवैधानिक है। न्यायमूर्ति Scalia ने असहमति में सामान्य-कानून के 'कोई अनुचित देरी नहीं' मानक पर लौटने की बात कही। कैलिफ़ोर्निया निर्देशांक: दंड संहिता धारा 825 भी 48 घंटों के भीतर मजिस्ट्रेट के समक्ष पेशी माँगती है, रविवार और अवकाशों पर समय बढ़ता है। इस चक्र में केवल यह छह-भाषा सारांश अंत में जोड़ा गया है; मूल पाठ अपरिवर्तित है। (初译待校)
+

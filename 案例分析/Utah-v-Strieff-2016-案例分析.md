@@ -1,0 +1,103 @@
+# Utah v. Strieff, 579 U.S. 232 (2016) 案例分析：一张交通逮捕令，能不能洗掉一次非法拦停
+
+> 个人学习笔记，不构成法律建议。案例：Utah v. Strieff, 579 U.S. 232 (2016)，美国联邦最高法院判决，Thomas 大法官主笔多数意见，2016 年 6 月 20 日宣判，5 比 3。
+
+## 小节一：事实与程序——监视毒品窝点、一次无依据拦停、一张先于拦停的逮捕令
+
+### 中文主文
+
+2006 年 12 月，犹他州盐湖县（Salt Lake County）警探 Douglas Fackrell 接到匿名举报，称某住宅有毒品交易，进出的人多、停留时间短。他监视数日，记录频繁的短时进出，随后拦下了刚从屋里出来的 Edward Strieff。这一拦的问题在于：仅凭「从被监视的屋子出来」这一点，不足以构成拦停所需的合理怀疑，犹他州检方后来在诉讼中也承认拦停违法。拦停后警探核查身份，发现 Strieff 身上挂着一张未执行的逮捕令——一张因交通违法签发的、早在拦停之前就已存在的逮捕令（arrest warrant）。警探据令当场逮捕，并在逮捕附带搜查中从 Strieff 身上查获甲基苯丙胺（methamphetamine）和吸毒工具，检方据此以涉毒罪名起诉。
+
+Strieff 请求压制毒品证据，理由很直：没有那次非法拦停，警察根本不会查他的身份，更不会发现逮捕令，毒品是非法拦停的「毒树之果」。初审法院拒绝压制、允许证据进入，Strieff 在保留上诉权的情况下认罪；犹他州上诉法院维持，犹他州最高法院却改判压制——州最高法院认为逮捕令只是「介入事件」不足以切断污染。联邦最高法院调卷后以 5 比 3 撤销犹他州最高法院判决。从 2006 年案发到 2016 年宣判，正好 10 年（2016 减 2006 等于 10）。
+
+*个人学习笔记，不构成法律建议。*
+
+### English
+
+In December 2006, Detective Douglas Fackrell of Salt Lake County, Utah, received an anonymous tip that drugs were being dealt from a house whose visitors came often and stayed briefly. After days of surveillance logging frequent short visits, he stopped Edward Strieff as Strieff left the house. The problem with the stop: merely leaving a surveilled house did not amount to the reasonable suspicion a stop requires, and Utah prosecutors later conceded in litigation that the stop was unlawful. An identity check after the stop revealed an outstanding arrest warrant against Strieff — a warrant issued for a traffic violation that already existed before the stop. The detective arrested him on the warrant, and a search incident to arrest found methamphetamine and drug paraphernalia on his person; prosecutors charged drug offenses on that basis.
+
+Strieff moved to suppress the drug evidence on a straightforward theory: without the unlawful stop, the police would never have checked his identity, never have found the warrant, and the drugs were therefore fruit of the poisonous tree. The trial court denied suppression and admitted the evidence; Strieff entered a conditional guilty plea preserving the issue. The Utah Court of Appeals affirmed, but the Utah Supreme Court reversed and suppressed — it treated the warrant as an intervening event insufficient to break the taint. The U.S. Supreme Court granted review and reversed the Utah Supreme Court, 5–3. From the 2006 stop to the 2016 decision is exactly ten years (2016 minus 2006 equals 10).
+
+*Personal study notes; not legal advice.*
+
+### Español — 初译待校
+
+En diciembre de 2006, el detective Douglas Fackrell, del condado de Salt Lake (Utah), recibió una denuncia anónima según la cual en una casa se traficaba con drogas: entraba mucha gente y se quedaba poco tiempo. Tras días de vigilancia registrando visitas breves y frecuentes, detuvo a Edward Strieff cuando salía de la casa. El problema de la detención: el mero hecho de salir de una casa vigilada no bastaba para la sospecha razonable que una detención exige, y la fiscalía de Utah acabó reconociendo en el litigio que la detención fue ilícita. La comprobación de identidad posterior reveló que sobre Strieff pesaba una orden de arresto pendiente —una orden dictada por una infracción de tránsito que ya existía antes de la detención—. El detective lo arrestó en virtud de la orden, y el registro incidental al arresto halló en su persona metanfetamina y utensilios de consumo; la acusación lo imputó por delitos de drogas sobre esa base.
+
+Strieff pidió suprimir la prueba de las drogas con una teoría directa: sin la detención ilícita, la policía nunca habría comprobado su identidad ni descubierto la orden, de modo que las drogas eran fruto del árbol envenenado. El tribunal de primera instancia denegó la supresión y admitió la prueba; Strieff se declaró culpable de forma condicionada, reservando la cuestión. El tribunal de apelaciones de Utah confirmó, pero la Corte Suprema de Utah revocó y suprimió, al considerar la orden un hecho interviniente insuficiente para cortar la contaminación. La Corte Suprema federal aceptó el caso y revocó a la Corte Suprema de Utah por 5 a 3. Del hecho de 2006 a la sentencia de 2016 hay exactamente diez años (2016 menos 2006 son 10).
+
+*Apuntes personales de estudio; no constituyen asesoría legal. (初译待校)*
+
+### 한국어 — 初译待校
+
+2006년 12월, 유타주 솔트레이크 카운티 형사 Douglas Fackrell은 어떤 주택에서 마약 거래가 있다는 익명 신고를 받았습니다. 드나드는 사람이 많고 머무는 시간이 짧다는 내용이었습니다. 며칠간 감시하며 잦은 단시간 출입을 기록한 그는, 집에서 나오는 Edward Strieff를 정지시켰습니다. 이 정지의 문제는, 감시 중인 집에서 나왔다는 사실만으로는 정지에 필요한 합리적 의심이 되지 않는다는 점이었고, 유타주 검찰도 소송에서 정지가 위법했음을 인정했습니다. 정지 후 신원 조회에서 Strieff에게 미집행 체포영장이 걸려 있음이 드러났습니다 — 정지 이전부터 존재하던 교통위반 체포영장이었습니다. 형사는 영장에 따라 체포했고, 체포에 부수한 수색에서 그의 몸에서 메스암페타민과 흡입 도구가 나왔으며, 검찰은 이를 근거로 마약 혐의로 기소했습니다.
+
+Strieff는 단순한 논리로 증거 배제를 신청했습니다. 위법한 정지가 없었으면 경찰은 신원을 조회하지도, 영장을 발견하지도 못했을 것이니 마약은 독수의 열매라는 것입니다. 1심 법원은 배제를 기각하고 증거를 받아들였고, Strieff는 쟁점을 유보한 채 조건부 유죄 답변을 했습니다. 유타주 항소법원은 유지했지만, 유타주 대법원은 영장을 오염을 끊기에 부족한 개입 사건으로 보아 파기하고 증거를 배제했습니다. 연방대법원은 심리를 받아들여 5대 3으로 유타주 대법원 판결을 파기했습니다. 2006년 사건에서 2016년 판결까지 정확히 10년(2016 − 2006 = 10)입니다.
+
+*개인 학습 노트이며 법률 자문이 아닙니다. (初译待校)*
+
+### Tiếng Việt — 初译待校
+
+Tháng 12 năm 2006, thám tử Douglas Fackrell của hạt Salt Lake, bang Utah, nhận được tin báo ẩn danh rằng một ngôi nhà có buôn bán ma túy: người ra vào nhiều mà ở lại rất ngắn. Sau nhiều ngày theo dõi và ghi lại các lượt ra vào ngắn, thường xuyên, ông chặn Edward Strieff khi ông này vừa rời nhà. Vấn đề của việc chặn dừng nằm ở chỗ: chỉ riêng việc rời khỏi một ngôi nhà đang bị theo dõi không đủ thành nghi ngờ hợp lý mà việc chặn dừng đòi hỏi, và phía công tố Utah sau đó cũng thừa nhận trong tố tụng rằng việc chặn dừng là trái luật. Kiểm tra danh tính sau khi chặn cho thấy Strieff có một lệnh bắt chưa thi hành — một lệnh bắt vì vi phạm giao thông, đã tồn tại từ trước khi chặn dừng. Thám tử bắt ông theo lệnh, và khám xét kèm theo bắt giữ tìm thấy trên người ông methamphetamine cùng dụng cụ sử dụng ma túy; công tố truy tố các tội về ma túy trên cơ sở đó.
+
+Strieff xin loại trừ chứng cứ ma túy bằng một lý lẽ thẳng thắn: nếu không có lần chặn dừng trái luật, cảnh sát đã chẳng bao giờ kiểm tra danh tính của ông, chẳng bao giờ phát hiện lệnh bắt, nên ma túy là trái của cây độc. Tòa sơ thẩm bác đơn loại trừ và chấp nhận chứng cứ; Strieff nhận tội có điều kiện, bảo lưu vấn đề để kháng cáo. Tòa phúc thẩm Utah giữ nguyên, nhưng Tòa Tối cao Utah lại đảo ngược và loại trừ — tòa này coi lệnh bắt là sự kiện can thiệp không đủ để cắt đứt ô nhiễm. Tòa Tối cao liên bang nhận xét lại và đảo ngược phán quyết của Tòa Tối cao Utah với tỉ lệ 5–3. Từ vụ việc năm 2006 đến phán quyết năm 2016 là đúng mười năm (2016 trừ 2006 bằng 10).
+
+*Ghi chú học tập cá nhân, không phải tư vấn pháp lý. (初译待校)*
+
+### हिन्दी — 初译待校
+
+दिसंबर 2006 में, यूटा के साल्ट लेक काउंटी के जासूस Douglas Fackrell को एक गुमनाम सूचना मिली कि एक घर से नशे का कारोबार होता है: लोग बहुत आते हैं और थोड़ी देर रुकते हैं। कई दिन निगरानी कर बार-बार की छोटी आवाजाही दर्ज करने के बाद, उन्होंने घर से निकलते Edward Strieff को रोका। इस रोक की समस्या यह थी: केवल निगरानी वाले घर से निकलना रोक के लिए आवश्यक उचित संदेह नहीं बनता, और यूटा अभियोजन ने बाद में मुक़दमे में मान लिया कि रोक ग़ैरक़ानूनी थी। रोक के बाद पहचान-जाँच में पता चला कि Strieff के नाम एक बकाया गिरफ़्तारी वारंट है — यातायात उल्लंघन के लिए जारी वारंट, जो रोक से पहले से मौजूद था। जासूस ने वारंट पर गिरफ़्तारी की, और गिरफ़्तारी के साथ की तलाशी में उसके पास से methamphetamine और नशा-सेवन का सामान मिला; अभियोजन ने इसी आधार पर नशे के आरोप लगाए।
+
+Strieff ने सीधे तर्क से नशे के साक्ष्य को बाहर रखने की माँग की: ग़ैरक़ानूनी रोक न होती तो पुलिस कभी उसकी पहचान जाँचती ही नहीं, वारंट कभी मिलता ही नहीं, इसलिए नशा ज़हरीले पेड़ का फल है। विचारण न्यायालय ने दमन ठुकराकर साक्ष्य स्वीकार किया; Strieff ने मुद्दा सुरक्षित रखते हुए सशर्त दोष-स्वीकृति दी। यूटा अपील न्यायालय ने इसे बनाए रखा, लेकिन यूटा सर्वोच्च न्यायालय ने पलटकर साक्ष्य बाहर रख दिया — उसने वारंट को दूषण काटने के लिए अपर्याप्त बीच की घटना माना। संघीय सर्वोच्च न्यायालय ने पुनरीक्षण स्वीकार कर 5–3 से यूटा सर्वोच्च न्यायालय का निर्णय पलट दिया। 2006 की घटना से 2016 के निर्णय तक ठीक दस वर्ष हैं (2016 − 2006 = 10)।
+
+*ये व्यक्तिगत अध्ययन नोट हैं, कानूनी सलाह नहीं। (初译待校)*
+
+## 小节二：裁判要旨与边界——5 比 3、三因素二比一，与两份异议留下的争点
+
+### 中文主文
+
+多数意见由 Thomas 大法官执笔，2016 年 6 月 20 日以 5 比 3 通过。它没有否认拦停违法，而是说：违法不必然等于排除。法院套用 Brown v. Illinois, 422 U.S. 590 (1975) 的衰减三因素逐项称量——第一，时间间隔：拦停与发现毒品只隔几分钟，这一项帮 Strieff；第二，介入情形：逮捕令有效、签发于拦停之前、内容（交通违法）与拦停毫无关系，警探一查出它就有义务执行，这一项重重地帮检方；第三，违法行为的目的与恶劣程度：警探的拦停被定性为疏忽大意下的判断失误（negligent, good-faith 之列），不是故意、鲁莽，更不是成系统的钓鱼执法，这一项也帮检方。三因素二比一，结论是逮捕令的介入使污染衰减，毒品证据可采，犹他州最高法院的压制裁定被撤销。法院还补了一层威慑算账：把持有效逮捕令的人被依法逮捕后搜出的证据排除掉，对警察未来行为的额外威慑很小，代价却由放走危险证据承担，不划算。
+
+边界要划清：本案救的只是「先前存在、有效、且与违法行为无关的逮捕令」这一种介入事件；若逮捕令本身有问题、若警察明知无依据批量拦人「撞运气查令」、若违法恶劣到故意或系统性，第三因素就会翻盘，衰减不成立。两份异议正是冲着激励效应来的：Sotomayor 大法官警告，本判决会让警察觉得先拦下来再说也无妨，被拦者的第四修正案权利会被掏空，她还写下那句流传很广的话——这份意见的逻辑会把人变成「警察数据库里的一个条目」式的存在；Kagan 大法官（Ginsburg 加入）则直指多数意见制造了错误激励：拦停越多，撞上逮捕令的概率越高。加州坐标：州法院压制动议依 Cal. Penal Code § 1538.5 提出，加州宪法第一条第 28 款（Cal. Const. art. I, § 28）使排除标准原则上与联邦一致，Strieff 在加州可直接援引，但答题时别忘了先过 § 1538.5 的程序与举证分配。
+
+*个人学习笔记，不构成法律建议。*
+
+### English
+
+Justice Thomas wrote the majority opinion, decided June 20, 2016, by a 5–3 vote. It did not deny that the stop was unlawful; it held that unlawfulness does not automatically mean exclusion. The Court weighed the three attenuation factors of Brown v. Illinois, 422 U.S. 590 (1975), one by one. First, temporal proximity: only minutes separated the stop and the discovery of the drugs — this factor helped Strieff. Second, intervening circumstances: the warrant was valid, had been issued before the stop, and its subject (a traffic violation) had nothing to do with the stop; once the detective learned of it, he was obliged to execute it — this factor weighed heavily for the prosecution. Third, the purpose and flagrancy of the violation: the stop was characterized as a negligent, good-faith misjudgment, not deliberate, reckless, or part of a systemic pattern of fishing expeditions — this factor also favored the prosecution. Two factors to one: the warrant's intervention attenuated the taint, the drug evidence was admissible, and the Utah Supreme Court's suppression order was reversed. The Court added a deterrence ledger: excluding evidence found after the lawful arrest of a person subject to a valid warrant would add little deterrence of future police conduct, at the price of letting dangerous evidence walk — a bad trade.
+
+Mark the boundaries. The case rescues only one kind of intervening event: a pre-existing, valid warrant unrelated to the violation. If the warrant itself is defective, if officers knowingly make baseless stops in bulk hoping to "hit" a warrant, or if the misconduct is deliberate or systemic, factor three flips and attenuation fails. Both dissents aimed at exactly this incentive problem: Justice Sotomayor warned that the decision invites police to stop first and ask later, hollowing out the Fourth Amendment rights of those stopped, in the widely quoted passage describing people reduced to entries in a police database; Justice Kagan (joined by Justice Ginsburg) argued directly that the majority created perverse incentives — the more baseless stops, the more warrants will turn up. California coordinates: a suppression motion in state court is brought under Cal. Penal Code § 1538.5, and article I, section 28 of the California Constitution (Cal. Const. art. I, § 28) aligns exclusion standards, in principle, with federal law, so Strieff can be invoked directly in California — but on an exam, clear the § 1538.5 procedure and burden allocation first.
+
+*Personal study notes; not legal advice.*
+
+### Español — 初译待校
+
+El juez Thomas redactó la opinión mayoritaria, dictada el 20 de junio de 2016 por 5 votos a 3. No negó que la detención fuera ilícita; sostuvo que la ilicitud no equivale automáticamente a exclusión. La Corte ponderó uno por uno los tres factores de atenuación de Brown v. Illinois, 422 U.S. 590 (1975). Primero, proximidad temporal: entre la detención y el hallazgo de las drogas pasaron solo minutos —este factor ayudaba a Strieff—. Segundo, circunstancias intervinientes: la orden era válida, se había dictado antes de la detención y su materia (una infracción de tránsito) no tenía nada que ver con la detención; una vez conocida, el detective estaba obligado a ejecutarla —este factor pesó mucho a favor de la acusación—. Tercero, propósito y flagrancia de la infracción: la detención se calificó de error de juicio negligente y de buena fe, no deliberado, ni temerario, ni parte de un patrón sistemático de detenciones exploratorias —también a favor de la acusación—. Dos factores contra uno: la intervención de la orden atenuó la contaminación, la prueba de las drogas fue admisible y se revocó la supresión ordenada por la Corte Suprema de Utah. La Corte añadió una cuenta de disuasión: excluir la prueba hallada tras el arresto lícito de una persona con orden válida aportaría poca disuasión futura, al precio de dejar escapar prueba peligrosa; mal negocio.
+
+Delimite el alcance. El caso solo rescata un tipo de hecho interviniente: una orden preexistente, válida y ajena a la infracción. Si la orden misma fuera defectuosa, si los agentes hicieran detenciones sin base en masa esperando «acertar» una orden, o si la conducta fuera deliberada o sistemática, el tercer factor se invertiría y la atenuación fracasaría. Ambas disidencias apuntaron a ese problema de incentivos: la jueza Sotomayor advirtió que la sentencia invita a detener primero y preguntar después, vaciando los derechos de la Cuarta Enmienda de los detenidos, en el muy citado pasaje que describe a las personas reducidas a entradas en una base de datos policial; la jueza Kagan (con la adhesión de la jueza Ginsburg) sostuvo directamente que la mayoría creó incentivos perversos: cuantas más detenciones sin base, más órdenes aparecerán. Coordenadas de California: la moción de supresión en tribunales estatales se presenta al amparo de Cal. Penal Code § 1538.5, y el artículo I, sección 28 de la Constitución de California (Cal. Const. art. I, § 28) alinea en principio los estándares de exclusión con el derecho federal, de modo que Strieff puede invocarse directamente en California; pero en un examen, despeje primero el procedimiento y la carga de la prueba del § 1538.5.
+
+*Apuntes personales de estudio; no constituyen asesoría legal. (初译待校)*
+
+### 한국어 — 初译待校
+
+다수의견은 Thomas 대법관이 썼고, 2016년 6월 20일 5대 3으로 결정됐습니다. 다수의견은 정지가 위법했음을 부정하지 않았습니다. 위법이 곧 배제는 아니라고 한 것입니다. 법원은 Brown v. Illinois, 422 U.S. 590 (1975)의 희석 세 요소를 하나씩 저울질했습니다. 첫째, 시간적 근접성 — 정지와 마약 발견 사이에는 몇 분밖에 없었고 이 요소는 Strieff에게 유리했습니다. 둘째, 개입 사정 — 영장은 유효했고 정지 전에 발부됐으며, 그 내용(교통위반)은 정지와 무관했고, 형사는 영장을 안 이상 집행할 의무가 있었습니다. 이 요소는 검찰 측에 무겁게 기울었습니다. 셋째, 위법행위의 목적과 노골성 — 정지는 고의나 무모함, 체계적인 '낚시식' 정지 패턴이 아닌, 과실에 의한 선의의 판단 착오로 성격 규정됐고 이 요소도 검찰 측에 유리했습니다. 2대 1로, 영장의 개입이 오염을 희석시켰고 마약 증거는 사용 가능해졌으며, 유타주 대법원의 배제 결정은 파기됐습니다. 법원은 억제 효과의 계산도 덧붙였습니다. 유효한 영장의 대상자를 합법적으로 체포한 뒤 발견한 증거를 배제해 봐야 장래 경찰 행위에 대한 추가 억제는 적고, 위험한 증거를 놓치는 대가만 치르게 된다는 것입니다.
+
+경계를 분명히 하십시오. 이 판결이 구하는 개입 사건은 '이전부터 존재하고, 유효하며, 위법행위와 무관한 영장' 한 종류뿐입니다. 영장 자체에 흠이 있거나, 경찰이 근거 없는 정지를 대량으로 하며 영장에 '걸리기를' 바라거나, 위법이 고의적이거나 체계적이면 제3요소가 뒤집혀 희석은 성립하지 않습니다. 두 반대의견은 정확히 이 유인 문제를 겨냥했습니다. Sotomayor 대법관은 이 판결이 경찰에게 일단 세우고 보라는 신호를 줘 정지당한 사람들의 수정헌법 제4조 권리를 비워 버린다고 경고하며, 사람들이 경찰 데이터베이스의 항목으로 축소된다는 널리 인용되는 대목을 남겼습니다. Kagan 대법관(Ginsburg 대법관 동조)은 다수의견이 잘못된 유인을 만들었다고 직격했습니다 — 근거 없는 정지가 많을수록 영장이 발견될 확률도 높아진다는 것입니다. 캘리포니아 좌표: 주 법원의 배제 신청은 Cal. Penal Code § 1538.5에 따라 내고, 캘리포니아 헌법 제1조 제28항(Cal. Const. art. I, § 28)은 배제 기준을 원칙적으로 연방과 일치시키므로 Strieff를 캘리포니아에서 직접 원용할 수 있습니다. 다만 답안에서는 먼저 § 1538.5의 절차와 입증 부담 배분을 짚어야 합니다.
+
+*개인 학습 노트이며 법률 자문이 아닙니다. (初译待校)*
+
+### Tiếng Việt — 初译待校
+
+Thẩm phán Thomas viết ý kiến đa số, quyết định ngày 20 tháng 6 năm 2016 với tỉ lệ 5–3. Ý kiến này không phủ nhận việc chặn dừng là trái luật; nó cho rằng trái luật không tự động có nghĩa là loại trừ. Tòa cân nhắc từng yếu tố trong ba yếu tố suy giảm của Brown v. Illinois, 422 U.S. 590 (1975). Thứ nhất, mức gần về thời gian: giữa việc chặn dừng và việc phát hiện ma túy chỉ cách nhau vài phút — yếu tố này giúp Strieff. Thứ hai, tình tiết can thiệp: lệnh bắt hợp lệ, được ban hành trước khi chặn dừng, và nội dung của nó (vi phạm giao thông) hoàn toàn không liên quan đến việc chặn dừng; khi đã biết lệnh, thám tử có nghĩa vụ thi hành — yếu tố này nghiêng nặng về phía công tố. Thứ ba, mục đích và mức độ trắng trợn của vi phạm: việc chặn dừng được xác định là phán đoán sai do sơ suất, thiện chí, không phải cố ý, liều lĩnh hay thuộc một mô hình chặn dừng "câu may" có hệ thống — yếu tố này cũng giúp công tố. Hai yếu tố thắng một: sự can thiệp của lệnh bắt đã làm suy giảm ô nhiễm, chứng cứ ma túy được chấp nhận, và lệnh loại trừ của Tòa Tối cao Utah bị đảo ngược. Tòa còn cộng thêm sổ sách răn đe: loại trừ chứng cứ tìm thấy sau khi bắt giữ hợp pháp một người đang có lệnh hợp lệ sẽ chẳng thêm được bao nhiêu răn đe cho hành vi cảnh sát trong tương lai, mà phải trả giá bằng việc để chứng cứ nguy hiểm tuột mất — một cuộc trao đổi tệ.
+
+Hãy vạch rõ ranh giới. Vụ án này chỉ cứu được một loại sự kiện can thiệp: lệnh bắt đã tồn tại từ trước, hợp lệ và không liên quan đến vi phạm. Nếu bản thân lệnh bắt có khiếm khuyết, nếu cảnh sát cố ý chặn dừng vô căn cứ hàng loạt với hy vọng "trúng" một lệnh bắt, hoặc nếu vi phạm mang tính cố ý hay hệ thống, yếu tố ba sẽ lật ngược và suy giảm không thành. Cả hai ý kiến bất đồng đều nhắm vào vấn đề khuyến khích này: thẩm phán Sotomayor cảnh báo phán quyết mời gọi cảnh sát cứ chặn trước rồi hỏi sau, làm rỗng quyền Tu chính án thứ tư của người bị chặn, trong đoạn văn được trích dẫn rộng rãi mô tả con người bị thu nhỏ thành các mục trong cơ sở dữ liệu cảnh sát; thẩm phán Kagan (với thẩm phán Ginsburg tham gia) chỉ thẳng rằng đa số đã tạo ra khuyến khích sai lệch — càng nhiều lần chặn vô căn cứ, càng nhiều lệnh bắt sẽ lộ ra. Tọa độ California: đơn xin loại trừ tại tòa bang được nộp theo Cal. Penal Code § 1538.5, và Điều I, mục 28 của Hiến pháp California (Cal. Const. art. I, § 28) về nguyên tắc đồng bộ chuẩn loại trừ với luật liên bang, nên Strieff có thể được viện dẫn trực tiếp tại California — nhưng khi làm bài, hãy qua cổng thủ tục và phân bổ gánh nặng chứng minh của § 1538.5 trước.
+
+*Ghi chú học tập cá nhân, không phải tư vấn pháp lý. (初译待校)*
+
+### हिन्दी — 初译待校
+
+बहुमत राय न्यायमूर्ति Thomas ने लिखी, 20 जून 2016 को 5–3 से निर्णय हुआ। इसने यह नहीं कहा कि रोक क़ानूनी थी; इसने कहा कि ग़ैरक़ानूनी होना स्वतः बहिष्करण नहीं होता। न्यायालय ने Brown v. Illinois, 422 U.S. 590 (1975) के तीन क्षीणन कारकों को एक-एक करके तौला। पहला, समय की निकटता: रोक और नशे की खोज के बीच केवल कुछ मिनट थे — यह कारक Strieff के पक्ष में था। दूसरा, बीच की परिस्थितियाँ: वारंट वैध था, रोक से पहले जारी हुआ था, और उसका विषय (यातायात उल्लंघन) रोक से बिल्कुल असंबंधित था; जासूस को उसके बारे में पता चलते ही उसे लागू करना उसका कर्तव्य था — यह कारक अभियोजन के पक्ष में भारी पड़ा। तीसरा, उल्लंघन का उद्देश्य और खुलापन: रोक को जानबूझकर, लापरवाही से या व्यवस्थित 'मछली पकड़ने' जैसी रोकों के पैटर्न के बजाय, असावधानी में हुई सद्भावपूर्ण निर्णय-भूल कहा गया — यह कारक भी अभियोजन के पक्ष में गया। दो बनाम एक: वारंट के हस्तक्षेप ने दूषण को क्षीण कर दिया, नशे का साक्ष्य स्वीकार्य हुआ, और यूटा सर्वोच्च न्यायालय का दमन-आदेश पलट दिया गया। न्यायालय ने निरोध का हिसाब भी जोड़ा: वैध वारंट वाले व्यक्ति की वैध गिरफ़्तारी के बाद मिले साक्ष्य को बाहर रखने से भविष्य के पुलिस आचरण पर अतिरिक्त निरोध बहुत कम मिलेगा, और ख़तरनाक साक्ष्य छूट जाने की कीमत चुकानी पड़ेगी — यह सौदा घाटे का है।
+
+सीमाएँ स्पष्ट रखें। यह मामला केवल एक प्रकार की बीच की घटना को बचाता है: पहले से मौजूद, वैध और उल्लंघन से असंबंधित वारंट। यदि वारंट स्वयं दोषपूर्ण हो, यदि पुलिस जानबूझकर बिना-आधार रोकें थोक में करे इस उम्मीद में कि कोई वारंट 'लग' जाएगा, या यदि दुराचार जानबूझकर या व्यवस्थित हो, तो तीसरा कारक पलट जाएगा और क्षीणन असफल होगा। दोनों असहमतियाँ ठीक इसी प्रोत्साहन-समस्या पर निशाना साधती हैं: न्यायमूर्ति Sotomayor ने चेतावनी दी कि यह निर्णय पुलिस को पहले रोकने और बाद में पूछने का निमंत्रण देता है, रोके गए लोगों के चौथे संशोधन अधिकारों को खोखला करता है — उस बहु-उद्धृत अंश में जिसमें लोगों को पुलिस डेटाबेस की प्रविष्टियों में सिमटा बताया गया; न्यायमूर्ति Kagan (न्यायमूर्ति Ginsburg सहित) ने सीधे कहा कि बहुमत ने विकृत प्रोत्साहन बनाया है — बिना-आधार रोकें जितनी ज़्यादा, वारंट उतने ही ज़्यादा निकलेंगे। कैलिफ़ोर्निया निर्देशांक: राज्य न्यायालय में दमन-प्रस्ताव Cal. Penal Code § 1538.5 के तहत आता है, और कैलिफ़ोर्निया संविधान का अनुच्छेद I, धारा 28 (Cal. Const. art. I, § 28) बहिष्करण मानकों को सिद्धांततः संघीय क़ानून से जोड़ता है, इसलिए Strieff को कैलिफ़ोर्निया में सीधे उद्धृत किया जा सकता है — पर परीक्षा में पहले § 1538.5 की प्रक्रिया और प्रमाण-भार आवंटन निपटाएँ।
+
+*ये व्यक्तिगत अध्ययन नोट हैं, कानूनी सलाह नहीं। (初译待校)*
