@@ -161,3 +161,18 @@ Tiếng Việt（初译待校）: Ake v. Oklahoma, 470 U.S. 68 (1985): khi bị 
 हिन्दी（初译待校）: Ake v. Oklahoma, 470 U.S. 68 (1985): जब निर्धन अभियुक्त Glen Burton Ake ने प्रारंभिक प्रदर्शन किया कि अपराध के समय उसकी मानसिक स्थिति विचारण में महत्वपूर्ण कारक होने की संभावना है, तो चौदहवें संशोधन की देय प्रक्रिया ने राज्य से न्यूनतम यह माँगा कि वह एक सक्षम मनोचिकित्सक दे, जो उचित परीक्षण करे और वकील के मूल्यांकन, तैयारी और बचाव-प्रस्तुति में सहायता करे; निर्णय 8–1 से पलटकर वापस भेजा गया — दोष-चरण में बचाव के पास कोई विशेषज्ञ नहीं था जबकि अभियोजन ने सज़ा-चरण में राज्य मनोचिकित्सकों की भविष्य-ख़तरनाकता गवाही से मृत्युदंड माँगा: बचाव का मूल उपकरण केवल ग़रीबी के कारण अनुपस्थित नहीं हो सकता। अधिकार सहायता का है, विशेषज्ञ चुनने या कई विशेषज्ञ माँगने का नहीं। (初译待校)
 
 *声明：本增量为个人学习笔记，不构成法律建议。*
+
+## 补译增量（2026-12-14 23:55轮）
+
+**中文核心摘要：** Ake v. Oklahoma, 470 U.S. 68 (1985)：贫困被告的精神状态是关键问题时，州须提供精神科专家协助辩护，正当程序要求基本的公平工具；本案因未提供专家而撤销重审。
+
+**English core summary:** Ake v. Oklahoma, 470 U.S. 68 (1985): when an indigent defendant's mental state is a significant issue, the State must provide a psychiatric expert to assist the defense; due process requires the basic tools of an adequate defense, and the conviction was vacated for lack of one.
+
+**Resumen en español (traducción inicial):** Ake v. Oklahoma, 470 U.S. 68 (1985): cuando el estado mental de un acusado indigente es una cuestión significativa, el Estado debe proporcionar un perito psiquiátrico a la defensa; el debido proceso exige las herramientas básicas de una defensa adecuada.
+
+**한국어 핵심 요약 (초역):** Ake v. Oklahoma, 470 U.S. 68 (1985): 빈곤 피고인의 정신 상태가 핵심 쟁점일 때 주는 변호를 도울 정신과 전문가를 제공해야 하며, 적법절차는 적절한 변호의 기본 도구를 요구합니다.
+
+**Tóm tắt tiếng Việt (bản dịch sơ bộ):** Ake v. Oklahoma, 470 U.S. 68 (1985): khi tình trạng tâm thần của bị cáo nghèo là vấn đề quan trọng, bang phải cung cấp chuyên gia tâm thần hỗ trợ bào chữa; tố tụng hợp lệ đòi hỏi công cụ cơ bản cho việc bào chữa đầy đủ.
+
+**हिन्दी मुख्य सारांश (प्रारंभिक अनुवाद):** Ake v. Oklahoma, 470 U.S. 68 (1985): जब निर्धन अभियुक्त की मानसिक स्थिति महत्वपूर्ण प्रश्न हो, राज्य को बचाव हेतु मनोचिकित्सक विशेषज्ञ देना होगा; उचित प्रक्रिया पर्याप्त बचाव के मूल साधन माँगती है।
+
