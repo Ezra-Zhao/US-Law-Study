@@ -50,3 +50,29 @@ Tòa án Tối cao hủy các bản án kết tội. Lập luận của Thẩm p
 > 고지（한국어·初译待校）: 개인 학습 노트이며 법률 조언이 아닙니다.
 > Tuyên bố (Tiếng Việt·初译待校): Ghi chú học tập cá nhân; không phải tư vấn pháp lý.
 > अस्वीकरण (हिन्दी·初译待校): व्यक्तिगत अध्ययन नोट; कानूनी सलाह नहीं है।
+
+## 补译增量（2026-12-15 01:55轮）
+
+### 中文核心摘要
+
+Chatwin v. United States, 326 U.S. 455 (1946)，Murphy 执笔，1946 年 1 月 2 日宣判：15 岁少女与摩门教原教旨主义团体成员结成「天婚」并被从犹他州带往亚利桑那州，未经父母同意，联邦以《联邦绑架法》（现行 18 U.S.C. § 1201 前身）起诉并在约定事实下定罪，第十巡回维持（146 F.2d 730）；最高法院撤销定罪——约定事实证明不了少女被违背其意志「扣留」，非自愿性是绑架罪的本质要件；与 Gooch v. United States, 297 U.S. 124 (1936) 分工：Gooch 放宽「or otherwise」的目的端，Chatwin 收紧「扣留」的拘束端。撤销的只是联邦绑架定罪，州法责任不在本案射程内。
+
+### English Core Summary
+
+Chatwin v. United States, 326 U.S. 455 (1946), by Justice Murphy, decided January 2, 1946: a 15-year-old girl entered a "celestial marriage" with a member of a Fundamentalist Mormon group and was taken from Utah to Arizona without parental consent; the federal government prosecuted under the Federal Kidnapping Act (predecessor of 18 U.S.C. § 1201), won convictions on stipulated facts, and the Tenth Circuit affirmed (146 F.2d 730). The Supreme Court reversed: the stipulated facts did not prove the girl was "held" against her will, and involuntariness is of the essence of kidnapping. Paired with Gooch v. United States, 297 U.S. 124 (1936) — Gooch widened the purpose end of "or otherwise," Chatwin tightened the restraint end of "held" — and the reversal reached only the federal kidnapping convictions, not any state-law liability.
+
+### Español — Resumen central（初译待校）
+
+Chatwin v. United States, 326 U.S. 455 (1946), opinión de Murphy, decidido el 2 de enero de 1946: los hechos convenidos no probaban que la menor de 15 años hubiera sido «retenida» contra su voluntad; la involuntariedad es de la esencia del secuestro federal, y la Corte revocó las condenas dictadas bajo la Ley Federal de Secuestro (predecesora del 18 U.S.C. § 1201), confirmadas por el Décimo Circuito (146 F.2d 730). (初译待校)
+
+### 한국어 — 핵심 요약（初译待校）
+
+Chatwin v. United States, 326 U.S. 455 (1946), Murphy 대법관 의견, 1946년 1월 2일 선고: 합의된 사실만으로는 15세 소녀가 의사에 반해 「억류」되었다고 증명할 수 없었고, 비자발성은 연방 납치죄의 본질이므로, 제10순회항소법원이 유지한(146 F.2d 730) 연방납치법(현행 18 U.S.C. § 1201의 전신)상 유죄가 파기되었습니다. (初译待校)
+
+### Tiếng Việt — Tóm tắt cốt lõi（初译待校）
+
+Chatwin v. United States, 326 U.S. 455 (1946), ý kiến của Thẩm phán Murphy, tuyên ngày 2 tháng 1 năm 1946: các sự kiện đã thỏa thuận không chứng minh được cô gái 15 tuổi bị «giữ» trái ý muốn; tính không tự nguyện là bản chất của tội bắt cóc liên bang, nên Tòa Tối cao hủy các bản án theo Đạo luật Bắt cóc Liên bang (tiền thân của 18 U.S.C. § 1201) mà Tòa phúc thẩm Vòng 10 đã giữ nguyên (146 F.2d 730). (初译待校)
+
+### हिन्दी — मुख्य सारांश（初译待校）
+
+Chatwin v. United States, 326 U.S. 455 (1946), न्यायाधीश Murphy का मत, 2 जनवरी 1946 को निर्णीत: सहमत तथ्यों से यह सिद्ध नहीं हुआ कि 15 वर्षीय लड़की को उसकी इच्छा के विरुद्ध «रोका गया» था; अनैच्छिकता संघीय अपहरण का सार है, अतः सर्वोच्च न्यायालय ने संघीय अपहरण अधिनियम (वर्तमान 18 U.S.C. § 1201 का पूर्ववर्ती) के तहत दोषसिद्धियाँ — जिन्हें दशम सर्किट ने बरकरार रखा था (146 F.2d 730) — रद्द कर दीं। (初译待校)

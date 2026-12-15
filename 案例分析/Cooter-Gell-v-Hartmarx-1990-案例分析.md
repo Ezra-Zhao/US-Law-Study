@@ -37,3 +37,29 @@ Tòa Tối cao nhất trí phán quyết: có thể áp chế tài, và tiêu ch
 सर्वोच्च न्यायालय ने सर्वसम्मति से कहा: प्रतिबंध लगाया जा सकता है, और समीक्षा विवेकाधिकार के दुरुपयोग के मानक से होगी। नियम 11 का उल्लंघन दस्तावेज़ पर हस्ताक्षर और दाखिले के क्षण ही पूर्ण हो जाता है; स्वैच्छिक वापसी उसे मिटा नहीं सकती, और मुकदमे के सबसे निकट ज़िला अदालत के विवेक को सम्मान मिलना चाहिए। साथी सिद्धांत है स्नैपशॉट नियम: अनुपालन हस्ताक्षर के समय की परिस्थितियों से आँका जाता है, बाद की जानकारी से नहीं। परीक्षा नोट: यह मानक उल्लंघन के निष्कर्ष और चुने गए प्रतिबंध दोनों पर लागू होता है; Pavelic & LeFlore v. Marvel Group, 493 U.S. 120 (1989) के साथ पढ़ें, जिसने प्रतिबंध हस्ताक्षरकर्ता व्यक्ति पर रखा।
 
 声明：本文为个人学习笔记，不构成法律、税务或医疗建议。
+
+## 补译增量（2026-12-15 01:55轮）
+
+### 中文核心摘要
+
+Cooter & Gell v. Hartmarx Corp., 496 U.S. 384 (1990)，最高法院一致裁定：原告依《联邦民事诉讼规则》第 41 条 (a)(1) 自愿撤诉后，地区法院仍可就诉状判第 11 条制裁——违反在文书签名提交那一刻已经完成，撤诉不能抹去；制裁裁定的上诉审查标准是裁量滥用，是否违反第 11 条按签名时的情状判断（快照规则），不许用事后信息倒推；与 Pavelic & LeFlore v. Marvel Group, 493 U.S. 120 (1989) 的「制裁落在签名个人身上」分工并读。
+
+### English Core Summary
+
+Cooter & Gell v. Hartmarx Corp., 496 U.S. 384 (1990), decided unanimously: after a plaintiff voluntarily dismisses under Rule 41(a)(1), the district court may still impose Rule 11 sanctions for the complaint, because the violation is complete when the paper is signed and filed and a dismissal cannot erase it; appellate review of the sanctions ruling is for abuse of discretion, and compliance is judged by the snapshot rule — the circumstances at signing, without hindsight. Read alongside Pavelic & LeFlore v. Marvel Group, 493 U.S. 120 (1989), which placed the sanction on the individual signer.
+
+### Español — Resumen central（初译待校）
+
+Cooter & Gell v. Hartmarx Corp., 496 U.S. 384 (1990), por unanimidad: tras el desistimiento voluntario del demandante conforme a la Regla 41(a)(1), el tribunal de distrito aún puede imponer sanciones de la Regla 11 por la demanda, porque la infracción se consuma al firmar y presentar el escrito; la revisión en apelación es por abuso de discreción y el cumplimiento se juzga con la regla de la instantánea, según las circunstancias al firmar. (初译待校)
+
+### 한국어 — 핵심 요약（初译待校）
+
+Cooter & Gell v. Hartmarx Corp., 496 U.S. 384 (1990), 만장일치: 원고가 규칙 41(a)(1)에 따라 자발적으로 소를 취하한 뒤에도 지방법원은 소장에 대한 규칙 11 제재를 부과할 수 있습니다. 위반은 문서 서명·제출 시점에 완성되기 때문입니다. 항소심 심사 기준은 재량 남용이며, 위반 여부는 서명 당시 사정으로 판단하는 스냅샷 규칙을 따릅니다. (初译待校)
+
+### Tiếng Việt — Tóm tắt cốt lõi（初译待校）
+
+Cooter & Gell v. Hartmarx Corp., 496 U.S. 384 (1990), nhất trí: sau khi nguyên đơn tự nguyện rút đơn theo Quy tắc 41(a)(1), tòa sơ thẩm vẫn có thể áp chế tài Quy tắc 11 đối với đơn kiện, vì vi phạm hoàn tất ngay khi văn bản được ký và nộp; tiêu chuẩn phúc thẩm là lạm dụng quyền tùy nghi, và việc tuân thủ được xét theo quy tắc ảnh chụp — hoàn cảnh lúc ký, không dùng hậu kiến. (初译待校)
+
+### हिन्दी — मुख्य सारांश（初译待校）
+
+Cooter & Gell v. Hartmarx Corp., 496 U.S. 384 (1990), सर्वसम्मति से: वादी द्वारा नियम 41(a)(1) के तहत स्वैच्छिक वापसी के बाद भी ज़िला अदालत शिकायत पर नियम 11 प्रतिबंध लगा सकती है, क्योंकि उल्लंघन दस्तावेज़ पर हस्ताक्षर और दाखिले के क्षण ही पूर्ण हो जाता है; अपीलीय समीक्षा विवेकाधिकार-दुरुपयोग मानक से होगी और अनुपालन स्नैपशॉट नियम से — हस्ताक्षर के समय की परिस्थितियों से — आँका जाएगा। (初译待校)
