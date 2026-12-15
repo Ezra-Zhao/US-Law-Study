@@ -84,3 +84,22 @@ Tóm tắt cốt lõi: Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986), đ�
 ### हिन्दी（初译待校）
 
 मुख्य सारांश: Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986), Rule 56 के तहत summary judgment का साक्ष्य मापदंड तय करता है—अदालत देखती है कि अभिलेख-साक्ष्य से कोई तर्कसंगत jury गैर-प्रार्थी के पक्ष में निर्णय दे सकती है या नहीं, जिसमें लागू substantive बोझ भी शामिल है; न्यायाधीश साक्ष्य नहीं तौलता और विश्वसनीयता नहीं परखता। (初译待校)
+
+
+---
+
+## 补译增量（2026-12-14 18:55轮）
+
+中文：Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986)：诽谤案中公众人物原告须以清楚且令人信服的证据证明实际恶意（明知虚假或轻率漠视真假），最高法院 6 比 3 定下简易判决的审查法——法院借用定向裁决标准，只问理性陪审团能否依据在案证据为非动议方认定，且必须把实体法的加重证明标准提前算进门槛：证据仅够优势标准、在清楚且令人信服标准下不够数的，不能送交陪审团；法官在此阶段仍不称量证据、不自判可信度。
+
+English: Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986): in a libel case where the public-figure plaintiff had to prove actual malice — knowledge of falsity or reckless disregard of truth — by clear and convincing evidence, the Supreme Court held 6–3 that summary judgment borrows the directed-verdict standard and asks only whether a reasonable jury could find for the nonmoving party on the record evidence, with the substantive heightened burden folded into that threshold inquiry: evidence sufficient under a preponderance standard but insufficient under the clear-and-convincing standard cannot reach a jury; the judge still does not weigh the evidence or decide credibility at this stage.
+
+Español（初译待校）: Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986): en un caso de difamación en el que el demandante, figura pública, debía probar la malicia real —conocimiento de la falsedad o desprecio temerario por la verdad— con evidencia clara y convincente, la Corte Suprema resolvió por 6 a 3 que la sentencia sumaria toma prestado el estándar del veredicto dirigido y solo pregunta si un jurado razonable podría fallar por la parte no solicitante con la evidencia del expediente, incorporando a ese juicio de umbral la carga sustantiva agravada: la evidencia que basta bajo preponderancia pero no bajo el estándar claro y convincente no puede llegar al jurado; el juez, aun así, no sopesa la prueba ni decide la credibilidad en esta fase. (初译待校)
+
+한국어（初译待校）: Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986): 공인 원고가 현실적 악의, 즉 허위임을 알았거나 진위에 대한 무모한 무관심을 명백하고 설득력 있는 증거로 증명해야 하는 명예훼손 사건에서, 연방대법원은 6대 3으로 약식판결의 심사법을 정했습니다. 법원은 지시 평결 기준을 빌려, 기록 증거로 합리적 배심이 비신청인 측으로 판단할 수 있는지만을 묻되, 실체법의 가중된 증명 기준을 그 문턱 판단에 미리 반영해야 합니다. 우세 증거 기준으로는 충분하지만 명백하고 설득력 있는 기준으로는 부족한 증거는 배심에 보낼 수 없습니다. 이 단계에서도 판사는 증거를 저울질하거나 신빙성을 스스로 판단하지 않습니다. (初译待校)
+
+Tiếng Việt（初译待校）: Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986): trong vụ phỉ báng mà nguyên đơn là nhân vật công chúng phải chứng minh ác ý thực tế — biết là sai hoặc coi thường sự thật một cách liều lĩnh — bằng chứng cứ rõ ràng và thuyết phục, Tòa Tối cao với tỷ lệ 6–3 định ra cách xét phán quyết tóm tắt: tòa mượn tiêu chuẩn phán quyết định hướng, chỉ hỏi bồi thẩm đoàn hợp lý có thể phán cho bên không đề nghị dựa trên chứng cứ trong hồ sơ hay không, và phải tính trước gánh nặng chứng minh thực thể nặng hơn vào phép xét ngưỡng đó: chứng cứ đủ theo mức ưu thế nhưng không đủ theo mức rõ ràng và thuyết phục thì không thể đưa ra bồi thẩm đoàn; ở giai đoạn này thẩm phán vẫn không cân đo chứng cứ và không tự quyết độ tin cậy. (初译待校)
+
+हिन्दी（初译待校）: Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986): मानहानि के उस मामले में जहाँ सार्वजनिक व्यक्ति वादी को वास्तविक दुर्भावना — असत्यता का ज्ञान या सत्य के प्रति लापरवाह अवहेलना — स्पष्ट और विश्वसनीय साक्ष्य से सिद्ध करनी थी, सर्वोच्च न्यायालय ने 6–3 से संक्षिप्त निर्णय की समीक्षा-विधि तय की: अदालत निर्देशित निर्णय का मानक उधार लेकर केवल यह पूछती है कि क्या अभिलेख-साक्ष्य पर तर्कसंगत जूरी ग़ैर-प्रस्तावक पक्ष के लिए निर्णय दे सकती है, और उसे बढ़े हुए वास्तविक प्रमाण-भार को उसी दहलीज़-जाँच में पहले से गिनना होगा: जो साक्ष्य प्रबलता मानक पर पर्याप्त हो पर स्पष्ट-और-विश्वसनीय मानक पर न हो, वह जूरी तक नहीं जा सकता; इस चरण में न्यायाधीश फिर भी साक्ष्य नहीं तौलता और विश्वसनीयता स्वयं नहीं तय करता। (初译待校)
+
+*声明：本增量为个人学习笔记，不构成法律建议。*

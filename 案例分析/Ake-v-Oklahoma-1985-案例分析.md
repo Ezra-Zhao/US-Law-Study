@@ -142,3 +142,22 @@ Ake v. Oklahoma, 470 U.S. 68 (1985): khi tình trạng tâm thần của bị c�
 Ake v. Oklahoma, 470 U.S. 68 (1985): जब निर्धन अभियुक्त की मानसिक स्थिति महत्वपूर्ण कारक हो, तो चौदहवें संशोधन का विधिवत प्रक्रिया खंड राज्य से रक्षा पक्ष की सहायता हेतु मनोचिकित्सक विशेषज्ञ उपलब्ध कराने की माँग करता है; न्यायालय ने 8–1 से निर्णय पलटा — विचारण में रक्षा पक्ष के पास कोई विशेषज्ञ नहीं था जबकि अभियोजन के मनोचिकित्सक ने सज़ा चरण में भावी ख़तरनाकता पर गवाही दी: पर्याप्त रक्षा का मूल उपकरण भुगतान-क्षमता पर निर्भर नहीं हो सकता।
 
 *声明：本增量为个人学习笔记，不构成法律建议。*
+
+
+---
+
+## 补译增量（2026-12-14 18:55轮）
+
+中文：Ake v. Oklahoma, 470 U.S. 68 (1985)：贫困刑事被告 Glen Burton Ake 以作案时精神状态为唯一辩护主线、并作初步证明该状态很可能成为审判重要因素时，第十四修正案正当程序要求州至少提供一名合格精神科医生做适当检查并协助辩方评估、准备与呈现辩护；定罪阶段辩方无任何专家、量刑阶段检方却以州精神科医生的未来危险性证言争取死刑，8 比 1 撤销并发回——基本辩护工具不能因贫穷而缺席。被告无权指定人选或要求多名专家，权利止于获得协助。
+
+English: Ake v. Oklahoma, 470 U.S. 68 (1985): when indigent defendant Glen Burton Ake made a preliminary showing that his sanity at the time of the offense was likely to be a significant factor at trial, Fourteenth Amendment due process required the State, at a minimum, to provide a competent psychiatrist to conduct an appropriate examination and assist counsel in evaluating, preparing, and presenting the defense; vacated and remanded 8–1 — the defense had no expert at the guilt stage while the prosecution used state psychiatrists' future-dangerousness testimony to seek death at sentencing, and a basic tool of defense cannot be absent for poverty alone. The right is to assistance, not to an expert of the defendant's choosing or to several experts.
+
+Español（初译待校）: Ake v. Oklahoma, 470 U.S. 68 (1985): cuando el acusado indigente Glen Burton Ake demostró preliminarmente que su estado mental al momento del delito probablemente sería un factor significativo en el juicio, el debido proceso de la Decimocuarta Enmienda exigió que el Estado proporcionara, como mínimo, un psiquiatra competente para realizar un examen apropiado y asistir a la defensa en la evaluación, preparación y presentación del caso; anulado y devuelto por 8 a 1 —la defensa careció de perito en la fase de culpabilidad mientras la acusación usó el testimonio de peligrosidad futura de psiquiatras estatales para pedir la pena de muerte en la fase de pena—: una herramienta básica de la defensa no puede faltar por pobreza. El derecho es a la asistencia, no a elegir al perito ni a exigir varios. (初译待校)
+
+한국어（初译待校）: Ake v. Oklahoma, 470 U.S. 68 (1985): 빈곤한 피고인 Glen Burton Ake가 범행 당시 정신 상태가 재판에서 중요한 요소가 될 가능성이 높다는 예비 소명을 했을 때, 수정헌법 제14조의 적법절차는 주가 최소한 자격 있는 정신과 의사 한 사람을 제공해 적절한 검사를 수행하고 변호인의 평가·준비·제시를 돕도록 요구했습니다. 연방대법원은 8대 1로 파기환송했습니다. 유죄 단계에서 변호 측에는 전문가가 전혀 없었는데 양형 단계에서는 검찰이 주 정신과 의사의 장래 위험성 증언으로 사형을 구했기 때문입니다. 기본적인 변호 도구가 가난 때문에 빠져서는 안 됩니다. 이 권리는 조력을 받을 권리이지, 전문가를 지명하거나 여러 명을 요구할 권리가 아닙니다. (初译待校)
+
+Tiếng Việt（初译待校）: Ake v. Oklahoma, 470 U.S. 68 (1985): khi bị cáo nghèo Glen Burton Ake trình bày sơ bộ rằng tình trạng tâm thần của mình tại thời điểm phạm tội nhiều khả năng là yếu tố quan trọng tại phiên tòa, thủ tục hợp lệ của Tu chính án thứ Mười bốn đòi hỏi bang, tối thiểu, cung cấp một bác sĩ tâm thần có năng lực để thực hiện việc khám xét thích hợp và trợ giúp luật sư trong đánh giá, chuẩn bị và trình bày phần biện hộ; hủy và trả hồ sơ với tỷ lệ 8–1 — bên biện hộ không có chuyên gia nào ở giai đoạn kết tội trong khi công tố dùng lời chứng về nguy cơ tương lai của các bác sĩ tâm thần bang để xin án tử hình ở giai đoạn tuyên án: một công cụ biện hộ cơ bản không thể vắng mặt vì nghèo. Quyền này là quyền được trợ giúp, không phải quyền chỉ định chuyên gia hay đòi nhiều chuyên gia. (初译待校)
+
+हिन्दी（初译待校）: Ake v. Oklahoma, 470 U.S. 68 (1985): जब निर्धन अभियुक्त Glen Burton Ake ने प्रारंभिक प्रदर्शन किया कि अपराध के समय उसकी मानसिक स्थिति विचारण में महत्वपूर्ण कारक होने की संभावना है, तो चौदहवें संशोधन की देय प्रक्रिया ने राज्य से न्यूनतम यह माँगा कि वह एक सक्षम मनोचिकित्सक दे, जो उचित परीक्षण करे और वकील के मूल्यांकन, तैयारी और बचाव-प्रस्तुति में सहायता करे; निर्णय 8–1 से पलटकर वापस भेजा गया — दोष-चरण में बचाव के पास कोई विशेषज्ञ नहीं था जबकि अभियोजन ने सज़ा-चरण में राज्य मनोचिकित्सकों की भविष्य-ख़तरनाकता गवाही से मृत्युदंड माँगा: बचाव का मूल उपकरण केवल ग़रीबी के कारण अनुपस्थित नहीं हो सकता। अधिकार सहायता का है, विशेषज्ञ चुनने या कई विशेषज्ञ माँगने का नहीं। (初译待校)
+
+*声明：本增量为个人学习笔记，不构成法律建议。*
