@@ -109,3 +109,32 @@ Tuyên bố: Đây là ghi chú học tập cá nhân, không phải tư vấn p
 दो पार्श्व मार्ग तस्वीर पूरी करते हैं। पहला, अंतर्निहित जोखिम: Knight v. Jewett, 3 Cal.4th 296 (1992) ने प्राथमिक जोखिम-स्वीकृति स्थापित की — खेल में ही निहित जोखिमों (गेंद लगना, स्कीइंग में गिरना) के लिए संचालक पर कोई सावधानी कर्तव्य नहीं होता, चाहे कोई छूट-पत्र हो या न हो; इसलिए छूट का विवाद केवल उन जोखिमों से परे की लापरवाही पर होता है। दूसरा, नाबालिग: माता-पिता द्वारा हस्ताक्षरित छूट कई राज्यों में बच्चे के दावे को बाँधती नहीं, कैलिफ़ोर्निया नाबालिगों के दावों के निपटान में विशेष सतर्क है और नाबालिगों के समझौतों को प्रायः न्यायालय की स्वीकृति चाहिए, इसलिए बच्चों के कार्यक्रम वयस्क तर्क की नकल नहीं कर सकते। जाँच सूची: हस्ताक्षर से पहले ठीक-ठीक पढ़ें कि किसका आचरण और कितना दायरा छूटा है और एक प्रति रखें; चोट के बाद मूल छूट-पत्र, घटना की तस्वीरें, निगरानी रिकॉर्ड और चिकित्सा रिकॉर्ड सुरक्षित रखें, फिर परत-दर-परत जाँचें — घोर लापरवाही या अवैधता, §1668 व Santa Barbara की कठोर रेखाएँ, Tunkl जनहित, अंतर्निहित जोखिम — और तब बातचीत या मुकदमा चुनें। (初译待校)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं और कानूनी सलाह नहीं हैं। (初译待校)
+
+
+---
+
+## 补译增量（2026-12-14 15:55轮）
+
+### 中文
+
+加州免责书的效力分界：普通疏忽的免责在自愿性休闲活动中通常可执行，重大过失与故意行为的免责依《民法典》第 1668 条无效；涉及公共利益的交易按 Tunkl v. Regents of University of California, 60 Cal.2d 92 (1963) 六要素审查，命中公共利益属性的免责整体无效。
+
+### English
+
+California release law draws the line this way: releases of ordinary negligence are generally enforceable in voluntary recreational activities, while releases of gross negligence or intentional conduct are void under Civil Code section 1668; transactions affecting the public interest are screened under the six factors of Tunkl v. Regents of University of California, 60 Cal.2d 92 (1963), and a release in such a transaction is void altogether.
+
+### Español (初译待校)
+
+En California, la exención de la negligencia ordinaria suele ser válida en actividades recreativas voluntarias, pero eximir la negligencia grave o la conducta intencional es nulo según el § 1668 del Código Civil; las transacciones que afectan el interés público se examinan con los seis factores de Tunkl v. Regents of University of California, 60 Cal.2d 92 (1963), y la exención en ellas es nula por completo.
+
+### 한국어 (初译待校)
+
+캘리포니아 면책의 경계는 이렇습니다. 자발적 레크리에이션 활동에서 통상 과실 면책은 대개 유효하지만, 중과실·고의 행위의 면책은 민법전 제1668조에 따라 무효입니다. 공공이익에 닿는 거래는 Tunkl v. Regents of University of California, 60 Cal.2d 92 (1963) 여섯 요소로 심사하며, 해당하면 면책 전체가 무효입니다.
+
+### Tiếng Việt (初译待校)
+
+Tại California, miễn trừ trách nhiệm đối với sơ suất thông thường thường có hiệu lực trong hoạt động giải trí tự nguyện, nhưng miễn trừ sơ suất nghiêm trọng hay hành vi cố ý thì vô hiệu theo Bộ luật Dân sự § 1668; giao dịch ảnh hưởng lợi ích công cộng được xét theo sáu yếu tố của Tunkl v. Regents of University of California, 60 Cal.2d 92 (1963), và miễn trừ trong giao dịch đó vô hiệu toàn bộ.
+
+### हिन्दी (初译待校)
+
+California में छूट की सीमा इस प्रकार है: स्वैच्छिक मनोरंजन गतिविधियों में ordinary negligence की release सामान्यतः लागू होती है, परंतु gross negligence या जानबूझ आचरण की release Civil Code § 1668 के तहत शून्य है; public interest को छूने वाले लेन-देन Tunkl v. Regents of University of California, 60 Cal.2d 92 (1963) के छह कारकों से परखे जाते हैं और उनमें release पूरी तरह शून्य होती है।

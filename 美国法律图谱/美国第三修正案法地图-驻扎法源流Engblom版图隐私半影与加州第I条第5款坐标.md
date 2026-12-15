@@ -84,3 +84,32 @@ Tuyên bố: Đây là ghi chú học tập cá nhân, không phải tư vấn p
 
 ### हिन्दी (初译待校)
 （一）तीसरा संशोधन केवल एक वाक्य का है — शांतिकाल में गृहस्वामी की सहमति के बिना निजी घर में सैनिक नहीं रखे जा सकते, और युद्धकाल में भी केवल कानून द्वारा निर्धारित तरीके से ही रखे जा सकते हैं। （二）यह दूसरे और चौथे संशोधन के साथ मिलकर अधिकार-पत्र में 'घर ही किला है' वाली रक्षा-पंक्ति बनाता है। (प्रारंभिक अनुवाद)
+
+
+---
+
+## 补译增量（2026-12-14 15:55轮）
+
+### 中文
+
+美国第三修正案只用一句话禁止和平时期未经房主同意在民宅驻军，战时也须依法定方式；它是唯一从未被最高法院作为判决唯一依据的权利法案条款，Engblom v. Carey, 677 F.2d 957 (2d Cir. 1982) 是其最重要的下级法院坐标，隐私论证中常与 Griswold 的半影论相连。
+
+### English
+
+The Third Amendment, in one sentence, bars quartering soldiers in private homes in peacetime without the owner's consent, and in wartime only as prescribed by law; it is the only Bill of Rights provision never used by the Supreme Court as the sole basis of a decision, Engblom v. Carey, 677 F.2d 957 (2d Cir. 1982) is its leading lower-court coordinate, and privacy arguments often link it to the penumbras of Griswold.
+
+### Español (初译待校)
+
+La Tercera Enmienda, en una sola frase, prohíbe alojar soldados en casas particulares en tiempo de paz sin consentimiento del dueño, y en guerra solo según la ley; es la única disposición de la Carta de Derechos nunca usada por la Corte Suprema como fundamento único de un fallo, Engblom v. Carey, 677 F.2d 957 (2d Cir. 1982) es su coordenada inferior principal, y los argumentos de privacidad la vinculan con las penumbras de Griswold.
+
+### 한국어 (初译待校)
+
+제3차 수정헌법은 한 문장으로 평시에 소유자 동의 없는 민가 주둔을 금지하고 전시에도 법률이 정한 방식만 허용합니다. 대법원이 판결의 유일 근거로 삼은 적 없는 유일한 권리장전 조항이며, Engblom v. Carey, 677 F.2d 957 (2d Cir. 1982)이 대표적인 하급심 좌표이고, 프라이버시 논증에서는 Griswold의 반영(penumbra) 논리와 연결됩니다.
+
+### Tiếng Việt (初译待校)
+
+Tu chính án thứ Ba, trong một câu, cấm đóng quân trong nhà riêng thời bình mà không có đồng ý của chủ nhà, và thời chiến chỉ theo cách luật định; đây là điều duy nhất trong Tuyên ngôn Nhân quyền chưa từng được Tòa Tối cao dùng làm căn cứ duy nhất của phán quyết, Engblom v. Carey, 677 F.2d 957 (2d Cir. 1982) là tọa độ tòa dưới tiêu biểu, và lập luận quyền riêng tư thường nối nó với vùng bán ảnh của Griswold.
+
+### हिन्दी (初译待校)
+
+तीसरा संशोधन एक वाक्य में शांतिकाल में गृहस्वामी की सहमति बिना निजी घरों में सैनिक ठहराना वर्जित करता है, युद्धकाल में भी केवल विधि-निर्धारित तरीके से; यह Bill of Rights का एकमात्र प्रावधान है जिसे Supreme Court ने कभी किसी निर्णय का एकमात्र आधार नहीं बनाया, Engblom v. Carey, 677 F.2d 957 (2d Cir. 1982) इसका प्रमुख निचली-अदालत निर्देशांक है, और privacy तर्क इसे प्रायः Griswold के penumbras से जोड़ते हैं।
