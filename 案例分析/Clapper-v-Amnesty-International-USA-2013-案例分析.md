@@ -57,3 +57,29 @@ Clapper भविष्य की हानि के अधिकार को 
 Clapper v. Amnesty International USA, 568 U.S. 398 (2013)；50 U.S.C. § 1881a；Lujan v. Defenders of Wildlife, 504 U.S. 555 (1992)；California Code of Civil Procedure § 526a。
 
 > 声明：本文为个人学习笔记，不构成法律建议。
+
+## 补译增量（2026-12-14 20:55轮）
+
+### 中文核心摘要
+
+Clapper v. Amnesty International USA, 568 U.S. 398 (2013)（美国最高法院）：律师、记者与人权组织起诉质疑《外国情报监视法》第 702 条（50 U.S.C. § 1881a）授权的境外情报监听，主张他们与海外客户、消息源的通信「相当确定」会被监听，且已为此付出防范成本。最高法院 5 比 4 认定原告没有宪法第三条起诉资格（standing）：所主张的未来伤害不是「确定即将发生」（certainly impending），监听是否落在他们头上要经过一串推测——政府会不会盯上其海外联系人、会不会动用第 1881a 条授权、外国情报监视法院会不会批准、通信会不会恰好被截获；原告也不能靠自己花钱防范一个推测中的监听来「制造」起诉资格。坐标：本案接 Lujan v. Defenders of Wildlife, 504 U.S. 555 (1992) 的三要素（具体且实际或迫近的伤害、因果关系、可救济性），是「未来伤害迫近性」与「不得自我制造 standing」两条线的现行标尺。
+
+### English Core Summary
+
+Clapper v. Amnesty International USA, 568 U.S. 398 (2013) (U.S. Supreme Court): attorneys, journalists, and human-rights organizations challenged surveillance authorized by section 702 of the Foreign Intelligence Surveillance Act (50 U.S.C. § 1881a), arguing their communications with overseas clients and sources would likely be intercepted and that they had already spent money on protective measures. The Supreme Court, 5–4, held the plaintiffs lacked Article III standing: the alleged future injury was not "certainly impending," because it depended on a speculative chain — whether the government would target their foreign contacts, invoke section 1881a, obtain Foreign Intelligence Surveillance Court approval, and actually intercept their communications — and plaintiffs cannot manufacture standing by spending money to guard against a hypothetical surveillance. The case applies the three elements of Lujan v. Defenders of Wildlife, 504 U.S. 555 (1992), and remains the benchmark for imminence of future injury and self-inflicted standing.
+
+### Español — Resumen central（初译待校）
+
+Clapper v. Amnesty International USA, 568 U.S. 398 (2013) (Corte Suprema de EE. UU.): abogados, periodistas y organizaciones de derechos humanos impugnaron la vigilancia autorizada por la sección 702 de la Ley de Vigilancia de Inteligencia Extranjera (50 U.S.C. § 1881a), alegando que sus comunicaciones con clientes y fuentes en el extranjero probablemente serían interceptadas y que ya habían gastado en medidas de protección. La Corte, por 5 a 4, sostuvo que los demandantes carecían de legitimación bajo el Artículo III: el daño futuro alegado no era «ciertamente inminente», pues dependía de una cadena especulativa, y nadie puede fabricar su propia legitimación gastando dinero contra una vigilancia hipotética. El caso aplica los tres elementos de Lujan v. Defenders of Wildlife, 504 U.S. 555 (1992). (Traducción inicial, pendiente de revisión · 初译待校)
+
+### 한국어 — 핵심 요약（初译待校）
+
+Clapper v. Amnesty International USA, 568 U.S. 398 (2013)(연방대법원): 변호사·기자·인권단체들이 해외정보감시법 제702조(50 U.S.C. § 1881a)가 인가한 감청을 다투며, 해외 고객·소식통과의 통신이 감청될 가능성이 높고 이미 방어 비용을 썼다고 주장했습니다. 대법원은 5대 4로 원고들에게 헌법 제3조의 원고적격(standing)이 없다고 판단했습니다. 주장된 미래의 침해는 「확실히 임박(certainly impending)」하지 않았고 — 정부가 해외 연락책을 표적으로 삼을지, § 1881a를 발동할지, 해외정보감시법원이 승인할지, 통신이 실제로 감청될지라는 추측의 사슬에 달려 있었으며 — 가상의 감청에 대비해 돈을 쓰는 것으로 원고적격을 스스로 만들 수도 없습니다. 이 사건은 Lujan v. Defenders of Wildlife, 504 U.S. 555 (1992)의 세 요소를 적용한 현행 기준입니다. (초역, 교정 대기 · 初译待校)
+
+### Tiếng Việt — Tóm tắt cốt lõi（初译待校）
+
+Clapper v. Amnesty International USA, 568 U.S. 398 (2013) (Tòa Tối cao Hoa Kỳ): các luật sư, nhà báo và tổ chức nhân quyền thách thức hoạt động giám sát được ủy quyền bởi Điều 702 của Đạo luật Giám sát Tình báo Nước ngoài (50 U.S.C. § 1881a), cho rằng liên lạc của họ với khách hàng và nguồn tin ở nước ngoài rất có thể bị chặn nghe và họ đã tốn tiền cho biện pháp phòng ngừa. Tòa Tối cao, với tỉ lệ 5–4, phán quyết nguyên đơn không có tư cách khởi kiện theo Điều III: thiệt hại tương lai bị cáo buộc không «chắc chắn sắp xảy ra» (certainly impending) vì phụ thuộc vào một chuỗi suy đoán, và nguyên đơn không thể tự tạo tư cách khởi kiện bằng cách chi tiền phòng chống một hoạt động giám sát giả định. Vụ án áp dụng ba yếu tố của Lujan v. Defenders of Wildlife, 504 U.S. 555 (1992). (Bản dịch sơ bộ, chờ hiệu đính · 初译待校)
+
+### हिन्दी — मुख्य सारांश（初译待校）
+
+Clapper v. Amnesty International USA, 568 U.S. 398 (2013) (अमेरिकी सर्वोच्च न्यायालय): वकीलों, पत्रकारों और मानवाधिकार संगठनों ने विदेशी खुफ़िया निगरानी अधिनियम की धारा 702 (50 U.S.C. § 1881a) द्वारा अधिकृत निगरानी को चुनौती दी, यह कहते हुए कि विदेशी मुवक्किलों और स्रोतों के साथ उनके संचार संभवतः रोके जाएँगे और वे पहले ही सुरक्षात्मक उपायों पर खर्च कर चुके हैं। सर्वोच्च न्यायालय ने 5–4 से माना कि वादियों के पास अनुच्छेद III की वाद-योग्यता (standing) नहीं है: कथित भावी हानि «निश्चित रूप से आसन्न» (certainly impending) नहीं थी, क्योंकि वह अटकलों की श्रृंखला पर निर्भर थी, और कोई काल्पनिक निगरानी से बचाव पर खर्च करके अपनी वाद-योग्यता स्वयं नहीं बना सकता। यह मामला Lujan v. Defenders of Wildlife, 504 U.S. 555 (1992) के तीन तत्वों को लागू करता है। (प्रारंभिक अनुवाद, समीक्षा लंबित · 初译待校)
