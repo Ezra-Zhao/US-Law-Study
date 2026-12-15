@@ -31,3 +31,24 @@
 ---
 
 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。 / Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+
+## 补译增量（2026-12-15 00:55轮）
+
+### 中文
+核心摘要：Hanna v. Plumer, 380 U.S. 460 (1965)（美国联邦最高法院，首席大法官 Warren 执笔，一致判决）。原告在联邦法院起诉遗产执行人，送达按《联邦民事诉讼规则》第 4 条（当时第 4(d)(1) 条）以留置方式完成，但马萨诸塞州法要求对执行人亲手送达，下级法院据州法驳回。最高法院推翻下级法院：当一条有效的联邦规则直接管辖争点时，适用该规则，不再做 Erie 式的结果决定性分析；规则只要不违反《规则授权法》与宪法即有效。本案同时指出 Erie 的双目标——阻止挑选法院与避免法律适用的不公平——并未被违反。本案是 Erie 原则在联邦规则优先问题上的关键后续判例。
+
+### English
+Core summary: Hanna v. Plumer, 380 U.S. 460 (1965) (U.S. Supreme Court; Chief Justice Warren, for a unanimous Court). The plaintiff sued an estate executor in federal court and served process under Federal Rule of Civil Procedure 4 (then Rule 4(d)(1)) by leaving the papers at the dwelling, while Massachusetts law required in-hand service on an executor; the lower courts applied state law and dismissed. The Supreme Court reversed: when a valid Federal Rule directly covers the point in dispute, the Rule applies and no Erie outcome-determination analysis is conducted; a Rule is valid so long as it does not violate the Rules Enabling Act or the Constitution. The Court also held that Erie's twin aims — discouraging forum shopping and avoiding inequitable administration of the laws — were not offended. The case is the key sequel to Erie on the priority of the Federal Rules.
+
+### Español（初译待校）
+Resumen central: Hanna v. Plumer, 380 U.S. 460 (1965) (Corte Suprema de EE. UU.; opinión del presidente Warren, por unanimidad). El demandante demandó a un albacea sucesorio en un tribunal federal y notificó conforme a la Regla Federal de Procedimiento Civil 4 (entonces 4(d)(1)) dejando los documentos en la vivienda, mientras la ley de Massachusetts exigía notificación en mano a un albacea; los tribunales inferiores aplicaron la ley estatal y desestimaron. La Corte Suprema revocó: cuando una Regla Federal válida regula directamente el punto en disputa, se aplica la Regla y no se hace el análisis Erie de determinación del resultado; la Regla es válida si no viola la Ley de Habilitación de Reglas ni la Constitución. La Corte añadió que los fines gemelos de Erie —desalentar la elección oportunista de foro y evitar una administración inequitativa de las leyes— no resultaban vulnerados. El caso es la secuela clave de Erie sobre la prioridad de las Reglas Federales.
+
+### 한국어（初译待校）
+핵심 요약: Hanna v. Plumer, 380 U.S. 460 (1965)(미국 연방대법원, Warren 대법원장 집필, 만장일치). 원고는 연방 법원에서 유산 집행인을 상대로 소송을 제기하고 연방민사소송규칙 제4조(당시 4(d)(1))에 따라 거소에 서류를 남기는 방식으로 송달했으나, 매사추세츠주 법은 집행인에게 직접 송달을 요구했고, 하급 법원들은 주법을 적용해 각하했습니다. 대법원은 이를 뒤집었습니다. 유효한 연방규칙이 쟁점을 직접 규율할 때는 그 규칙이 적용되고 Erie식 결과결정 분석은 하지 않으며, 규칙은 규칙제정권법과 헌법에 반하지 않는 한 유효합니다. 법원은 Erie의 쌍둥이 목표인 포럼 쇼핑 방지와 법 적용의 불공평 회피도 침해되지 않았다고 보았습니다. 이 사건은 연방규칙 우선 문제에서 Erie의 핵심 후속 판례입니다.
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: Hanna v. Plumer, 380 U.S. 460 (1965) (Tòa án Tối cao Hoa Kỳ; Chánh án Warren viết, nhất trí). Nguyên đơn kiện người thi hành di chúc tại tòa liên bang và tống đạt theo Quy tắc Tố tụng Dân sự Liên bang 4 (khi đó là 4(d)(1)) bằng cách để lại giấy tờ tại nơi ở, trong khi luật Massachusetts yêu cầu tống đạt tận tay đối với người thi hành di chúc; các tòa cấp dưới áp dụng luật tiểu bang và bác đơn. Tòa án Tối cao đã lật lại: khi một Quy tắc Liên bang hợp lệ điều chỉnh trực tiếp điểm tranh chấp, Quy tắc đó được áp dụng và không tiến hành phân tích kiểu Erie về tính quyết định kết quả; Quy tắc hợp lệ miễn không vi phạm Đạo luật Ủy quyền Ban hành Quy tắc hay Hiến pháp. Tòa cũng nêu hai mục tiêu song sinh của Erie — ngăn chọn tòa có lợi và tránh áp dụng luật bất công bằng — không bị xâm phạm. Vụ án là phần tiếp nối quan trọng của Erie về ưu tiên của các Quy tắc Liên bang.
+
+### हिन्दी（初译待校）
+मूल सारांश: Hanna v. Plumer, 380 U.S. 460 (1965) (अमेरिकी सर्वोच्च न्यायालय; मुख्य न्यायाधीश Warren, सर्वसम्मत)। वादी ने संघीय न्यायालय में एक संपत्ति निष्पादक पर वाद किया और संघीय सिविल प्रक्रिया नियम 4 (तब 4(d)(1)) के तहत निवास पर काग़ज़ात छोड़कर सेवा की, जबकि Massachusetts कानून निष्पादक को हाथों-हाथ सेवा चाहता था; निचली अदालतों ने राज्य कानून लगाकर वाद खारिज कर दिया। सर्वोच्च न्यायालय ने पलट दिया: जब कोई वैध संघीय नियम विवादित बिंदु को सीधे नियंत्रित करता है, तो वही नियम लागू होता है और Erie-शैली परिणाम-निर्धारण विश्लेषण नहीं किया जाता; नियम तब तक वैध है जब तक वह Rules Enabling Act या संविधान का उल्लंघन न करे। न्यायालय ने यह भी कहा कि Erie के दोहरे लक्ष्य — forum shopping को हतोत्साहित करना और कानूनों के असमान प्रशासन से बचना — भंग नहीं हुए। यह मामला संघीय नियमों की प्राथमिकता पर Erie की प्रमुख अगली कड़ी है।
