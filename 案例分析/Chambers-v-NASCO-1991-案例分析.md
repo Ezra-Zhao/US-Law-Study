@@ -51,3 +51,29 @@ Ghi nhớ quy tắc trong ba câu. Câu một, quyền cố hữu có gốc rễ
 > 고지: 개인 학습 노트이며 법률 자문이 아닙니다.
 > Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý.
 > अस्वीकरण: व्यक्तिगत अध्ययन नोट्स, कानूनी सलाह नहीं है।
+
+## 补译增量（2026-12-14 21:55轮）
+
+### 中文核心摘要
+
+Chambers v. NASCO, Inc., 501 U.S. 32 (1991)（美国最高法院，White 大法官执笔）：当事人 Chambers 在一桩保险合同诉讼中反复拖延、作虚假陈述、屡屡违抗法院命令，地区法院依法院固有权力（inherent power）判处约 996,644.65 美元制裁，主要是对方因其恶意行为多付的律师费，最高法院维持。核心规则有三：法院管理自身诉讼的固有权力源于司法职能本身，不靠成文法授予；《联邦民事诉讼规则》第 11 条与 28 U.S.C. § 1927 并不排挤（displace）固有权力，成文规则管不住整体性的恶意诉讼格局时，法院仍可动用固有权力；但行使必须克制，并受正当程序约束——制裁前须给当事人通知与听证机会，且须先认定恶意（bad faith）。适用顺序上，成文规则足够时先用成文规则，固有权力是补位而非首选。
+
+### English Core Summary
+
+Chambers v. NASCO, Inc., 501 U.S. 32 (1991) (U.S. Supreme Court, opinion by Justice White): in an insurance contract suit, Chambers engaged in delay, false statements, and repeated disobedience of court orders, and the district court, invoking its inherent power, imposed sanctions of about $996,644.65 — mainly the opposing party's attorney's fees caused by the misconduct — which the Supreme Court affirmed. Three points control: a court's inherent power to manage its own proceedings flows from the judicial function itself and needs no statute; neither Federal Rule of Civil Procedure 11 nor 28 U.S.C. § 1927 displaces that power, so where the written rules cannot reach an overall pattern of bad-faith litigation, inherent power remains available; but it must be exercised with restraint and within due process — notice and an opportunity to be heard before sanctions, and a threshold finding of bad faith. Where the written rules are up to the task, they come first; inherent power is the backstop, not the default.
+
+### Español — Resumen central（初译待校）
+
+Chambers v. NASCO, Inc., 501 U.S. 32 (1991) (Corte Suprema de EE. UU., opinión del juez White): en un pleito de contrato de seguro, Chambers incurrió en demoras, declaraciones falsas y desobediencia reiterada de las órdenes del tribunal, y el tribunal de distrito, invocando su poder inherente (inherent power), impuso una sanción de unos 996.644,65 dólares —principalmente los honorarios de la contraparte causados por la mala fe—, que la Corte Suprema confirmó. Tres reglas mandan: el poder inherente del tribunal para gestionar sus propios procesos nace de la función judicial misma y no necesita ley; ni la Regla 11 ni el 28 U.S.C. § 1927 lo desplazan, de modo que cuando las reglas escritas no alcanzan un patrón global de litigio de mala fe, el poder inherente sigue disponible; pero debe ejercerse con contención y dentro del debido proceso: aviso y oportunidad de ser oído antes de la sanción, y constatación previa de mala fe (bad faith). Si las reglas escritas bastan, van primero; el poder inherente es el respaldo. (Traducción inicial, pendiente de revisión · 初译待校)
+
+### 한국어 — 핵심 요약（初译待校）
+
+Chambers v. NASCO, Inc., 501 U.S. 32 (1991)(연방대법원, White 대법관 집필): 보험 계약 소송에서 Chambers는 지연, 허위 진술, 법원 명령의 반복적 불이행을 거듭했고, 지방법원은 법원의 고유 권한(inherent power)을 원용해 약 996,644.65달러 — 주로 그 악행 때문에 상대방이 지출한 변호사 보수 — 의 제재를 부과했으며, 연방대법원이 이를 유지했습니다. 핵심 규칙은 셋입니다. 법원이 자기 소송을 관리할 고유 권한은 사법 기능 자체에서 나오며 성문법을 필요로 하지 않습니다. 연방민사소송규칙 Rule 11도, 28 U.S.C. § 1927도 이 권한을 대체(displace)하지 않으므로, 성문 규칙이 전체적인 악의적 소송 양상에 닿지 못할 때 고유 권한은 여전히 쓸 수 있습니다. 다만 행사는 절제되어야 하고 적법절차의 제약을 받습니다. 제재 전에 통지와 청문 기회를 주어야 하고, 악의(bad faith)의 인정이 먼저 있어야 합니다. 성문 규칙으로 충분하면 그것이 먼저이고, 고유 권한은 보충입니다. (초역, 교정 대기 · 初译待校)
+
+### Tiếng Việt — Tóm tắt cốt lõi（初译待校）
+
+Chambers v. NASCO, Inc., 501 U.S. 32 (1991) (Tòa Tối cao Hoa Kỳ, Thẩm phán White chấp bút): trong một vụ kiện hợp đồng bảo hiểm, Chambers nhiều lần trì hoãn, trình bày sai sự thật và không tuân thủ lệnh tòa, và tòa khu vực, viện dẫn quyền cố hữu (inherent power) của mình, áp chế tài khoảng 996.644,65 đô la — chủ yếu là phí luật sư phía bên kia phải gánh do hành vi ác ý — và Tòa Tối cao giữ nguyên. Ba quy tắc chi phối: quyền cố hữu của tòa trong việc quản lý tố tụng của chính mình bắt nguồn từ chính chức năng tư pháp, không cần luật thành văn; cả Quy tắc 11 lẫn 28 U.S.C. § 1927 đều không thay thế (displace) quyền này, nên khi quy tắc thành văn không chạm được một mô thức kiện tụng ác ý tổng thể, quyền cố hữu vẫn dùng được; nhưng việc thực thi phải dè dặt và trong khuôn khổ thủ tục hợp lệ — phải thông báo và cho cơ hội được nghe trước khi chế tài, và phải xác định ác ý (bad faith) trước. Quy tắc thành văn đủ sức thì dùng trước; quyền cố hữu là phương án dự phòng. (Bản dịch sơ bộ, chờ hiệu đính · 初译待校)
+
+### हिन्दी — मुख्य सारांश（初译待校）
+
+Chambers v. NASCO, Inc., 501 U.S. 32 (1991) (अमेरिकी सर्वोच्च न्यायालय, न्यायमूर्ति White की राय): एक बीमा अनुबंध वाद में Chambers ने विलंब, मिथ्या कथन और न्यायालय-आदेशों की बार-बार अवज्ञा की, और ज़िला न्यायालय ने अपनी अंतर्निहित शक्ति (inherent power) का प्रयोग कर लगभग $996,644.65 का दंड लगाया — मुख्यतः विरोधी पक्ष का अधिवक्ता-शुल्क जो उस दुर्व्यवहार से उत्पन्न हुआ — जिसे सर्वोच्च न्यायालय ने बरकरार रखा। तीन नियम निर्णायक हैं: न्यायालय की अपनी कार्यवाही प्रबंधित करने की अंतर्निहित शक्ति न्यायिक कार्य से ही निकलती है, किसी कानून की आवश्यकता नहीं; न नियम 11 और न ही 28 U.S.C. § 1927 इस शक्ति को विस्थापित (displace) करते हैं, इसलिए जहाँ लिखित नियम दुर्भावनापूर्ण मुकदमेबाज़ी के समग्र प्रतिरूप तक न पहुँचें, वहाँ यह शक्ति उपलब्ध रहती है; परंतु प्रयोग संयम से और उचित प्रक्रिया के भीतर हो — दंड से पहले सूचना और सुनवाई का अवसर, और दुर्भावना (bad faith) का पूर्व-निष्कर्ष आवश्यक है। लिखित नियम पर्याप्त हों तो पहले वही; अंतर्निहित शक्ति सहायक है, प्रथम विकल्प नहीं। (प्रारंभिक अनुवाद, समीक्षा लंबित · 初译待校)

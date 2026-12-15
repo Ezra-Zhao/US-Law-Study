@@ -105,3 +105,29 @@ Tiếp đó là phép kiểm tra bị cắt ngắn. Clark lập luận rằng m�
 *ये व्यक्तिगत अध्ययन नोट हैं, कानूनी सलाह नहीं। (初译待校)*
 
 
+
+## 补译增量（2026-12-14 21:55轮）
+
+### 中文核心摘要
+
+Clark v. Arizona, 548 U.S. 735 (2006)（美国最高法院，Souter 大法官执笔，6 比 3）：患偏执型精神分裂症的 Eric Clark 在亚利桑那州 Flagstaff 枪杀警员，被控一级谋杀，他想用精神疾病证据既否定杀人故意等心理要件（mens rea）、又走精神错乱抗辩，两条路都被州法收窄，最高法院两问都判州胜诉。其一，州可把精神错乱抗辩限定为 M'Naghten 的认知支：只问被告因精神疾病是否不知道行为的性质、或不知道行为对错，不必保留完整的双支检验，正当程序不指定抗辩的具体配方。其二，州可依 Mott 规则（State v. Mott, 154 Ariz. 356 (1997)）排除精神病专家关于被告不具备犯罪心理要件的证言，把精神疾病证据导入精神错乱抗辩一条通道审理，不违正当程序；但普通观察证据争辩心理要件的口子，多数意见并未封死。
+
+### English Core Summary
+
+Clark v. Arizona, 548 U.S. 735 (2006) (U.S. Supreme Court, opinion by Justice Souter, 6–3): Eric Clark, who suffered from paranoid schizophrenia, shot and killed a police officer in Flagstaff, Arizona, and was charged with first-degree murder. He sought to use mental-illness evidence both to negate mens rea and to support an insanity defense, and Arizona law narrowed both paths; the Supreme Court upheld the state on both questions. First, a state may confine its insanity defense to the cognitive branch of M'Naghten — asking only whether, because of mental disease, the defendant did not know the nature of his act or did not know right from wrong — because due process prescribes no particular formulation of the defense. Second, under the Mott rule (State v. Mott, 154 Ariz. 356 (1997)), a state may exclude psychiatric expert testimony offered to negate mens rea and channel mental-disease evidence into the insanity defense alone, without violating due process; the majority left open the use of ordinary observational evidence to contest the mental element.
+
+### Español — Resumen central（初译待校）
+
+Clark v. Arizona, 548 U.S. 735 (2006) (Corte Suprema de EE. UU., opinión del juez Souter, 6 a 3): Eric Clark, que padecía esquizofrenia paranoide, mató a tiros a un agente en Flagstaff, Arizona, y fue acusado de asesinato en primer grado. Pretendía usar evidencia de enfermedad mental tanto para negar el mens rea como para sostener la defensa por enajenación mental, y la ley de Arizona había estrechado ambas vías; la Corte dio la razón al estado en las dos cuestiones. Primero, un estado puede limitar su defensa por enajenación a la rama cognitiva de M'Naghten —preguntar solo si, por la enfermedad mental, el acusado no conocía la naturaleza de su acto o no distinguía el bien del mal—, porque el debido proceso no impone ninguna formulación concreta de la defensa. Segundo, conforme a la regla Mott (State v. Mott, 154 Ariz. 356 (1997)), un estado puede excluir el testimonio pericial psiquiátrico ofrecido para negar el mens rea y encauzar la evidencia de enfermedad mental únicamente por la defensa por enajenación, sin violar el debido proceso; la mayoría dejó abierta la vía de la evidencia observacional ordinaria. (Traducción inicial, pendiente de revisión · 初译待校)
+
+### 한국어 — 핵심 요약（初译待校）
+
+Clark v. Arizona, 548 U.S. 735 (2006)(연방대법원, Souter 대법관 집필, 6대 3): 편집형 정신분열증을 앓던 Eric Clark는 애리조나주 Flagstaff에서 경찰관을 총으로 쏴 죽여 1급 살인으로 기소됐고, 정신 질환 증거로 심리 요건(mens rea)을 부정하는 동시에 정신이상 항변을 하려 했으나 주법이 두 길을 모두 좁혔고, 연방대법원은 두 쟁점 모두 주의 손을 들어줬습니다. 첫째, 주는 정신이상 항변을 M'Naghten의 인지 가지로 한정할 수 있습니다. 정신 질환 때문에 행위의 성질을 알지 못했는지, 옳고 그름을 알지 못했는지만 묻는 것으로 족하며, 적법절차는 항변의 특정 공식을 지정하지 않습니다. 둘째, 주는 Mott 규칙(State v. Mott, 154 Ariz. 356 (1997))에 따라 심리 요건 부정을 위해 제출된 정신의학 전문가 증언을 배제하고 정신 질환 증거를 정신이상 항변이라는 단일 통로로 보낼 수 있으며, 이는 적법절차를 위반하지 않습니다. 다만 통상적인 관찰 증거로 심리 요건을 다투는 길은 다수의견이 닫지 않았습니다. (초역, 교정 대기 · 初译待校)
+
+### Tiếng Việt — Tóm tắt cốt lõi（初译待校）
+
+Clark v. Arizona, 548 U.S. 735 (2006) (Tòa Tối cao Hoa Kỳ, Thẩm phán Souter chấp bút, 6–3): Eric Clark, mắc tâm thần phân liệt thể hoang tưởng, bắn chết một cảnh sát viên tại Flagstaff, Arizona, và bị truy tố tội giết người cấp một. Cậu muốn dùng chứng cứ bệnh tâm thần vừa để phủ nhận mens rea vừa để lập luận mất trí, nhưng luật Arizona đã thu hẹp cả hai con đường, và Tòa Tối cao xử bang thắng ở cả hai vấn đề. Thứ nhất, một bang có thể giới hạn lập luận mất trí vào nhánh nhận thức của M'Naghten — chỉ hỏi bị cáo, do bệnh tâm thần, có không biết tính chất của hành vi hay không biết đúng sai hay không — vì thủ tục hợp lệ không ấn định công thức cụ thể nào cho lập luận này. Thứ hai, theo quy tắc Mott (State v. Mott, 154 Ariz. 356 (1997)), bang có thể loại trừ lời khai chuyên gia tâm thần học được đưa ra để phủ nhận mens rea và đưa chứng cứ bệnh tâm thần vào kênh duy nhất là lập luận mất trí, mà không vi phạm thủ tục hợp lệ; đa số vẫn để ngỏ việc dùng chứng cứ quan sát thông thường để tranh cãi yếu tố tâm thần. (Bản dịch sơ bộ, chờ hiệu đính · 初译待校)
+
+### हिन्दी — मुख्य सारांश（初译待校）
+
+Clark v. Arizona, 548 U.S. 735 (2006) (अमेरिकी सर्वोच्च न्यायालय, न्यायमूर्ति Souter की राय, 6–3): पैरानॉयड सिज़ोफ़्रेनिया से पीड़ित Eric Clark ने एरिज़ोना के Flagstaff में एक पुलिस अधिकारी को गोली मार दी और उस पर प्रथम-श्रेणी हत्या का आरोप लगा। वह मानसिक-रोग साक्ष्य से mens rea को नकारना और पागलपन-बचाव दोनों करना चाहता था, पर राज्य-विधि ने दोनों रास्ते संकुचित कर दिए थे, और सर्वोच्च न्यायालय ने दोनों प्रश्नों पर राज्य के पक्ष में निर्णय दिया। पहला, राज्य अपने पागलपन-बचाव को M'Naghten की संज्ञानात्मक शाखा तक सीमित रख सकता है — केवल यह पूछकर कि मानसिक रोग के कारण प्रतिवादी अपने कार्य की प्रकृति नहीं जानता था या सही-ग़लत नहीं जानता था — क्योंकि देय प्रक्रिया बचाव का कोई विशिष्ट सूत्र निर्धारित नहीं करती। दूसरा, Mott नियम (State v. Mott, 154 Ariz. 356 (1997)) के तहत राज्य mens rea नकारने हेतु पेश मनश्चिकित्सीय विशेषज्ञ-गवाही को बाहर रख सकता है और मानसिक-रोग साक्ष्य को केवल पागलपन-बचाव के रास्ते भेज सकता है, बिना देय प्रक्रिया का उल्लंघन किए; बहुमत ने सामान्य अवलोकन साक्ष्य का रास्ता खुला छोड़ा। (प्रारंभिक अनुवाद, समीक्षा लंबित · 初译待校)
