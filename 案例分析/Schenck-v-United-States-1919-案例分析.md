@@ -63,3 +63,28 @@ Chi tiết bổ sung: số truyền đơn Schenck phân phát là khoảng 15.00
 ### हिन्दी (प्रारंभिक अनुवाद, समीक्षा लंबित)
 
 पूरक विवरण: Schenck ने लगभग 15,000 पर्चे बाँटे थे, जिनमें अनिवार्य भर्ती को तेरहवें संशोधन द्वारा निषिद्ध अनैच्छिक दासता बताया गया था और भर्ती होने वालों से याचिका जैसे तरीकों से अपने अधिकार जताने तथा धमकियों के आगे न झुकने का आह्वान था। अभियोजन 1917 के Espionage Act के तहत भर्ती में बाधा डालने के षड्यंत्र पर आधारित था। Holmes की राय में अक्सर छूट जाने वाली सीमा विपरीत दिशा की है: वही शब्द शांतिकाल में पूरी तरह वैध हो सकते हैं — परिस्थितियाँ (circumstances) ही भाषण को ख़तरे की रेखा पार धकेलती हैं, और यही इस कसौटी की परिस्थिति-निर्भरता का स्रोत है, जिस कारण इसे अत्यधिक लचीला कहा गया। उसी वर्ष बाद में Abrams v. United States, 250 U.S. 616 (1919) की असहमति में Holmes ने स्वयं अपने सूत्र को संशोधित करना शुरू किया और “विचारों के बाज़ार” तथा आसन्नता की माँग की ओर झुकाव दिखाया। Schenck को वर्तमान मानक की तरह लागू करना सबसे प्ररूपी काल-भ्रम है; इसे Brandenburg के अधिक कठोर होने की पृष्ठभूमि समझने के लिए एक ऐतिहासिक आधार-पाठ और तुलना-बिंदु के रूप में पढ़ें। California का अपना उकसावे का मानक नहीं है; राज्य न्यायालय भी संघीय Brandenburg ढाँचे का ही अनुसरण करते हैं।
+
+
+---
+
+## 补译增量（2026-12-15 14:55轮）
+
+### 中文核心摘要
+Schenck v. United States, 249 U.S. 47 (1919)：1919 年 3 月 3 日判决，Holmes 执笔、全体一致维持定罪。被告向应征者散发约 15,000 份传单，主张征兵违反第十三修正案并号召以和平方式主张权利，依 1917 年《间谍法》以阴谋阻碍征兵定罪。Holmes 提出「明显而即刻的危险」（clear and present danger）公式，并以拥挤剧院里谎喊失火作比；但本案中公式并未救下被告——这是它常被误读之处。今天的现行标准是 Brandenburg v. Ohio, 395 U.S. 444 (1969) 的「煽动迫近的违法行动」检验，Schenck 应作为历史起点与对照点来读，不可当现行法直接套用。
+
+### English Core Summary
+Schenck v. United States, 249 U.S. 47 (1919), decided March 3, 1919: Justice Holmes, for a unanimous Court, upheld the convictions. The defendants had distributed roughly 15,000 leaflets to men called for military service, arguing that conscription violated the Thirteenth Amendment and urging peaceful assertion of rights; they were convicted under the Espionage Act of 1917 of conspiring to obstruct recruiting. Holmes coined the "clear and present danger" formula and the crowded-theater analogy — yet the formula did not save these defendants, the point most often misread. The governing modern standard is Brandenburg v. Ohio, 395 U.S. 444 (1969) (incitement to imminent lawless action); Schenck is to be read as a historical starting point and foil, not as current law to be applied directly.
+
+### Español (traducción inicial · 初译待校)
+Schenck v. United States, 249 U.S. 47 (1919), resuelto el 3 de marzo de 1919: el juez Holmes, por unanimidad, confirmó las condenas. Los acusados habían distribuido unas 15.000 octavillas a hombres llamados al servicio militar, sosteniendo que el reclutamiento violaba la Decimotercera Enmienda y exhortando a hacer valer los derechos por vías pacíficas; fueron condenados bajo la Ley de Espionaje de 1917 por conspiración para obstruir el reclutamiento. Holmes acuñó la fórmula del «peligro claro y presente» y la analogía del teatro abarrotado — pero la fórmula no salvó a estos acusados, el punto más mal leído del caso. El estándar moderno vigente es Brandenburg v. Ohio, 395 U.S. 444 (1969) (incitación a acción ilícita inminente); Schenck debe leerse como punto de partida histórico y contraste, no como derecho actual aplicable directamente. (初译待校)
+
+### 한국어 (초역, 교정 대기)
+Schenck v. United States, 249 U.S. 47 (1919)는 1919년 3월 3일 선고됐고, Holmes 대법관이 만장일치 의견을 써서 유죄를 유지했습니다. 피고들은 징집 대상자들에게 약 15,000장의 전단을 배포해 징병이 제13차 수정헌법에 반한다고 주장하고 평화적 권리 주장을 촉구했으며, 1917년 《간첩법》상 모병 방해 공모로 유죄 판결을 받았습니다. Holmes는 「명백하고 현존하는 위험」 공식과 붐비는 극장 비유를 만들었지만, 그 공식이 이 사건 피고들을 구하지는 못했다는 점이 가장 자주 오독되는 지점입니다. 오늘의 현행 기준은 Brandenburg v. Ohio, 395 U.S. 444 (1969)의 「임박한 불법 행위의 선동」 검사이며, Schenck는 현행법으로 직접 적용할 것이 아니라 역사적 출발점과 대조점으로 읽어야 합니다. (초역, 교정 대기)
+
+### Tiếng Việt (bản dịch sơ bộ, chờ hiệu đính)
+Schenck v. United States, 249 U.S. 47 (1919), phán quyết ngày 3 tháng 3 năm 1919: Thẩm phán Holmes, với sự nhất trí toàn tòa, giữ nguyên bản án kết tội. Các bị cáo đã phát khoảng 15.000 tờ truyền đơn cho những người được gọi nhập ngũ, lập luận rằng chế độ cưỡng bách tòng quân vi phạm Tu chính án thứ Mười ba và kêu gọi khẳng định quyền bằng cách hòa bình; họ bị kết tội theo Đạo luật Gián điệp 1917 về âm mưu cản trở tuyển quân. Holmes đưa ra công thức «nguy hiểm rõ ràng và hiện hữu» cùng phép so sánh rạp hát đông người — nhưng công thức đó đã không cứu được chính các bị cáo này, điểm hay bị đọc sai nhất của vụ án. Tiêu chuẩn hiện hành ngày nay là Brandenburg v. Ohio, 395 U.S. 444 (1969) (kích động hành vi trái pháp luật sắp xảy ra); Schenck phải được đọc như điểm khởi đầu lịch sử và điểm đối chiếu, không phải luật hiện hành để áp dụng trực tiếp. (Bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी (प्रारंभिक अनुवाद, संशोधन प्रतीक्षित)
+Schenck v. United States, 249 U.S. 47 (1919), 3 मार्च 1919 को निर्णित: न्यायाधीश Holmes ने सर्वसम्मत राय में दोषसिद्धि बरकरार रखी। अभियुक्तों ने सैन्य सेवा हेतु बुलाए गए लोगों में लगभग 15,000 पर्चे बाँटे थे, जिनमें अनिवार्य भर्ती को तेरहवें संशोधन का उल्लंघन बताया गया और शांतिपूर्ण ढंग से अधिकार जताने का आह्वान था; वे 1917 के Espionage Act के तहत भर्ती में बाधा के षड्यंत्र में दोषी ठहरे। Holmes ने «स्पष्ट और आसन्न ख़तरा» (clear and present danger) सूत्र और भीड़ भरे थियेटर की उपमा दी — किंतु वह सूत्र इन्हीं अभियुक्तों को नहीं बचा पाया, यही इस मामले का सबसे अधिक गलत पढ़ा जाने वाला बिंदु है। आज का लागू मानक Brandenburg v. Ohio, 395 U.S. 444 (1969) का «आसन्न अवैध कार्य के लिए उकसावा» परीक्षण है; Schenck को वर्तमान कानून के रूप में सीधे लागू करने के बजाय ऐतिहासिक प्रारंभ-बिंदु और तुलना-बिंदु के रूप में पढ़ें। (प्रारंभिक अनुवाद, संशोधन प्रतीक्षित)
+
+声明：本文为个人学习笔记，不构成法律建议。
