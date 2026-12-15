@@ -121,3 +121,35 @@ Español: Este artículo es solo una nota personal de estudio y no constituye as
 Tiếng Việt: Bài viết này chỉ là ghi chú học tập cá nhân, không phải tư vấn pháp lý. Đối với vụ việc cụ thể, hãy tham khảo ý kiến luật sư có giấy phép hành nghề.
 
 हिन्दी: यह लेख केवल व्यक्तिगत अध्ययन नोट है और कानूनी सलाह नहीं है। किसी विशिष्ट मामले के लिए कृपया लाइसेंस-प्राप्त वकील से परामर्श करें।
+
+## 补译增量（2026-12-15 13:55轮）
+
+### 中文
+核心摘要：Printz v. United States, 521 U.S. 898 (1997)，5 比 4，Scalia 法官执笔。1993 年《布雷迪手枪暴力预防法》的临时条款要求各州首席执法官员（通常是郡治安官）在联邦背景核查系统上线前，亲自对购枪人做「合理努力」的背景核查。蒙大拿州治安官 Jay Printz 与亚利桑那州治安官 Richard Mack 起诉。最高法院判临时条款违宪：接续 New York v. United States, 505 U.S. 144 (1992) 的反命令征用原则（anti-commandeering）——国会既不能命令州立法机关按联邦意愿立法，也不能把联邦规制方案的执行直接派给州的行政官员；联邦政府可以规制私人、可以用附条件拨款引导州合作，却不能征用州的执行机器。边界也要记住：Reno v. Condon, 528 U.S. 141 (2000) 后，一般适用于私人与州的规制（如禁止州出售驾驶人数据）不算命令征用，因为它管的是州自身的行为、没有派活。
+
+声明：本文为个人学习笔记，不构成法律建议。
+
+### English
+Core summary: Printz v. United States, 521 U.S. 898 (1997), decided 5–4 in an opinion by Justice Scalia. The interim provisions of the Brady Handgun Violence Prevention Act of 1993 required state chief law enforcement officers — ordinarily county sheriffs — personally to make "reasonable efforts" to run background checks on handgun buyers until the federal check system went live. Sheriff Jay Printz of Montana and Sheriff Richard Mack of Arizona sued. The Supreme Court held the interim provisions unconstitutional, extending the anti-commandeering principle of New York v. United States, 505 U.S. 144 (1992): Congress may neither order a state legislature to legislate as directed nor assign execution of a federal regulatory program directly to state executive officers. The federal government may regulate private parties and may induce state cooperation through conditional funding, but it may not conscript the states' executive machinery. Keep the boundary too: after Reno v. Condon, 528 U.S. 141 (2000), a generally applicable regulation of private parties and states alike (such as barring states from selling driver data) is not commandeering, because it governs the state's own conduct rather than assigning it work.
+
+Disclaimer: personal study notes, not legal advice.
+
+### Español (traducción inicial · 初译待校)
+Resumen esencial: Printz v. United States, 521 U.S. 898 (1997), decidido por 5 a 4 con opinión del juez Scalia. Las disposiciones provisionales de la Ley Brady de 1993 exigían a los jefes policiales estatales —normalmente los alguaciles del condado— realizar personalmente «esfuerzos razonables» de verificación de antecedentes de compradores de armas cortas hasta que el sistema federal entrara en funcionamiento. Demandaron el sheriff Jay Printz, de Montana, y el sheriff Richard Mack, de Arizona. El Tribunal Supremo declaró inconstitucionales las disposiciones, extendiendo el principio anti-confiscación de funciones (anti-commandeering) de New York v. United States, 505 U.S. 144 (1992): el Congreso no puede ordenar a una legislatura estatal que legisle según lo indicado, ni asignar la ejecución de un programa regulador federal directamente a funcionarios ejecutivos estatales. El gobierno federal puede regular a los particulares e inducir la cooperación estatal con fondos condicionados, pero no puede reclutar la maquinaria ejecutiva de los estados. Recuérdese también el límite: tras Reno v. Condon, 528 U.S. 141 (2000), una regulación de aplicación general a particulares y estados por igual (como prohibir a los estados vender datos de conductores) no es confiscación de funciones, porque regula la propia conducta del estado en lugar de asignarle tareas. (初译待校)
+
+Descargo: notas personales de estudio, no asesoría legal. (初译待校)
+
+### 한국어 (초역, 교정 대기)
+핵심 요약: Printz v. United States, 521 U.S. 898 (1997)는 Scalia 대법관의 의견으로 5대 4로 결정되었습니다. 1993년 《브래디 권총 폭력 예방법》의 임시 조항은 연방 신원조회 시스템이 가동될 때까지 주 최고 법집행관(보통 카운티 보안관)에게 권총 구매자의 신원조회를 위해 직접 '합리적 노력'을 하라고 요구했습니다. 몬태나주 보안관 Jay Printz와 애리조나주 보안관 Richard Mack이 소송을 제기했습니다. 연방대법원은 New York v. United States, 505 U.S. 144 (1992)의 반명령징용 원칙(anti-commandeering)을 이어받아 임시 조항이 위헌이라고 했습니다. 의회는 주 의회에 지시대로 입법하라고 명령할 수도 없고, 연방 규제 프로그램의 집행을 주 행정관에게 직접 떠넘길 수도 없습니다. 연방정부는 사인을 규율할 수 있고 조건부 보조금으로 주의 협력을 유도할 수 있지만, 주의 집행 기구를 징용할 수는 없습니다. 경계도 기억해야 합니다. Reno v. Condon, 528 U.S. 141 (2000) 이후, 사인과 주 모두에게 일반적으로 적용되는 규제(주가 운전자 데이터를 파는 것을 금지하는 등)는 주의 자체 행위를 규율할 뿐 일을 시키는 것이 아니므로 명령징용이 아닙니다. (초역, 교정 대기)
+
+면책: 개인 학습 노트이며 법률 자문이 아닙니다.
+
+### Tiếng Việt (bản dịch sơ bộ, chờ hiệu đính)
+Tóm tắt cốt lõi: Printz v. United States, 521 U.S. 898 (1997), quyết định 5–4 với ý kiến của Thẩm phán Scalia. Các điều khoản tạm thời của Đạo luật Brady 1993 yêu cầu các quan chức thực thi pháp luật cao nhất của bang — thường là cảnh sát trưởng quận — đích thân thực hiện "nỗ lực hợp lý" để kiểm tra lý lịch người mua súng ngắn cho đến khi hệ thống liên bang vận hành. Cảnh sát trưởng Jay Printz của Montana và Richard Mack của Arizona khởi kiện. Tòa án Tối cao tuyên các điều khoản tạm thời vi hiến, nối tiếp nguyên tắc chống trưng dụng (anti-commandeering) của New York v. United States, 505 U.S. 144 (1992): Quốc hội không thể ra lệnh cho cơ quan lập pháp bang lập pháp theo chỉ đạo, cũng không thể giao việc thực thi một chương trình quản lý liên bang trực tiếp cho quan chức hành pháp bang. Chính phủ liên bang có thể quản lý tư nhân và có thể khuyến khích bang hợp tác bằng tài trợ có điều kiện, nhưng không thể trưng dụng bộ máy hành pháp của bang. Cũng cần nhớ ranh giới: sau Reno v. Condon, 528 U.S. 141 (2000), một quy định áp dụng chung cho cả tư nhân lẫn bang (như cấm bang bán dữ liệu lái xe) không phải trưng dụng, vì nó quản lý chính hành vi của bang chứ không giao việc cho bang. (Bản dịch sơ bộ, chờ hiệu đính)
+
+Tuyên bố: ghi chép học tập cá nhân, không phải tư vấn pháp lý.
+
+### हिन्दी (प्रारंभिक अनुवाद, संशोधन प्रतीक्षित)
+मूल सारांश: Printz v. United States, 521 U.S. 898 (1997), न्यायमूर्ति Scalia की राय में 5–4 से निर्णीत। 1993 के Brady अधिनियम के अंतरिम प्रावधानों ने राज्यों के मुख्य कानून-प्रवर्तन अधिकारियों — सामान्यतः काउंटी शेरिफ़ों — से माँग की कि संघीय पृष्ठभूमि-जाँच प्रणाली चालू होने तक वे स्वयं हैंडगन खरीदारों की जाँच हेतु "उचित प्रयास" करें। मोंटाना के शेरिफ़ Jay Printz और एरिज़ोना के शेरिफ़ Richard Mack ने वाद किया। सर्वोच्च न्यायालय ने New York v. United States, 505 U.S. 144 (1992) के आदेश-अधिग्रहण-विरोधी सिद्धांत (anti-commandeering) को आगे बढ़ाकर अंतरिम प्रावधानों को असंवैधानिक ठहराया: कांग्रेस न राज्य विधानमंडल को निर्देशानुसार कानून बनाने का आदेश दे सकती है, न संघीय नियामक कार्यक्रम का क्रियान्वयन सीधे राज्य कार्यपालक अधिकारियों को सौंप सकती है। संघीय सरकार निजी पक्षों को विनियमित कर सकती है और सशर्त अनुदान से राज्यों का सहयोग प्रेरित कर सकती है, पर राज्यों की कार्यपालक मशीनरी को भर्ती नहीं कर सकती। सीमा भी याद रखें: Reno v. Condon, 528 U.S. 141 (2000) के बाद, निजी पक्षों और राज्यों दोनों पर समान रूप से लागू विनियम (जैसे राज्यों को चालक डेटा बेचने से रोकना) अधिग्रहण नहीं है, क्योंकि वह राज्य के अपने आचरण को विनियमित करता है, उसे काम नहीं सौंपता। (प्रारंभिक अनुवाद, संशोधन प्रतीक्षित)
+
+अस्वीकरण: व्यक्तिगत अध्ययन नोट, विधिक सलाह नहीं।

@@ -133,3 +133,35 @@ Bốn điểm ôn tập. (1) Trích dẫn và đội hình: United States v. Lop
 ### हिन्दी (प्रारंभिक अनुवाद·待校)
 
 अध्ययन के चार बिंदु। (1) उद्धरण व संरचना: United States v. Lopez, 514 U.S. 549 (1995), 26 अप्रैल 1995 को निर्णीत, 5–4; Rehnquist बहुमत, Kennedy व Thomas सहमत, Breyer मुख्य असहमत। प्रतिवादी सैन एंटोनियो के Edison हाई स्कूल का बारहवीं कक्षा का छात्र था और संबंधित प्रावधान Gun-Free School Zones Act की 18 U.S.C. § 922(q) थी। (2) तीन श्रेणियाँ याद करें: अंतरराज्यीय वाणिज्य के माध्यम; अंतरराज्यीय वाणिज्य के साधन और उसमें चलने वाले व्यक्ति या वस्तुएँ; और अंतरराज्यीय वाणिज्य को सारतः प्रभावित करने वाली गतिविधियाँ — तीसरी श्रेणी में प्रवेश का टिकट आर्थिक गतिविधि है। (3) समेकन का स्विच: Wickard और Raich में चालू, Lopez और Morrison में बंद; विभाजन रेखा यह है कि गतिविधि आर्थिक है या नहीं, साथ में यह कि अधिनियम में मामले को वाणिज्य से जोड़ने वाला अधिकार-क्षेत्र तत्व है या नहीं — निष्कर्षों के ढेर भी अनार्थिक गतिविधि को नहीं बचा सकते। (4) विश्लेषण का क्रम: पहले वर्गीकरण करें, फिर अधिकार-क्षेत्र तत्व और निष्कर्ष खोजें, और अंत में सारभूत प्रभाव तौलें; स्कूल में कब्ज़े से शिक्षा और वहाँ से अर्थव्यवस्था तक जाने वाली अनुमान-शृंखला ठीक वही तर्क है जिसे Lopez रोकता है। अस्वीकरण: यह व्यक्तिगत अध्ययन नोट है, कानूनी सलाह नहीं; विशिष्ट मामलों में लाइसेंसधारी वकील से परामर्श करें।
+
+## 补译增量（2026-12-15 13:55轮）
+
+### 中文
+核心摘要：United States v. Lopez, 514 U.S. 549 (1995)，5 比 4，首席大法官 Rehnquist 执笔。最高法院近六十年来第一次以商业条款为由判国会立法越权：《无枪校园区法》18 U.S.C. § 922(q) 把在校持枪定为联邦犯罪，但持枪不是经济活动，国会立法的三类通道（商业通道、工具与流动的人或物、实质影响州际商业的活动）中只有第三类可能沾边，而第三类要求被规制的活动本身具有经济属性；从「持枪影响教育、教育影响经济」一路推论下去，联邦警察权就没有边界了。该法又没有把个案与商业挂钩的管辖权要素，国会的立法发现也救不回非经济活动。本案没有推翻 Wickard 的聚合原则，只是给它装上「经济活动」闸门。
+
+声明：本文为个人学习笔记，不构成法律建议。
+
+### English
+Core summary: United States v. Lopez, 514 U.S. 549 (1995), decided 5–4 in an opinion by Chief Justice Rehnquist, was the first time in nearly sixty years the Supreme Court held an Act of Congress beyond the Commerce Clause. The Gun-Free School Zones Act, 18 U.S.C. § 922(q), made possessing a firearm in a school zone a federal crime, but gun possession is not economic activity: of Congress's three channels (the channels of interstate commerce; its instrumentalities and persons or things in it; and activities substantially affecting it), only the third could arguably reach the conduct, and it requires the regulated activity to be economic in character. Piling inference on inference — guns affect education, education affects the economy — would leave no limit to a federal police power. The statute also lacked a jurisdictional element tying each case to commerce, and congressional findings could not rescue a non-economic activity. Lopez did not overrule Wickard's aggregation principle; it fitted that principle with an "economic activity" gate.
+
+Disclaimer: personal study notes, not legal advice.
+
+### Español (traducción inicial · 初译待校)
+Resumen esencial: United States v. Lopez, 514 U.S. 549 (1995), decidido por 5 a 4 con opinión del presidente Rehnquist, fue la primera vez en casi sesenta años que el Tribunal Supremo declaró una ley del Congreso fuera del alcance de la Cláusula de Comercio. La Ley de Zonas Escolares Libres de Armas, 18 U.S.C. § 922(q), convertía en delito federal poseer un arma en una zona escolar, pero la posesión de armas no es actividad económica: de las tres vías del Congreso (los canales del comercio interestatal; sus instrumentos y las personas o cosas que circulan por él; y las actividades que lo afectan sustancialmente), solo la tercera podía siquiera acercarse, y exige que la actividad regulada sea de carácter económico. Apilar inferencias —las armas afectan a la educación, la educación a la economía— dejaría sin límite un poder federal de policía. La ley tampoco tenía un elemento jurisdiccional que conectara cada caso con el comercio, y las constataciones legislativas no podían salvar una actividad no económica. Lopez no anuló el principio de agregación de Wickard: le puso una puerta llamada «actividad económica». (初译待校)
+
+Descargo: notas personales de estudio, no asesoría legal. (初译待校)
+
+### 한국어 (초역, 교정 대기)
+핵심 요약: United States v. Lopez, 514 U.S. 549 (1995)는 Rehnquist 대법원장의 의견으로 5대 4로 결정되었고, 연방대법원이 거의 60년 만에 처음으로 의회 입법이 통상 조항의 범위를 넘었다고 판단한 사건입니다. 《총기 없는 학교 구역법》 18 U.S.C. § 922(q)는 학교 구역 내 총기 소지를 연방 범죄로 만들었지만, 총기 소지는 경제 활동이 아닙니다. 의회의 세 통로(주 간 통상의 통로, 그 도구 및 그 안에서 움직이는 사람·물건, 주 간 통상에 실질적으로 영향을 미치는 활동) 중 셋째만 겨우 닿을 수 있는데, 그 통로는 규율되는 활동 자체가 경제적 성격을 가질 것을 요구합니다. '총기가 교육에 영향을 주고 교육이 경제에 영향을 준다'는 식으로 추론을 쌓으면 연방 경찰권에 경계가 사라집니다. 이 법에는 개별 사건을 통상과 연결하는 관할 요소도 없었고, 의회의 입법 발견으로도 비경제 활동을 구할 수 없었습니다. Lopez는 Wickard의 합산 원칙을 뒤집지 않았고, 그 원칙에 '경제 활동'이라는 문을 달았을 뿐입니다. (초역, 교정 대기)
+
+면책: 개인 학습 노트이며 법률 자문이 아닙니다.
+
+### Tiếng Việt (bản dịch sơ bộ, chờ hiệu đính)
+Tóm tắt cốt lõi: United States v. Lopez, 514 U.S. 549 (1995), quyết định 5–4 với ý kiến của Chánh án Rehnquist, là lần đầu tiên sau gần sáu mươi năm Tòa án Tối cao tuyên một đạo luật của Quốc hội vượt quá Điều khoản Thương mại. Đạo luật Khu vực Trường học Không Súng, 18 U.S.C. § 922(q), biến việc mang súng trong khu vực trường học thành tội liên bang, nhưng sở hữu súng không phải hoạt động kinh tế: trong ba kênh của Quốc hội (các kênh của thương mại liên bang; phương tiện của nó cùng người hoặc vật di chuyển trong đó; và các hoạt động ảnh hưởng thực chất tới nó), chỉ kênh thứ ba có thể chạm tới, và kênh đó đòi hỏi hoạt động bị điều chỉnh phải mang tính kinh tế. Chồng suy luận lên suy luận — súng ảnh hưởng giáo dục, giáo dục ảnh hưởng kinh tế — sẽ khiến quyền cảnh sát liên bang không còn giới hạn. Đạo luật cũng thiếu yếu tố thẩm quyền nối từng vụ việc với thương mại, và các phát hiện lập pháp cũng không cứu được một hoạt động phi kinh tế. Lopez không lật ngược nguyên tắc cộng gộp của Wickard; nó chỉ lắp cho nguyên tắc đó một cánh cổng mang tên "hoạt động kinh tế". (Bản dịch sơ bộ, chờ hiệu đính)
+
+Tuyên bố: ghi chép học tập cá nhân, không phải tư vấn pháp lý.
+
+### हिन्दी (प्रारंभिक अनुवाद, संशोधन प्रतीक्षित)
+मूल सारांश: United States v. Lopez, 514 U.S. 549 (1995), मुख्य न्यायाधीश Rehnquist की राय में 5–4 से निर्णीत, लगभग साठ वर्षों में पहली बार था जब सर्वोच्च न्यायालय ने कांग्रेस के किसी अधिनियम को वाणिज्य धारा से बाहर ठहराया। Gun-Free School Zones Act, 18 U.S.C. § 922(q) ने स्कूल क्षेत्र में बंदूक रखना संघीय अपराध बनाया, पर बंदूक रखना आर्थिक गतिविधि नहीं है: कांग्रेस के तीन मार्गों (अंतरराज्यीय वाणिज्य के माध्यम; उसके साधन तथा उसमें चलने वाले व्यक्ति या वस्तुएँ; और उसे सारतः प्रभावित करने वाली गतिविधियाँ) में से केवल तीसरा ही किसी तरह पहुँच सकता था, और वह माँग करता है कि विनियमित गतिविधि आर्थिक स्वरूप की हो। अनुमान पर अनुमान — बंदूकें शिक्षा को, शिक्षा अर्थव्यवस्था को प्रभावित करती है — जोड़ते जाएँ तो संघीय पुलिस शक्ति की कोई सीमा न रहे। अधिनियम में प्रत्येक मामले को वाणिज्य से जोड़ने वाला अधिकार-क्षेत्र तत्व भी नहीं था, और कांग्रेस के निष्कर्ष भी अनार्थिक गतिविधि को नहीं बचा सकते थे। Lopez ने Wickard के समेकन सिद्धांत को नहीं पलटा; उसने उस पर "आर्थिक गतिविधि" का द्वार लगा दिया। (प्रारंभिक अनुवाद, संशोधन प्रतीक्षित)
+
+अस्वीकरण: व्यक्तिगत अध्ययन नोट, विधिक सलाह नहीं।
