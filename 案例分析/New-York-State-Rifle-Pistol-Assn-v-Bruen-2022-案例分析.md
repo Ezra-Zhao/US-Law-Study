@@ -151,3 +151,34 @@ Kho này chỉ chứa ghi chú học tập cá nhân, không cấu thành tư v�
 
 ### हिन्दी (प्रारंभिक अनुवाद)
 यह भंडार केवल व्यक्तिगत अध्ययन नोट्स है और विधिक परामर्श नहीं है। आग्नेयास्त्र रखने, ले जाने और लाइसेंस के नियम राज्य और चल रहे मुकदमों के अनुसार भिन्न होते हैं; आधिकारिक पाठ और लाइसेंसधारी वकील से परामर्श करें। (प्रारंभिक अनुवाद, समीक्षा लंबित।)
+
+
+## 补译增量（2026-12-15 09:55轮）
+
+### 中文主文
+
+核心摘要：New York State Rifle & Pistol Association v. Bruen, 597 U.S. 1 (2022)，最高法院以 6 比 3 判决，Thomas 大法官执笔。纽约州要求申请无限制隐蔽携枪许可者证明「正当理由」（proper cause），法院认定这一要求违反第十四修正案适用于各州的第二修正案权利：守法公民为自卫在公共场合携枪的权利受宪法保护，州不得以个案化的「特殊需要」审查把它变成少数人的特许。方法论上，本案废弃 Heller 与 McDonald 之后下级法院普遍使用的「两步法」——先看是否落入第二修正案文本范围、再做手段—目的利益衡量——改立单一的文本—历史—传统检验（text, history, and tradition）：政府若要维持一项枪支管制，必须证明它符合美国枪支管制的历史传统；现代利益衡量不再是法官的工具。
+
+*个人学习笔记，不构成法律建议。*
+
+### English
+
+Core summary: New York State Rifle & Pistol Association v. Bruen, 597 U.S. 1 (2022), decided 6–3 in an opinion by Justice Thomas. New York required applicants for an unrestricted concealed-carry license to show "proper cause," and the Court held that requirement unconstitutional under the Second Amendment as applied to the states through the Fourteenth: law-abiding citizens have a constitutional right to carry a handgun in public for self-defense, and a state may not convert that right into a privilege for the few through an individualized "special need" inquiry. Methodologically, the case discarded the two-step framework the lower courts had built after Heller and McDonald — first asking whether conduct falls within the Second Amendment's text, then applying means-end interest balancing — and replaced it with a single text-history-and-tradition test: to sustain a firearms regulation, the government must show that it is consistent with the nation's historical tradition of firearms regulation; modern interest balancing is no longer the judge's tool.
+
+*Personal study notes; not legal advice.*
+
+### Español — 初译待校
+
+Resumen central: New York State Rifle & Pistol Association v. Bruen, 597 U.S. 1 (2022), decidido por 6 a 3 con ponencia del juez Thomas. Nueva York exigía a quien solicitaba una licencia sin restricciones de porte oculto demostrar una «causa justificada» (proper cause), y la Corte declaró ese requisito inconstitucional conforme a la Segunda Enmienda, aplicable a los estados por la Decimocuarta: los ciudadanos respetuosos de la ley tienen el derecho constitucional de portar una pistola en público para defensa propia, y un estado no puede convertir ese derecho en un privilegio de unos pocos mediante una revisión individualizada de «necesidad especial». En método, el caso abandonó el marco de dos pasos que los tribunales inferiores habían construido tras Heller y McDonald —primero si la conducta entra en el texto de la Segunda Enmienda, después una ponderación de medios y fines— y lo sustituyó por una única prueba de texto, historia y tradición: para sostener una regulación de armas de fuego, el gobierno debe demostrar que es coherente con la tradición histórica nacional de regulación de armas; la ponderación moderna de intereses ya no es herramienta del juez. (初译待校)
+
+### 한국어 — 初译待校
+
+핵심 요약: New York State Rifle & Pistol Association v. Bruen, 597 U.S. 1 (2022)는 Thomas 대법관의 의견으로 6 대 3으로 결정됐습니다. 뉴욕주는 무제한 은닉 휴대 면허 신청자에게 '정당한 사유'(proper cause) 입증을 요구했고, 법원은 이 요건이 수정헌법 제14조를 통해 주에 적용되는 제2조의 권리를 침해해 위헌이라고 했습니다. 법을 지키는 시민은 자기방어를 위해 공공장소에서 권총을 휴대할 헌법상 권리가 있고, 주는 개별화된 '특별한 필요' 심사로 그 권리를 소수의 특권으로 바꿀 수 없습니다. 방법론에서 이 판결은 Heller와 McDonald 이후 하급심이 널리 써 온 '2단계 틀' — 먼저 행위가 제2조 텍스트 범위에 드는지를 보고 그다음 수단-목적 이익형량을 하는 방식 — 을 폐기하고, 단일한 텍스트-역사-전통 심사(text, history, and tradition)로 대체했습니다. 총기 규제를 유지하려면 정부가 그것이 미국의 총기 규제 역사적 전통에 부합함을 입증해야 하고, 현대적 이익형량은 더 이상 판사의 도구가 아닙니다. (初译待校)
+
+### Tiếng Việt — 初译待校
+
+Tóm tắt cốt lõi: New York State Rifle & Pistol Association v. Bruen, 597 U.S. 1 (2022), được phán quyết 6–3 theo ý kiến của Thẩm phán Thomas. New York yêu cầu người xin giấy phép mang súng giấu kín không hạn chế phải chứng minh "lý do chính đáng" (proper cause), và Tòa phán yêu cầu đó vi hiến theo Tu chính án thứ Hai, áp dụng cho các bang qua Tu chính án thứ Mười bốn: công dân tuân thủ pháp luật có quyền hiến pháp mang súng ngắn nơi công cộng để tự vệ, và bang không thể biến quyền đó thành đặc ân của thiểu số qua việc xét "nhu cầu đặc biệt" từng trường hợp. Về phương pháp, vụ án bãi bỏ khung hai bước mà các tòa cấp dưới đã dùng sau Heller và McDonald — trước hỏi hành vi có nằm trong văn bản Tu chính án thứ Hai không, rồi cân bằng lợi ích theo quan hệ phương tiện–mục đích — và thay bằng một phép thử duy nhất về văn bản–lịch sử–truyền thống (text, history, and tradition): để duy trì một quy định về súng, chính quyền phải chứng minh nó phù hợp với truyền thống lịch sử quản lý súng của nước Mỹ; việc cân bằng lợi ích hiện đại không còn là công cụ của thẩm phán. (初译待校)
+
+### हिन्दी — 初译待校
+
+मुख्य सारांश: New York State Rifle & Pistol Association v. Bruen, 597 U.S. 1 (2022) न्यायाधीश Thomas की राय से 6–3 से तय हुआ। New York अप्रतिबंधित छिपाकर हथियार ले जाने के लाइसेंस के आवेदकों से "उचित कारण" (proper cause) सिद्ध करने को कहता था, और न्यायालय ने उस शर्त को चौदहवें संशोधन द्वारा राज्यों पर लागू दूसरे संशोधन के अधिकार के विरुद्ध असंवैधानिक ठहराया: कानून का पालन करने वाले नागरिकों को आत्मरक्षा के लिए सार्वजनिक स्थान पर हैंडगन ले जाने का संवैधानिक अधिकार है, और राज्य व्यक्तिगत "विशेष आवश्यकता" जाँच से उस अधिकार को कुछ लोगों का विशेषाधिकार नहीं बना सकता। पद्धति की दृष्टि से इस मामले ने Heller और McDonald के बाद निचली अदालतों द्वारा व्यापक रूप से प्रयुक्त "दो-चरण ढाँचे" — पहले यह देखना कि आचरण दूसरे संशोधन के पाठ में आता है या नहीं, फिर साधन-उद्देश्य हित-तौल — को समाप्त कर एकल पाठ-इतिहास-परंपरा परीक्षण (text, history, and tradition) स्थापित किया: आग्नेयास्त्र विनियमन को बनाए रखने के लिए सरकार को दिखाना होगा कि वह अमेरिका की आग्नेयास्त्र विनियमन की ऐतिहासिक परंपरा के अनुरूप है; आधुनिक हित-तौल अब न्यायाधीश का उपकरण नहीं है। (初译待校)

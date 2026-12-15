@@ -138,3 +138,34 @@ Bức tranh hậu quả có hai lớp. Về mặt học thuyết, Wickard sau Ra
 *개인 학습 노트이며 법률 자문이 아닙니다. 구체적인 사안은 면허 있는 변호사에게 상담하십시오. (초역·待校)*
 *Ghi chú học tập cá nhân, không cấu thành tư vấn pháp lý. Đối với vụ việc cụ thể, hãy tham vấn luật sư có giấy phép. (bản dịch sơ bộ·待校)*
 *यह व्यक्तिगत अध्ययन नोट है और कानूनी सलाह नहीं है। किसी विशिष्ट मामले के लिए कृपया लाइसेंसधारी वकील से परामर्श करें। (प्रारंभिक अनुवाद·待校)*
+
+
+## 补译增量（2026-12-15 09:55轮）
+
+### 中文主文
+
+核心摘要：Gonzales v. Raich, 545 U.S. 1 (2005)，最高法院以 6 比 3 判决，Stevens 大法官执笔。争点是联邦《受控物质法》（Controlled Substances Act）能否管到加州居民依加州《慈悲使用法》（1996 年第 215 号提案）自种自用的医用大麻。法院说能：依据商业条款（Commerce Clause）与必要适当条款（Necessary and Proper Clause），国会有权管制这一类活动——理由沿 Wickard v. Filburn, 317 U.S. 111 (1942) 的聚合原则：单看一户自种自用或许微不足道，但同类行为汇集起来，会对全国大麻市场产生实质影响，足以进入联邦管制射程。本案由此成为 Lopez、Morrison 之后商业条款扩张的再确认：被管的活动若属经济性活动且有聚合效应，州内、非商业外观也不当然出局。
+
+*个人学习笔记，不构成法律建议。*
+
+### English
+
+Core summary: Gonzales v. Raich, 545 U.S. 1 (2005), decided 6–3 in an opinion by Justice Stevens. The question was whether the federal Controlled Substances Act could reach marijuana that California residents grew and used at home for medical purposes under California's Compassionate Use Act (Proposition 215 of 1996). The Court said yes: under the Commerce Clause and the Necessary and Proper Clause, Congress may regulate this class of activity — following the aggregation principle of Wickard v. Filburn, 317 U.S. 111 (1942): one household's home-grown supply may look trivial alone, but the class of such activity, taken in the aggregate, substantially affects the national marijuana market and so falls within federal reach. The case thus re-confirmed the breadth of the commerce power after Lopez and Morrison: where the regulated activity is economic in nature and has aggregate effects, an intrastate, noncommercial appearance does not by itself take it out.
+
+*Personal study notes; not legal advice.*
+
+### Español — 初译待校
+
+Resumen central: Gonzales v. Raich, 545 U.S. 1 (2005), decidido por 6 a 3 con ponencia del juez Stevens. La cuestión era si la Ley federal de Sustancias Controladas (Controlled Substances Act) podía alcanzar la marihuana que residentes de California cultivaban y usaban en casa con fines médicos al amparo de la Ley de Uso Compasivo de California (Proposición 215 de 1996). La Corte dijo que sí: por la Cláusula de Comercio y la Cláusula de Necesidad y Propiedad (Necessary and Proper Clause), el Congreso puede regular esta clase de actividad, siguiendo el principio de agregación de Wickard v. Filburn, 317 U.S. 111 (1942): el cultivo doméstico de un hogar puede parecer trivial por sí solo, pero la clase de actividad, en su conjunto, afecta sustancialmente el mercado nacional de la marihuana y entra así en el alcance federal. El caso reconfirmó la amplitud del poder de comercio tras Lopez y Morrison: si la actividad regulada es de naturaleza económica y tiene efectos agregados, su apariencia intraestatal y no comercial no la excluye por sí misma. (初译待校)
+
+### 한국어 — 初译待校
+
+핵심 요약: Gonzales v. Raich, 545 U.S. 1 (2005)는 Stevens 대법관의 의견으로 6 대 3으로 결정됐습니다. 쟁점은 연방 《규제물질법》(Controlled Substances Act)이 캘리포니아 주민이 캘리포니아 《자비 사용법》(1996년 주민발의안 215호)에 따라 집에서 의료 목적으로 재배·사용하는 대마에까지 미치는가였습니다. 법원은 미친다고 했습니다. 상업 조항(Commerce Clause)과 필요적절 조항(Necessary and Proper Clause)에 따라 의회는 이 종류의 활동을 규제할 수 있는데, 그 근거는 Wickard v. Filburn, 317 U.S. 111 (1942)의 집계 원칙입니다. 한 가구의 자가 재배는 단독으로 보면 사소해 보여도, 같은 종류의 행위를 모두 합치면 전국 대마 시장에 실질적 영향을 미치므로 연방 규제의 사정권 안에 들어갑니다. 이 판결은 Lopez와 Morrison 이후 상업 권한의 넓이를 재확인한 것으로, 규제 대상 활동이 경제적 성격을 갖고 집계 효과가 있으면 주 내 활동이라는 외형이나 비영리적 외형만으로 연방 규제에서 벗어나지 않습니다. (初译待校)
+
+### Tiếng Việt — 初译待校
+
+Tóm tắt cốt lõi: Gonzales v. Raich, 545 U.S. 1 (2005), được phán quyết 6–3 theo ý kiến của Thẩm phán Stevens. Vấn đề là liệu Đạo luật Chất bị kiểm soát liên bang (Controlled Substances Act) có chạm tới được cần sa mà cư dân California tự trồng và dùng tại nhà cho mục đích y tế theo Đạo luật Sử dụng vì lòng trắc ẩn của California (Đề xuất 215 năm 1996) hay không. Tòa nói có: theo Điều khoản Thương mại (Commerce Clause) và Điều khoản Cần thiết và Thích hợp (Necessary and Proper Clause), Quốc hội có quyền quản lý loại hoạt động này — theo nguyên tắc tổng hợp của Wickard v. Filburn, 317 U.S. 111 (1942): việc một hộ tự trồng có thể trông nhỏ nhặt khi xét riêng, nhưng cả loại hoạt động đó, cộng dồn lại, ảnh hưởng đáng kể tới thị trường cần sa toàn quốc và do đó nằm trong tầm quản lý liên bang. Vụ án qua đó tái khẳng định độ rộng của quyền thương mại sau Lopez và Morrison: khi hoạt động bị quản lý mang tính kinh tế và có hiệu ứng tổng hợp, vẻ ngoài nội bang hay phi thương mại tự nó không đưa hoạt động ra khỏi tầm quản lý. (初译待校)
+
+### हिन्दी — 初译待校
+
+मुख्य सारांश: Gonzales v. Raich, 545 U.S. 1 (2005) न्यायाधीश Stevens की राय से 6–3 से तय हुआ। प्रश्न यह था कि क्या संघीय नियंत्रित पदार्थ अधिनियम (Controlled Substances Act) उस गांजे तक पहुँच सकता है जो कैलिफ़ोर्निया के निवासी कैलिफ़ोर्निया के करुणा-उपयोग अधिनियम (1996 का प्रस्ताव 215) के तहत घर पर चिकित्सा उद्देश्यों के लिए उगाते और उपयोग करते हैं। न्यायालय ने कहा, हाँ: वाणिज्य खंड (Commerce Clause) और आवश्यक व उचित खंड (Necessary and Proper Clause) के तहत कांग्रेस इस वर्ग की गतिविधि को विनियमित कर सकती है — Wickard v. Filburn, 317 U.S. 111 (1942) के समग्रता सिद्धांत के अनुसार: एक घर की घरेलू खेती अकेले तुच्छ लग सकती है, किंतु ऐसी गतिविधि का पूरा वर्ग मिलकर राष्ट्रीय गांजा बाज़ार को पर्याप्त रूप से प्रभावित करता है और इसलिए संघीय पहुँच में आता है। इस मामले ने Lopez और Morrison के बाद वाणिज्य शक्ति की व्यापकता की पुनः पुष्टि की: जहाँ विनियमित गतिविधि आर्थिक स्वरूप की है और समग्र प्रभाव रखती है, वहाँ राज्य-आंतरिक या ग़ैर-व्यावसायिक दिखावट अपने आप उसे संघीय दायरे से बाहर नहीं करती। (初译待校)
