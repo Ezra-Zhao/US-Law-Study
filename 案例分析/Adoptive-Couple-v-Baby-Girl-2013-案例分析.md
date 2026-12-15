@@ -74,3 +74,32 @@ Adoptive Couple v. Baby Girl, 570 U.S. 637 (2013): cha ruột là thành viên �
 ### हिन्दी（初译待校）
 
 Adoptive Couple v. Baby Girl, 570 U.S. 637 (2013): जैविक पिता चेरोकी राष्ट्र का पंजीकृत सदस्य था और बच्ची ICWA की "भारतीय बच्चा" परिभाषा में आती थी, फिर भी सर्वोच्च न्यायालय ने 5–4 से तीन प्रावधानों को संकीर्ण रूप से पढ़ा — §1912(f) का "निरंतर अभिरक्षा" मानक उस पिता पर लागू नहीं होता जिसने कभी अभिरक्षा रखी ही नहीं; §1912(d) के "भारतीय परिवार के विघटन को रोकने के सक्रिय प्रयास" उस माता-पिता पर लागू नहीं होते जो बच्चे के साथ कभी रहा ही नहीं; और §1915(a) की स्थापन-वरीयताएँ तब लागू नहीं होतीं जब कोई प्रतिस्पर्धी स्थापन अनुरोध मौजूद न हो। बच्ची दत्तक दंपति के पास रही। यह ICWA की पहुँच को सीमित करने वाला मिसाली निर्णय है; Brackeen v. Haaland, 599 U.S. 255 (2023) ने बाद में ICWA की संवैधानिकता को समग्र रूप से बरक़रार रखा।
+
+
+## 补译增量（2026-12-15 06:55轮）
+
+### 中文主文
+Adoptive Couple v. Baby Girl, 570 U.S. 637 (2013)：联邦最高法院以5比4裁定，在生父从未拥有过孩子监护权的事实下，《印第安儿童福利法》（ICWA）第1912(d)条的积极努力要求与第1912(f)条的终止亲权高证明标准都不构成阻断本案收养的障碍，因为这两条分别以「防止既存印第安家庭破裂」与「继续监护」为前提。多数意见由 Alito 大法官主笔；本案限缩的只是从未行使监护权的情形，并不否定 ICWA 的一般框架。声明：本文为个人学习笔记，不构成法律建议。
+
+### English
+Adoptive Couple v. Baby Girl, 570 U.S. 637 (2013): the Supreme Court held 5–4 that, where the biological father had never had custody of the child, neither the active-efforts requirement of § 1912(d) nor the heightened burden of proof for termination in § 1912(f) of the Indian Child Welfare Act (ICWA), 25 U.S.C. §§ 1912(d), (f), barred the adoption, because those provisions presuppose preventing the breakup of an existing Indian family and the continuation of an existing custody. Justice Alito wrote the majority; the case narrows ICWA only for the never-had-custody situation and does not displace the Act's general framework. Disclaimer: These are personal study notes, not legal advice.
+
+### Español — 初译待校
+Adoptive Couple v. Baby Girl, 570 U.S. 637 (2013): la Corte Suprema decidió por 5 a 4 que, cuando el padre biológico nunca había tenido la custodia de la niña, ni la exigencia de esfuerzos activos del § 1912(d) ni el estándar probatorio reforzado del § 1912(f) de la Ley de Bienestar del Niño Indígena (ICWA), 25 U.S.C. §§ 1912(d), (f), bloqueaban la adopción, porque esas disposiciones presuponen evitar la ruptura de una familia indígena existente y la continuación de una custodia existente. El juez Alito redactó la mayoría; el caso limita la ICWA solo en el supuesto de quien nunca tuvo la custodia y no desplaza el marco general de la ley. (初译待校)
+
+Aviso: notas personales de estudio, no constituyen asesoría legal. (初译待校)
+
+### 한국어 — 初译待校
+Adoptive Couple v. Baby Girl, 570 U.S. 637 (2013): 연방대법원은 5대 4로, 생부가 아이의 양육권을 가져본 적이 없는 경우 인디언아동복지법(ICWA) 제1912(d)조의 적극적 노력 요건과 제1912(f)조의 친권 종료에 대한 높은 증명 기준(25 U.S.C. §§ 1912(d), (f))이 이 입양을 막지 않는다고 했습니다. 두 조항은 기존 인디언 가족의 해체 방지와 기존 양육의 계속을 전제로 하기 때문입니다. 다수 의견은 Alito 대법관이 작성했고, 본 판결은 양육권을 행사한 적 없는 경우에 한해 ICWA를 좁힐 뿐 법의 일반적 틀을 부정하지 않습니다. (初译待校)
+
+고지: 개인 학습 노트이며 법률 자문이 아닙니다. (初译待校)
+
+### Tiếng Việt — 初译待校
+Adoptive Couple v. Baby Girl, 570 U.S. 637 (2013): Tòa Tối cao phán quyết 5–4 rằng, khi người cha ruột chưa bao giờ có quyền giám hộ đứa trẻ, cả yêu cầu nỗ lực tích cực của § 1912(d) lẫn tiêu chuẩn chứng minh nâng cao để chấm dứt quyền làm cha mẹ của § 1912(f) trong Đạo luật Phúc lợi Trẻ em Bản địa (ICWA), 25 U.S.C. §§ 1912(d), (f), đều không chặn việc nhận con nuôi này, vì các điều khoản đó đều đặt tiền đề là việc ngăn chặn sự tan vỡ của một gia đình bản địa hiện hữu và sự tiếp tục của một quyền giám hộ hiện hữu. Thẩm phán Alito chấp bút ý kiến đa số; vụ án chỉ thu hẹp ICWA trong tình huống chưa từng có quyền giám hộ và không phủ định khung chung của đạo luật. (初译待校)
+
+Tuyên bố: ghi chú học tập cá nhân, không phải tư vấn pháp lý. (初译待校)
+
+### हिन्दी — 初译待校
+Adoptive Couple v. Baby Girl, 570 U.S. 637 (2013): सर्वोच्च न्यायालय ने 5–4 से माना कि जहाँ जैविक पिता के पास बच्चे की अभिरक्षा कभी नहीं रही, वहाँ भारतीय बाल कल्याण अधिनियम (ICWA) की § 1912(d) की सक्रिय-प्रयास आवश्यकता और § 1912(f) का समाप्ति हेतु ऊँचा प्रमाण-मानक, 25 U.S.C. §§ 1912(d), (f), दोनों ही इस दत्तक को नहीं रोकते, क्योंकि ये प्रावधान किसी विद्यमान भारतीय परिवार के टूटने को रोकने और विद्यमान अभिरक्षा के जारी रहने को पूर्वधारणा बनाते हैं। बहुमत मत न्यायमूर्ति Alito ने लिखा; यह मामला ICWA को केवल कभी-अभिरक्षा-न-रखने वाली स्थिति में सीमित करता है और अधिनियम के सामान्य ढाँचे को नहीं हटाता। (初译待校)
+
+अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं, कानूनी सलाह नहीं। (初译待校)

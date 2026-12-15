@@ -92,3 +92,32 @@ Tóm tắt cốt lõi: Trong AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011
 
 ### हिन्दी（初译待校）
 मुख्य सार: AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011) में सर्वोच्च न्यायालय ने 5-4 से कहा कि संघीय मध्यस्थता अधिनियम की धारा 2 कैलिफ़ोर्निया के Discover Bank नियम पर भारी है: केवल सामूहिक मध्यस्थता रोकने के कारण मध्यस्थता खंड अप्रवर्तनीय नहीं ठहराया जा सकता, इसलिए सामूहिक-वाद छूट वाला उपभोक्ता मध्यस्थता खंड प्रवर्तनीय है।
+
+
+## 补译增量（2026-12-15 06:55轮）
+
+### 中文主文
+AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011)：联邦最高法院以5比4裁定，《联邦仲裁法》（FAA）第2条优先适用，加州最高法院在 Discover Bank 案中确立的「不合情理」规则被抢占——该规则把消费合同中禁止集体仲裁的条款普遍认定为不可执行。多数意见由 Scalia 大法官主笔，结论是含集体诉讼放弃的仲裁协议可以执行，州法不得以要求集体程序为条件阻挡仲裁。声明：本文为个人学习笔记，不构成法律建议。
+
+### English
+AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011): the Supreme Court held 5–4 that § 2 of the Federal Arbitration Act (FAA) preempts the California Discover Bank unconscionability rule, under which class-action waivers in consumer arbitration agreements were generally unenforceable. Justice Scalia's majority concluded that an arbitration agreement containing a class-action waiver is enforceable, and a state may not condition enforcement on the availability of classwide procedures. Disclaimer: These are personal study notes, not legal advice.
+
+### Español — 初译待校
+AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011): la Corte Suprema decidió por 5 a 4 que la sección 2 de la Ley Federal de Arbitraje (FAA) desplaza la regla de abusividad de Discover Bank de California, según la cual las renuncias a acciones colectivas en los acuerdos arbitrales de consumo eran en general inejecutables. La mayoría, redactada por el juez Scalia, concluyó que un acuerdo de arbitraje con renuncia a acciones colectivas es ejecutable y que un estado no puede condicionar su ejecución a la disponibilidad de procedimientos colectivos. (初译待校)
+
+Aviso: notas personales de estudio, no constituyen asesoría legal. (初译待校)
+
+### 한국어 — 初译待校
+AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011): 연방대법원은 5대 4로, 연방중재법(FAA) 제2조가 캘리포니아의 Discover Bank 불공정 규칙에 우선한다고 했습니다. 그 규칙은 소비자 중재 합의 속 집단소송 포기 조항을 일반적으로 집행할 수 없다고 보았습니다. Scalia 대법관이 쓴 다수 의견은 집단소송 포기가 들어 있는 중재 합의는 집행 가능하며, 주가 집단 절차의 이용 가능성을 집행 조건으로 삼을 수 없다고 결론 내렸습니다. (初译待校)
+
+고지: 개인 학습 노트이며 법률 자문이 아닙니다. (初译待校)
+
+### Tiếng Việt — 初译待校
+AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011): Tòa Tối cao phán quyết 5–4 rằng Điều 2 của Đạo luật Trọng tài Liên bang (FAA) chiếm ưu thế hơn quy tắc về tính bất công Discover Bank của California, theo đó điều khoản từ bỏ kiện tập thể trong thỏa thuận trọng tài tiêu dùng nói chung không thể thi hành. Ý kiến đa số do Thẩm phán Scalia chấp bút kết luận rằng thỏa thuận trọng tài kèm từ bỏ kiện tập thể vẫn có hiệu lực thi hành, và bang không thể đặt điều kiện thi hành là phải có thủ tục tập thể. (初译待校)
+
+Tuyên bố: ghi chú học tập cá nhân, không phải tư vấn pháp lý. (初译待校)
+
+### हिन्दी — 初译待校
+AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011): सर्वोच्च न्यायालय ने 5–4 से माना कि संघीय मध्यस्थता अधिनियम (FAA) की धारा 2 कैलिफ़ोर्निया के Discover Bank अनुचितता नियम पर भारी पड़ती है, जिसके तहत उपभोक्ता मध्यस्थता समझौतों में सामूहिक-वाद छूट सामान्यतः अप्रवर्तनीय थी। न्यायमूर्ति Scalia के बहुमत मत का निष्कर्ष था कि सामूहिक-वाद छूट वाला मध्यस्थता समझौता प्रवर्तनीय है, और कोई राज्य प्रवर्तन को सामूहिक प्रक्रियाओं की उपलब्धता पर निर्भर नहीं कर सकता। (初译待校)
+
+अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं, कानूनी सलाह नहीं। (初译待校)
