@@ -59,3 +59,30 @@ Thêm các chi tiết sau. Bản thân tiểu bang và cơ quan bang không ph�
 अतिरिक्त विवरण इस प्रकार है। राज्य स्वयं और राज्य एजेंसियाँ §1983 के अर्थ में «व्यक्ति» नहीं हैं, और राज्य के विरुद्ध ग्यारहवें संशोधन की संप्रभु उन्मुक्ति अलग से लागू होती है; परंतु नगर और काउंटी «व्यक्ति» हैं। निजी पक्ष के राज्य-कार्य के लिए Lugar v. Edmondson Oil Co., 457 U.S. 922 (1982) की दो-चरणीय कसौटी लागू होती है: पारंपरिक रूप से केवल राज्य के लिए आरक्षित सार्वजनिक कार्य का निर्वहन, राज्य अधिकारियों के साथ संयुक्त कार्य, या राज्य की ओर से बाध्यता अथवा सार्थक प्रोत्साहन — मात्र लाइसेंस या विनियमन पर्याप्त नहीं है। पूर्ण उन्मुक्ति के मानक उद्धरण न्यायाधीशों के लिए Stump v. Sparkman, 435 U.S. 349 (1978) और अभियोजकों के अभियोजन कार्य के लिए Imbler v. Pachtman, 424 U.S. 409 (1976) हैं। Pearson v. Callahan, 555 U.S. 223 (2009) अदालतों को यह क्रम छोड़ने देता है कि पहले अधिकार स्थापित है या नहीं, और सीधे «स्पष्ट रूप से स्थापित नहीं» के आधार पर मामला समाप्त करने देता है; Heck v. Humphrey, 512 U.S. 477 (1994) उस हर्ज़ाना दावे को रोकता है जिसकी सफलता किसी अपलटी दोषसिद्धि को गिरा दे। कैदियों के उपाय-समाप्ति का आधार 42 U.S.C. §1997e(a) है। Bivens के तीन मूल संदर्भ हैं — चौथे संशोधन की तलाशी, पाँचवें संशोधन का लैंगिक भेदभाव (Davis v. Passman) और आठवें संशोधन की चिकित्सीय उपेक्षा (Carlson v. Green); Ziglar v. Abbasi, 582 U.S. 120 (2017) ने इनके बाहर की हर स्थिति को «नया संदर्भ» माना और कांग्रेस के लिए अधिक उपयुक्त विशेष कारकों की जाँच माँगी, और Hernandez v. Mesa, 589 U.S. 93 (2020) ने भी विस्तार से इनकार किया। परिसीमा उधार लेने का आधार-निर्णय Wilson v. Garcia, 471 U.S. 261 (1985) है और California की दो-वर्षीय अवधि का आधार Cal. Code Civ. Proc. § 335.1 है। राज्य के भीतर समानांतर मार्ग Cal. Civ. Code § 52.1 (Bane Act) है: धमकी, डराने या बाध्यता से संवैधानिक अधिकारों के प्रयोग में हस्तक्षेप पर दीवानी वाद चल सकता है और अटॉर्नी जनरल भी हस्तक्षेप कर सकती है। उत्तर की सुरक्षित संरचना है: प्रतिवादी की पहचान, फिर मार्ग का चुनाव, फिर उन्मुक्ति, और अंत में मूल अधिकार।
 
 *व्यक्तिगत अध्ययन नोट; कानूनी सलाह नहीं।*
+
+
+## 补译增量（2026-12-16 01:55轮）
+
+### 中文主文
+
+本篇正文为单节六语对照，本轮补译增量聚焦市政责任一格：Monell v. Department of Social Services, 436 U.S. 658 (1978) 推翻 Monroe v. Pape, 365 U.S. 167 (1961) 关于「市不是人」的部分，确认市、县是第 1983 条的「人」；但市政责任不适用雇主替代责任，只有正式政策、最终决策者的决定、或广泛到具有法律效力的习惯构成侵权的原因时才担责。答题顺序：先成立个人官员责任，再单独论证政策或习惯要件，两层不混写。
+
+### English
+
+Increment focus — municipal liability: Monell v. Department of Social Services, 436 U.S. 658 (1978), overruled the part of Monroe v. Pape, 365 U.S. 167 (1961), holding that a city is not a "person," and confirmed that municipalities and counties are persons under § 1983. But there is no respondeat superior: liability attaches only when an official policy, a final policymaker's decision, or a custom so widespread as to have the force of law causes the violation. Exam order: establish the individual officer's liability first, then argue the policy-or-custom element separately.
+
+### Español（初译待校）
+
+Foco del incremento — responsabilidad municipal: Monell v. Department of Social Services, 436 U.S. 658 (1978), revocó la parte de Monroe v. Pape, 365 U.S. 167 (1961), que negaba que la ciudad fuera «persona», y confirmó que municipios y condados son personas según el § 1983. Pero no hay responsabilidad vicaria del empleador: solo responde el municipio cuando una política oficial, la decisión de un decisor final o una costumbre tan extendida que tenga fuerza de ley causa la violación. Orden de examen: primero la responsabilidad del funcionario individual, luego el elemento de política o costumbre por separado.
+
+### 한국어（초역, 교정 대기）
+
+증량 초점 — 지방자치단체 책임: Monell v. Department of Social Services, 436 U.S. 658 (1978)는 시가 「사람」이 아니라는 Monroe v. Pape, 365 U.S. 167 (1961)의 부분을 뒤집어 시와 카운티가 제1983조의 「사람」임을 확인했다. 그러나 사용자 대체책임은 적용되지 않으며, 공식 정책, 최종 결정권자의 결정, 또는 법적 효력을 가질 만큼 널리 퍼진 관행이 침해의 원인이 될 때만 책임이 성립한다. 답안 순서: 개인 공무원의 책임을 먼저 세우고, 정책·관행 요건은 별도로 논증한다.
+
+### Tiếng Việt（初译待校）
+
+Trọng tâm phần bổ sung — trách nhiệm của chính quyền địa phương: Monell v. Department of Social Services, 436 U.S. 658 (1978), đã lật lại phần của Monroe v. Pape, 365 U.S. 167 (1961), cho rằng thành phố không phải «con người», và xác nhận các thành phố và quận là «person» theo § 1983. Nhưng không áp dụng trách nhiệm thay thế của người sử dụng lao động: trách nhiệm chỉ phát sinh khi một chính sách chính thức, quyết định của người ra quyết định cuối cùng, hoặc một tập quán lan rộng đến mức có hiệu lực pháp luật gây ra vi phạm. Thứ tự làm bài: xác lập trách nhiệm của cá nhân viên chức trước, rồi luận chứng riêng yếu tố chính sách hoặc tập quán.
+
+### हिन्दी（初译待校）
+
+वृद्धि का केंद्र — नगरपालिका दायित्व: Monell v. Department of Social Services, 436 U.S. 658 (1978) ने Monroe v. Pape, 365 U.S. 167 (1961) के उस भाग को पलटा जिसमें शहर को «व्यक्ति» नहीं माना गया था, और पुष्टि की कि नगरपालिकाएँ और काउंटी § 1983 के तहत व्यक्ति हैं। परंतु नियोक्ता का प्रतिस्थापित दायित्व (respondeat superior) लागू नहीं होता: दायित्व तभी बनता है जब कोई आधिकारिक नीति, अंतिम नीति-निर्माता का निर्णय, या इतना व्यापक प्रचलन कि उसे कानून का बल प्राप्त हो, उल्लंघन का कारण बने। परीक्षा-क्रम: पहले व्यक्तिगत अधिकारी का दायित्व सिद्ध करें, फिर नीति या प्रचलन तत्व अलग से तर्क दें।
