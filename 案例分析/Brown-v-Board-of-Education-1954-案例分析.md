@@ -267,3 +267,29 @@ Chi tiết bổ sung như sau. Thứ nhất, về ranh giới của phán quyế
 
 ### हिन्दी (प्रारंभिक अनुवाद · 初译待校)
 पूरक विवरण इस प्रकार है। पहला, निर्णय की सीमा के बारे में: न्यायालय ने Plessy को केवल सार्वजनिक शिक्षा के क्षेत्र में नकारा, सभी क्षेत्रों में एक साथ समाप्त नहीं किया, और पृथक्करण समाप्त करने की कोई ठोस समय-सारणी भी नहीं दी; प्रवर्तन Brown II, 349 U.S. 294 (1955) पर छोड़ दिया गया, और 「पूरी विचारशील गति के साथ」(with all deliberate speed) वाक्य की अस्पष्टता बाद में देरी की गुंजाइश बन गई। दूसरा, उसी दिन निर्णीत Bolling v. Sharpe, 347 U.S. 497 (1954) ने वाशिंगटन, D.C. को निपटाया: पाँचवें संशोधन में समान संरक्षण खंड नहीं है, लेकिन उचित प्रक्रिया में निहित स्वतंत्रता की अवधारणा संघीय सरकार को नस्ल-पृथक सार्वजनिक विद्यालय बनाए रखने की अनुमति नहीं देती। तीसरा, Warren के तर्क की प्रसिद्ध पाद-टिप्पणी 11: न्यायालय ने यह देखते हुए कि पृथक्करण बच्चों के मन में हीनता की भावना पैदा करता है, सीखने की प्रेरणा को प्रभावित करता है और वह प्रभाव अक्सर अपरिवर्तनीय होता है, मनोविज्ञान जैसे सामाजिक विज्ञान शोधों का हवाला दिया; यही हवाला बाद में इस आलोचना का निशाना बना कि संवैधानिक निर्णय सामाजिक विज्ञान पर नहीं टिकना चाहिए, जबकि समर्थकों ने कहा कि न्यायालय ने पृथक्करण का वास्तविक प्रभाव देखा, अमूर्त सूत्र नहीं। चौथा, बाद के प्रवर्तन निर्णयों की संख्याएँ: Cooper v. Aaron, 358 U.S. 1 (1958) ने स्पष्ट किया कि राज्य अधिकारी प्रतिरोध के आधार पर Brown का पालन करने से इनकार नहीं कर सकते; Green v. County School Board, 391 U.S. 430 (1968) ने केवल नाममात्र चुनाव खोलने के बजाय दोहरी व्यवस्था को वास्तव में समाप्त करने की माँग की; Swann v. Charlotte-Mecklenburg Board of Education, 402 U.S. 1 (1971) ने बस परिवहन जैसे प्रवर्तन साधनों को मान्यता दी; Milliken v. Bradley, 418 U.S. 717 (1974) ने सीमा खींची कि अंतर-ज़िला उपचार के लिए पहले अंतर-ज़िला असंवैधानिक आचरण सिद्ध करना होगा। पाँचवाँ, साधारण व्यक्ति के लिए क्रम: आज सार्वजनिक विद्यालय प्रवेश और सार्वजनिक सेवाओं में नस्ल को स्पष्ट वर्गीकरण बनाने वाले नियम लगभग हमेशा समान संरक्षण खंड के तहत कठोर जाँच का सामना करते हैं, इसलिए संरक्षित विशेषता के आधार पर भेदभाव जैसा व्यवहार दिखे तो लिखित सूचनाएँ, नीति-पाठ और समय-रेखा सहेजें, पहले ज़िले को लिखित शिकायत करें, फिर राज्य शिक्षा एजेंसी, संघीय शिक्षा विभाग के नागरिक अधिकार कार्यालय (Office for Civil Rights) या वकील पर विचार करें। (प्रारंभिक अनुवाद·待校)
+
+## 补译增量（2026-12-16 05:55轮）
+
+### 中文
+
+核心摘要：Brown v. Board of Education of Topeka, 347 U.S. 483 (1954)，1954 年 5 月 17 日由 Warren 首席法官执笔、全体一致宣判。法院认定公立教育中按种族隔离的学校「本质上不平等」（inherently unequal），违反第十四修正案平等保护条款，Plessy v. Ferguson (1896) 的「隔离但平等」在公立教育领域不再成立；执行方案留待 Brown II, 349 U.S. 294 (1955) 以「以一切慎重的速度」（with all deliberate speed）推进。
+
+### English
+
+Core summary: Brown v. Board of Education of Topeka, 347 U.S. 483 (1954), decided unanimously on May 17, 1954, in an opinion by Chief Justice Warren. The Court held that racially segregated public schools are "inherently unequal" and violate the Equal Protection Clause of the Fourteenth Amendment, so the "separate but equal" doctrine of Plessy v. Ferguson (1896) no longer holds in public education; implementation was left to Brown II, 349 U.S. 294 (1955), under the formula "with all deliberate speed."
+
+### Español（初译待校）
+
+Resumen central: Brown v. Board of Education of Topeka, 347 U.S. 483 (1954), decidido por unanimidad el 17 de mayo de 1954, con opinión del presidente Warren. El Tribunal declaró que las escuelas públicas segregadas por raza son «inherentemente desiguales» y violan la Cláusula de Igual Protección de la Decimocuarta Enmienda, de modo que la doctrina de «separados pero iguales» de Plessy v. Ferguson (1896) dejó de regir en la educación pública; la ejecución quedó para Brown II, 349 U.S. 294 (1955), bajo la fórmula «con toda la celeridad deliberada» (with all deliberate speed). (初译待校)
+
+### 한국어（初译待校）
+
+핵심 요약: Brown v. Board of Education of Topeka, 347 U.S. 483 (1954)은 1954년 5월 17일 Warren 대법원장이 집필해 만장일치로 선고됐습니다. 법원은 인종으로 분리된 공립학교가 '본질적으로 불평등(inherently unequal)'하여 수정헌법 제14조의 평등보호조항에 위반된다고 판단했고, Plessy v. Ferguson (1896)의 '분리하되 평등' 법리는 공교육 영역에서 더 이상 성립하지 않게 됐습니다. 집행 방안은 Brown II, 349 U.S. 294 (1955)로 넘겨져 '모든 신중한 속도로(with all deliberate speed)' 추진하도록 했습니다. (초역, 교정 대기)
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: Brown v. Board of Education of Topeka, 347 U.S. 483 (1954), được quyết định nhất trí ngày 17 tháng 5 năm 1954, do Chánh án Warren viết ý kiến. Tòa tuyên bố trường công lập phân tách theo chủng tộc là «vốn dĩ bất bình đẳng» (inherently unequal) và vi phạm Điều khoản Bảo vệ Bình đẳng của Tu chính án thứ Mười bốn, nên học thuyết «tách biệt nhưng bình đẳng» của Plessy v. Ferguson (1896) không còn đứng vững trong giáo dục công lập; việc thi hành được để lại cho Brown II, 349 U.S. 294 (1955), theo công thức «với mọi tốc độ thận trọng» (with all deliberate speed). (bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी（初译待校）
+
+मूल सारांश: Brown v. Board of Education of Topeka, 347 U.S. 483 (1954) का निर्णय 17 मई 1954 को मुख्य न्यायाधीश Warren के मत के साथ सर्वसम्मति से हुआ। न्यायालय ने कहा कि नस्ल के आधार पर पृथक सार्वजनिक विद्यालय «स्वभावतः असमान» (inherently unequal) हैं और चौदहवें संशोधन के समान संरक्षण खंड का उल्लंघन करते हैं, इसलिए Plessy v. Ferguson (1896) का «पृथक किंतु समान» सिद्धांत सार्वजनिक शिक्षा में नहीं टिकता; कार्यान्वयन Brown II, 349 U.S. 294 (1955) पर छोड़ा गया, «पूरी विचारशील गति के साथ» (with all deliberate speed) सूत्र के तहत। (प्रारंभिक अनुवाद, समीक्षा प्रतीक्षित)
