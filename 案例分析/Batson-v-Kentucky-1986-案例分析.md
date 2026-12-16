@@ -210,3 +210,14 @@ Batson v. Kentucky, 476 U.S. 79 (1986), do Powell viết: bị cáo hình sự c
 Batson v. Kentucky, 476 U.S. 79 (1986), Powell द्वारा: आपराधिक अभियुक्त चौदहवें संशोधन के समान संरक्षण खंड के तहत अभियोजन द्वारा नस्ल के आधार पर जूरी सदस्यों को बिना कारण वाली चुनौती (peremptory challenge) से हटाने को चुनौती दे सकता है। पहले अभियुक्त को प्रथमदृष्ट्या (prima facie) दिखाना होगा — वह पहचान योग्य नस्लीय समूह का सदस्य है, अभियोजन ने उस समूह के सदस्यों को हटाया है, और तथ्यों से नस्लीय बहिष्कार का अनुमान उठता है; फिर भार अभियोजन पर जाता है, जिसे नस्ल-तटस्थ स्पष्टीकरण देना होगा (Purkett के बाद केवल सतही तटस्थता पर्याप्त है), और अंत में न्यायालय तय करता है कि जानबूझकर भेदभाव हुआ या नहीं। बाद में J.E.B. ने इसे लिंग तक बढ़ाया।
 
 声明：个人学习笔记，不构成法律建议。
+
+---
+
+## 补译增量（2026-12-16 03:55轮）
+
+- 中文核心摘要：Batson v. Kentucky, 476 U.S. 79 (1986)，Powell 执笔：检方以无因回避剔除全部四名黑人候选陪审员，最高法院推翻 Swain v. Alabama, 380 U.S. 202 (1965) 的跨案系统性证明负担，确立 Batson 三步——被告表面证据、检方提出与种族无关的理由、法院判断是否存在故意歧视，平等保护直接约束无因回避的行使。
+- English core summary: Batson v. Kentucky, 476 U.S. 79 (1986) (Powell, J.): after the prosecution used peremptory challenges to strike all four Black venire members, the Court replaced Swain's across-cases systemic-proof burden with the three-step Batson framework—prima facie showing, a race-neutral explanation from the prosecutor, and the trial court's finding on purposeful discrimination—holding the Equal Protection Clause directly limits peremptory strikes.
+- Español（初译待校）: Batson v. Kentucky, 476 U.S. 79 (1986): la fiscalía excluyó con recusaciones perentorias a los cuatro candidatos negros; la Corte sustituyó la carga sistémica de Swain por los tres pasos de Batson (prueba prima facie, explicación neutral del fiscal y decisión judicial sobre discriminación intencional).
+- 한국어（初译待校）: Batson v. Kentucky, 476 U.S. 79 (1986): 검사가 전원 흑인 배심 후보 4명을 전단적 기피로 제외한 사건에서, 대법원은 Swain의 사건横断적 체계성 입증 부담을 폐기하고 Batson 3단계(표면 입증, 검사의 인종중립적 설명, 의도적 차별에 대한 법원의 판단)를 확립했습니다.
+- Tiếng Việt（初译待校）: Batson v. Kentucky, 476 U.S. 79 (1986): công tố dùng quyền loại trừ không cần lý do để loại cả bốn ứng viên bồi thẩm người da đen; Tòa thay gánh nặng chứng minh hệ thống xuyên vụ của Swain bằng ba bước Batson — chứng cứ bề mặt, giải thích trung lập về chủng tộc của công tố, và phán quyết của tòa về phân biệt cố ý.
+- हिन्दी（初译待校）: Batson v. Kentucky, 476 U.S. 79 (1986): अभियोजन ने चारों अश्वेत juror उम्मीदवारों को peremptory challenge से हटाया; न्यायालय ने Swain के पार-मामला प्रणालीगत प्रमाण-भार को हटाकर Batson के तीन चरण स्थापित किए — prima facie प्रदर्शन, अभियोजक की जाति-तटस्थ व्याख्या, और उद्देश्यपूर्ण भेदभाव पर न्यायालय का निष्कर्ष।
