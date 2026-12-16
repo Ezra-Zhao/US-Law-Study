@@ -121,3 +121,31 @@ Tuyên bố: ghi chú học tập cá nhân, không phải tư vấn pháp lý. 
 AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011): सर्वोच्च न्यायालय ने 5–4 से माना कि संघीय मध्यस्थता अधिनियम (FAA) की धारा 2 कैलिफ़ोर्निया के Discover Bank अनुचितता नियम पर भारी पड़ती है, जिसके तहत उपभोक्ता मध्यस्थता समझौतों में सामूहिक-वाद छूट सामान्यतः अप्रवर्तनीय थी। न्यायमूर्ति Scalia के बहुमत मत का निष्कर्ष था कि सामूहिक-वाद छूट वाला मध्यस्थता समझौता प्रवर्तनीय है, और कोई राज्य प्रवर्तन को सामूहिक प्रक्रियाओं की उपलब्धता पर निर्भर नहीं कर सकता। (初译待校)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं, कानूनी सलाह नहीं। (初译待校)
+
+---
+
+## 补译增量（2026-12-16 04:55轮）
+
+### 中文
+
+核心摘要：AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011)，5 比 4，Scalia 执笔。《联邦仲裁法》第 2 条优先适用加州 Discover Bank 规则——该州规则把消费仲裁中的集体仲裁弃权条款一概认定为显失公平而不可执行，法院认为这种「以州合同法之名行阻碍仲裁之实」的做法与 FAA 目的冲突。答题落点：州法若使仲裁协议比其他合同更难执行，即被 FAA 优先适用；救济只剩向国会修法一途（其后 CFPB 仲裁规则与国会推翻即是续篇）。
+
+### English
+
+Core summary: AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011), 5–4, Scalia writing. Section 2 of the Federal Arbitration Act preempts California's Discover Bank rule, which treated class-arbitration waivers in consumer arbitration clauses as categorically unconscionable; a state rule that stands as an obstacle to the FAA's purposes cannot survive merely by wearing contract-law dress. Exam point: state law that makes arbitration agreements harder to enforce than other contracts is preempted; the remaining remedy is congressional amendment.
+
+### Español（初译待校）
+
+Resumen central: AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011), 5–4, opinión de Scalia. El § 2 de la FAA desplaza la regla Discover Bank de California, que declaraba categóricamente inejecutables las renuncias a arbitraje colectivo en cláusulas de consumo. Punto de examen: toda norma estatal que dificulte ejecutar acuerdos de arbitraje más que otros contratos queda desplazada por la FAA.
+
+### 한국어（初译待校）
+
+핵심 요약: AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011), 5대4, Scalia 작성. 연방중재법 제2조는 소비자 중재의 집단중재 포기 조항을 일률적으로 현저히 불공정하다고 본 캘리포니아 Discover Bank 규칙을 배제합니다. 요점: 중재 합의를 다른 계약보다 집행하기 어렵게 만드는 주법은 FAA에 의해 배제됩니다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011), tỉ lệ 5–4, Scalia chấp bút. Điều 2 của FAA chiếm ưu thế trước quy tắc Discover Bank của California vốn coi điều khoản từ bỏ trọng tài tập thể trong hợp đồng tiêu dùng là vô hiệu theo diện. Điểm thi: luật bang khiến thỏa thuận trọng tài khó thi hành hơn các hợp đồng khác sẽ bị FAA chiếm ưu thế.
+
+### हिन्दी（初译待校）
+
+मुख्य सारांश: AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011), 5–4, Scalia द्वारा। FAA § 2 कैलिफ़ोर्निया के Discover Bank नियम को विस्थापित करता है, जो उपभोक्ता मध्यस्थता में सामूहिक-मध्यस्थता छूट को श्रेणीबद्ध रूप से अनुचित मानता था। परीक्षा बिंदु: जो राज्य कानून मध्यस्थता समझौतों को अन्य अनुबंधों से कठिन बनाता है, वह FAA से विस्थापित होता है।
