@@ -65,3 +65,32 @@ Tuyên bố: ghi chú học tập cá nhân, không phải tư vấn pháp lý. 
 तीसरी परत खुली बैठक की परत है: रिकॉर्ड-पारदर्शिता केवल बाद के निरीक्षण पर नहीं, बैठकों के स्वयं सदस्यों के लिए खुली होने पर भी टिकी है। कैलिफ़ोर्निया HOA को अपना अलग खुली बैठक अधिनियम देता है (सिविल कोड §§ 4900–4955): बोर्ड बैठकें सिद्धांततः सदस्यों के लिए खुली होती हैं और कार्यसूची की पूर्व सूचना देनी होती है; § 4950 माँग करता है कि कार्यवृत्त बैठक के 30 दिनों के भीतर सदस्यों के प्राप्त करने हेतु उपलब्ध हों; और § 4935 कार्यकारी सत्र (executive session) को एक छोटी सूची तक सीमित करता है — मुक़दमेबाज़ी, अनुबंध-वार्ता, कार्मिक मामले, सदस्य-अनुशासन व व्यक्तिगत गोपनीयता — उस सूची से बाहर के विषय बंद दरवाज़ों के पीछे नहीं लिए जा सकते। चौथा निर्देशांक संघीय अनुपस्थिति है: कोई सामान्य संघीय HOA रिकॉर्ड कानून नहीं है, और संघीय कानून HOA को केवल किनारों पर छूता है — निष्पक्ष आवास (भेदभाव व उचित सुविधा), तीसरे पक्ष द्वारा ऋण-वसूली, दिवाला स्वचालित स्थगन — इसलिए रिकॉर्ड देखे जा सकते हैं या नहीं, और कितनी जल्दी, इसका उत्तर लगभग पूरी तरह राज्य-कानून व एसोसिएशन के शासी दस्तावेज़ों में है। चार-चरणीय पठन क्रम इस प्रकार बनता है: पहला, समुदाय-प्रकार व राज्य पहचानकर उस राज्य का साझा-हित परिसर कानून तय करें; दूसरा, उस विशेष कानून में रिकॉर्ड-परिभाषा, निरीक्षण-अधिकार व समय-सीमाएँ खोजें (कैलिफ़ोर्निया में §§ 5200, 5205 व 5210); तीसरा, निगम-बही परत व खुली बैठक परत (निगम संहिता § 8320 आगे व सिविल कोड § 4900 आगे) ऊपर रखकर कवरेज व कार्यवृत्त-नियम जाँचें; चौथा, अंत में ही संघीय किनारा-नियमों व शासी दस्तावेज़ों को देखें, जो प्रक्रिया को केवल उतना ही कड़ा या विस्तृत कर सकते हैं जितना राज्य के अनिवार्य कानून से टकराव न हो। (初译待校)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं, कानूनी सलाह नहीं। (初译待校)
+
+
+## 补译增量（2026-12-16 10:55轮）
+
+> 本节为存量补译：以六语核心摘要补齐本文要点，后四语标「初译待校」，原文未改。
+
+### 中文
+
+本文要点：HOA 记录查阅权没有联邦统一法，靠州共同利益社区法与非营利公司账簿规则两层拼图；加州坐标是 Davis-Stirling 法《民法典》第 5205 条的会员查阅权与第 5210 条的提供期限，会议纪要另有第 4950 条口径。查账先按州法定期限书面提出、留送达凭证，被拒再走内部争议与小额或法院路径。
+
+### English
+
+Key points: there is no single federal law on HOA records access; the map is built from state common-interest-development statutes plus nonprofit corporate books-and-records rules. The California coordinates are the Davis-Stirling Act — Civil Code § 5205 (member inspection rights) and § 5210 (production deadlines), with minutes governed separately by § 4950. Request in writing within the statutory frame, keep proof of delivery, and escalate through internal dispute resolution and court only if refused.
+
+### Español（初译待校）
+
+Puntos clave: no existe una ley federal única sobre el acceso a los registros de una HOA; el mapa se construye con los estatutos estatales de comunidades de interés común y las reglas de libros corporativos sin fines de lucro. Las coordenadas de California son la ley Davis-Stirling: § 5205 del Código Civil (derecho de inspección del miembro) y § 5210 (plazos de entrega), con las actas regidas por el § 4950. Pida por escrito dentro del marco legal, conserve prueba de entrega y escale solo si se lo deniegan.
+
+### 한국어（初译待校）
+
+요점: HOA 기록 열람권에는 연방 통일법이 없고, 주 공동이익 개발 법령과 비영리 법인 장부 규칙 두 층으로 이뤄집니다. 캘리포니아 좌표는 Davis-Stirling법으로 민법 제5205조(회원 열람권)와 제5210조(제공 기한)이며, 회의록은 제4950조가 따로 다룹니다. 법정 틀 안에서 서면으로 요청하고 송달 증빙을 남기며, 거부될 때만 내부 분쟁과 법원 경로로 올리십시오.
+
+### Tiếng Việt（初译待校）
+
+Điểm chính: không có luật liên bang thống nhất về quyền xem hồ sơ HOA; bản đồ được ghép từ luật bang về khu dân cư lợi ích chung và quy tắc sổ sách của tổ chức phi lợi nhuận. Tọa độ California là Đạo luật Davis-Stirling — § 5205 Bộ luật Dân sự (quyền kiểm tra của thành viên) và § 5210 (thời hạn cung cấp), biên bản họp do § 4950 quy định riêng. Hãy yêu cầu bằng văn bản trong khung luật định, giữ bằng chứng đã gửi, và chỉ leo thang qua giải quyết tranh chấp nội bộ và tòa án khi bị từ chối.
+
+### हिन्दी（初译待校）
+
+मुख्य बिंदु: HOA रिकॉर्ड देखने के अधिकार पर कोई एकल संघीय कानून नहीं है; नक्शा राज्य common-interest-development क़ानूनों और ग़ैर-लाभकारी निगम बही-खाता नियमों से बनता है। कैलिफ़ोर्निया निर्देशांक Davis-Stirling Act हैं — सिविल कोड § 5205 (सदस्य निरीक्षण अधिकार) और § 5210 (प्रस्तुति समय-सीमा), जबकि कार्यवृत्त अलग से § 4950 से शासित है। वैधानिक ढाँचे में लिखित अनुरोध करें, सुपुर्दगी का प्रमाण रखें, और इनकार होने पर ही आंतरिक विवाद समाधान और न्यायालय का मार्ग लें।
