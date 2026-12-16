@@ -93,3 +93,27 @@ Heart of Atlanta Motel, Inc. v. United States, 379 U.S. 241 (1964), 14 दिस
 *Bài viết này là ghi chú học tập cá nhân, không phải tư vấn pháp lý. (Bản dịch sơ bộ, chờ hiệu đính)*
 
 *यह लेख एक व्यक्तिगत अध्ययन नोट है और कानूनी सलाह नहीं है। (प्रारंभिक अनुवाद, समीक्षा लंबित)*
+
+---
+
+## 补译增量（2026-12-15 21:55轮）
+
+### 中文核心摘要
+Heart of Atlanta Motel, Inc. v. United States, 379 U.S. 241 (1964)，1964 年 12 月 14 日一致判决，Clark 执笔：《1964 年民权法》第二编第 201 条禁止影响商业的公共住宿场所种族歧视；这家紧邻 75 与 85 号州际公路、216 间客房、约四分之三客人来自外州的汽车旅馆拒接待黑人旅客，法院认定国会可依商业条款规制对州际商业有实质影响的本地活动、立法记录充分证明住宿歧视负担州际旅行，第二编合宪；同日姊妹案 Katzenbach v. McClung, 379 U.S. 294 (1964) 靠聚合效应维持对本地餐馆的适用，加州在联邦地板之上另有《民法典》第 51 条 Unruh 法更宽覆盖。
+
+### English
+Heart of Atlanta Motel, Inc. v. United States, 379 U.S. 241 (1964), decided December 14, 1964, unanimously, with Justice Clark writing: section 201 of Title II of the Civil Rights Act of 1964 bars racial discrimination in places of public accommodation whose operations affect commerce. The motel — 216 rooms beside Interstates 75 and 85, drawing about three-quarters of its guests from out of state — refused Black guests, and the Court held that Congress may use the Commerce Clause to reach local activity having a substantial effect on interstate commerce, with a legislative record amply showing that lodging discrimination burdened interstate travel; Title II is constitutional. The same-day companion, Katzenbach v. McClung, 379 U.S. 294 (1964), upheld Title II against a local restaurant on aggregation reasoning, and California builds above the federal floor with the broader Unruh Act, Civil Code § 51.
+
+### Español (初译待校)
+Heart of Atlanta Motel, Inc. v. United States, 379 U.S. 241 (1964), decidido el 14 de diciembre de 1964, por unanimidad, con opinión de Clark: la sección 201 del Título II de la Ley de Derechos Civiles de 1964 prohíbe la discriminación racial en los lugares de alojamiento público cuyas operaciones afecten el comercio. El motel — 216 habitaciones junto a las interestatales 75 y 85, con cerca de tres cuartas partes de huéspedes de fuera del estado — rechazaba a los huéspedes negros, y la Corte sostuvo que el Congreso puede usar la Cláusula de Comercio para alcanzar la actividad local con efecto sustancial sobre el comercio interestatal, con un expediente legislativo que mostraba ampliamente que la discriminación en el alojamiento gravaba los viajes interestatales; el Título II es constitucional. El caso hermano del mismo día, Katzenbach v. McClung, 379 U.S. 294 (1964), mantuvo el Título II frente a un restaurante local con razonamiento de agregación, y California construye sobre el piso federal con la más amplia Ley Unruh, Código Civil § 51.
+
+### 한국어 (초역, 원어민 감수 대기)
+Heart of Atlanta Motel, Inc. v. United States, 379 U.S. 241 (1964), 1964년 12월 14일 만장일치 판결, Clark 대법관 집필. 《1964년 민권법》 제2편 제201조는 상거래에 영향을 미치는 공공 숙박 시설의 인종차별을 금지한다. 주간고속도로 75번과 85번 옆에 자리한 216개 객실의 이 모텔은 손님의 약 4분의 3이 타주 출신인데도 흑인 손님을 거부했고, 법원은 의회가 상거래 조항으로 주간 상거래에 실질적 영향을 미치는 지역 활동을 규율할 수 있으며, 입법 기록이 숙박 차별이 주간 여행을 부담한다는 점을 충분히 보여 준다고 하여 제2편은 합헌이라고 판시했다. 같은 날의 자매 사건 Katzenbach v. McClung, 379 U.S. 294 (1964)는 지역 식당에 대한 적용을 합산 효과 논리로 유지했고, 캘리포니아는 연방의 바닥 위에 《민법전》 제51조 Unruh법으로 더 넓게 덮는다.
+
+### Tiếng Việt (初译待校)
+Heart of Atlanta Motel, Inc. v. United States, 379 U.S. 241 (1964), phán quyết ngày 14 tháng 12 năm 1964, nhất trí toàn thể, Thẩm phán Clark chấp bút: Mục 201 của Tiêu đề II của Đạo luật Dân quyền 1964 cấm phân biệt chủng tộc tại các cơ sở lưu trú công cộng mà hoạt động của chúng ảnh hưởng tới thương mại. Nhà nghỉ này — 216 phòng bên cạnh Xa lộ Liên bang 75 và 85, khoảng ba phần tư khách đến từ ngoài bang — từ chối khách Da đen, và Tòa phán rằng Quốc hội có thể dùng Điều khoản Thương mại để chạm tới hoạt động địa phương có tác động đáng kể lên thương mại liên bang, với hồ sơ lập pháp cho thấy đầy đủ rằng phân biệt trong lưu trú gây gánh nặng cho việc đi lại liên bang; Tiêu đề II hợp hiến. Vụ chị em cùng ngày, Katzenbach v. McClung, 379 U.S. 294 (1964), giữ nguyên Tiêu đề II đối với một nhà hàng địa phương bằng lập luận tổng gộp, và California xây thêm trên sàn liên bang bằng Đạo luật Unruh rộng hơn, Bộ luật Dân sự § 51.
+
+### हिन्दी (初译待校)
+Heart of Atlanta Motel, Inc. v. United States, 379 U.S. 241 (1964), 14 दिसंबर 1964 को सर्वसम्मति से निर्णीत, न्यायमूर्ति Clark द्वारा लिखित: Civil Rights Act of 1964 के Title II की धारा 201 उन सार्वजनिक आवास-स्थलों में नस्लीय भेदभाव रोकती है जिनके संचालन वाणिज्य को प्रभावित करते हैं। यह मोटल — Interstate 75 और 85 के पास 216 कमरे, लगभग तीन-चौथाई अतिथि राज्य से बाहर के — अश्वेत अतिथियों को ठुकराता था, और न्यायालय ने माना कि कांग्रेस वाणिज्य खंड से उस स्थानीय गतिविधि तक पहुँच सकती है जिसका अंतर्राज्यीय वाणिज्य पर पर्याप्त प्रभाव हो, और विधायी अभिलेख पर्याप्त रूप से दिखाता था कि आवास-भेदभाव अंतर्राज्यीय यात्रा पर बोझ डालता है; Title II संवैधानिक है। उसी दिन का सह-प्रकरण Katzenbach v. McClung, 379 U.S. 294 (1964) ने समुच्चय-तर्क से एक स्थानीय रेस्तराँ पर Title II को बनाए रखा, और California संघीय फ़र्श के ऊपर Civil Code § 51 के व्यापक Unruh Act से निर्माण करता है।
+
+*声明：个人学习笔记，不构成法律建议。*

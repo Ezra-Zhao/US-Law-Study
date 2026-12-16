@@ -183,3 +183,27 @@ Cuối cùng ghim chặt phân công với hai vụ kề bên. Griswold v. Conne
 本文为个人学习笔记，不构成法律建议。This is a personal study note, not legal advice. Esta es una nota de estudio personal, no asesoría legal. 개인 학습 노트이며 법률 자문이 아닙니다. Đây là ghi chép học tập cá nhân, không phải tư vấn pháp lý. यह व्यक्तिगत अध्ययन नोट है, कानूनी सलाह नहीं।
 
 *Español、한국어、Tiếng Việt、हिन्दी 为初译待校。*
+
+---
+
+## 补译增量（2026-12-15 21:55轮）
+
+### 中文核心摘要
+Eisenstadt v. Baird, 405 U.S. 438 (1972)，1972 年 3 月 22 日判决，6 比 1，Brennan 执笔：马萨诸塞《一般法》第 272 章第 21 条把向未婚者分发避孕用品定为重罪、第 21A 条只许医师向已婚者开方与药剂师凭方配给；法院以理性基础审查认定两个官方目的——吓阻婚前性行为与保护健康——都与已婚／未婚分类对不上（通奸本身只是轻罪而分发是最高五年重罪、防病目的却可向任何人分发），分类缺乏合理根据，违反第十四修正案平等保护；判决支柱是平等保护而非隐私权，分发者得为领受者主张权利只是门票例外。
+
+### English
+Eisenstadt v. Baird, 405 U.S. 438 (1972), decided March 22, 1972, by 6–1 with Justice Brennan writing: Massachusetts General Laws ch. 272, § 21 made distributing contraceptives to the unmarried a felony, while § 21A allowed only physicians prescribing for, and pharmacists dispensing to, married persons. Under rational-basis review the Court found neither asserted purpose — deterring premarital sex and protecting health — fit the married/unmarried line (fornication itself was only a misdemeanor while distribution drew up to five years, and distribution to anyone was allowed to prevent disease), so the classification lacked a rational grounding and violated Fourteenth Amendment equal protection; the load-bearing doctrine is equal protection, not privacy, and the distributor's standing to assert recipients' rights is only the threshold exception.
+
+### Español (初译待校)
+Eisenstadt v. Baird, 405 U.S. 438 (1972), decidido el 22 de marzo de 1972, por 6 a 1, con opinión de Brennan: el capítulo 272, § 21 de las Leyes Generales de Massachusetts convertía en delito grave distribuir anticonceptivos a no casados, mientras el § 21A solo permitía a médicos recetar y a farmacéuticos dispensar a personas casadas. Bajo el examen de base racional, la Corte halló que ninguno de los dos fines alegados — disuadir el sexo prematrimonial y proteger la salud — encajaba con la línea casados/no casados (la fornicación misma era solo delito menor mientras distribuir acarreaba hasta cinco años, y distribuir a cualquiera estaba permitido para prevenir enfermedades), de modo que la clasificación carecía de fundamento racional y violaba la igual protección de la Decimocuarta Enmienda; la doctrina que soporta el fallo es la igual protección, no la privacidad, y la legitimación del distribuidor para invocar los derechos de los destinatarios es solo la excepción de umbral.
+
+### 한국어 (초역, 원어민 감수 대기)
+Eisenstadt v. Baird, 405 U.S. 438 (1972), 1972년 3월 22일 판결, 6대 1, Brennan 대법관 집필. 매사추세츠 《일반법》 제272장 제21조는 미혼자에게 피임 도구를 나눠 주는 행위를 중죄로 삼았고, 제21A조는 의사가 기혼자에게 처방하고 약사가 그 처방으로 기혼자에게 건네는 경우만 허용했다. 법원은 합리성 심사로 두 가지 공식 목적 — 혼전 성관계 억제와 건강 보호 — 모두 기혼/미혼 분류와 맞지 않는다고 보았고(간통류 행위 자체는 경죄인데 배포는 최고 5년의 중죄이며, 질병 예방 목적이면 누구에게나 배포가 허용되었다), 분류는 합리적 근거가 없어 수정헌법 제14조의 평등 보호를 위반한다고 판시했다. 판결의 기둥은 사생활권이 아니라 평등 보호이며, 배포자가 수령자의 권리를 주장할 수 있는 것은 어디까지나 입장권 단계의 예외이다.
+
+### Tiếng Việt (初译待校)
+Eisenstadt v. Baird, 405 U.S. 438 (1972), phán quyết ngày 22 tháng 3 năm 1972, tỉ lệ 6–1, Thẩm phán Brennan chấp bút: Chương 272, § 21 của Bộ luật Tổng quát Massachusetts biến việc phân phát phương tiện tránh thai cho người chưa kết hôn thành trọng tội, trong khi § 21A chỉ cho phép bác sĩ kê đơn cho người đã kết hôn và dược sĩ cấp phát cho người đã kết hôn theo đơn. Theo chuẩn căn cứ hợp lý, Tòa thấy cả hai mục đích được nêu — răn đe quan hệ trước hôn nhân và bảo vệ sức khỏe — đều không khớp với đường ranh đã kết hôn/chưa kết hôn (chính hành vi thông dâm chỉ là tội nhẹ trong khi phân phát bị phạt tới năm năm, và phân phát cho bất kỳ ai lại được phép để phòng bệnh), nên sự phân loại thiếu căn cứ hợp lý và vi phạm bảo vệ bình đẳng của Tu chính án Thứ mười bốn; học thuyết chịu lực là bảo vệ bình đẳng chứ không phải quyền riêng tư, và tư cách của người phân phát khi khẳng định quyền của người nhận chỉ là ngoại lệ ở ngưỡng cửa vào.
+
+### हिन्दी (初译待校)
+Eisenstadt v. Baird, 405 U.S. 438 (1972), 22 मार्च 1972 को निर्णीत, 6–1 से, न्यायमूर्ति Brennan द्वारा लिखित: Massachusetts General Laws ch. 272, § 21 अविवाहितों को गर्भनिरोधक देना गंभीर अपराध बनाता था, जबकि § 21A केवल चिकित्सकों को विवाहितों के लिए पर्चा लिखने और फार्मासिस्टों को उसी पर्चे पर विवाहितों को देने की अनुमति देता था। तर्कसंगत-आधार समीक्षा के तहत न्यायालय ने पाया कि दोनों कथित उद्देश्य — विवाह-पूर्व यौन संबंध को रोकना और स्वास्थ्य की रक्षा — विवाहित/अविवाहित रेखा से मेल नहीं खाते (स्वयं व्यभिचार केवल मामूली अपराध था जबकि वितरण पर पाँच वर्ष तक की सज़ा थी, और रोग-रोकथाम के लिए किसी को भी वितरण की अनुमति थी), अतः वर्गीकरण में तर्कसंगत आधार नहीं था और वह चौदहवें संशोधन के समान संरक्षण का उल्लंघन था; फ़ैसले का भारवाहक सिद्धांत समान संरक्षण है, गोपनीयता नहीं, और वितरक का प्राप्तकर्ताओं के अधिकारों का दावा करना केवल प्रवेश-द्वार की अपवाद-स्थिति है।
+
+*声明：个人学习笔记，不构成法律建议。*
