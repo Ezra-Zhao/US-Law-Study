@@ -59,3 +59,33 @@ Supreme Court ने § 1335 को संवैधानिक रखा: Artic
 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 
 Disclaimer: personal study notes only; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-16 13:55轮）
+
+> 说明：本篇正文印地语仅各节一句混排短译，本增量在不改原文的前提下补齐六语核心摘要速记层；韩、越、印三语为初译待校。
+
+### 中文核心摘要
+
+State Farm Fire & Casualty Co. v. Tashire, 386 U.S. 523 (1967)，美国联邦最高法院：俄勒冈巴士事故的多名索赔人争一份不足额的保险基金，保险人依 28 U.S.C. § 1335 提起法定汇存。两条规则记牢：第一，宪法第三条的多样性只要求最小多样性，§ 1335 合宪；完全多样性只是 § 1332 一般多样性条款经 Strawbridge v. Curtiss, 7 U.S. (3 Cranch) 267 (1806) 读出的制定法要求，不是宪法命令。第二，§ 2361 的禁令只保护法院保管中的基金本身，不冻结超出保单限额的争议——超额索赔仍可在其自然论坛推进。一句话：进门宽（500 美元＋最小多样性）、管事窄（禁令只及基金）。
+
+### English Core Summary
+
+State Farm Fire & Casualty Co. v. Tashire, 386 U.S. 523 (1967) (U.S. Supreme Court): multiple claimants from an Oregon bus crash competed for an inadequate insurance fund, and the insurer filed statutory interpleader under 28 U.S.C. § 1335. Two rules to keep: first, Article III diversity requires only minimal diversity, so § 1335 is constitutional; complete diversity is a statutory gloss on § 1332 read in through Strawbridge v. Curtiss, 7 U.S. (3 Cranch) 267 (1806), not a constitutional command. Second, a § 2361 injunction protects only the fund in the court's custody; it does not freeze disputes beyond the policy limits — excess claims may proceed in their natural forums. In one line: a wide door ($500 plus minimal diversity) and a narrow injunction (the fund only).
+
+### Español — Resumen esencial（初译待校）
+
+State Farm Fire & Casualty Co. v. Tashire, 386 U.S. 523 (1967) (Corte Suprema de EE. UU.): varios reclamantes de un accidente de autobús en Oregón competían por un fondo de seguro insuficiente, y la aseguradora interpuso interpleader legal bajo 28 U.S.C. § 1335. Dos reglas: primero, la diversidad del Artículo III solo exige diversidad mínima, de modo que el § 1335 es constitucional; la diversidad completa es una lectura legal del § 1332 procedente de Strawbridge v. Curtiss, 7 U.S. (3 Cranch) 267 (1806), no un mandato constitucional. Segundo, la inhibición del § 2361 protege solo el fondo en custodia del tribunal y no congela los litigios que excedan el límite de la póliza: las reclamaciones excedentes siguen en su foro natural. En una línea: puerta ancha (500 dólares más diversidad mínima) e inhibición estrecha (solo el fondo).（初译待校）
+
+### 한국어 — 핵심 요약（初译待校）
+
+State Farm Fire & Casualty Co. v. Tashire, 386 U.S. 523 (1967)(미국 연방대법원): 오리건 버스 사고의 여러 청구인이 부족한 보험 기금을 두고 다퉜고, 보험사는 28 U.S.C. § 1335에 따라 법정 공탁(interpleader)을 제기했습니다. 규칙은 둘입니다. 첫째, 헌법 제3조의 다양성은 최소 다양성만 요구하므로 §1335는 합헌입니다. 완전 다양성은 Strawbridge v. Curtiss, 7 U.S. (3 Cranch) 267 (1806)로 읽어 넣은 §1332의 법률상 요건일 뿐 헌법 명령이 아닙니다. 둘째, §2361의 금지명령은 법원이 보관 중인 기금 자체만 보호하고 보험 한도를 넘는 분쟁까지 얼리지 않습니다. 초과 청구는 자연 포럼에서 진행할 수 있습니다. 한 줄로: 문은 넓고(500달러＋최소 다양성), 관여는 좁습니다(기금뿐).（初译待校）
+
+### Tiếng Việt — Tóm tắt cốt lõi（初译待校）
+
+State Farm Fire & Casualty Co. v. Tashire, 386 U.S. 523 (1967) (Tòa Tối cao Hoa Kỳ): nhiều người khiếu nại từ vụ tai nạn xe buýt ở Oregon tranh nhau một quỹ bảo hiểm không đủ, và công ty bảo hiểm nộp interpleader luật định theo 28 U.S.C. § 1335. Hai quy tắc cần nhớ: một, đa dạng theo Điều III chỉ đòi đa dạng tối thiểu, nên § 1335 hợp hiến; đa dạng hoàn toàn chỉ là cách đọc luật định của § 1332 qua vụ Strawbridge v. Curtiss, 7 U.S. (3 Cranch) 267 (1806), không phải mệnh lệnh hiến pháp. Hai, lệnh cấm theo § 2361 chỉ bảo vệ chính quỹ đang do tòa giữ, không đóng băng tranh chấp vượt quá giới hạn hợp đồng — yêu cầu vượt mức vẫn tiến hành ở diễn đàn tự nhiên. Một câu: cửa vào rộng (500 đô la cộng đa dạng tối thiểu), lệnh cấm hẹp (chỉ quỹ).（初译待校）
+
+### हिन्दी — मुख्य सारांश（初译待校）
+
+State Farm Fire & Casualty Co. v. Tashire, 386 U.S. 523 (1967) (अमेरिकी सर्वोच्च न्यायालय): Oregon bus हादसे के कई दावेदार एक अपर्याप्त बीमा-कोष के लिए प्रतिस्पर्धा कर रहे थे, और बीमाकर्ता ने 28 U.S.C. § 1335 के तहत वैधानिक interpleader दाखिल किया। दो नियम याद रखें: पहला, Article III की विविधता केवल न्यूनतम विविधता (minimal diversity) माँगती है, इसलिए § 1335 संवैधानिक है; पूर्ण विविधता § 1332 की वह वैधानिक व्याख्या है जो Strawbridge v. Curtiss, 7 U.S. (3 Cranch) 267 (1806) से आई, संवैधानिक आदेश नहीं। दूसरा, § 2361 का निषेधाज्ञा-आदेश केवल न्यायालय की अभिरक्षा में रखे कोष की रक्षा करता है; पॉलिसी सीमा से परे के विवादों को नहीं रोकता — अतिरिक्त दावे अपने स्वाभाविक मंच (natural forum) में चल सकते हैं। एक पंक्ति में: द्वार चौड़ा (500 डॉलर + न्यूनतम विविधता), निषेधाज्ञा संकीर्ण (केवल कोष)।（初译待校）
+
+*声明：个人学习笔记，不构成法律建议。*
