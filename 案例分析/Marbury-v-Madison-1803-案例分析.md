@@ -306,3 +306,24 @@ Español resumen: Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803), Corte Suprem
 Tiếng Việt tóm tắt: Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803), Tòa án Tối cao Hoa Kỳ (Chánh án Marshall): Marbury có quyền đối với giấy ủy nhiệm của mình và về nguyên tắc có biện pháp khắc phục pháp lý, nhưng Điều 13 của Đạo luật Tư pháp 1789 đã mở rộng thẩm quyền sơ thẩm của Tòa một cách vi hiến, nên Tòa không thể ban hành mandamus — đồng thời xác lập quyền xem xét tư pháp: luật trái với Hiến pháp thì vô hiệu. (初译待校)
 
 हिन्दी सार: Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803), अमेरिकी सर्वोच्च न्यायालय (मुख्य न्यायाधीश Marshall): Marbury को अपने commission का अधिकार था और सिद्धांततः कानूनी उपचार मौजूद था, किंतु Judiciary Act 1789 की धारा 13 ने न्यायालय के मूल क्षेत्राधिकार का असंवैधानिक विस्तार किया, इसलिए न्यायालय mandamus जारी नहीं कर सका — साथ ही न्यायिक पुनरावलोकन स्थापित हुआ: संविधान के प्रतिकूल कानून शून्य है। (初译待校)
+
+
+## 补译增量（2026-12-16 06:55轮）
+
+### 中文
+核心摘要：Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803)，由首席大法官 Marshall 执笔、法院一致意见：本案确立了司法审查（judicial review）——法院有权宣布与宪法抵触的国会立法无效。1789 年《司法法》第 13 条中授权最高法院签发强制令（mandamus）的规定，因超出宪法赋予最高法院的初审管辖而被宣告违宪无效。结果是 Marbury 没有拿到他的委任状：法院确立了审查立法的权力，却在本案中没有为他签发强制令。
+
+### English
+Core summary: Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803), in a unanimous opinion by Chief Justice Marshall, established judicial review — the courts' power to hold an act of Congress unconstitutional. The provision of § 13 of the Judiciary Act of 1789 authorizing the Supreme Court to issue a writ of mandamus was struck down because it exceeded the original jurisdiction the Constitution grants the Court. Marbury therefore did not get his commission: the Court claimed the power to review legislation while declining to issue the mandamus in this case.
+
+### Español（初译待校）
+Resumen central: Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803), en opinión unánime del presidente del Tribunal, Marshall, estableció la revisión judicial (judicial review): el poder de los tribunales para declarar inconstitucional una ley del Congreso. La disposición del § 13 de la Ley Judicial de 1789 que autorizaba a la Corte Suprema a emitir un mandamus fue anulada porque excedía la jurisdicción originaria que la Constitución otorga a la Corte. Marbury, por tanto, no recibió su nombramiento: la Corte afirmó el poder de revisar la legislación y, a la vez, se negó a emitir el mandamus en este caso.（初译待校）
+
+### 한국어（初译待校）
+핵심 요약: Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803)은 Marshall 대법원장이 쓴 만장일치 의견으로 사법심사(judicial review), 즉 의회 제정법을 위헌으로 선언할 수 있는 법원의 권한을 확립했습니다. 대법원에 집행명령(mandamus) 발부 권한을 준 1789년 사법법 제13조 규정은 헌법이 대법원에 부여한 1심 관할을 넘어선다는 이유로 위헌·무효가 되었습니다. 따라서 Marbury는 임명장을 받지 못했습니다. 법원은 입법을 심사할 권한을 확립하면서도 이 사건에서는 집행명령을 발부하지 않았습니다.（初译待校）
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803), theo ý kiến nhất trí do Chánh án Marshall chấp bút, đã xác lập quyền xem xét tư pháp (judicial review) — quyền của tòa án tuyên bố một đạo luật của Quốc hội là vi hiến. Quy định tại § 13 của Đạo luật Tư pháp 1789 cho phép Tòa án Tối cao ban hành lệnh mandamus đã bị bãi bỏ vì vượt quá thẩm quyền sơ thẩm mà Hiến pháp trao cho Tòa. Vì vậy Marbury đã không nhận được giấy ủy nhiệm của mình: Tòa khẳng định quyền xem xét luật, đồng thời từ chối ban hành mandamus trong vụ này.（初译待校）
+
+### हिन्दी（初译待校）
+मुख्य सार: Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803), मुख्य न्यायाधीश Marshall द्वारा लिखित सर्वसम्मत राय में, न्यायिक पुनरावलोकन (judicial review) स्थापित हुआ — न्यायालयों का कांग्रेस के किसी अधिनियम को असंवैधानिक घोषित करने का अधिकार। Judiciary Act 1789 की § 13 का वह प्रावधान, जो सर्वोच्च न्यायालय को mandamus जारी करने का अधिकार देता था, इसलिए निरस्त हुआ क्योंकि वह संविधान द्वारा न्यायालय को दिए गए मूल क्षेत्राधिकार से आगे बढ़ता था। इसलिए Marbury को अपना commission नहीं मिला: न्यायालय ने विधायन की समीक्षा का अधिकार स्थापित किया, किंतु इस मामले में mandamus जारी नहीं किया।（初译待校）
