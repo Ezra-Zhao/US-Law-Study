@@ -65,3 +65,29 @@ Ivan Eberhart कोकीन वितरण की साज़िश के �
 सर्वोच्च न्यायालय ने **per curiam** निर्णय में उसे उलट दिया: नियम 33 की अवधि एक **दावा-प्रक्रिया नियम (claim-processing rule)** है, क्षेत्राधिकार की सीमा नहीं। नियम 45(b) विस्तार पर रोक लगाता है, इसलिए अवधि कठोर है, किंतु कठोरता उसे क्षेत्राधिकार नहीं बनाती; सरकार ने समय पर आह्वान नहीं किया, इसलिए वह बचाव **समाप्त (forfeited)** हो गया। Kontrick v. Ryan, 540 U.S. 443 (2004) की ही परंपरा में सबक स्पष्ट है: **अनिवार्य का अर्थ क्षेत्राधिकार संबंधी नहीं होता**।
 
 *व्यक्तिगत अध्ययन नोट, कानूनी सलाह नहीं।*
+
+## 补译增量（2026-12-15 23:55轮）
+
+### 中文核心摘要
+
+Eberhart v. United States, 546 U.S. 12 (2005)，美国最高法院全体简式裁决（per curiam）。被告因共谋分销可卡因被定罪后提出新审判动议，按当时《联邦刑事诉讼规则》第 33 条，非新发现证据类动议须在裁决后 7 天内提出（现行规则为 14 天，前后相差 7 天：14－7＝7），他的动议逾期；但政府在地区法院只就实体问题答辩、没有提出逾期抗辩，直到上诉才提出，第七巡回把第 33 条期限当作管辖性门槛。最高法院撤销：该期限是不可由法院依第 45(b) 条宽延、但相对方不及时主张即丧失的索赔处理规则（claim-processing rule），「强制」不等于「管辖性」，与 Kontrick v. Ryan, 540 U.S. 443 (2004) 一脉相承。
+
+### English Core Summary
+
+Eberhart v. United States, 546 U.S. 12 (2005), a per curiam decision of the U.S. Supreme Court. After a cocaine-conspiracy conviction, the new-trial motion came after Federal Rule of Criminal Procedure 33's then-applicable 7-day deadline for motions not based on newly discovered evidence (14 days under the current rule, a difference of 7: 14 − 7 = 7). The government answered on the merits in the district court without raising untimeliness, and the Seventh Circuit treated the deadline as jurisdictional. The Supreme Court reversed: the deadline is a claim-processing rule — rigid, and not extendable by the court under Rule 45(b), but forfeited if not timely raised; "mandatory" does not mean "jurisdictional," in line with Kontrick v. Ryan, 540 U.S. 443 (2004).
+
+### Español（初译待校）
+
+Eberhart v. United States, 546 U.S. 12 (2005), decisión per curiam de la Corte Suprema. Tras una condena por conspiración para distribuir cocaína, la moción de nuevo juicio llegó fuera del plazo de 7 días que la Regla 33 de Procedimiento Penal Federal fijaba entonces para mociones no basadas en prueba nueva (hoy 14 días; diferencia de 7: 14 − 7 = 7). El gobierno respondió sobre el fondo sin alegar extemporaneidad y el Séptimo Circuito trató el plazo como jurisdiccional. La Corte revocó: es una regla de tramitación de reclamaciones (claim-processing rule), rígida e improrrogable por el tribunal según la Regla 45(b), pero que se pierde si no se invoca a tiempo; «obligatorio» no significa «jurisdiccional», en la línea de Kontrick v. Ryan, 540 U.S. 443 (2004).
+
+### 한국어（초역, 교정 대기）
+
+Eberhart v. United States, 546 U.S. 12 (2005)는 미국 연방대법원의 전원 간략 판결(per curiam)이다. 코카인 유통 공모 유죄 후의 신심 신청은 당시 연방형사소송규칙 제33조의 7일 기한(새로 발견된 증거 외 사유 기준; 현행은 14일로 차이 7일: 14 − 7 = 7)을 넘겼으나, 정부는 지방법원에서 본안으로만 답하고 기한 항변을 하지 않았다. 제7순회법원은 기한을 관할 요건으로 보았으나 대법원은 파기했다. 이 기한은 제45(b)조상 법원이 연장할 수 없지만 상대방이 제때 주장하지 않으면 상실되는 청구 처리 규칙(claim-processing rule)이며, 「강제적」은 「관할적」과 같지 않다(Kontrick v. Ryan, 540 U.S. 443 (2004)와 같은 계보).
+
+### Tiếng Việt（初译待校）
+
+Eberhart v. United States, 546 U.S. 12 (2005), phán quyết per curiam của Tòa án Tối cao Hoa Kỳ. Sau khi bị kết tội âm mưu phân phối cocaine, đơn xin xét xử lại được nộp quá thời hạn 7 ngày mà Quy tắc 33 Tố tụng Hình sự Liên bang khi đó quy định cho các đơn không dựa trên chứng cứ mới (hiện nay là 14 ngày, chênh 7 ngày: 14 − 7 = 7). Chính phủ chỉ trả lời về nội dung tại tòa quận mà không nêu việc quá hạn, và Tòa phúc thẩm khu vực 7 coi thời hạn là điều kiện thuộc thẩm quyền. Tòa án Tối cao đảo ngược: đây là quy tắc xử lý yêu cầu (claim-processing rule) — cứng, tòa không thể gia hạn theo Quy tắc 45(b), nhưng sẽ mất hiệu lực nếu không được nêu kịp thời; «bắt buộc» không đồng nghĩa «thuộc thẩm quyền», cùng dòng với Kontrick v. Ryan, 540 U.S. 443 (2004).
+
+### हिन्दी（初译待校）
+
+Eberhart v. United States, 546 U.S. 12 (2005), अमेरिकी सुप्रीम कोर्ट का per curiam निर्णय है। कोकीन वितरण की साज़िश में दोषसिद्धि के बाद नए परीक्षण का प्रस्ताव तत्कालीन संघीय आपराधिक प्रक्रिया नियम 33 की 7-दिन की सीमा (नए साक्ष्य के अलावा के आधारों हेतु; वर्तमान सीमा 14 दिन, अंतर 7: 14 − 7 = 7) से देर से आया। सरकार ने ज़िला अदालत में गुण-दोष पर जवाब दिया पर समय-सीमा की आपत्ति नहीं उठाई, और सातवें सर्किट ने सीमा को क्षेत्राधिकार-संबंधी माना। सुप्रीम कोर्ट ने पलट दिया: यह एक claim-processing rule है — कठोर, नियम 45(b) के तहत अदालत द्वारा बढ़ाई नहीं जा सकती, पर समय पर न उठाई जाए तो समाप्त हो जाती है; «अनिवार्य» का अर्थ «क्षेत्राधिकार-संबंधी» नहीं है, Kontrick v. Ryan, 540 U.S. 443 (2004) की ही परंपरा में।
