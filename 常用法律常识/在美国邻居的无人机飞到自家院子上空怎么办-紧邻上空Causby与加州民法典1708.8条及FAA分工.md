@@ -50,3 +50,27 @@ Bộ luật Dân sự California § 1708.8 cấm ghi hình bằng cách xâm nh�
 
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 > Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-17 11:55轮）
+
+核心摘要补强三点：一、联邦飞行合规与邻里纠纷是两条线——商业飞行走 14 CFR Part 107（一般限高 400 英尺 AGL），休闲飞行走 49 U.S.C. § 44809 的例外通道并须通过 TRUST 安全测试，机身识别走 Remote ID 规则（14 CFR Part 89）；这些只决定「能不能飞」，不决定「能不能贴着你家后院拍」。二、土地一侧的权利地基仍是 Causby（328 U.S. 256 (1946)）的紧邻上空原则，加州《民法典》第 1708.8 条（2015 年 AB 856 修法把侵入土地上空纳入）管的是拍摄隐私，不是飞行本身。三、处置红线：绝不击落或拦截无人机——无人机在联邦法上属航空器，损毁航空器可能触犯 18 U.S.C. § 32；正确顺序是留证、沟通、警方非紧急线报案、损失明确时走小额法庭。
+
+### English
+
+Three reinforcements. First, federal flight compliance and neighbor disputes run on separate tracks: commercial operations follow 14 CFR Part 107 (generally capped at 400 feet AGL), recreational flyers use the exception at 49 U.S.C. § 44809 and must pass the TRUST safety test, and identification runs through the Remote ID rule (14 CFR Part 89); these rules decide whether one may fly, not whether one may film over a backyard. Second, the landowner's footing remains Causby, 328 U.S. 256 (1946), and California Civil Code § 1708.8 (the 2015 AB 856 amendment brought airspace intrusion within it) governs filming privacy, not flight itself. Third, the red line: never shoot down or intercept a drone—a drone is an "aircraft" under federal law, and damaging an aircraft can violate 18 U.S.C. § 32; the right sequence is document, communicate, file a non-emergency police report, and use small claims court when losses are clear.
+
+### Español（初译待校）
+
+Tres refuerzos. Primero, el cumplimiento federal de vuelo y las disputas vecinales van por vías distintas: las operaciones comerciales siguen 14 CFR Parte 107 (tope general de 400 pies AGL), el vuelo recreativo usa la excepción de 49 U.S.C. § 44809 y exige aprobar la prueba de seguridad TRUST, y la identificación sigue la regla Remote ID (14 CFR Parte 89); esas normas deciden si se puede volar, no si se puede filmar sobre un patio. Segundo, la base del propietario sigue siendo Causby, 328 U.S. 256 (1946), y el Código Civil de California § 1708.8 (reforma AB 856 de 2015) regula la privacidad de la filmación, no el vuelo. Tercero, la línea roja: nunca derribar ni interceptar un dron —es una «aeronave» en el derecho federal y dañarla puede violar 18 U.S.C. § 32—; el orden correcto es documentar, dialogar, denunciar ante la policía y acudir al tribunal de reclamos menores si hay daños claros.
+
+### 한국어（初译待校）
+
+세 가지 보강입니다. 첫째, 연방 비행 준수와 이웃 분쟁은 별개 궤도입니다. 상업 비행은 14 CFR Part 107(일반적으로 지상 400피트 상한), 취미 비행은 49 U.S.C. § 44809의 예외와 TRUST 안전 테스트, 기체 식별은 Remote ID 규칙(14 CFR Part 89)을 따릅니다. 이는 '날 수 있는가'의 문제이지 '뒷마당 위에서 촬영할 수 있는가'의 문제가 아닙니다. 둘째, 토지 소유자의 근거는 여전히 Causby, 328 U.S. 256 (1946)이며, 캘리포니아 민법 § 1708.8(2015년 AB 856 개정)은 비행 자체가 아니라 촬영 프라이버시를 규율합니다. 셋째, 레드라인: 드론을 격추하거나 요격하지 마십시오. 드론은 연방법상 항공기이며 항공기 손상은 18 U.S.C. § 32 위반이 될 수 있습니다. 올바른 순서는 증거 확보, 대화, 경찰 비긴급 신고, 손해가 명확할 때 소액재판입니다.
+
+### Tiếng Việt（初译待校）
+
+Ba điểm bổ sung. Thứ nhất, tuân thủ bay liên bang và tranh chấp hàng xóm là hai đường riêng: bay thương mại theo 14 CFR Part 107 (thường giới hạn 400 feet AGL), bay giải trí theo ngoại lệ tại 49 U.S.C. § 44809 và phải qua bài kiểm tra an toàn TRUST, nhận dạng theo quy tắc Remote ID (14 CFR Part 89); các quy tắc này quyết định "có được bay hay không", không quyết định "có được quay phim trên sân sau hay không". Thứ hai, nền tảng của chủ đất vẫn là Causby, 328 U.S. 256 (1946), và Bộ luật Dân sự California § 1708.8 (sửa đổi AB 856 năm 2015) điều chỉnh quyền riêng tư khi quay phim, không phải việc bay. Thứ ba, ranh giới đỏ: không bao giờ bắn hạ hay chặn drone — drone là "tàu bay" theo luật liên bang và làm hư hại tàu bay có thể vi phạm 18 U.S.C. § 32; trình tự đúng là ghi chứng cứ, trao đổi, báo cảnh sát đường dây không khẩn cấp, và ra tòa tiểu ngạch khi thiệt hại rõ ràng.
+
+### हिन्दी（初译待校）
+
+तीन पूरक बिंदु। पहला, संघीय उड़ान अनुपालन और पड़ोसी विवाद अलग-अलग मार्ग हैं: वाणिज्यिक उड़ान 14 CFR Part 107 के तहत (सामान्यतः 400 फ़ीट AGL सीमा), मनोरंजन उड़ान 49 U.S.C. § 44809 के अपवाद और TRUST सुरक्षा परीक्षा के तहत, और पहचान Remote ID नियम (14 CFR Part 89) के तहत होती है; ये नियम तय करते हैं कि "उड़ सकते हैं या नहीं", यह नहीं कि "आँगन के ऊपर फिल्मा सकते हैं या नहीं"। दूसरा, भूमि मालिक का आधार आज भी Causby, 328 U.S. 256 (1946) है, और कैलिफ़ोर्निया सिविल कोड § 1708.8 (2015 का AB 856 संशोधन) उड़ान को नहीं, फिल्मांकन की निजता को नियंत्रित करता है। तीसरा, लाल रेखा: ड्रोन को कभी गिराएँ या रोकें नहीं—संघीय कानून में ड्रोन "वायुयान" है और वायुयान को क्षति पहुँचाना 18 U.S.C. § 32 का उल्लंघन हो सकता है; सही क्रम है सबूत रखना, बातचीत, पुलिस को गैर-आपात रिपोर्ट, और स्पष्ट नुकसान पर लघु दावा न्यायालय।
