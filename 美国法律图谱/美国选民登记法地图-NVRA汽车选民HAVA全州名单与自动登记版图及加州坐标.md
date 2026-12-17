@@ -59,3 +59,25 @@ Các bang chia thành đăng ký tự động (California, AB 1461 năm 2015), �
 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 
 Disclaimer: personal study notes only; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-17 02:55轮）
+
+选取理由：本轮实查法律备考、案例分析、常用法律常识、美国法律图谱四目录内无「补译增量」标记的篇目，逐篇统计正文天城文（Devanagari）字符数，本篇 320 字为四目录无标记篇目中印地语最薄弱者，故选为本轮补译目标；以下只增不删，原文一字未改。
+
+### 中文核心摘要
+美国选民登记没有全国名册，登记是州的事务，联邦只铺两层地板：1993 年《全国选民登记法》（NVRA，52 U.S.C. §§ 20501–20511）要求车管所办证时同步提供登记机会（§ 20504「汽车选民」）、全国通用邮寄登记表（§ 20505），并以 § 20507 限制名册清理（选举前 90 天内不得系统性除名）；2002 年《帮助美国投票法》（HAVA）要求各州建立全州统一电脑化登记名单（52 U.S.C. § 21083）并确立临时选票兜底。州版图上，自动登记、选举日登记与截止日各州不一；加州坐标为《选举法典》第 2000 条的登记资格、第 2170 条的附条件登记（错过截止日仍可在投票中心附条件登记并投临时选票），以及 2015 年 AB 1461 铺设的加州「汽车选民」自动登记通道。
+
+### English Core Summary
+Voter registration in the United States has no national roll; it is run by the states under two federal floors. The National Voter Registration Act of 1993 (52 U.S.C. §§ 20501–20511) requires registration opportunities at motor-vehicle offices (§ 20504, "motor voter"), a national mail registration form (§ 20505), and limits list maintenance, barring systematic removals within 90 days of an election (§ 20507). The Help America Vote Act of 2002 requires a statewide computerized registration list (52 U.S.C. § 21083) and provisional ballots. States vary on automatic registration, election-day registration, and deadlines; California's coordinates are Elections Code section 2000 on eligibility, section 2170 on conditional registration (register conditionally and cast a provisional ballot at a vote center after the deadline), and AB 1461 (2015), which built California's automatic motor-voter registration channel.
+
+### Español（初译待校）
+Resumen central: no existe un padrón nacional; el registro es estatal bajo dos pisos federales. La NVRA de 1993 (52 U.S.C. §§ 20501–20511) exige oportunidades de registro en las oficinas de vehículos (§ 20504, «motor voter»), un formulario postal nacional (§ 20505) y límites a la depuración de listas, sin eliminaciones sistemáticas dentro de los 90 días previos a una elección (§ 20507). La HAVA de 2002 exige una lista estatal computarizada (52 U.S.C. § 21083) y boletas provisionales. Los estados varían en registro automático, registro el día de la elección y plazos; las coordenadas de California son el artículo 2000 del Código Electoral (elegibilidad), el artículo 2170 (registro condicional con boleta provisional en un centro de votación tras el plazo) y la AB 1461 (2015), que creó el registro automático «motor voter» californiano.（初译待校）
+
+### 한국어（初译待校）
+핵심 요약: 미국에는 전국 유권자 명부가 없고, 등록은 두 층의 연방 바닥 위에서 주가 운영한다. 1993년 전국유권자등록법(NVRA, 52 U.S.C. §§ 20501–20511)은 차량국에서의 등록 기회(§ 20504 '모터 보터'), 전국 공통 우편 등록 양식(§ 20505)을 요구하고, 선거 전 90일 이내의 체계적 명부 삭제를 금지하는 등 명부 정리를 § 20507로 제한한다. 2002년 미국투표지원법(HAVA)은 주 전체 전산 등록 명부(52 U.S.C. § 21083)와 잠정투표를 요구한다. 자동 등록, 선거일 등록, 마감일은 주마다 다르고, 캘리포니아 좌표는 선거법전 제2000조(자격), 제2170조(마감 후에도 투표센터에서 조건부 등록과 잠정투표 가능), 그리고 캘리포니아 자동 '모터 보터' 등록 통로를 만든 2015년 AB 1461이다.（초역, 교정 대기）
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: Hoa Kỳ không có danh sách cử tri quốc gia; đăng ký là việc của bang trên hai tầng sàn liên bang. Đạo luật Đăng ký Cử tri Quốc gia 1993 (NVRA, 52 U.S.C. §§ 20501–20511) yêu cầu cơ hội đăng ký tại cơ quan xe (§ 20504, «motor voter»), mẫu đăng ký bưu điện quốc gia (§ 20505), và giới hạn việc dọn danh sách, cấm xóa có hệ thống trong 90 ngày trước bầu cử (§ 20507). Đạo luật Hỗ trợ Bầu cử 2002 (HAVA) yêu cầu danh sách đăng ký vi tính toàn bang (52 U.S.C. § 21083) và phiếu tạm thời. Các bang khác nhau về đăng ký tự động, đăng ký ngày bầu cử và hạn chót; tọa độ California là điều 2000 của Bộ luật Bầu cử (tư cách), điều 2170 (đăng ký có điều kiện và bỏ phiếu tạm thời tại trung tâm bỏ phiếu sau hạn chót), và AB 1461 (2015) tạo kênh đăng ký «motor voter» tự động của California.（Bản dịch sơ bộ）
+
+### हिन्दी（初译待校）
+मुख्य सार: संयुक्त राज्य में कोई राष्ट्रीय मतदाता सूची नहीं है; पंजीकरण दो संघीय आधारों पर राज्यों का काम है। राष्ट्रीय मतदाता पंजीकरण अधिनियम 1993 (NVRA, 52 U.S.C. §§ 20501–20511) वाहन-कार्यालयों में पंजीकरण का अवसर (§ 20504, «मोटर वोटर»), राष्ट्रीय डाक पंजीकरण फ़ॉर्म (§ 20505) माँगता है और सूची-सफ़ाई को सीमित करता है—चुनाव से 90 दिनों के भीतर व्यवस्थित नाम-विलोपन वर्जित है (§ 20507)। अमेरिका मतदान सहायता अधिनियम 2002 (HAVA) राज्यव्यापी कम्प्यूटरीकृत पंजीकरण सूची (52 U.S.C. § 21083) और अनंतिम मतपत्र (provisional ballot) माँगता है। स्वचालित पंजीकरण, चुनाव-दिवस पंजीकरण और समय-सीमाएँ राज्यों में भिन्न हैं; कैलिफ़ोर्निया के निर्देशांक हैं: चुनाव संहिता धारा 2000 (पात्रता), धारा 2170 (समय-सीमा के बाद भी मतदान केंद्र पर सशर्त पंजीकरण और अनंतिम मतपत्र), और AB 1461 (2015), जिसने कैलिफ़ोर्निया का स्वचालित «मोटर वोटर» पंजीकरण मार्ग बनाया। (प्रारंभिक अनुवाद)
