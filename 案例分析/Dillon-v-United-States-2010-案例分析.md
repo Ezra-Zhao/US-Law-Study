@@ -75,3 +75,32 @@ Nguồn: Dillon v. United States, 560 U.S. 817 (2010) (đa số do thẩm phán 
 बहुमत का तर्क तीन परतों में है। पहली, पाठ और प्रत्यायोजन: § 3582(c)(2) स्वयं कहता है कि कटौती «लागू नीति कथनों के अनुरूप» होनी चाहिए, और § 1B1.10 वह नीति कथन है जो आयोग ने 28 U.S.C. § 994(a)(2) और (u) के अधिकार से जारी किया; कांग्रेस ने जानबूझकर यह आयोग पर छोड़ा कि कौन से संशोधन पूर्वव्यापी होंगे और सज़ा कितनी घटेगी, इसलिए यह दिशानिर्देशों का कोई साधारण प्रावधान नहीं, बल्कि अंतिमता के अपवाद पर कांग्रेस द्वारा तय सीमा है। दूसरी, कार्यवाही की प्रकृति: (c)(2) कार्यवाही न पुनः सज़ा है, न मूल फ़ैसले की पूर्ण समीक्षा; यह एक सीमित समायोजन है जो फ़ैसले के शेष भाग को बरकरार रखता है, और Booker का उपाय — दिशानिर्देशों को सलाहकारी बनाना — मूल सज़ा के समय छठे संशोधन के जूरी अधिकार की समस्या से जुड़ा था, इस तरह के बाद के समायोजन से नहीं। तीसरी, संचालन संरचना: अदालत को दो चरण चलने होंगे — पहले § 1B1.10 के तहत पात्रता और संशोधित परास तय करना (यह चरण नीति कथन से बाध्य है), फिर § 3553(a) कारकों के तहत विवेक का प्रयोग; दूसरे चरण का विवेक पहले चरण की बाध्यता को समाप्त नहीं करता। फ़ैसले की सीमाएँ भी उतनी ही महत्वपूर्ण हैं: Dillon आयोग के बाद में अपने नीति कथन को ढीला करने के अधिकार को नहीं नकारता, और न ही कांग्रेस द्वारा बनाए पूर्वव्यापी मार्गों — जैसे First Step Act की धारा 404, जहाँ कांग्रेस ने अदालतों को अलग और व्यापक विवेक दिया — को नियंत्रित करता है। न्यायमूर्ति Stevens ने असहमति में आपत्ति की कि बहुमत ने एक सलाहकारी प्रणाली के एक भाग को फिर से अनिवार्य बना दिया है, जो Booker की भावना से टकराता है। परीक्षा निष्कर्ष: जब भी प्रश्न में पूर्वव्यापी दिशानिर्देश संशोधन और संशोधित परास से नीचे जाने की इच्छा एक साथ आए, पहले Dillon का दो-चरणीय ढाँचा चलाएँ, फिर पर्याप्त सहायता अपवाद या कांग्रेस की स्वतंत्र अधिकार-प्रदान व्यवस्था जाँचें।
 
 स्रोत: Dillon v. United States, 560 U.S. 817 (2010) (बहुमत न्यायमूर्ति Sotomayor; असहमति न्यायमूर्ति Stevens); 28 U.S.C. § 994; 18 U.S.C. § 3582(c)(2)। व्यक्तिगत अध्ययन नोट्स, कानूनी सलाह नहीं।
+
+
+---
+
+## 补译增量（2026-12-17 05:55轮）
+
+### 中文核心摘要
+
+Dillon v. United States, 560 U.S. 817 (2010) 六语核心摘要：Percy Dillon 原判 322 个月，2007 年裂解可卡因指南修正追溯适用后区间下限降至 270 个月；地方法院依 18 U.S.C. § 3582(c)(2) 减至 270 个月并拒绝再降。最高法院 7 比 2 维持（Sotomayor 执笔）：§ 3582(c)(2) 程序不是重新量刑，法院受 USSG § 1B1.10 政策声明约束，Booker 的咨询性逻辑不贯穿减刑程序，不得减至修正区间下限以下。本增量为六语核心摘要补译，原文未改。
+
+### English
+
+Core summary: in Dillon v. United States, 560 U.S. 817 (2010), the Court held 7–2 (Sotomayor, J.) that a proceeding under 18 U.S.C. § 3582(c)(2) is not a resentencing: the court is bound by the USSG § 1B1.10 policy statement, Booker's advisory logic does not carry into sentence-reduction proceedings, and the court may not reduce below the bottom of the amended range (322 months reduced only to the amended floor of 270 months). This increment is a six-language core-summary backfill; the original text is unchanged.
+
+### Español（初译待校）
+
+Resumen: en Dillon v. United States, 560 U.S. 817 (2010), la Corte decidió por 7 a 2 (opinión de Sotomayor) que el procedimiento del 18 U.S.C. § 3582(c)(2) no es una nueva sentencia: el tribunal está vinculado por la declaración de política del USSG § 1B1.10, la lógica consultiva de Booker no se traslada a estos procedimientos y no puede reducirse por debajo del mínimo del rango enmendado (de 322 meses solo hasta el suelo de 270). Este incremento es una retraducción resumida en seis idiomas; el texto original no se modifica.
+
+### 한국어（初译待校）
+
+핵심 요약: Dillon v. United States, 560 U.S. 817 (2010)에서 법원은 7대 2(Sotomayor 대법관)로, 18 U.S.C. § 3582(c)(2) 절차는 재선고가 아니므로 법원은 USSG § 1B1.10 정책 성명에 구속되고, Booker의 권고적 논리는 감형 절차에 관통하지 않으며, 수정 구간의 하한(322개월에서 270개월까지만) 아래로는 감형할 수 없다고 판시했다. 본 증량은 6개 언어 핵심 요약 보역이며 원문은 변경하지 않았다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: trong Dillon v. United States, 560 U.S. 817 (2010), Tòa phán quyết 7–2 (thẩm phán Sotomayor viết ý kiến) rằng thủ tục theo 18 U.S.C. § 3582(c)(2) không phải là tuyên án lại: tòa bị ràng buộc bởi tuyên bố chính sách USSG § 1B1.10, logic tư vấn của Booker không xuyên sang thủ tục giảm án, và tòa không thể giảm xuống dưới mức sàn của khung đã sửa (322 tháng chỉ giảm tới sàn 270 tháng). Phần bổ sung này là bản dịch tóm tắt cốt lõi sáu ngôn ngữ; văn bản gốc không thay đổi.
+
+### हिन्दी（初译待校）
+
+मूल सारांश: Dillon v. United States, 560 U.S. 817 (2010) में न्यायालय ने 7–2 से (Sotomayor, J.) तय किया कि 18 U.S.C. § 3582(c)(2) की कार्यवाही पुनः सज़ा नहीं है: न्यायालय USSG § 1B1.10 नीति-कथन से बाध्य है, Booker का परामर्शी तर्क सज़ा-घटाव कार्यवाहियों में नहीं चलता, और संशोधित सीमा के निचले सिरे (322 माह से केवल 270 माह के फ़र्श तक) से नीचे कमी नहीं हो सकती। यह वृद्धि छह-भाषा मूल-सारांश पुनःअनुवाद है; मूल पाठ अपरिवर्तित है।
