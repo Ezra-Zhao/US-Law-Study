@@ -79,3 +79,30 @@ United States v. Davis, 588 U.S. 445 (2019) ने § 924(c)(3)(B) की अव
 ---
 
 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。 / Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+
+## 补译增量（2026-12-17 10:55轮）
+
+### 中文
+
+核心摘要补记：本篇答题时先算刑期再谈判例——《美国法典》第 18 编第 924(c)(1)(A) 条的阶梯是持有 5 年、亮出（brandishing）7 年、击发 10 年，且一律与主罪连续执行、不得同时执行；第二次定罪依第 924(c)(1)(C) 条跳到 25 年。三个限缩判例各管一段：United States v. Davis, 588 U.S. 445 (2019) 砍掉第 924(c)(3)(B) 条残余条款，United States v. Taylor, 596 U.S. 845 (2022) 把未遂 Hobbs 法抢劫挡在要素条款之外，Lora v. United States, 599 U.S. 453 (2023) 把连续执行命令挡在第 924(j) 条之外。加州《刑法典》第 12022、12022.5、12022.53 条是州法自己的枪支加重轨道，与联邦叠加刑分开算，别混为一谈。
+
+### English
+
+Core summary: do the arithmetic before the cases. The ladder in 18 U.S.C. section 924(c)(1)(A) is 5 years for possession, 7 for brandishing, and 10 for discharging, always consecutive to — never concurrent with — the predicate sentence; a second conviction under section 924(c)(1)(C) jumps to 25 years. Each limiting case guards one segment: United States v. Davis, 588 U.S. 445 (2019), struck the residual clause in section 924(c)(3)(B); United States v. Taylor, 596 U.S. 845 (2022), kept attempted Hobbs Act robbery outside the elements clause; Lora v. United States, 599 U.S. 453 (2023), kept the consecutive-sentence mandate out of section 924(j). California Penal Code sections 12022, 12022.5, and 12022.53 are the State's own firearm-enhancement track, calculated separately from the federal stack.
+
+### Español
+
+Resumen central: haga primero la cuenta y luego los casos. La escala del 18 U.S.C. sección 924(c)(1)(A) es 5 años por posesión, 7 por exhibir y 10 por disparar, siempre consecutiva —nunca concurrente— con la pena del delito base; una segunda condena bajo la sección 924(c)(1)(C) salta a 25 años. Cada caso limitante guarda un tramo: United States v. Davis, 588 U.S. 445 (2019), anuló la cláusula residual de la sección 924(c)(3)(B); United States v. Taylor, 596 U.S. 845 (2022), dejó la tentativa de robo Hobbs fuera de la cláusula de elementos; Lora v. United States, 599 U.S. 453 (2023), dejó el mandato de consecutividad fuera de la sección 924(j). Las secciones 12022, 12022.5 y 12022.53 del Código Penal de California son la vía estatal propia de agravantes por arma de fuego, que se calcula por separado de la acumulación federal.（初译待校）
+
+### 한국어（初译待校）
+
+핵심 요약: 판례보다 먼저 형량 계산부터 하십시오. 18 U.S.C. 제924(c)(1)(A)조의 사다리는 소지 5년, 과시 7년, 발사 10년이며, 언제나 기본범죄의 형과 동시가 아닌 연속으로 집행됩니다. 제924(c)(1)(C)조의 두 번째 유죄는 25년으로 뜁니다. 세 개의 제한 판례는 각자 한 구간씩 지킵니다. United States v. Davis, 588 U.S. 445 (2019)는 제924(c)(3)(B)조 잔여조항을 무효로 했고, United States v. Taylor, 596 U.S. 845 (2022)는 Hobbs 강도 미수를 요소조항 밖에 두었으며, Lora v. United States, 599 U.S. 453 (2023)는 연속형 명령을 제924(j)조 밖에 두었습니다. 캘리포니아 형법 제12022·12022.5·12022.53조는 주법 고유의 총기 가중 트랙으로, 연방 누적형과 분리해 계산합니다.（初译待校）
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: hãy tính hình phạt trước khi bàn án lệ. Bậc thang trong 18 U.S.C. khoản 924(c)(1)(A) là 5 năm cho sở hữu, 7 năm cho việc giơ súng, 10 năm cho nổ súng, và luôn thi hành liên tiếp — không bao giờ đồng thời — với án của tội nền; lần kết án thứ hai theo khoản 924(c)(1)(C) nhảy lên 25 năm. Mỗi án lệ giới hạn giữ một đoạn: United States v. Davis, 588 U.S. 445 (2019), đã bãi bỏ điều khoản dư trong khoản 924(c)(3)(B); United States v. Taylor, 596 U.S. 845 (2022), giữ tội cướp Hobbs chưa đạt ngoài điều khoản yếu tố; Lora v. United States, 599 U.S. 453 (2023), giữ lệnh án liên tiếp ngoài khoản 924(j). Các khoản 12022, 12022.5 và 12022.53 của Bộ luật Hình sự California là đường tăng nặng riêng của bang về súng, tính tách khỏi chồng án liên bang.（初译待校）
+
+### हिन्दी（初译待校）
+
+मुख्य सारांश: मामलों से पहले हिसाब करें। 18 U.S.C. धारा 924(c)(1)(A) की सीढ़ी है: कब्ज़े पर 5 वर्ष, दिखाने पर 7, चलाने पर 10 — और हमेशा आधार अपराध की सज़ा के साथ क्रमिक, कभी साथ-साथ नहीं; धारा 924(c)(1)(C) के तहत दूसरी दोषसिद्धि 25 वर्ष तक कूद जाती है। तीनों सीमित करने वाले निर्णय एक-एक खंड की रखवाली करते हैं: United States v. Davis, 588 U.S. 445 (2019) ने धारा 924(c)(3)(B) की अवशिष्ट धारा को रद्द किया; United States v. Taylor, 596 U.S. 845 (2022) ने Hobbs डकैती के प्रयास को तत्व-धारा से बाहर रखा; Lora v. United States, 599 U.S. 453 (2023) ने क्रमिक-सज़ा आदेश को धारा 924(j) से बाहर रखा। कैलिफ़ोर्निया दंड संहिता धाराएँ 12022, 12022.5 और 12022.53 राज्य की अपनी आग्नेयास्त्र-वृद्धि प्रणाली हैं, जिनकी गणना संघीय संचय से अलग होती है।（初译待校）
