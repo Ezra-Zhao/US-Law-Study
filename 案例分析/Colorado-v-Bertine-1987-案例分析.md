@@ -35,3 +35,32 @@ Colorado v. Bertine, 479 U.S. 367 (1987), được tuyên ngày 14 tháng 1 năm
 ## हिन्दी (初译待校)
 
 Colorado v. Bertine, 479 U.S. 367 (1987), 14 जनवरी 1987 को 7–2 से निर्णीत (मुख्य न्यायाधीश Rehnquist ने बहुमत लिखा; न्यायमूर्ति Blackmun की अलग सहमति, Powell व O'Connor साथ; न्यायमूर्ति Marshall की असहमति, Brennan साथ), ने कहा कि चतुर्थ संशोधन सूची-अभिलेख तलाशी में मिले साक्ष्य के उपयोग को नहीं रोकता। 10 फ़रवरी 1984 को Steven Lee Bertine को Boulder, Colorado में शराब पीकर गाड़ी चलाने पर गिरफ़्तार किया गया; टो ट्रक आने से पहले एक सहायक अधिकारी ने स्थानीय प्रक्रियाओं के तहत उनकी वैन की सूची बनाई और एक बंद बैग खोला जिसमें नियंत्रित पदार्थ, कोकीन सामग्री और बड़ी नकद राशि मिली। Colorado की विचारण अदालत ने सूची-तलाशी को चतुर्थ संशोधन के अनुरूप माना पर राज्य संविधान के आधार पर साक्ष्य दबाया; Colorado सर्वोच्च न्यायालय ने 706 P.2d 411 (1985) से संघीय आधार पर पुष्टि की और कहा कि बंद सामान वाले मामले Chadwick व Sanders, Opperman व Lafayette को हटा देते हैं। सर्वोच्च न्यायालय ने पलट दिया: मामला South Dakota v. Opperman, 428 U.S. 364 (1976) और Illinois v. Lafayette, 462 U.S. 640 (1983) के सूची-सिद्धांतों से शासित है, क्योंकि सूची-तलाशी अभिरक्षा हितों — मालिक की संपत्ति की रक्षा, दावों से बचाव, पुलिस को ख़तरे से बचाना — की सेवा करती है, इसलिए वारंट व संभाव्य कारण की नीतियाँ लागू नहीं होतीं। अधिकारियों ने मानकीकृत देखभाल प्रक्रियाओं का पालन किया, दुर्भावना या एकमात्र जाँच-उद्देश्य का कोई प्रमाण नहीं था, और विभागीय नियम स्वयं पात्र खोलकर सामग्री दर्ज करना माँगते थे। वाहन ज़ब्त करने बनाम खड़ा करके ताला लगाने का विवेक भी अनुमेय था क्योंकि वह मानक मानदंडों के अनुसार और आपराधिक साक्ष्य के संदेह पर नहीं प्रयोग हुआ। Florida v. Wells, 495 U.S. 1 (1990) ने 1990 − 1987 = 3 वर्ष बाद विपरीत सीमा अंकित की: बंद पात्रों पर कोई नीति न हो तो सूची-तलाशी असंवैधानिक है। California में ज़ब्ती का प्रवेश-बिंदु वाहन संहिता § 22651 है और चुनौती का मार्ग दंड संहिता § 1538.5 का दमन-प्रस्ताव है। (初译待校) *व्यक्तिगत अध्ययन नोट; कानूनी सलाह नहीं।*
+
+
+## 补译增量（2026-12-17 04:55轮）
+
+> 本节为六语核心摘要补译：正文原已含六语，本轮将核心裁判要点独立成段补齐，便于跨语检索与对照；原文事实未改。后四语为初译待校。
+
+### 中文核心摘要
+
+Colorado v. Bertine, 479 U.S. 367 (1987)：酒驾被捕后，警察按部门标准化程序盘点扣押车辆、打开封闭背包并发现毒品。最高法院 7 比 2（Rehnquist 执笔，1987 年 1 月 14 日）撤销科罗拉多州最高法院的压制裁定：盘点搜查受 Opperman 与 Lafayette 的保管规则支配，遵循标准化程序、非纯为侦查时，打开封闭容器不违反第四修正案；Florida v. Wells, 495 U.S. 1 (1990) 随后划出反面边界——对打开容器毫无政策时盘点不合宪。
+
+### English Core Summary
+
+Colorado v. Bertine, 479 U.S. 367 (1987): after a DUI arrest, officers inventoried the impounded van under standardized departmental procedures, opened a closed backpack, and found contraband. The Supreme Court held 7–2 (Rehnquist, C.J., January 14, 1987), reversing the Colorado Supreme Court's suppression order, that inventory searches are governed by the caretaking principles of Opperman and Lafayette, and that opening closed containers under standardized procedures, not solely for investigation, does not violate the Fourth Amendment; Florida v. Wells, 495 U.S. 1 (1990) later marked the opposite boundary — no policy on opening containers makes the inventory unconstitutional.
+
+### Español（初译待校）
+
+Colorado v. Bertine, 479 U.S. 367 (1987): tras un arresto por conducir ebrio, los agentes inventariaron la furgoneta incautada según procedimientos estandarizados, abrieron una mochila cerrada y hallaron contrabando. La Corte Suprema, por 7 a 2 (presidente Rehnquist, 14 de enero de 1987), revocó la orden de supresión de la Corte Suprema de Colorado: los registros de inventario se rigen por los principios de custodia de Opperman y Lafayette, y abrir contenedores cerrados bajo procedimientos estandarizados, sin finalidad únicamente investigadora, no viola la Cuarta Enmienda; Florida v. Wells, 495 U.S. 1 (1990) marcó luego el límite opuesto.
+
+### 한국어（初译待校）
+
+Colorado v. Bertine, 479 U.S. 367 (1987): 음주운전 체포 후 경찰이 표준화된 부서 절차에 따라 압류 차량을 목록화하며 닫힌 배낭을 열어 금지 물품을 발견했습니다. 연방대법원은 7대 2(Rehnquist 대법원장, 1987년 1월 14일)로 콜로라도주 대법원의 증거 배제 결정을 뒤집었습니다. 목록화 수색은 Opperman과 Lafayette의 보관 원칙이 지배하고, 표준 절차에 따라 오직 수사 목적이 아닌 경우 닫힌 용기를 여는 것은 수정헌법 제4조에 위반되지 않습니다. Florida v. Wells, 495 U.S. 1 (1990)이 이후 반대쪽 경계를 표시했습니다.
+
+### Tiếng Việt（初译待校）
+
+Colorado v. Bertine, 479 U.S. 367 (1987): sau khi bắt giữ vì lái xe khi say, cảnh sát kiểm kê chiếc xe van bị tạm giữ theo thủ tục chuẩn hóa của sở, mở một ba lô đóng kín và phát hiện hàng cấm. Tòa Tối cao, với tỉ lệ 7–2 (Chánh án Rehnquist, 14 tháng 1 năm 1987), đã đảo ngược lệnh loại trừ chứng cứ của Tòa tối cao Colorado: khám xét kiểm kê chịu sự chi phối của các nguyên tắc lưu giữ trong Opperman và Lafayette, và việc mở vật chứa đóng kín theo thủ tục chuẩn hóa, không thuần túy vì điều tra, không vi phạm Tu chính án thứ tư; Florida v. Wells, 495 U.S. 1 (1990) sau đó vạch ranh giới ngược lại.
+
+### हिन्दी（初译待校）
+
+Colorado v. Bertine, 479 U.S. 367 (1987): शराब पीकर गाड़ी चलाने पर गिरफ़्तारी के बाद अधिकारियों ने मानकीकृत विभागीय प्रक्रियाओं के तहत ज़ब्त वैन की सूची बनाई, बंद बैग खोला और निषिद्ध सामग्री पाई। सर्वोच्च न्यायालय ने 7–2 से (मुख्य न्यायाधीश Rehnquist, 14 जनवरी 1987) Colorado सर्वोच्च न्यायालय का दमन-आदेश उलट दिया: सूची-तलाशी Opperman व Lafayette के अभिरक्षा सिद्धांतों से शासित है, और मानकीकृत प्रक्रियाओं के तहत, केवल जाँच के उद्देश्य से नहीं, बंद पात्र खोलना चतुर्थ संशोधन का उल्लंघन नहीं है; Florida v. Wells, 495 U.S. 1 (1990) ने बाद में विपरीत सीमा अंकित की।

@@ -45,3 +45,32 @@ Phán quyết hủy và gửi trả lại (reversed and remanded) quyết địn
 ---
 
 *声明：个人学习笔记，不构成法律建议。Disclaimer: personal study notes, not legal advice. Descargo: notas personales de estudio, no constituyen asesoría legal. 면책: 개인 학습 노트이며 법률 자문이 아닙니다. Tuyên bố: ghi chú học tập cá nhân, không phải tư vấn pháp lý. अस्वीकरण: व्यक्तिगत अध्ययन नोट्स, कानूनी सलाह नहीं।*
+
+
+## 补译增量（2026-12-17 04:55轮）
+
+> 本节为六语核心摘要补译：正文原已含六语，本轮将核心裁判要点独立成段补齐，便于跨语检索与对照；原文事实未改。后四语为初译待校。
+
+### 中文核心摘要
+
+Cole v. Arkansas, 333 U.S. 196 (1948)：被告按阿肯色州 1943 年第 193 号法案第 2 条（促进、鼓励、协助非法集会）受审并定罪，州最高法院却改按同法案第 1 条（直接使用强力与暴力）维持定罪。联邦最高法院（Black 执笔，1948 年 3 月 8 日）撤销并发回：按一个从未受审的罪名判刑，与按一个从未提出的指控定罪一样违反第十四修正案正当程序；定罪的效力只能按案件实际受审的样子评判。
+
+### English Core Summary
+
+Cole v. Arkansas, 333 U.S. 196 (1948): the defendants were tried and convicted under § 2 of Arkansas Act 193 of 1943 (promoting, encouraging, and aiding an unlawful assemblage), but the state supreme court sustained the convictions under § 1 of the same Act (using force and violence itself). The U.S. Supreme Court (Black, J., March 8, 1948) reversed and remanded: imprisoning an accused on a charge on which he was never tried violates Fourteenth Amendment due process just as convicting on a charge never made would, and a conviction must be appraised on the case as it was actually tried.
+
+### Español（初译待校）
+
+Cole v. Arkansas, 333 U.S. 196 (1948): los acusados fueron juzgados y condenados bajo la sección 2 de la Ley 193 de Arkansas de 1943 (promover, alentar y ayudar una reunión ilícita), pero la corte suprema estatal sostuvo las condenas bajo la sección 1 (usar fuerza y violencia). La Corte Suprema federal (juez Black, 8 de marzo de 1948) revocó y devolvió: encarcelar a un acusado por un cargo nunca juzgado viola el debido proceso de la Decimocuarta Enmienda tanto como condenarlo por un cargo nunca formulado, y la condena debe apreciarse sobre el caso tal como fue juzgado.
+
+### 한국어（初译待校）
+
+Cole v. Arkansas, 333 U.S. 196 (1948): 피고인들은 1943년 아칸소주 법률 제193호 제2조(불법 집회의 촉진·장려·방조)로 재판받고 유죄가 선고됐으나, 주 대법원은 같은 법률 제1조(힘과 폭력의 직접 사용)로 유죄를 유지했습니다. 연방대법원(Black 대법관, 1948년 3월 8일)은 파기·환송했습니다. 재판받은 적 없는 혐의로 투옥하는 것은 제기된 적 없는 혐의로 유죄를 선고하는 것과 마찬가지로 수정헌법 제14조 적법절차 위반이며, 유죄의 효력은 사건이 실제로 재판된 모습으로 평가해야 합니다.
+
+### Tiếng Việt（初译待校）
+
+Cole v. Arkansas, 333 U.S. 196 (1948): các bị cáo bị xét xử và kết án theo mục 2 của Đạo luật 193 năm 1943 của Arkansas (thúc đẩy, khuyến khích, giúp sức một cuộc tụ tập bất hợp pháp), nhưng tòa tối cao bang lại giữ nguyên bản án theo mục 1 (trực tiếp dùng sức mạnh và bạo lực). Tòa Tối cao liên bang (Thẩm phán Black, 8 tháng 3 năm 1948) đã hủy và gửi trả: bỏ tù một bị cáo theo cáo buộc chưa từng xét xử cũng vi phạm tố tụng hợp pháp của Tu chính án 14 như kết án theo cáo buộc chưa từng đưa ra, và bản án phải được đánh giá trên vụ án đúng như đã xét xử.
+
+### हिन्दी（初译待校）
+
+Cole v. Arkansas, 333 U.S. 196 (1948): अभियुक्तों पर Arkansas के 1943 के Act 193 की धारा 2 (अवैध सभा को बढ़ावा, प्रोत्साहन व सहायता) के तहत मुकदमा चला और दोषसिद्धि हुई, पर राज्य सर्वोच्च न्यायालय ने धारा 1 (स्वयं बल व हिंसा का प्रयोग) के तहत दोषसिद्धि बरकरार रखी। संघीय सर्वोच्च न्यायालय (न्यायमूर्ति Black, 8 मार्च 1948) ने उलटकर वापस भेजा: जिस आरोप पर कभी मुकदमा न चला हो उस पर कारावास, कभी न लगाए गए आरोप पर दोषसिद्धि जितना ही चौदहवें संशोधन की उचित प्रक्रिया का उल्लंघन है, और दोषसिद्धि का मूल्यांकन मामले के वास्तविक विचारण-रूप पर ही होगा।
