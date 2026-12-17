@@ -55,3 +55,7 @@ Học thuyết có giới hạn. Tam, 582 U.S. 218 (2017): đăng ký nhãn hi�
 ---
 
 > 个人学习笔记，不构成法律建议。/ Personal study notes; not legal advice.
+
+## 补译增量（2026-12-17 06:55轮）
+
+本篇为本轮存量补译对象（实查口径：法律仓无既有「补译增量」标记篇目中天城文字数最薄弱者，369 字）。六语核心摘要——中文：政府言论学说决定政府说话时能否选择观点：Pleasant Grove City v. Summum, 555 U.S. 460 (2009) 公园纪念碑是政府言论、Walker v. Texas Division, Sons of Confederate Veterans, 576 U.S. 200 (2015) 特种车牌同理；Shurtleff v. City of Boston, 596 U.S. 243 (2022) 三要素（使用历史、公众认知、政府控制程度）下市政旗杆计划不是政府言论。English: The government-speech doctrine lets government choose its message when it speaks itself: Summum (monuments) and Walker (specialty plates) versus Shurtleff's three factors (history, public perception, degree of government control), under which Boston's flag program was not government speech. Español (初译待校): Summum y Walker tratan monumentos y placas especiales como discurso gubernamental; Shurtleff fija tres factores y niega ese carácter al programa de banderas de Boston. 한국어 (초역, 교정 대기): Summum의 기념비와 Walker의 특수 차량 번호판은 정부 발언이지만, Shurtleff의 세 요소(역사, 대중 인식, 정부 통제 정도)에 따르면 보스턴의 깃발 게양 프로그램은 정부 발언이 아니었습니다. Tiếng Việt (bản dịch sơ bộ): Summum và Walker coi tượng đài và biển số đặc biệt là phát ngôn của chính phủ; Shurtleff đặt ba yếu tố và kết luận chương trình treo cờ của Boston không phải phát ngôn chính phủ. हिन्दी (प्रारंभिक अनुवाद): Summum और Walker में स्मारक व विशेष नंबर प्लेट सरकारी भाषण हैं; Shurtleff के तीन कारकों के तहत Boston का ध्वज कार्यक्रम सरकारी भाषण नहीं था。
