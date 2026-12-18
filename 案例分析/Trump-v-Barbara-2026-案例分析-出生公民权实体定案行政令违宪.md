@@ -39,3 +39,29 @@ Trump v. Barbara, 609 U.S. 719 (2026), quyết định vấn đề thực chất
 ## हिन्दी (初译待校)
 
 Trump v. Barbara, 609 U.S. 719 (2026) ने वह मूल प्रश्न तय किया जो Trump v. CASA, Inc., 606 U.S. 831 (2025) ने खुला छोड़ा था। कार्यकारी आदेश 14160 (20 जनवरी 2025) का दावा था कि अवैध या अस्थायी रूप से उपस्थित माता-पिता के अमेरिका में जन्मे बच्चे नागरिकता खंड के तहत संयुक्त राज्य के «क्षेत्राधिकार के अधीन» नहीं हैं। CASA द्वारा सार्वभौमिक निषेधाज्ञाओं को सीमित किए जाने के बाद वादी Rule 23(b)(2) वर्ग कार्रवाई के रूप में आगे बढ़े। सर्वोच्च न्यायालय ने 6-3 से निर्णय बरकरार रखा: ऐसे बच्चे खंड के दोनों तत्व — अमेरिका में जन्म और उसके क्षेत्राधिकार के अधीन होना — पूरे करते हैं और जन्म से नागरिक हैं; United States v. Wong Kim Ark, 169 U.S. 649 (1898) नियंत्रणकारी पूर्वोदाहरण है और 8 U.S.C. § 1401(a) भी यही नियम संहिताबद्ध करता है, इसलिए आदेश अमान्य है। न्यायमूर्ति Thomas ने असहमति व्यक्त की, न्यायमूर्ति Gorsuch साथ रहे। व्यक्तिगत अध्ययन नोट; कानूनी सलाह नहीं। (初译待校)
+
+## 补译增量（2026-12-18 02:55轮）
+
+### 中文核心摘要
+
+本案实体定案三点：①最高法院以 6 比 3 判定第 14160 号行政令不符合第十四修正案公民权条款与 8 U.S.C. § 1401(a)，在美出生并受其管辖者出生时即为公民；②United States v. Wong Kim Ark, 169 U.S. 649 (1898) 是直接先例且未被推翻；③Trump v. CASA, Inc., 606 U.S. 831 (2025) 限缩的只是普遍禁令这一救济工具，本案经 FRCP 第 23 条集体诉讼取得全国性效果。距先例 2026－1898＝128 年。
+
+### English Core Summary
+
+Three holdings to keep: (1) by 6–3, Executive Order 14160 fails the Fourteenth Amendment Citizenship Clause and 8 U.S.C. § 1401(a) — a person born in the United States and subject to its jurisdiction is a citizen at birth; (2) United States v. Wong Kim Ark, 169 U.S. 649 (1898) is the controlling precedent and stands; (3) Trump v. CASA, Inc., 606 U.S. 831 (2025) limited only the universal-injunction remedy, and this case reached nationwide effect through an FRCP Rule 23 class action — 2026 − 1898 = 128 years after the precedent.
+
+### Español（初译待校）
+
+Tres puntos: (1) por 6–3, la Orden Ejecutiva 14160 no supera la Cláusula de Ciudadanía de la Decimocuarta Enmienda ni el 8 U.S.C. § 1401(a); quien nace en EE. UU. y está sujeto a su jurisdicción es ciudadano al nacer; (2) Wong Kim Ark, 169 U.S. 649 (1898) es el precedente directo y sigue vigente; (3) CASA, 606 U.S. 831 (2025) limitó solo el remedio del mandato universal, y este caso logró efecto nacional vía acción colectiva de la Regla 23 — 128 años después del precedente.
+
+### 한국어（初译待校）
+
+세 가지로 정리합니다. ①6대 3으로 행정명령 14160호는 수정헌법 제14조 시민권 조항과 8 U.S.C. §1401(a)에 합치하지 않으며, 미국에서 태어나 그 관할에 속하는 자는 출생 시 시민입니다. ②Wong Kim Ark, 169 U.S. 649 (1898)가 직접 선례이며 유지됩니다. ③CASA, 606 U.S. 831 (2025)는 보편적 금지명령이라는 구제 수단만 제한했고, 본건은 규칙 23 집단소송으로 전국적 효과를 얻었습니다. 선례로부터 2026 − 1898 = 128년입니다.
+
+### Tiếng Việt（初译待校）
+
+Ba điểm cốt lõi: (1) với tỷ lệ 6–3, Sắc lệnh 14160 không phù hợp Điều khoản Quốc tịch của Tu chính án 14 và 8 U.S.C. § 1401(a) — người sinh tại Hoa Kỳ và thuộc quyền tài phán của Hoa Kỳ là công dân ngay khi sinh; (2) Wong Kim Ark, 169 U.S. 649 (1898) là tiền lệ trực tiếp và vẫn còn hiệu lực; (3) CASA, 606 U.S. 831 (2025) chỉ giới hạn biện pháp lệnh cấm phổ quát, còn vụ này đạt hiệu lực toàn quốc qua vụ kiện tập thể Quy tắc 23 — 128 năm sau tiền lệ.
+
+### हिन्दी（初译待校）
+
+तीन सार-बिंदु: (1) 6–3 से, कार्यकारी आदेश 14160 चौदहवें संशोधन की नागरिकता धारा व 8 U.S.C. §1401(a) पर खरा नहीं — संयुक्त राज्य में जन्मा व उसके अधिकार-क्षेत्र के अधीन व्यक्ति जन्म से नागरिक है; (2) Wong Kim Ark, 169 U.S. 649 (1898) प्रत्यक्ष पूर्वनिर्णय है और कायम है; (3) CASA, 606 U.S. 831 (2025) ने केवल सार्वभौमिक निषेधाज्ञा उपाय सीमित किया, यह वाद नियम 23 वर्ग-वाद से राष्ट्रव्यापी प्रभाव तक गया — पूर्वनिर्णय के 2026 − 1898 = 128 वर्ष बाद।
