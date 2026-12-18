@@ -39,3 +39,33 @@ Sau khi Trump v. Barbara, 609 U.S. 719 (2026), tuyên Sắc lệnh 14160 vô hi�
 ## हिन्दी (初译待校)
 
 Trump v. Barbara, 609 U.S. 719 (2026) द्वारा कार्यकारी आदेश 14160 को अमान्य किए जाने के बाद, अवैध या अस्थायी रूप से उपस्थित माता-पिता के अमेरिका में जन्मे बच्चे नागरिकता खंड और 8 U.S.C. § 1401(a) के तहत जन्म से नागरिक हैं। व्यावहारिक सूची: (1) प्रमाणित जन्म प्रमाणपत्र — काउंटी रजिस्ट्रार से या कैलिफ़ोर्निया में Health & Safety Code § 102425 आदि के तहत CDPH Vital Records से; प्रमाणपत्र जन्म का तथ्य दर्ज करता है, नागरिकता संघीय कानून से मिलती है। (2) सामाजिक सुरक्षा नंबर, आमतौर पर अस्पताल की Enumeration at Birth सेवा से। (3) नाबालिग पासपोर्ट Form DS-11 से, व्यक्तिगत रूप से, 5 वर्ष वैध। यदि कोई एजेंसी माता-पिता की स्थिति के आधार पर इनकार या विलंब करे, तो आधार लिखित में माँगें और Barbara का हवाला देकर प्रशासनिक पुनरीक्षण का उपयोग करें। व्यक्तिगत अध्ययन नोट; कानूनी सलाह नहीं। (初译待校)
+
+## 补译增量（2026-12-17 21:55轮）
+
+选取理由：脚本统计无「补译增量」标记篇目的印地语天城文字数，本篇约 501 字，为全仓无标记篇目中最薄弱者，故选为本轮补译目标。以下为六语核心摘要，原文一字未改、只增不删。
+
+### 中文
+
+核心结论收拢成三句。第一，Trump v. Barbara, 609 U.S. 719 (2026) 以 6 比 3 判定第 14160 号行政令违宪违法：在美国出生并受其管辖者，出生时即为公民，8 U.S.C. § 1401(a) 同口径；Trump v. CASA, Inc., 606 U.S. 831 (2025) 限缩的只是普遍禁令这一救济工具，不是公民权本身。第二，办事仍走老三步：向出生县登记官申领出生证明认证副本（加州《健康与安全法典》第 102425 条以下），在医院以「出生即登记」（Enumeration at Birth）办 SSN 或事后向 SSA 补办，未成年人护照用 DS-11 表并原则上父母双方到场；儿童护照有效期 5 年（2026－5＝2021，2021 年签发的在 2026 年到期），不要拿成人 10 年口径套。第三，被以父母身份为由拒绝或拖延的，先要书面依据，再走机构行政复议，写明 Barbara 案与 § 1401(a) 引证；行政通道不通，还有 APA 诉讼与宣告性判决这条个案救济。
+
+### English
+
+Three sentences carry the core. First, Trump v. Barbara, 609 U.S. 719 (2026) held Executive Order 14160 unconstitutional and unlawful by 6–3: a person born in the United States and subject to its jurisdiction is a citizen at birth, matching 8 U.S.C. § 1401(a); Trump v. CASA, Inc., 606 U.S. 831 (2025) had limited only the universal-injunction remedy, not citizenship itself. Second, the paperwork still runs in the same three steps: a certified birth-certificate copy from the county registrar of birth (California Health and Safety Code § 102425 et seq.), an SSN through Enumeration at Birth at the hospital or later at SSA, and a minor's passport on Form DS-11 with both parents generally appearing; a child's passport lasts 5 years (2026 − 5 = 2021, so one issued in 2021 expires in 2026), not the adult 10. Third, if an agency refuses or stalls based on the parents' status, demand the basis in writing, pursue the agency's administrative review citing Barbara and § 1401(a), and remember that APA suits and declaratory judgments remain as individual relief.
+
+### Español（初译待校）
+
+Tres frases resumen el núcleo. Primero, Trump v. Barbara, 609 U.S. 719 (2026) declaró la Orden Ejecutiva 14160 inconstitucional e ilegal por 6 a 3: quien nace en Estados Unidos y está sujeto a su jurisdicción es ciudadano al nacer, en línea con 8 U.S.C. § 1401(a); Trump v. CASA, Inc., 606 U.S. 831 (2025) solo había limitado el remedio de la orden judicial universal, no la ciudadanía. Segundo, el trámite sigue en tres pasos: copia certificada del acta de nacimiento ante el registrador del condado de nacimiento (Código de Salud y Seguridad de California, art. 102425 y siguientes), SSN mediante «Enumeration at Birth» en el hospital o después ante la SSA, y pasaporte de menor con el formulario DS-11, en principio con ambos padres presentes; el pasaporte infantil dura 5 años (2026 − 5 = 2021: el emitido en 2021 vence en 2026), no los 10 del adulto. Tercero, si una agencia deniega o demora por el estatus de los padres, exija el fundamento por escrito, use la revisión administrativa citando Barbara y el § 1401(a), y recuerde que quedan la demanda APA y la sentencia declarativa como remedios individuales.
+
+### 한국어（初译待校）
+
+핵심은 세 문장이다. 첫째, Trump v. Barbara, 609 U.S. 719 (2026)는 6대 3으로 행정명령 제14160호를 위헌·위법이라 판정했다. 미국에서 출생해 그 관할에 속하는 자는 출생 시 시민이며, 8 U.S.C. § 1401(a)도 같은 취지이다. Trump v. CASA, Inc., 606 U.S. 831 (2025)가 좁힌 것은 보편적 금지명령이라는 구제 수단이지 시민권 자체가 아니다. 둘째, 서류는 여전히 세 단계이다. 출생 카운티 등록관에게 출생증명서 인증 사본(캘리포니아 《보건안전법전》 제102425조 이하), 병원의 「출생 시 등록」(Enumeration at Birth)으로 SSN을 받거나 이후 SSA에서 신청, 미성년 여권은 DS-11 양식에 원칙적으로 부모 양쪽 출석. 아동 여권 유효기간은 5년(2026－5＝2021, 2021년 발급분은 2026년 만료)으로 성인의 10년과 다르다. 셋째, 부모의 신분을 이유로 거부·지연되면 서면 근거를 요구하고, Barbara 판례와 § 1401(a)를 인용해 기관 행정 재심을 거치며, 그래도 안 되면 APA 소송과 선언적 판결이라는 개별 구제가 남아 있다.
+
+### Tiếng Việt（初译待校）
+
+Ba câu tóm gọn cốt lõi. Một, Trump v. Barbara, 609 U.S. 719 (2026) tuyên Sắc lệnh Hành pháp 14160 vi hiến và trái luật với tỉ lệ 6–3: người sinh tại Hoa Kỳ và thuộc quyền tài phán của Hoa Kỳ là công dân ngay khi sinh, khớp với 8 U.S.C. § 1401(a); Trump v. CASA, Inc., 606 U.S. 831 (2025) chỉ thu hẹp biện pháp lệnh cấm phổ quát, không thu hẹp quyền công dân. Hai, thủ tục vẫn ba bước: xin bản sao chứng thực giấy khai sinh tại cơ quan đăng ký của quận nơi sinh (Bộ luật Sức khỏe và An toàn California, Điều 102425 trở đi), nhận SSN qua «Enumeration at Birth» tại bệnh viện hoặc bổ sung sau tại SSA, và hộ chiếu trẻ em bằng mẫu DS-11 với nguyên tắc cả cha lẫn mẹ có mặt; hộ chiếu trẻ em có hạn 5 năm (2026 − 5 = 2021: cấp năm 2021 thì hết hạn năm 2026), không phải 10 năm như người lớn. Ba, nếu cơ quan từ chối hoặc trì hoãn vì thân phận của cha mẹ, hãy yêu cầu căn cứ bằng văn bản, đi qua phúc thẩm hành chính và trích dẫn Barbara cùng § 1401(a); nếu vẫn bế tắc còn kiện APA và phán quyết tuyên bố làm cứu trợ cá nhân.
+
+### हिन्दी（初译待校）
+
+मूल बात तीन वाक्यों में है। पहला, Trump v. Barbara, 609 U.S. 719 (2026) ने 6–3 से कार्यकारी आदेश 14160 को असंवैधानिक और अवैध ठहराया: जो अमेरिका में जन्मा और उसके अधिकार-क्षेत्र के अधीन है, वह जन्म से नागरिक है, और 8 U.S.C. § 1401(a) भी यही कहता है; Trump v. CASA, Inc., 606 U.S. 831 (2025) ने केवल सार्वभौमिक निषेधाज्ञा के उपाय को सीमित किया था, नागरिकता को नहीं। दूसरा, काग़ज़ात फिर भी तीन चरणों में हैं: जन्म वाले काउंटी के रजिस्ट्रार से जन्म प्रमाणपत्र की प्रमाणित प्रति (कैलिफ़ोर्निया स्वास्थ्य एवं सुरक्षा संहिता धारा 102425 आदि), अस्पताल में «Enumeration at Birth» से SSN या बाद में SSA से, और नाबालिग पासपोर्ट Form DS-11 से, सिद्धांततः दोनों माता-पिता की उपस्थिति में; बच्चे का पासपोर्ट 5 वर्ष चलता है (2026 − 5 = 2021, अर्थात 2021 में जारी 2026 में समाप्त), वयस्क के 10 वर्ष नहीं। तीसरा, यदि कोई एजेंसी माता-पिता की स्थिति के आधार पर इनकार या विलंब करे, तो आधार लिखित में माँगें, Barbara और § 1401(a) का हवाला देकर प्रशासनिक पुनरीक्षण करें, और याद रखें कि APA वाद और घोषणात्मक निर्णय व्यक्तिगत उपाय के रूप में बचे हैं।
+
+*声明：个人学习笔记，不构成法律建议。This increment is personal study notes and does not constitute legal advice.*
