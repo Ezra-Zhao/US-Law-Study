@@ -102,6 +102,14 @@ Bài viết này là ghi chú học tập cá nhân, không cấu thành tư v�
 
 ## 补译增量（2026-11-22 13:55 轮）
 
+### English
+
+The three-day cancellation right for a used car must be exercised within the deadline, and on cancellation the car must be returned in the condition in which it was received. An 'as-is' sale must be clearly disclosed, and it cannot be accompanied by an explanation that misleads the buyer into thinking there is a warranty.
+
+### Español（初译待校）
+
+El derecho de cancelación de tres días para un automóvil usado debe ejercerse dentro del plazo, y al cancelar, el automóvil debe devolverse en el mismo estado en que se recibió. Una venta 'as-is' (tal como está) debe divulgarse con claridad y no puede ir acompañada de una explicación que induzca a error haciendo creer que existe una garantía.
+
 ### 한국어（初译待校）
 
 중고차 3일 취소권은 기한 안에 행사해야 하며, 취소 시 차량은 인수 당시 상태로 반환하는 것이 전제이다. 'as-is(현상 그대로)' 판매는 그 취지가 명확히 고지되어야 하고, 보증이 있는 것처럼 오해를 주는 설명과 함께 쓸 수 없다.
