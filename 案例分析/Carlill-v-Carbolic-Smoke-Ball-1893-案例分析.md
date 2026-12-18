@@ -57,3 +57,24 @@ Lập luận gồm bốn bước. Một, đề nghị hay thổi phồng đượ
 ---
 
 *声明：本文为个人学习笔记，不构成法律建议。This article is personal study notes and does not constitute legal advice.*
+
+
+## 补译增量（2026-12-17 15:55轮）
+
+### 中文核心摘要
+Carlill v. Carbolic Smoke Ball Co [1893] 1 QB 256（英格兰上诉法院）：公司登广告称按说明使用其烟球产品仍患流感者可得 100 英镑，并称已在银行存入 1,000 英镑以示诚意。Carlill 按说明使用后仍患流感，索赔被拒。法院判广告构成向全世界发出的单务合同要约（unilateral offer），按广告条件行为即构成承诺，对价来自购买与使用产品的不利益；本案是广告要约、单务合同与承诺通知豁免的经典判例。
+
+### English（Core Summary）
+Carlill v. Carbolic Smoke Ball Co [1893] 1 QB 256 (Court of Appeal, England): the company advertised a £100 reward to anyone who used its smoke ball as directed yet caught influenza, stating £1,000 had been deposited to show good faith. Carlill used it as directed, caught flu, and was refused payment. The court held the advertisement was a unilateral offer to the world at large, accepted by performance on its terms, with consideration in the purchase and use of the product — the classic case on offers in advertisements, unilateral contracts, and waiver of notice of acceptance.
+
+### Español（初译待校）
+Carlill v. Carbolic Smoke Ball Co [1893] 1 QB 256 (Tribunal de Apelación, Inglaterra): la empresa anunció 100 libras a quien usara su bola de humo según las instrucciones y aun así contrajera gripe, afirmando haber depositado 1.000 libras en garantía. Carlill la usó según lo indicado, enfermó y le negaron el pago. El tribunal sostuvo que el anuncio era una oferta unilateral al público, aceptada mediante el cumplimiento de sus condiciones, con contraprestación en la compra y uso del producto: el caso clásico sobre ofertas en publicidad y contratos unilaterales. (初译待校)
+
+### 한국어（初译待校）
+Carlill v. Carbolic Smoke Ball Co [1893] 1 QB 256(영국 항소법원): 회사는 지시대로 연기 공 제품을 사용하고도 독감에 걸린 사람에게 100파운드를 준다고 광고하고 성의를 보이기 위해 1,000파운드를 은행에 예치했다고 밝혔습니다. Carlill은 지시대로 사용했으나 독감에 걸렸고 지급을 거부당했습니다. 법원은 광고가 전 세계를 상대로 한 단독행위 계약의 청약(unilateral offer)이며 조건대로 이행하면 승낙이 되고 제품 구매·사용이 약인이 된다고 판시했습니다. 광고 청약과 단독행위 계약의 고전 판례입니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+Carlill v. Carbolic Smoke Ball Co [1893] 1 QB 256 (Tòa Phúc thẩm, Anh): công ty quảng cáo thưởng 100 bảng cho ai dùng quả bóng khói theo hướng dẫn mà vẫn bị cúm, và nói đã gửi 1.000 bảng để chứng minh thiện chí. Carlill dùng đúng hướng dẫn, vẫn bị cúm và bị từ chối trả. Tòa phán quảng cáo là đề nghị đơn phương (unilateral offer) gửi tới công chúng, được chấp nhận bằng việc thực hiện theo điều kiện, với đối giá là việc mua và dùng sản phẩm — án lệ kinh điển về đề nghị trong quảng cáo và hợp đồng đơn phương. (初译待校)
+
+### हिन्दी（初译待校）
+Carlill v. Carbolic Smoke Ball Co [1893] 1 QB 256 (अपील न्यायालय, इंग्लैंड): कंपनी ने विज्ञापन दिया कि निर्देशानुसार स्मोक बॉल उपयोग करने पर भी फ़्लू होने पर £100 मिलेंगे, और सद्भावना दिखाने हेतु £1,000 जमा किए गए हैं। Carlill ने निर्देशानुसार उपयोग किया, फ़्लू हुआ और भुगतान से इनकार हुआ। न्यायालय ने कहा कि विज्ञापन समस्त जगत के लिए एकपक्षीय प्रस्ताव (unilateral offer) था, शर्तों के पालन से स्वीकृत हुआ, और उत्पाद की खरीद व उपयोग ही प्रतिफल था — विज्ञापन-प्रस्ताव और एकपक्षीय अनुबंध का क्लासिक मामला। (初译待校)

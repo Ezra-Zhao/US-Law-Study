@@ -59,3 +59,24 @@ Trục chính của phán quyết là một lập luận về độ tin cậy. �
 ---
 
 声明：本文为个人学习笔记，不构成法律建议。 / Disclaimer: Personal study notes only; not legal advice.
+
+
+## 补译增量（2026-12-17 15:55轮）
+
+### 中文核心摘要
+Beck v. Alabama, 447 U.S. 625 (1980)：阿拉巴马州法禁止死刑案件中向陪审团指示较轻包含罪行（lesser included offense），陪审团只能在死刑定罪与无罪之间二选一。最高法院裁定该规则违宪：在死刑案件中剥夺较轻罪行选项，会人为抬高错误定罪与死刑误判的风险，违反第八与第十四修正案的正当程序要求。本案确立的规则是：死刑案件中只要证据支持，陪审团必须能得到较轻包含罪行的指示选项。
+
+### English（Core Summary）
+Beck v. Alabama, 447 U.S. 625 (1980): Alabama law barred lesser-included-offense instructions in capital cases, forcing an all-or-nothing choice between a death-eligible conviction and acquittal. The Supreme Court held the rule unconstitutional: removing the lesser-offense option in a capital case unacceptably risks erroneous convictions and death sentences, violating due process under the Eighth and Fourteenth Amendments. Where the evidence supports it, capital juries must be able to consider a lesser included offense.
+
+### Español（初译待校）
+Beck v. Alabama, 447 U.S. 625 (1980): la ley de Alabama prohibía instruir sobre delitos menores incluidos en casos capitales, obligando a elegir entre condena con pena de muerte o absolución. La Corte Suprema lo declaró inconstitucional: eliminar la opción menor eleva el riesgo de condenas erróneas y sentencias de muerte, violando el debido proceso de las Enmiendas VIII y XIV. Si la evidencia lo apoya, el jurado capital debe poder considerar el delito menor incluido. (初译待校)
+
+### 한국어（初译待校）
+Beck v. Alabama, 447 U.S. 625 (1980): 앨라배마주 법은 사형 사건에서 하위 포함 범죄(lesser included offense) 지시를 금지해 사형 가능 유죄와 무죄 사이의 양자택일을 강요했습니다. 연방대법원은 이를 위헌으로 판단했습니다. 하위 범죄 선택지를 제거하면 오판과 사형 오선고의 위험이 커져 수정헌법 제8조와 제14조의 적법절차를 침해한다는 것입니다. 증거가 뒷받침되면 사형 사건 배심은 하위 포함 범죄를 고려할 수 있어야 합니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+Beck v. Alabama, 447 U.S. 625 (1980): luật Alabama cấm hướng dẫn về tội nhẹ hơn bao hàm (lesser included offense) trong án tử hình, buộc bồi thẩm đoàn chọn giữa kết án tử hình hoặc tha bổng. Tòa Tối cao phán quyết quy định này vi hiến: loại bỏ lựa chọn tội nhẹ hơn làm tăng nguy cơ kết án sai và tuyên án tử hình sai, vi phạm thủ tục hợp lệ theo Tu chính án VIII và XIV. Khi chứng cứ ủng hộ, bồi thẩm đoàn án tử hình phải được xét tội nhẹ hơn bao hàm. (初译待校)
+
+### हिन्दी（初译待校）
+Beck v. Alabama, 447 U.S. 625 (1980): अलबामा कानून मृत्युदंड मामलों में छोटे समाविष्ट अपराध (lesser included offense) पर निर्देश रोकता था, जिससे जूरी को मृत्युदंड-योग्य दोषसिद्धि या बरी करने के बीच मजबूर चुनाव करना पड़ता था। सुप्रीम कोर्ट ने इसे असंवैधानिक ठहराया: छोटे अपराध का विकल्प हटाने से गलत दोषसिद्धि और गलत मृत्युदंड का जोखिम बढ़ता है, जो आठवें और चौदहवें संशोधन की उचित प्रक्रिया का उल्लंघन है। साक्ष्य समर्थित हो तो मृत्युदंड जूरी को छोटा समाविष्ट अपराध विचारने का विकल्प मिलना चाहिए। (初译待校)
