@@ -42,3 +42,30 @@ Một, đọc đơn mua hàng từng dòng: phụ kiện chưa đồng ý có th
 
 
 > 本文为个人学习笔记，不构成法律建议。
+
+
+## 补译增量（2026-12-17 17:55轮）六语核心摘要
+
+### 中文
+
+核心摘要：FTC《打击汽车零售诈骗规则》（CARS Rule，16 C.F.R. Part 463）2025 年 1 月 27 日被第五巡回在 National Automobile Dealers Assn. v. FTC 案中以程序理由撤销、从未生效，买车维权靠州法：加州《车辆法典》第 11713 条（广告价须兑现等经销商违法行为清单）与《民法典》第 1770 条 CLRA（禁止虚假陈述价格与收费）。应对四步：逐项核对买方订单、未同意的加装要求删除；市场调整加价本身不违法但须在补充标贴明示；签约前把出门价与删除结果写成书面；留存广告与标贴证据。
+
+### English
+
+Core summary: the FTC's CARS Rule (16 C.F.R. Part 463) was vacated on procedural grounds by the Fifth Circuit on January 27, 2025, in National Automobile Dealers Assn. v. FTC and never took effect, so car-buying protection runs on state law: California Vehicle Code § 11713 (unlawful dealer acts, including not honoring advertised prices) and Civil Code § 1770, the CLRA (barring misrepresented prices and charges). Four steps: itemize the buyer's order and strike add-ons never agreed to; a market-adjustment markup is not itself unlawful but must appear on the addendum sticker; get the out-the-door price and all deletions in writing before signing; keep the advertisements and stickers as evidence.
+
+### Español（初译待校）
+
+Resumen central: la regla CARS de la FTC (16 C.F.R. Parte 463) fue anulada por motivos procesales por el Quinto Circuito el 27 de enero de 2025 en National Automobile Dealers Assn. v. FTC y nunca entró en vigor, así que la protección del comprador corre por ley estatal: Código de Vehículos de California § 11713 (actos ilícitos del concesionario, incluido no honrar el precio anunciado) y Código Civil § 1770 (CLRA, que prohíbe tergiversar precios y cargos). Cuatro pasos: detalle la orden del comprador y elimine los agregados no consentidos; el recargo por ajuste de mercado no es ilícito en sí, pero debe figurar en la etiqueta suplementaria; obtenga el precio final y las eliminaciones por escrito antes de firmar; guarde anuncios y etiquetas como prueba. (初译待校)
+
+### 한국어（初译待校）
+
+핵심 요약: FTC의 CARS 규칙(16 C.F.R. Part 463)은 2025년 1월 27일 제5순회법원이 National Automobile Dealers Assn. v. FTC에서 절차상 이유로 무효화하여 시행된 적이 없으므로, 차량 구매자 보호는 주법에 달려 있습니다. 캘리포니아 차량법 §11713(광고 가격 미이행 등 딜러의 위법행위)과 민법 §1770(CLRA, 가격·수수료 허위 표시 금지)이 중심입니다. 네 단계: 구매자 주문서를 항목별로 확인하고 동의하지 않은 추가 장착은 삭제를 요구할 것, 시장 조정 인상 자체는 위법이 아니나 추가 스티커에 명시되어야 할 것, 서명 전에 최종 가격과 삭제 결과를 서면으로 받을 것, 광고와 스티커를 증거로 보관할 것. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: Quy tắc CARS của FTC (16 C.F.R. Part 463) bị Tòa Khu vực 5 hủy vì lý do thủ tục vào 27/1/2025 trong vụ National Automobile Dealers Assn. v. FTC và chưa bao giờ có hiệu lực, nên bảo vệ người mua xe dựa vào luật bang: Bộ luật Phương tiện California § 11713 (hành vi bất hợp pháp của đại lý, gồm không tôn trọng giá quảng cáo) và Bộ luật Dân sự § 1770 (CLRA, cấm trình bày sai giá và phí). Bốn bước: rà từng mục trong đơn mua và yêu cầu xóa các hạng mục lắp thêm chưa đồng ý; phụ phí điều chỉnh thị trường tự nó không bất hợp pháp nhưng phải ghi trên nhãn phụ; lấy giá trọn gói và các mục đã xóa bằng văn bản trước khi ký; giữ quảng cáo và nhãn làm bằng chứng. (初译待校)
+
+### हिन्दी（初译待校）
+
+मूल सारांश: FTC का CARS नियम (16 C.F.R. भाग 463) 27 जनवरी 2025 को पाँचवें सर्किट द्वारा National Automobile Dealers Assn. v. FTC में प्रक्रियात्मक आधार पर रद्द हुआ और कभी लागू नहीं हुआ, इसलिए कार-खरीदार संरक्षण राज्य कानून पर चलता है: कैलिफ़ोर्निया वाहन संहिता § 11713 (विज्ञापित मूल्य न मानने सहित डीलर के अवैध कृत्य) और नागरिक संहिता § 1770 (CLRA, मूल्य व शुल्क की ग़लत प्रस्तुति पर रोक)। चार कदम: खरीदार आदेश को मद-दर-मद जाँचें और अस्वीकृत ऐड-ऑन हटवाएँ; बाज़ार-समायोजन अधिभार स्वयं अवैध नहीं, परंतु परिशिष्ट स्टिकर पर दिखना चाहिए; हस्ताक्षर से पहले कुल मूल्य व हटाई गई मदें लिखित में लें; विज्ञापन व स्टिकर साक्ष्य के रूप में रखें। (初译待校)
