@@ -55,3 +55,31 @@ Tòa Tối cao giữ nguyên 5–4. Ý kiến đa số tương đối của Stev
 ---
 
 > 个人学习笔记，不构成法律建议。/ Personal study notes; not legal advice.
+
+## 补译增量（2026-12-17 22:55轮）
+
+### 中文核心摘要
+
+FCC v. Pacifica Foundation, 438 U.S. 726 (1978)：1973 年 10 月 30 日下午，纽约 WBAI 电台播出 George Carlin 的独白《Filthy Words》，一位与 15 岁儿子同听的父亲投诉，FCC 于 1975 年发布宣告令，依 18 U.S.C. § 1464 认定该时段广播构成可罚的低俗（indecent）内容，但未施加处罚、只将宣告令存入执照档案。最高法院 5 比 4 维持（Stevens 大法官复数意见）：广播媒介独特地无孔不入、直接进入家庭，且儿童最易接触，故受第一修正案保护的程度低于其他媒介；「低俗」不等于 Miller 标准下的「淫秽」，可以按时段分流（channeling）而非全禁。后来的坐标：安全港时段 22:00–6:00（经后续诉讼确认）、Reno v. ACLU (1997) 拒绝把广播逻辑扩张到互联网、FCC v. Fox (2012) 以公平通知（fair notice）收束执法。加州只依《刑法典》第 311 条规制淫秽，不另设低俗广播罪。选取理由：本篇无「补译增量」标记且印地语天城文字数约 519 字，为案例分析目录无标记篇目中最薄弱者。
+
+### English Core Summary
+
+FCC v. Pacifica Foundation, 438 U.S. 726 (1978): on the afternoon of October 30, 1973, New York station WBAI aired George Carlin's monologue "Filthy Words"; a father listening with his 15-year-old son complained, and in 1975 the FCC issued a declaratory order under 18 U.S.C. § 1464 holding the broadcast actionably indecent, imposing no sanction but placing the order in the station's license file. The Supreme Court upheld the order 5–4 (Stevens, J., plurality): broadcasting is uniquely pervasive, entering the home uninvited, and uniquely accessible to children, so it receives less First Amendment protection than other media; "indecent" is not "obscene" under Miller, so the remedy is channeling to safe-harbor hours rather than a total ban. Later coordinates: the 22:00–6:00 safe harbor, Reno v. ACLU (1997) refusing to extend the broadcast rationale to the internet, and FCC v. Fox (2012) policing enforcement through fair notice. California regulates obscenity only, under Penal Code section 311.
+
+### Español（初译待校）
+
+FCC v. Pacifica Foundation, 438 U.S. 726 (1978): el 30 de octubre de 1973, WBAI emitió por la tarde el monólogo «Filthy Words» de George Carlin; un padre que lo oyó con su hijo de 15 años se quejó y en 1975 la FCC, conforme a 18 U.S.C. § 1464, declaró la emisión indecente sin imponer sanción, archivando la orden en el expediente de la licencia. El Tribunal Supremo la confirmó por 5–4 (Stevens, opinión plural): la radiodifusión es singularmente invasiva —entra en el hogar sin invitación— y accesible a los niños, por lo que recibe menos protección de la Primera Enmienda; lo «indecente» no es lo «obsceno» de Miller, así que cabe canalizarlo a horarios seguros (22:00–6:00) en vez de prohibirlo. Reno v. ACLU (1997) negó extender esa lógica a internet y FCC v. Fox (2012) exigió aviso justo (fair notice). California solo regula la obscenidad, artículo 311 del Código Penal.
+
+### 한국어（初译待校）
+
+FCC v. Pacifica Foundation, 438 U.S. 726 (1978). 1973년 10월 30일 오후 WBAI가 George Carlin의 독백 «Filthy Words»를 방송했고, 15세 아들과 듣던 아버지의 민원으로 FCC는 1975년 18 U.S.C. § 1464에 따라 제재 없이 해당 방송을 저속하다고 선언하고 명령을 면허 파일에 넣었다. 대법원은 5대 4로 이를 유지했다(Stevens 대법관 복수의견). 방송은 가정에 초대 없이 침투하고 어린이가 가장 쉽게 접하는 매체라 수정헌법 제1조의 보호가 약하며, 「저속」은 Miller의 「음란」과 달라 전면 금지가 아닌 안전 시간대(22:00–6:00)로의 분리가 가능하다. Reno v. ACLU (1997)는 이 논리를 인터넷으로 확장하기를 거부했고, FCC v. Fox (2012)는 공정한 고지(fair notice)로 집행을 묶었다. 캘리포니아는 형법 제311조로 음란만 규제한다.
+
+### Tiếng Việt（初译待校）
+
+FCC v. Pacifica Foundation, 438 U.S. 726 (1978): chiều 30/10/1973, đài WBAI phát độc thoại «Filthy Words» của George Carlin; một người cha nghe cùng con trai 15 tuổi đã khiếu nại, và năm 1975 FCC theo 18 U.S.C. § 1464 tuyên bố chương trình là khiếm nhã, không phạt nhưng lưu lệnh vào hồ sơ giấy phép. Tòa Tối cao giữ nguyên với tỉ lệ 5–4 (thẩm phán Stevens, ý kiến đa số tương đối): phát thanh xâm nhập gia đình không mời mà đến và trẻ em dễ tiếp cận nhất, nên được Tu chính án thứ nhất bảo vệ ít hơn; «khiếm nhã» khác «tục tĩu» theo Miller, vì vậy biện pháp là chuyển sang giờ an toàn (22:00–6:00) thay vì cấm hẳn. Reno v. ACLU (1997) từ chối mở rộng logic này sang internet, và FCC v. Fox (2012) ràng buộc thực thi bằng yêu cầu thông báo công bằng (fair notice). California chỉ quản lý nội dung tục tĩu theo Điều 311 Bộ luật Hình sự.
+
+### हिन्दी（初译待校）
+
+FCC v. Pacifica Foundation, 438 U.S. 726 (1978): 30 अक्टूबर 1973 की दोपहर WBAI ने George Carlin का एकालाप "Filthy Words" प्रसारित किया; 15 वर्षीय बेटे के साथ सुन रहे पिता की शिकायत पर FCC ने 1975 में 18 U.S.C. § 1464 के तहत बिना दंड के प्रसारण को अशिष्ट घोषित कर आदेश लाइसेंस-फ़ाइल में रख दिया। सर्वोच्च न्यायालय ने 5–4 से इसे बरकरार रखा (न्यायमूर्ति Stevens, बहुलता राय): प्रसारण घर में बिना बुलाए घुसता है और बच्चों के लिए सबसे सुलभ है, इसलिए उसे प्रथम संशोधन का संरक्षण अन्य माध्यमों से कम मिलता है; «अशिष्टता» Miller की «अश्लीलता» नहीं है, इसलिए पूर्ण प्रतिबंध के बजाय सुरक्षित समय-खंड (22:00–6:00) में भेजना संभव है। Reno v. ACLU (1997) ने यह तर्क इंटरनेट तक बढ़ाने से इनकार किया और FCC v. Fox (2012) ने निष्पक्ष सूचना (fair notice) से प्रवर्तन बाँधा। कैलिफ़ोर्निया केवल दंड संहिता धारा 311 के तहत अश्लीलता नियंत्रित करता है।
+
+*声明：个人学习笔记，不构成法律建议。This increment is personal study notes and does not constitute legal advice.*
