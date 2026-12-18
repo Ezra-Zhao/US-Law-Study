@@ -59,3 +59,31 @@ El 606(b)(2) abre solo tres puertas: (A) información prejudicial extraña traí
 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 
 Disclaimer: personal study notes only; not legal, tax, or medical advice.
+
+---
+
+## 补译增量（2026-12-17 20:55轮）
+
+### 中文核心摘要
+
+FRE 第 606 条 (b) 款不得弹劾规则六语核心摘要：陪审员不得以评议中的陈述或其对投票的影响推翻裁决，法院也不得接受此类宣誓书；第 606 条 (b)(2) 只开三扇窄门——(A) 外来有害信息被不当带入、(B) 外部影响不当施加于陪审员、(C) 裁决表填写错误，三者查的都是可客观验证的外部污染，不是内心推理。宪法例外来自 Pena-Rodriguez v. Colorado, 580 U.S. 206 (2017)：陪审员明确表示种族偏见是其投有罪票的重大动因时，第六修正案要求规则让路。加州《证据法典》第 1150 条 (a) 款走平行分界：可采公开的陈述与行为，不可采推理与心智过程。本增量为六语核心摘要补译，原文未改。
+
+### English
+
+Core summary: FRE 606(b) bars jurors from impeaching a verdict with deliberation statements or their effect on any vote, and courts may not receive such affidavits; Rule 606(b)(2) opens only three narrow doors — (A) extraneous prejudicial information improperly brought in, (B) an outside influence improperly brought to bear, and (C) a mistake in entering the verdict on the verdict form — all objectively verifiable external contamination, never mental processes. The constitutional exception is Pena-Rodriguez v. Colorado, 580 U.S. 206 (2017): where a juror clearly states racial animus was a significant motivating factor in the vote to convict, the Sixth Amendment displaces the no-impeachment rule. California Evidence Code section 1150(a) draws the parallel line: overt statements and conduct are admissible, reasoning and mental processes are not. This increment is a six-language core-summary backfill; the original text is unchanged.
+
+### Español（初译待校）
+
+Resumen: la Regla 606(b) prohíbe impugnar el veredicto con declaraciones de la deliberación o su efecto en el voto, y el tribunal no puede recibir tales affidávits; el 606(b)(2) abre solo tres puertas — (A) información prejudicial extraña traída indebidamente, (B) influencia externa indebida y (C) error al registrar el veredicto — siempre contaminación externa verificable, nunca procesos mentales. La excepción constitucional es Pena-Rodriguez v. Colorado, 580 U.S. 206 (2017): si un jurado declara claramente que el animus racial fue un factor significativo de su voto de condena, la Sexta Enmienda desplaza la regla. El § 1150(a) de California traza la línea paralela: actos manifiestos sí, razonamiento y procesos mentales no. Este incremento es una retraducción resumida en seis idiomas; el texto original no se modifica.
+
+### 한국어（初译待校）
+
+핵심 요약: FRE 606(b)는 평의 진술이나 그 표결 영향으로 평결을 탄핵하는 것을 금지하고 법원은 그런 진술서를 받을 수 없다. 606(b)(2)의 예외는 세 가지뿐이다 — (A) 부당하게 유입된 외부의 편견 정보, (B) 배심원에 대한 부당한 외부 영향, (C) 평결 양식 기재 오류 — 모두 객관적으로 검증 가능한 외부 오염이며 정신 과정은 아니다. 헌법상 예외는 Pena-Rodriguez v. Colorado, 580 U.S. 206 (2017)로, 배심원이 인종적 적대감이 유죄 표결의 중대한 동기였다고 명확히 진술하면 수정헌법 제6조가 탄핵 금지 규칙을 밀어낸다. 캘리포니아 증거법전 제1150조 (a)는 평행선을 긋는다. 외형적 진술·행위는 허용, 추론·정신 과정은 불허. 본 증량은 6개 언어 핵심 요약 보역이며 원문은 변경하지 않았다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: Quy tắc 606(b) cấm dùng phát biểu nghị án hoặc ảnh hưởng của chúng lên lá phiếu để tranh chấp bản án, và tòa không nhận bản tuyên thệ như vậy; Điều 606(b)(2) chỉ mở ba cửa hẹp — (A) thông tin gây hại từ bên ngoài bị đưa vào không đúng, (B) ảnh hưởng bên ngoài tác động không đúng, (C) lỗi ghi bản án trên mẫu — tất cả là ô nhiễm bên ngoài có thể kiểm chứng, không bao giờ là quá trình tư duy. Ngoại lệ hiến pháp là Pena-Rodriguez v. Colorado, 580 U.S. 206 (2017): khi bồi thẩm viên nói rõ thành kiến chủng tộc là động cơ đáng kể của lá phiếu kết tội, Tu chính án thứ sáu lấn át quy tắc cấm tranh chấp. Điều 1150(a) Bộ luật Chứng cứ California vẽ đường song song: phát biểu và hành vi bề ngoài được chấp nhận, suy luận và quá trình tâm trí thì không. Phần bổ sung này là bản dịch tóm tắt cốt lõi sáu ngôn ngữ; văn bản gốc không thay đổi.
+
+### हिन्दी（初译待校）
+
+मूल सारांश: FRE 606(b) विचार-विमर्श के कथनों या उनके वोट पर प्रभाव से फैसले को चुनौती देने से रोकता है और न्यायालय ऐसे शपथपत्र नहीं ले सकता; 606(b)(2) केवल तीन संकीर्ण द्वार खोलता है — (A) अनुचित रूप से लाई गई बाहरी हानिकारक जानकारी, (B) अनुचित बाहरी प्रभाव, (C) verdict form में दर्ज करने की गलती — सभी वस्तुनिष्ठ रूप से सत्यापन योग्य बाहरी दूषण हैं, मानसिक प्रक्रिया कभी नहीं। संवैधानिक अपवाद Pena-Rodriguez v. Colorado, 580 U.S. 206 (2017) है: जहाँ जूरी सदस्य स्पष्ट कहे कि नस्लीय द्वेष उसके दोषी-वोट का महत्वपूर्ण प्रेरक था, वहाँ छठा संशोधन no-impeachment नियम को हटाता है। कैलिफ़ोर्निया साक्ष्य संहिता धारा 1150(a) समानांतर रेखा खींचती है: प्रकट कथन व आचरण ग्राह्य, तर्क व मानसिक प्रक्रिया नहीं। यह वृद्धि छह-भाषा मूल-सारांश पुनःअनुवाद है; मूल पाठ अपरिवर्तित है।
