@@ -41,3 +41,18 @@ Các ngoại lệ theo luật là chắp vá: liên bang có Title VII và ADA (
 वैधानिक अपवाद टुकड़ों में हैं: संघीय स्तर पर Title VII व ADA (भेदभाव), NLRA (संरक्षित सामूहिक गतिविधि) और WARN अधिनियम, 29 U.S.C. § 2101 आदि (सामूहिक छंटनी पर 60 दिन की सूचना); कैलिफ़ोर्निया में FEHA (सरकारी संहिता § 12940) और श्रम संहिता § 1102.5 (व्हिसलब्लोअर संरक्षण)। केवल मोंटाना ने सामान्य नियम बदला: उसका 1987 का ग़लत बर्ख़ास्तगी अधिनियम, Mont. Code Ann. § 39-2-901 आदि, परिवीक्षा के बाद उचित कारण माँगता है। कैलिफ़ोर्निया में तीन परतें बनी हैं: § 2922 अनुमान, Tameny/Foley रेखाएँ और बिंदुवार क़ानून।
 
 > 本文为个人学习笔记，不构成法律建议。
+
+
+## 补译增量（2026-12-18 17:55轮）
+
+中文引导：本节为补译增量，只复述原文已有事实与数字，不新增内容。原文基线：加州《劳动法典》第 2922 条把随意雇佣设为可反驳推定；三类普通法例外为公共政策例外（Tameny v. Atlantic Richfield Co., 27 Cal.3d 167 (1980)，可诉侵权并含惩罚性赔偿）、默示合同例外（Foley v. Interactive Data Corp., 47 Cal.3d 654 (1988)，只负合同责任；Guz v. Bechtel National, Inc., 24 Cal.4th 317 (2000) 采整体情事衡量）与成文法例外；公共政策须植根于宪法或成文法、关乎社会整体利益，违反内部规章不算。
+
+English summary: California Labor Code § 2922 states employment at will as a rebuttable presumption. The public-policy exception of Tameny v. Atlantic Richfield Co., 27 Cal.3d 167 (1980), sounds in tort and can include punitive damages; the implied-contract exception of Foley v. Interactive Data Corp., 47 Cal.3d 654 (1988), sounds in contract only, and Guz v. Bechtel National, Inc., 24 Cal.4th 317 (2000), applies a totality-of-the-circumstances test. The policy invoked must be fundamental and rooted in constitutional or statutory text, not in an internal rule.
+
+Español（初译待校）: El § 2922 del Código Laboral de California establece el empleo a voluntad como presunción refutable. La excepción de orden público de Tameny, 27 Cal.3d 167 (1980), es de naturaleza extracontractual y puede incluir daños punitivos; la de contrato implícito de Foley, 47 Cal.3d 654 (1988), es solo contractual, y Guz, 24 Cal.4th 317 (2000), aplica una valoración del conjunto de circunstancias. La política invocada debe ser fundamental y tener raíz constitucional o legal, no una norma interna.
+
+한국어（초역, 교정 대기 중）: 캘리포니아 노동법전 § 2922는 임의고용을 반박 가능한 추정으로 둡니다. Tameny, 27 Cal.3d 167 (1980)의 공공정책 예외는 불법행위 소송으로 징벌적 손해배상을 포함할 수 있고, Foley, 47 Cal.3d 654 (1988)의 묵시적 계약 예외는 계약 책임만 지며, Guz, 24 Cal.4th 317 (2000)은 전체 정황 기준을 적용합니다. 공공정책은 헌법이나 성문법에 뿌리를 둔 근본적인 것이어야 하며 내부 규정 위반으로는 부족합니다.
+
+Tiếng Việt（bản dịch sơ bộ, chờ hiệu đính）: § 2922 Bộ luật Lao động California đặt quan hệ lao động tự do chấm dứt thành một suy đoán có thể bác bỏ. Ngoại lệ chính sách công của Tameny, 27 Cal.3d 167 (1980), mang tính bồi thường ngoài hợp đồng và có thể gồm bồi thường trừng phạt; ngoại lệ hợp đồng ngụ ý của Foley, 47 Cal.3d 654 (1988), chỉ là trách nhiệm hợp đồng, và Guz, 24 Cal.4th 317 (2000), áp dụng phép xét toàn bộ hoàn cảnh. Chính sách được viện dẫn phải căn bản và bắt nguồn từ hiến pháp hoặc luật thành văn, không phải nội quy nội bộ.
+
+हिन्दी（प्रारंभिक अनुवाद, समीक्षा लंबित）: कैलिफ़ोर्निया श्रम संहिता § 2922 इच्छानुसार रोज़गार को खंडनीय अनुमान के रूप में रखता है। Tameny, 27 Cal.3d 167 (1980) का लोक-नीति अपवाद अपकृत्य-आधारित है और इसमें दंडात्मक हर्जाना शामिल हो सकता है; Foley, 47 Cal.3d 654 (1988) का निहित-अनुबंध अपवाद केवल अनुबंध-दायित्व देता है, और Guz, 24 Cal.4th 317 (2000) समग्र-परिस्थिति परीक्षण लागू करता है। उद्धृत नीति मौलिक होनी चाहिए और संवैधानिक या वैधानिक पाठ में निहित — आंतरिक नियम से नहीं।
