@@ -98,3 +98,17 @@ Tóm tắt cốt lõi: thủ tục tố tụng hợp lệ gồm hai bước — 
 **हिन्दी（初译待校）**
 
 मुख्य सारांश: प्रक्रियात्मक विधिवत प्रक्रिया दो चरणों की है — पहले Roth (1972) के तहत संरक्षित हित पहचानें, फिर Mathews (1976) के तीन कारकों से देय प्रक्रिया मापें; Goldberg (1970) पूर्व-सुनवाई का उच्च बिंदु है, और कैलिफ़ोर्निया Ramirez (1979) से समानांतर संतुलन करता है。
+
+## 补译增量（2026-12-19 13:55轮）
+
+本节为补译增量：正文原为段内对照、无独立分语种小节，现补齐六语核心摘要，只复述原文已有事实——程序正当程序分两步：先问有无受保护的财产或自由利益，再问应给什么程序。财产利益来自州法、合同或既有规则所生的正当权利主张，不由联邦宪法创设（Board of Regents v. Roth, 408 U.S. 564 (1972)）；州法一旦创设权利，剥夺程序由联邦宪法决定（Cleveland Board of Education v. Loudermill, 470 U.S. 532 (1985)）。
+
+**English**: Procedural due process runs in two steps: first, whether a protected property or liberty interest exists; only then, what process is due. Property interests arise from legitimate claims of entitlement grounded in state law, contract, or existing rules, not from the federal Constitution itself (Board of Regents v. Roth, 408 U.S. 564 (1972)); once state law creates the entitlement, the federal Constitution sets the process for taking it away (Cleveland Board of Education v. Loudermill, 470 U.S. 532 (1985)).
+
+**Español（初译待校）**: El debido proceso procedimental va en dos pasos: primero, si existe un interés de propiedad o libertad protegido; solo después, qué procedimiento corresponde. Los intereses de propiedad nacen de derechos legítimos fundados en la ley estatal, el contrato o reglas existentes, no de la Constitución federal (Board of Regents v. Roth, 408 U.S. 564 (1972)); una vez que la ley estatal crea el derecho, la Constitución federal fija el procedimiento para privarlo (Cleveland Board of Education v. Loudermill, 470 U.S. 532 (1985)). *(初译待校)*
+
+**한국어（초역, 교정 대기）**: 절차적 정당한 절차는 두 단계다. 먼저 보호되는 재산 또는 자유 이익이 있는지를 묻고, 그다음에야 어떤 절차가 필요한지를 묻는다. 재산 이익은 연방 헌법이 창설하는 것이 아니라 주법·계약·기존 규칙에서 생기는 정당한 권리 주장에서 나온다(Board of Regents v. Roth, 408 U.S. 564 (1972)). 주법이 권리를 만들면 그 박탈 절차는 연방 헌법이 정한다(Cleveland Board of Education v. Loudermill, 470 U.S. 532 (1985)). *(초역, 교정 대기)*
+
+**Tiếng Việt（初译待校）**: Trình tự tố tụng hợp lệ gồm hai bước: trước hết hỏi có lợi ích tài sản hay tự do được bảo vệ hay không, sau đó mới hỏi thủ tục nào phải được cấp. Lợi ích tài sản xuất phát từ yêu sách quyền lợi chính đáng dựa trên luật tiểu bang, hợp đồng hoặc quy tắc hiện có, chứ không do Hiến pháp liên bang tạo ra (Board of Regents v. Roth, 408 U.S. 564 (1972)); một khi luật tiểu bang tạo ra quyền, Hiến pháp liên bang quyết định thủ tục tước bỏ nó (Cleveland Board of Education v. Loudermill, 470 U.S. 532 (1985)). *(初译待校)*
+
+**हिन्दी（初译待校）**: प्रक्रियात्मक विधिवत प्रक्रिया दो चरणों में चलती है: पहले, क्या कोई संरक्षित संपत्ति या स्वतंत्रता हित है; केवल तब, कौन-सी प्रक्रिया देय है। संपत्ति हित राज्य विधि, संविदा या विद्यमान नियमों पर आधारित वैध अधिकार-दावों से उत्पन्न होते हैं, संघीय संविधान से नहीं (Board of Regents v. Roth, 408 U.S. 564 (1972)); जब राज्य विधि अधिकार बना दे, तो उसे छीनने की प्रक्रिया संघीय संविधान तय करता है (Cleveland Board of Education v. Loudermill, 470 U.S. 532 (1985))। *(初译待校)*
