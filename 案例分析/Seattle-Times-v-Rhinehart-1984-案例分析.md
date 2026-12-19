@@ -31,3 +31,17 @@
 ---
 
 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。 / Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-19 05:55轮）
+
+**中文**：本节只把上文已经写过的事实再收拢一遍，便于跨语种对照阅读：Rhinehart 起诉报纸诽谤，报纸在发现程序中索取基金会会员与捐赠信息，初审法院签发保护令、禁止把发现所得信息用于诉讼之外，最高法院由 Powell 大法官执笔一致维持——理由是发现并非民事审判的公共组成部分，基于善意事由、且只限于发现中披露之信息的保护令，不被第一修正案禁止；被限制的只是发现所得，当事人独立取得的信息不在其内。
+
+**English**: This supplement only restates facts already stated above, for cross-language reference: Rhinehart sued newspapers for defamation; the newspapers sought the Foundation's membership and donor information through discovery; the trial court issued a protective order barring dissemination of discovery-obtained information outside the litigation; and the Supreme Court, per Justice Powell, unanimously upheld it — pretrial discovery is not a public component of a civil trial, and a good-cause protective order limited to information disclosed in discovery is not barred by the First Amendment; only discovery-derived information is restricted, not information a party obtained independently.
+
+**Español (初译待校)**: Este suplemento solo repite hechos ya expuestos arriba: Rhinehart demandó a varios periódicos por difamación; los periódicos pidieron en descubrimiento información sobre miembros y donantes de la Fundación; el tribunal de primera instancia dictó una orden de protección que prohibía difundir fuera del litigio la información obtenida por descubrimiento; y la Corte Suprema, con opinión del juez Powell, la mantuvo por unanimidad, porque el descubrimiento previo al juicio no es un componente público del juicio civil y una orden con buena causa, limitada a la información revelada en descubrimiento, no está prohibida por la Primera Enmienda; solo se restringe la información derivada del descubrimiento, no la obtenida independientemente.
+
+**한국어（初译待校）**: 이 보충은 위에 이미 적힌 사실만을 다시 정리한 것이다. Rhinehart는 신문들을 명예훼손으로 고소했고, 신문 측은 증거개시를 통해 재단의 회원 및 기부자 정보를 요구했으며, 1심 법원은 증거개시로 얻은 정보를 소송 외로 전파하는 것을 금지하는 보호명령을 발령했고, 연방대법원은 Powell 대법관의 의견으로 만장일치로 이를 유지했다. 재판 전 증거개시는 민사재판의 공공 구성요소가 아니고, 정당한 사유에 기초해 증거개시에서 공개된 정보로 제한된 보호명령은 수정헌법 제1조에 저촉되지 않으며, 제한되는 것은 당사자가 독립적으로 얻은 정보가 아니라 증거개시로 얻은 정보뿐이다.
+
+**Tiếng Việt（初译待校）**: Phần bổ sung này chỉ nhắc lại những sự kiện đã nêu ở trên: Rhinehart kiện các tờ báo về phỉ báng; các báo yêu cầu qua khám phá thông tin về thành viên và nhà tài trợ của Quỹ; tòa sơ thẩm ban lệnh bảo vệ cấm phổ biến thông tin thu được qua khám phá ra ngoài vụ kiện; và Tòa Tối cao, với ý kiến của Thẩm phán Powell, nhất trí giữ nguyên lệnh, vì khám phá trước xét xử không phải thành phần công khai của phiên tòa dân sự và một lệnh bảo vệ có lý do chính đáng, giới hạn ở thông tin được tiết lộ trong khám phá, không bị Tu chính án thứ nhất cấm; chỉ thông tin có từ khám phá mới bị hạn chế, không phải thông tin một bên thu thập độc lập.
+
+**हिन्दी（初译待校）**: यह पूरक केवल ऊपर पहले से लिखे तथ्यों को दोहराता है: Rhinehart ने समाचार पत्रों पर मानहानि का मुकदमा किया; पत्रों ने खोज के माध्यम से फ़ाउंडेशन के सदस्यों और दाताओं की जानकारी मांगी; विचारण न्यायालय ने खोज से प्राप्त जानकारी को मुकदमे के बाहर फैलाने से रोकने वाला सुरक्षात्मक आदेश जारी किया; और सर्वोच्च न्यायालय ने न्यायमूर्ति Powell के मत से सर्वसम्मति से उसे बरकरार रखा, क्योंकि मुकदमे-पूर्व खोज सिविल विचारण का सार्वजनिक घटक नहीं है और उचित कारण पर आधारित, खोज में प्रकट जानकारी तक सीमित सुरक्षात्मक आदेश प्रथम संशोधन द्वारा वर्जित नहीं है; केवल खोज-प्राप्त जानकारी सीमित होती है, स्वतंत्र रूप से प्राप्त जानकारी नहीं।
