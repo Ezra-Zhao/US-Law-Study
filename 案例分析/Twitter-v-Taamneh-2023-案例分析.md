@@ -42,3 +42,26 @@ Tòa đưa khung tiếp tay của thông luật—ba yếu tố Halberstam v. We
 
 
 > 声明：个人学习笔记，不构成法律/税务/医疗建议。／ Disclaimer: personal study notes, not legal/tax/medical advice.
+
+
+## 补译增量（2026-12-18 23:55轮）
+
+补译核心摘要：Twitter, Inc. v. Taamneh, 600 U.S. 471 (2023) 与 Gonzalez v. Google 同日宣判，源于 2017 年 ISIS 对伊斯坦布尔 Reina 夜总会的袭击。原告依 18 U.S.C. § 2333(d)(2)（JASTA 增设的帮助与教唆责任）起诉 Twitter、Facebook、Google，称平台允许 ISIS 使用服务并以算法推荐内容。最高法院由 Thomas 执笔全体一致驳回：仅有一般性的平台服务关系、与具体袭击无实质关联，不足以成立帮助与教唆责任。
+
+Backfill core summary: Twitter, Inc. v. Taamneh, 600 U.S. 471 (2023), decided the same day as Gonzalez v. Google, arose from the 2017 ISIS attack on Istanbul's Reina nightclub. The plaintiffs sued Twitter, Facebook, and Google under 18 U.S.C. § 2333(d)(2), the aiding-and-abetting liability JASTA added, alleging the platforms let ISIS use their services and algorithmically recommended content. Justice Thomas wrote for a unanimous Court dismissing the claims: a generic platform-services relationship, without a substantial link to the specific attack, does not establish aiding-and-abetting liability.
+
+### Español（初译待校）
+
+Resumen central: Twitter, Inc. v. Taamneh, 600 U.S. 471 (2023), decidido el mismo día que Gonzalez v. Google, nace del ataque de ISIS en 2017 contra el club Reina de Estambul. Los demandantes invocaron 18 U.S.C. § 2333(d)(2), la responsabilidad por complicidad añadida por JASTA, alegando que las plataformas permitían el uso de ISIS y recomendaban contenido por algoritmo. Thomas, por unanimidad, desestimó: una relación genérica de servicios de plataforma, sin vínculo sustancial con el ataque concreto, no basta para la responsabilidad por complicidad.
+
+### 한국어（初译待校）
+
+보충 핵심 요약: Twitter, Inc. v. Taamneh, 600 U.S. 471 (2023)은 Gonzalez v. Google와 같은 날 선고되었고, 2017년 ISIS의 이스탄불 Reina 나이트클럽 공격에서 비롯되었습니다. 원고들은 18 U.S.C. §2333(d)(2)(JASTA가 추가한 방조 책임)에 따라 Twitter·Facebook·Google이 ISIS의 서비스 이용을 허용하고 알고리즘으로 콘텐츠를 추천했다고 주장했습니다. Thomas 대법관이 집필한 만장일치 판결은 청구를 기각했습니다. 구체적 공격과의 실질적 연결 없는 일반적인 플랫폼 서비스 관계만으로는 방조 책임이 성립하지 않습니다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi bổ sung: Twitter, Inc. v. Taamneh, 600 U.S. 471 (2023), được tuyên cùng ngày với Gonzalez v. Google, bắt nguồn từ vụ tấn công năm 2017 của ISIS vào hộp đêm Reina ở Istanbul. Nguyên đơn kiện Twitter, Facebook và Google theo 18 U.S.C. § 2333(d)(2) — trách nhiệm giúp sức do JASTA bổ sung — cho rằng các nền tảng cho phép ISIS sử dụng dịch vụ và dùng thuật toán gợi ý nội dung. Thẩm phán Thomas viết cho Tòa án nhất trí bác đơn: mối quan hệ dịch vụ nền tảng chung chung, không có liên hệ thực chất với vụ tấn công cụ thể, không đủ cấu thành trách nhiệm giúp sức.
+
+### हिन्दी（初译待校）
+
+पूरक मुख्य सारांश: Twitter, Inc. v. Taamneh, 600 U.S. 471 (2023), Gonzalez v. Google के ही दिन निर्णीत, 2017 में इस्तांबुल के Reina नाइटक्लब पर ISIS हमले से उत्पन्न हुआ। वादियों ने 18 U.S.C. §2333(d)(2) (JASTA द्वारा जोड़ी गई सहायता-दुष्प्रेरण देयता) के तहत Twitter, Facebook और Google पर यह आरोप लगाया कि प्लेटफ़ॉर्मों ने ISIS को सेवाओं का उपयोग करने दिया और एल्गोरिथम से सामग्री अनुशंसित की। न्यायमूर्ति Thomas ने सर्वसम्मत न्यायालय की ओर से दावे खारिज किए: विशिष्ट हमले से ठोस संबंध के बिना सामान्य प्लेटफ़ॉर्म सेवा संबंध सहायता-दुष्प्रेरण देयता स्थापित नहीं करता।
