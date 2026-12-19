@@ -51,3 +51,13 @@ California thêm hai lá chắn cấp bang trên sàn liên bang. Thứ nhất l
 ---
 > 声明：本文为个人学习笔记，不构成法律建议；具体事项请咨询持牌专业人士。
 *Disclaimer: Personal study notes only; not legal advice.*
+
+## 补译增量（2026-12-19 09:55轮）
+
+中文引导：本节只复述原文已有事实——Plyler v. Doe, 457 U.S. 202 (1982)立无证儿童免费公立K-12教育底线；加州187号提案教育条款被禁执行、阿拉巴马HB 56第28条被第十一巡回在691 F.3d 1236 (2012)中禁止；2011/2014年联邦指引与FERPA（20 U.S.C. §1232g）分属指引层与记录隐私层。
+
+English: Plyler v. Doe, 457 U.S. 202 (1982), sets the K-12 floor; Proposition 187's education provisions and Alabama HB 56 section 28 (enjoined, 691 F.3d 1236 (11th Cir. 2012)) were blocked; the 2011/2014 federal guidance and FERPA, 20 U.S.C. §1232g, are separate guidance and records-privacy layers.
+Español（初译待校）: Plyler, 457 U.S. 202 (1982), fija el piso K-12; la Proposición 187 y la sección 28 de HB 56 (691 F.3d 1236) fueron bloqueadas; la guía federal 2011/2014 y FERPA, 20 U.S.C. §1232g, son capas distintas.
+한국어（初译待校）: Plyler, 457 U.S. 202 (1982)가 K-12 하한을 정했고, 187호 제안과 HB 56 §28(691 F.3d 1236)은 차단됐으며, 2011/2014 지침과 FERPA(20 U.S.C. §1232g)는 별개 층위입니다.
+Tiếng Việt（初译待校）: Plyler, 457 U.S. 202 (1982) đặt sàn K-12; Proposition 187 và HB 56 §28 (691 F.3d 1236) bị chặn; hướng dẫn 2011/2014 và FERPA, 20 U.S.C. §1232g, là các lớp riêng.
+हिन्दी（初译待校）: Plyler, 457 U.S. 202 (1982) K-12 न्यूनतम तय करता है; Proposition 187 व HB 56 §28 (691 F.3d 1236) रोके गए; 2011/2014 मार्गदर्शन व FERPA, 20 U.S.C. §1232g, अलग स्तर हैं。
