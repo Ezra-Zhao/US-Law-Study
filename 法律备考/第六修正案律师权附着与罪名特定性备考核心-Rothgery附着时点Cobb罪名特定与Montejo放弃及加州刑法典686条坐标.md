@@ -83,3 +83,17 @@ Ngoài ra, Montejo v. Louisiana, 556 U.S. 778 (2009) đã bác bỏ Michigan v. 
 साथ ही Montejo v. Louisiana, 556 U.S. 778 (2009) ने Michigan v. Jackson को पलट दिया: वकील नियुक्त होने के बाद भी पुलिस अभियुक्त की अपनी वैध Miranda छूट (waiver) लेकर पूछताछ कर सकती है। कैलिफ़ोर्निया में दंड संहिता धारा 686 अभियुक्त के अधिकारों — ग़रीब होने पर नियुक्त वकील सहित — को सूचीबद्ध करती है और धारा 987 नियुक्ति तंत्र देती है।
 
 *व्यक्तिगत अध्ययन नोट; कानूनी सलाह नहीं।*
+
+## 补译增量（2026-12-19 11:55轮）
+
+**中文引导**：本节为存量补译增量，只复述原文已有事实，把核心结论再以六语对照补齐一遍：律师权在初次出庭被告知指控时附着（Rothgery, 554 U.S. 191 (2008)）；律师权罪名特定，同一罪名用 Blockburger 检验（Texas v. Cobb, 532 U.S. 162 (2001)），Massiah, 372 U.S. 335 (1964) 禁对已起诉罪名故意套话；Montejo, 556 U.S. 778 (2009) 允许被告本人在指派律师后有效放弃并受讯问；加州坐标为《刑法典》第 686 条与第 987 条。
+
+**English**：Supplemental translation (Dec. 19, 2026, 11:55 round), restating only facts already in the original: the right to counsel attaches at the initial appearance where the charge is read (Rothgery, 554 U.S. 191 (2008)); the right is offense-specific under the Blockburger test (Texas v. Cobb, 532 U.S. 162 (2001)), and Massiah, 372 U.S. 335 (1964), bars deliberate elicitation on the charged offense; Montejo, 556 U.S. 778 (2009), allows interrogation after the defendant's own valid waiver even once counsel is appointed; California coordinates are Penal Code sections 686 and 987.
+
+**Español（初译待校）**：Traducción complementaria (ronda del 19-12-2026, 11:55), solo con hechos ya presentes en el original: el derecho a abogado nace en la comparecencia inicial donde se informa el cargo (Rothgery, 554 U.S. 191 (2008)); es específico del delito según la prueba Blockburger (Texas v. Cobb, 532 U.S. 162 (2001)), y Massiah, 372 U.S. 335 (1964), prohíbe provocar declaraciones sobre el delito imputado; Montejo, 556 U.S. 778 (2009), permite el interrogatorio tras la renuncia válida del propio acusado aunque ya tenga abogado asignado; en California, los artículos 686 y 987 del Código Penal.
+
+**한국어（初译待校）**：보충 번역(2026-12-19 11:55 회차)으로, 원문에 이미 있는 사실만 다시 씁니다. 변호사 권리는 혐의를 고지받는 최초 출석 시 부착합니다(Rothgery, 554 U.S. 191 (2008)). 이 권리는 Blockburger 검사에 따라 범죄 특정적이며(Texas v. Cobb, 532 U.S. 162 (2001)), Massiah, 372 U.S. 335 (1964)는 기소된 범죄에 대한 고의적 유도를 금지합니다. Montejo, 556 U.S. 778 (2009)는 변호사가 선임된 뒤에도 피고인 본인의 유효한 포기가 있으면 신문을 허용합니다. 캘리포니아 좌표는 형법 제686조와 제987조입니다.
+
+**Tiếng Việt（初译待校）**：Bản dịch bổ sung (vòng 19-12-2026, 11:55), chỉ nhắc lại các sự kiện đã có trong nguyên bản: quyền có luật sư phát sinh tại lần ra tòa đầu tiên khi cáo buộc được thông báo (Rothgery, 554 U.S. 191 (2008)); quyền này gắn với từng tội theo phép thử Blockburger (Texas v. Cobb, 532 U.S. 162 (2001)), và Massiah, 372 U.S. 335 (1964) cấm cố ý khơi gợi về tội đã truy tố; Montejo, 556 U.S. 778 (2009) cho phép thẩm vấn sau khi chính bị cáo từ bỏ quyền hợp lệ dù luật sư đã được chỉ định; tọa độ California là Điều 686 và 987 Bộ luật Hình sự.
+
+**हिन्दी（初译待校）**：पूरक अनुवाद (19-12-2026, 11:55 चक्र), केवल मूल में मौजूद तथ्यों को दोहराते हुए: वकील का अधिकार आरोप बताए जाने वाली प्रारंभिक पेशी पर जुड़ता है (Rothgery, 554 U.S. 191 (2008)); यह अधिकार Blockburger परीक्षण के अनुसार अपराध-विशिष्ट है (Texas v. Cobb, 532 U.S. 162 (2001)), और Massiah, 372 U.S. 335 (1964) आरोपित अपराध पर जानबूझकर बयान निकलवाने पर रोक लगाता है; Montejo, 556 U.S. 778 (2009) वकील नियुक्त होने के बाद भी अभियुक्त की अपनी वैध छूट पर पूछताछ की अनुमति देता है; कैलिफ़ोर्निया निर्देशांक दंड संहिता धारा 686 और 987 हैं।
