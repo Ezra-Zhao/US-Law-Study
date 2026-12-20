@@ -45,3 +45,31 @@ Trong *Geders v. United States*, 425 U.S. 80 (1976), Tòa án Tối cao Hoa Kỳ
 *来源与依据：Geders v. United States, 425 U.S. 80 (1976)；Perry v. Leeke, 488 U.S. 272 (1989)；U.S. Const. amend. VI；Cal. Const. art. I, § 15；Cal. Penal Code § 686。*
 
 *声明：个人学习笔记，不构成法律建议。*
+
+## 补译增量（2026-12-19 22:55轮）
+
+本节为存量补译：只把上文已有事实用五语各作核心摘要复述一遍，不新增事实。
+
+### 中文引导
+
+两案一线：Geders v. United States, 425 U.S. 80 (1976) 一致推翻隔夜（约 17 小时）全面禁谈令，第六修正案咨询通道在审判关键阶段不得切断；Perry v. Leeke, 488 U.S. 272 (1989) 以 6 比 3 维持直接询问后 15 分钟休庭的禁谈令，短暂休庭是证言进行时而非审判间断。加州坐标为州宪法第一条第 15 款与《刑法典》第 686 条，时长分界是联邦下限。
+
+### English
+
+Geders v. United States, 425 U.S. 80 (1976), unanimously struck down a blanket ban on a testifying defendant consulting counsel about anything during an overnight recess of about 17 hours, because the Sixth Amendment consultation channel may not be severed at a critical stage. Perry v. Leeke, 488 U.S. 272 (1989), by 6–3, upheld a no-consultation order for a 15-minute recess after direct examination, treating the brief break as part of the ongoing testimony rather than an interruption of the trial. In California, article I, section 15 of the state constitution and Penal Code section 686 guarantee the right to counsel, and the length-based Geders/Perry line is the federal floor.
+
+### Español（初译待校）
+
+Geders v. United States, 425 U.S. 80 (1976), anuló por unanimidad la prohibición total de que un acusado que declaraba consultara con su abogado sobre cualquier tema durante un receso nocturno de unas 17 horas, porque el canal de consulta de la Sexta Enmienda no puede cortarse en una etapa crítica. Perry v. Leeke, 488 U.S. 272 (1989), por 6 a 3, confirmó la prohibición durante un receso de 15 minutos tras el interrogatorio directo, tratando esa pausa breve como parte del testimonio en curso y no como interrupción del juicio. En California, el artículo I, sección 15 de su Constitución y el § 686 del Código Penal garantizan el derecho a la asistencia letrada, y la línea temporal de Geders y Perry es el piso federal. (初译待校)
+
+### 한국어（初译待校）
+
+Geders v. United States, 425 U.S. 80 (1976)은 약 17시간의 야간 휴정 동안 증언 중인 피고인이 변호사와 어떤 주제에 대해서도 상의하지 못하게 한 전면적 금지 명령을 만장일치로 뒤집었습니다. 수정헌법 제6조의 상의 통로는 재판의 중대한 단계에서 끊을 수 없기 때문입니다. Perry v. Leeke, 488 U.S. 272 (1989)는 6대 3으로 직접신문 직후 15분 휴정의 상담 금지 명령을 유지했는데, 짧은 휴정은 재판의 중단이 아니라 진행 중인 증언의 일부로 본 것입니다. 캘리포니아에서는 주 헌법 제1조 제15항과 형법전 제686조가 변호인 조력권을 보장하고, Geders/Perry의 시간 기준선이 연방 차원의 하한이 됩니다. (초역, 감수 대기)
+
+### Tiếng Việt（初译待校）
+
+Geders v. United States, 425 U.S. 80 (1976) nhất trí bác bỏ lệnh cấm toàn diện việc bị cáo đang làm chứng tham khảo luật sư về mọi vấn đề trong giờ nghỉ qua đêm khoảng 17 giờ, vì kênh tham khảo theo Tu chính án thứ Sáu không thể bị cắt đứt ở một giai đoạn then chốt. Perry v. Leeke, 488 U.S. 272 (1989), với tỷ lệ 6–3, giữ nguyên lệnh cấm tham khảo trong giờ nghỉ 15 phút sau phần thẩm vấn trực tiếp, coi giờ nghỉ ngắn là một phần của quá trình làm chứng đang diễn ra chứ không phải sự gián đoạn của phiên tòa. Tại California, Điều I, mục 15 của Hiến pháp bang và Điều 686 Bộ luật Hình sự bảo đảm quyền có luật sư, và ranh giới theo độ dài thời gian của Geders/Perry là mức sàn liên bang. (Bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी（初译待校）
+
+Geders v. United States, 425 U.S. 80 (1976) ने लगभग 17 घंटे के रात्रि अवकाश में गवाही दे रहे प्रतिवादी के वकील से किसी भी विषय पर परामर्श पर लगे पूर्ण प्रतिबंध को सर्वसम्मति से रद्द किया, क्योंकि छठे संशोधन का परामर्श-मार्ग निर्णायक चरण में नहीं काटा जा सकता। Perry v. Leeke, 488 U.S. 272 (1989) ने 6–3 से सीधी पूछताछ के बाद 15 मिनट के अवकाश में परामर्श-रोक को बरकरार रखा, उस छोटे विराम को मुकदमे का विराम न मानकर चल रही गवाही का भाग माना। कैलिफ़ोर्निया में राज्य संविधान का अनुच्छेद I, धारा 15 और दंड संहिता की धारा 686 वकील का अधिकार सुनिश्चित करती है, और Geders/Perry की समय-आधारित रेखा वहाँ संघीय न्यूनतम मानक है। (प्रारंभिक अनुवाद, समीक्षा लंबित)
