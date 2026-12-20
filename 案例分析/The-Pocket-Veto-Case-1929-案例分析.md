@@ -64,3 +64,20 @@ Tòa án Tối cao giữ nguyên phủ quyết bỏ túi: cơ chế trả lại 
 ### 2. निर्णय और तर्क: स्थगन की कार्यात्मक व्याख्या
 
 सर्वोच्च न्यायालय ने पॉकेट वीटो को बरकरार रखा: वापसी तंत्र इसलिए है कि कांग्रेस राष्ट्रपति की आपत्तियाँ देखकर पुनर्विचार कर सके; जब कांग्रेस सत्र में ही न हो और विधेयक ग्रहण करने वाला कोई सदन न हो, तो चुप्पी को अधिनियमन मानना उस राष्ट्रपति पर कानून थोपना होगा जिसके पास आपत्ति दर्ज करने का कोई मार्ग नहीं था। अतः "स्थगन" में वह प्रत्येक स्थगन आता है जो दस दिन समाप्त होते समय वास्तव में वापसी रोक दे, सत्रों के बीच का स्थगन सहित। Wright v. United States, 302 U.S. 583 (1938) ने बाद में सीमा खींची: एक सदन के तीन दिन के अवकाश में उसके सचिव को वापसी वैध वापसी थी। *(व्यक्तिगत अध्ययन टिप्पणी, विधिक सलाह नहीं। 初译待校)*
+
+
+## 补译增量（2026-12-20 05:55轮）
+
+> 本节为存量补译增量：中文引导＋五语核心摘要，只复述上文已有事实，不新增事实。
+
+中文引导：The Pocket Veto Case, 279 U.S. 655 (1929)（合并审理的 Okanogan Indians v. United States 系列案）：第 69 届国会 S. 3185 法案 1926 年 6 月呈递总统，十日内未签未退回、第一会期其间休会；最高法院按功能读「休会」，凡事实上阻止退回的休会（含会期之间休会）都触发口袋否决，成立要件是「十日内未签未退回＋休会事实上阻止退回」两件齐备；边界是 Wright v. United States, 302 U.S. 583 (1938)——参议院单独短休三日、退回其秘书处，退回有效。
+
+English: The Pocket Veto Case, 279 U.S. 655 (1929) (the consolidated Okanogan Indians v. United States cases): the Sixty-Ninth Congress's bill S. 3185 was presented in June 1926, the President neither signed nor returned it within ten days, and the first session adjourned meanwhile; the Court read "Adjournment" functionally, so any adjournment that in fact prevents return — including an intersession adjournment — triggers the pocket veto, which requires both ten days of neither signature nor return and an adjournment that actually prevents return; the boundary is Wright v. United States, 302 U.S. 583 (1938), where a three-day recess of the Senate alone with return to its Secretary was an effective return.
+
+Español (初译待校): The Pocket Veto Case, 279 U.S. 655 (1929) (casos consolidados Okanogan Indians): el proyecto S. 3185 del Congreso 69 se presentó en junio de 1926, el Presidente no lo firmó ni devolvió en diez días y la primera sesión se levantó; «receso» se lee funcionalmente e incluye el receso entre sesiones; el límite es Wright, 302 U.S. 583 (1938), con receso senatorial de tres días y devolución válida a su secretaría.
+
+한국어 (初译待校): The Pocket Veto Case, 279 U.S. 655 (1929)(병합된 Okanogan Indians 사건): 제69대 의회의 S. 3185 법안이 1926년 6월 제출되고 10일 안에 서명도 반송도 없이 첫 회기가 휴회하자, 대법원은 '휴회'를 기능적으로 읽어 회기 사이 휴회도 포켓 비토를 발동한다고 했으며, 경계는 Wright v. United States, 302 U.S. 583 (1938) — 상원만의 3일 휴회 중 사무처 반송은 유효 — 입니다.
+
+Tiếng Việt (初译待校): The Pocket Veto Case, 279 U.S. 655 (1929) (các vụ Okanogan Indians gộp lại): dự luật S. 3185 của Quốc hội khóa 69 được trình vào tháng 6 năm 1926, Tổng thống không ký cũng không trả lại trong mười ngày và kỳ họp thứ nhất nghỉ họp; «nghỉ họp» được đọc theo chức năng, gồm cả nghỉ giữa hai kỳ họp; ranh giới là Wright v. United States, 302 U.S. 583 (1938), khi một viện nghỉ ba ngày và trả dự luật cho thư ký viện vẫn là trả lại hợp lệ.
+
+हिन्दी (初译待校): The Pocket Veto Case, 279 U.S. 655 (1929) (समेकित Okanogan Indians मामले): 69वीं कांग्रेस का विधेयक S. 3185 जून 1926 में प्रस्तुत हुआ, राष्ट्रपति ने दस दिनों में न हस्ताक्षर किया न वापसी, और पहला सत्र स्थगित हो गया; «स्थगन» की कार्यात्मक व्याख्या में सत्रों के बीच का स्थगन भी आता है; सीमा Wright v. United States, 302 U.S. 583 (1938) है, जहाँ एक सदन के तीन दिन के अवकाश में सचिव को वापसी वैध थी।
