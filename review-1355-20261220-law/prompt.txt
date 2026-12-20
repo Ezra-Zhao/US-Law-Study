@@ -1,0 +1,15 @@
+You are an independent legal fact-checker. Verify each claim below against primary US law (USC, CFR, California codes). For each, reply CONFIRMED or FLAG with a one-line reason. Do not rewrite the claims.
+
+L1: 42 U.S.C. 5402(6) defines "manufactured home" as a structure transportable in one or more sections, in traveling mode 8 body feet or more in width or 40 body feet or more in length, or when erected on site 320 or more square feet, designed to be used as a dwelling with/without permanent foundation when connected to required utilities, excluding self-propelled recreational vehicles.
+L2: 42 U.S.C. 5415 requires manufacturer certification of conformity (HUD certification label); the federal standards (HUD Code, 24 C.F.R. Part 3280) apply to manufactured homes built on or after June 15, 1976.
+L3: The National Manufactured Housing Construction and Safety Standards Act of 1974 is codified at 42 U.S.C. chapter 70, sections 5401-5426; section 5401 states purposes including uniform practical federal standards.
+L4: 42 U.S.C. 5403(a) authorizes HUD to establish federal manufactured home construction and safety standards; 5403(d) preempts differing state/local construction standards for covered homes; 5404 covers installation standards/programs; 5422 covers approved state enforcement plans.
+L5: California Civil Code 798.15 requires a mobilehome park rental agreement to be in writing, stating term and rent and park rules, with the text of the Mobilehome Residency Law chapter provided as an exhibit and incorporated by reference.
+L6: California Civil Code 798.18 requires management to offer a homeowner a rental agreement with a term of 12 months (homeowner may choose shorter or agree to longer).
+L7: California Civil Code 798.19 and 798.77 void provisions by which a homeowner or purchaser waives Mobilehome Residency Law rights.
+L8: California Civil Code 798.30 requires written notice of any rent increase at least 90 days before the increase.
+L9: California Civil Code 798.55(b) permits termination or refusal to renew only for reasons specified in Article 6 (798.55-798.64), on written notice giving not less than 60 days to sell or remove the mobilehome at the homeowner's election.
+L10: California Civil Code 798.56 lists the exclusive termination grounds (noncompliance with mobilehome laws, substantial annoyance, specified convictions, violation of a reasonable park rule in the agreement, nonpayment of rent/utilities/incidental charges, condemnation, change of use); nonpayment requires at least 5 days unpaid plus a 3-day written notice; rule violations require written notice and 7 days to comply.
+L11: California's Mobilehome Parks Act is at Health and Safety Code sections 18200 et seq., covering park permits/inspections, administered by HCD and delegated local agencies.
+L12: California's Mobilehome Residency Law Protection Program (MRLPP) is at Health and Safety Code sections 18800 et seq.
+L13: Arithmetic: 900+450=1350; 90-60=30; 5+3=8; 8x40=320; 14x60=840; 840-320=520; 90-30=60.
