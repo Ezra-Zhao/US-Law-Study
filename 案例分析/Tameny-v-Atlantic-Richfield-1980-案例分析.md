@@ -41,3 +41,34 @@ Tòa Tối cao California đứng về phía Tameny: sa thải trái chính sác
 कैलिफ़ोर्निया सर्वोच्च न्यायालय ने Tameny का पक्ष लिया: मौलिक लोक-नीति के विरुद्ध बर्ख़ास्तगी पर अपकृत्य दावा संभव है और इच्छानुसार अनुमान सुरक्षा नहीं देता। लोक-नीति किसी ठोस वैधानिक/संवैधानिक निषेध में बँधी होनी चाहिए — यहाँ मूल्य-निर्धारण पर अविश्वास-क़ानून की रोक — और उपचार अपकृत्य-आधारित हो तभी निरोधक बनेगा। बाद के मामलों ने सीमा तय की: नीति समाज-हित में हो और किसी विशिष्ट संवैधानिक या वैधानिक स्रोत से जुड़ी हो (सारांश Gantt v. Sentry Insurance, 1 Cal.4th 1083 (1992) में)। Foley और Guz के साथ यह परीक्षा-त्रिकोण बनाता है; § 2922 प्रारंभ-बिंदु बना रहता है।
 
 > 本文为个人学习笔记，不构成法律建议。
+
+
+---
+
+## 补译增量（2026-12-20 03:55轮）
+
+### 中文引导
+
+Tameny 案核心：长期雇员指称被上级要求参与对经销商的固定价格安排（当时按《谢尔曼法》与加州《卡特赖特法》属本身违法），拒绝后被解雇；本案没有书面合同与固定期限，全部重量在解雇理由本身违法这一点上；争点是随意雇佣默认规则下，因拒绝从事违法行为被解雇的雇员能否提起违反公共政策的侵权之诉——这正是它成为加州公共政策例外源头案的原因（Tameny v. Atlantic Richfield Co., 27 Cal.3d 167 (1980)，加州最高法院）。
+
+### English
+
+Core point: a long-service ARCO employee alleged he was pressured to join a price-fixing arrangement with dealers — understood at the time as per se unlawful under the Sherman Act and California's Cartwright Act — and was discharged for refusing; with no written contract and no fixed term, the whole case rests on the illegality of the discharge motive; the issue is whether, under the at-will default, an employee fired for refusing an unlawful act may sue in tort for discharge in violation of public policy, which is why this case (Tameny v. Atlantic Richfield Co., 27 Cal.3d 167 (1980), California Supreme Court) became the fountainhead of the public-policy exception.
+
+### Español (初译待校)
+
+Punto central: un empleado veterano de ARCO alegó presión para participar en una fijación de precios con distribuidores — ilícita per se según la Ley Sherman y la Ley Cartwright — y despido por negarse; sin contrato escrito ni plazo, todo descansa en la ilicitud del motivo; la cuestión es si, bajo el empleo a voluntad, quien es despedido por negarse a un acto ilícito puede demandar en tort por despido contrario a la política pública (Tameny v. Atlantic Richfield Co., 27 Cal.3d 167 (1980)).
+
+### 한국어 (初译待校)
+
+핵심: ARCO 장기 근속 직원이 딜러와의 가격담합(당시 Sherman법과 캘리포니아 Cartwright법상 당연위법)에 가담하라는 압력을 거부했다가 해고되었다고 주장했습니다. 서면계약도 기간도 없어 사건의 무게는 해고 동기의 위법성 자체에 있고, 쟁점은 임의고용 원칙 아래 위법행위 거부를 이유로 해고된 직원이 공공정책 위반 해고로 불법행위 소송을 할 수 있는가입니다(Tameny v. Atlantic Richfield Co., 27 Cal.3d 167 (1980)).
+
+### Tiếng Việt (初译待校)
+
+Điểm cốt lõi: một nhân viên lâu năm của ARCO cáo buộc bị ép tham gia thỏa thuận ấn định giá với đại lý — bị hiểu là bất hợp pháp đương nhiên theo Đạo luật Sherman và Đạo luật Cartwright của California — và bị sa thải vì từ chối; không có hợp đồng văn bản hay thời hạn, toàn bộ vụ việc nằm ở tính bất hợp pháp của lý do sa thải; vấn đề là theo quy tắc tùy ý, người bị sa thải vì từ chối hành vi bất hợp pháp có được kiện tort vì sa thải trái chính sách công hay không (Tameny v. Atlantic Richfield Co., 27 Cal.3d 167 (1980)).
+
+### हिन्दी (初译待校)
+
+मुख्य बिंदु: ARCO के दीर्घकालीन कर्मचारी ने आरोप लगाया कि उन पर डीलरों के साथ मूल्य-निर्धारण — उस समय Sherman Act और California के Cartwright Act के तहत स्वतः अवैध — में शामिल होने का दबाव था और इनकार पर उन्हें निकाल दिया गया; लिखित अनुबंध या निश्चित अवधि न होने से पूरा मामला बर्खास्तगी के कारण की अवैधता पर टिका है; प्रश्न यह है कि इच्छाधीन रोज़गार के तहत अवैध कार्य से इनकार पर निकाला गया कर्मचारी सार्वजनिक नीति के विरुद्ध बर्खास्तगी के लिए tort में मुकदमा कर सकता है या नहीं (Tameny v. Atlantic Richfield Co., 27 Cal.3d 167 (1980))।
+
+> 本增量只复述原文已有事实与数字，不新增事实；原文只增不删。
