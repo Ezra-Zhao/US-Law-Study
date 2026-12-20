@@ -1,0 +1,15 @@
+You are an independent legal fact-checker. For each claim reply CONFIRMED or FLAG with a one-line reason. Claims:
+L1. California Penal Code §187 murder requires malice aforethought; §192(a) voluntary manslaughter is an unlawful killing without malice; §193(a) triad is 3/6/11 years.
+L2. People v. Flannel, 25 Cal.3d 668 (1979), California Supreme Court, Tobriner J., decided Nov 13 1979, recognized that an honest but unreasonable belief in the need to defend against imminent peril to life or great bodily injury negates malice, reducing murder to manslaughter.
+L3. In Flannel the conviction for second-degree murder was AFFIRMED because the rule was not yet a general principle requiring sua sponte instruction at his trial, and diminished-capacity instructions (CALJIC 8.77, 8.41) were properly refused for insubstantial intoxication evidence.
+L4. Flannel facts: shooting on June 28, 1976 in Oakland; Flannel shot Charles Daniels in the head; jury also found a firearm-use allegation true.
+L5. People v. Beltran, 56 Cal.4th 935 (2013) requires the belief to concern imminent peril and to be actually held.
+L6. People v. Elmore, 59 Cal.4th 121 (2014) bars imperfect self-defense based on a purely delusional belief detached from external peril.
+L7. CALCRIM No. 571 is the pattern instruction for voluntary manslaughter via imperfect self-defense.
+L8. Federal law (18 USC 1111/1112) generally does not recognize imperfect self-defense as a freestanding mitigation doctrine; MPC 210.3(1)(b) EMED is a different broader channel.
+L9. Barron v. Baltimore, 32 U.S. (7 Pet.) 243 (1833): Bill of Rights originally bound only the federal government.
+L10. Palko v. Connecticut, 302 U.S. 319 (1937) ordered-liberty formula; its double-jeopardy ruling was overruled by Benton v. Maryland, 395 U.S. 784 (1969); Duncan v. Louisiana, 391 U.S. 145 (1968) incorporated jury trial for serious offenses.
+L11. Virginia v. Black, 538 U.S. 343 (2003) defines true threats and invalidates treating cross burning itself as prima facie evidence of intent to intimidate.
+L12. Watts v. United States, 394 U.S. 705 (1969) political hyperbole; Elonis v. United States, 575 U.S. 723 (2015) rejected a purely objective negligence standard as a statutory matter under 18 USC 875(c).
+L13. Counterman v. Colorado, 600 U.S. 66 (2023), 7-2, Kagan J., set recklessness as the minimum First Amendment mens rea for true-threat prosecutions.
+L14. Arithmetic: 11-3=8; 1979-1976=3; 2023-2003=20.

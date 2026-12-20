@@ -51,3 +51,15 @@ Ba quyền lớn vẫn chưa được hợp nhất: yêu cầu truy tố bởi �
 ---
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 *Disclaimer: Personal study notes only; not legal, tax, or medical advice.*
+
+## 补译增量（2026-12-20 12:55轮）
+
+> 本节为存量补译增量：中文引导＋韩／越／印核心摘要，只复述原文已有事实，不新增事实。后三语标「初译待校」。
+
+中文引导：原文要点——《权利法案》原本只约束联邦（Barron v. Baltimore, 32 U.S. (7 Pet.) 243 (1833)）；第十四修正案后走选择性并入，Palko v. Connecticut, 302 U.S. 319 (1937) 的「有序自由」公式当时未让双重危险过关，后被 Benton v. Maryland, 395 U.S. 784 (1969) 推翻；Duncan v. Louisiana, 391 U.S. 145 (1968) 以「在美国司法体系中是否基本」重述检验并并入重罪陪审审判权；并入须逐项点名判例与年份。
+
+한국어（初译待校）: 권리장전은 원래 연방정부만을 구속했습니다(Barron v. Baltimore, 32 U.S. (7 Pet.) 243 (1833)). 수정헌법 제14조 이후 선택적 편입이 채택되어, Palko v. Connecticut, 302 U.S. 319 (1937)의 '질서 있는 자유' 기준에서 이중위험 금지는 당시 통과하지 못했으나 Benton v. Maryland, 395 U.S. 784 (1969)로 번복되었고, Duncan v. Louisiana, 391 U.S. 145 (1968)는 미국 사법 체계에서의 기본성으로 기준을 다시 세워 중죄 배심 재판권을 편입했습니다. 편입은 권리별로 판례와 연도를 특정해야 합니다.
+
+Tiếng Việt（初译待校）: Tuyên ngôn Nhân quyền ban đầu chỉ ràng buộc chính quyền liên bang (Barron v. Baltimore, 32 U.S. (7 Pet.) 243 (1833)). Sau Tu chính án 14, tòa áp dụng hợp nhất chọn lọc: công thức "tự do có trật tự" của Palko v. Connecticut, 302 U.S. 319 (1937) khi đó không cho cấm xử hai lần qua cửa, sau bị Benton v. Maryland, 395 U.S. 784 (1969) lật lại; Duncan v. Louisiana, 391 U.S. 145 (1968) phát biểu lại phép thử là tính căn bản trong hệ thống tư pháp Hoa Kỳ và hợp nhất quyền xét xử bồi thẩm cho tội nghiêm trọng. Mỗi quyền hợp nhất phải nêu đích danh án lệ và năm.
+
+हिन्दी（初译待校）: अधिकार-पत्र मूलतः केवल संघीय सरकार को बाँधता था (Barron v. Baltimore, 32 U.S. (7 Pet.) 243 (1833))। चौदहवें संशोधन के बाद चयनात्मक समावेशन अपनाया गया: Palko v. Connecticut, 302 U.S. 319 (1937) के "व्यवस्थित स्वतंत्रता" सूत्र में दोहरी कार्यवाही का प्रतिषेध तब नहीं गुज़रा, जिसे बाद में Benton v. Maryland, 395 U.S. 784 (1969) ने पलटा; Duncan v. Louisiana, 391 U.S. 145 (1968) ने परीक्षण को अमेरिकी न्याय-व्यवस्था में मौलिकता के रूप में पुनः कहा और गंभीर अपराधों हेतु जूरी विचारण का अधिकार समाविष्ट किया। समावेशन अधिकार-दर-अधिकार, मामले व वर्ष सहित बताना होता है।
