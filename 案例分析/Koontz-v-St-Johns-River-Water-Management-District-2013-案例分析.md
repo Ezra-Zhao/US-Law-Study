@@ -45,3 +45,19 @@ La mayoría (Alito, 5 a 4) fijó dos reglas. Una: las exacciones monetarias tamb
 बहुमत (Alito, 5–4) ने दो नियम तय किए। पहला: धन-आधारित माँगें भी Nollan/Dolan से गुज़रेंगी; केवल भूमि नियंत्रित हुई तो सरकार शुल्क का मार्ग अपनाकर परीक्षण को खोखला कर देगी — परंतु यह विशिष्ट अनुमति से जुड़ी धन-माँग की बात है, सामान्य कर की नहीं। दूसरा: अनुमति-अस्वीकृति भी दायरे में है — सौदा न होना बचाव नहीं है। मुआवज़ा स्वतः नहीं मिला: वसूली राज्य विधि के उपायों और शर्त के वास्तव में दोनों द्वारों से बाहर होने पर निर्भर है, इसलिए मामला लौटाया गया। Kagan, J. के असहमति मत ने सामान्य अनुमति-वार्ताओं के मुक़दमेबाज़ी-करण की चिंता जताई। Nollan और Dolan के साथ यह त्रयी बनती है, और Sheetz (2024) ने परीक्षण विधायी शुल्कों तक बढ़ाया।
 
 > 个人学习笔记，不构成法律建议。Personal study notes, not legal advice.
+
+## 补译增量（2026-12-20 09:55轮）
+
+本节为存量补译：以下韩语、越南语、印地语摘要只复述本篇原文已有事实，不新增事实；三语均为初译待校。
+
+### 한국어 (초역, 교정 대기)
+
+Koontz v. St. Johns River Water Management District, 570 U.S. 595 (2013)는 미국 연방대법원이 5대 4로 결정한 사건으로, Alito 대법관이 다수의견을, Kagan 대법관이 반대의견을 썼습니다. Coy Koontz Sr.는 플로리다에 약 15에이커(대부분 습지)를 소유하고 약 3.7에이커 개발 허가를 신청했는데, 수자원관리지구는 개발 축소와 나머지에 대한 보전 지역권 설정, 또는 다른 곳의 정부 보유 습지 복원·개선 비용 부담(현장 외 완화) 중 하나를 조건으로 제시했습니다. Koontz가 금전 요구가 과도하고 불비례하다며 거부하자 허가는 거부됐고, 플로리다주 대법원은 요구된 것이 돈이지 토지 이익이 아니며 허가가 발급되지 않아 아무것도 수용되지 않았다는 이유로 Nollan/Dolan이 적용되지 않는다고 했습니다. 연방대법원은 특정 허가에 붙은 금전 부과와 허가 거부도 Nollan/Dolan의 적용을 받으며 일반 조세는 대상이 아니라고 정하고, 배상을 직접 정하지 않은 채 사건을 환송했습니다. 본 판결은 Nollan, Dolan과 함께 부과 삼부작을 이루고, Sheetz(2024)는 같은 검사를 입법적 수수료로 확장했습니다.
+
+### Tiếng Việt (bản dịch sơ bộ, chờ hiệu đính)
+
+Koontz v. St. Johns River Water Management District, 570 U.S. 595 (2013) là phán quyết 5–4 của Tòa án Tối cao Hoa Kỳ, do thẩm phán Alito viết ý kiến đa số và thẩm phán Kagan viết ý kiến bất đồng. Coy Koontz Sr. sở hữu khoảng 15 mẫu đất ở Florida, phần lớn là đất ngập nước, và xin phép phát triển khoảng 3,7 mẫu; cơ quan quản lý nước đưa ra điều kiện là hoặc thu nhỏ dự án và đặt phần còn lại dưới quyền bảo tồn, hoặc trả tiền khôi phục và cải thiện đất ngập nước do chính phủ sở hữu ở nơi khác (giảm thiểu ngoài hiện trường). Koontz từ chối vì cho rằng khoản tiền quá mức và không tương xứng, giấy phép bị từ chối, và Tòa tối cao Florida cho rằng Nollan/Dolan không áp dụng vì thứ bị đòi là tiền chứ không phải quyền lợi trên đất và vì giấy phép chưa từng được cấp nên không có gì bị lấy đi. Tòa án Tối cao liên bang xác định khoản đòi tiền gắn với một giấy phép cụ thể và việc từ chối cấp phép cũng chịu Nollan/Dolan, không áp dụng cho thuế nói chung, đồng thời không tự phán bồi thường mà gửi trả hồ sơ xét lại. Cùng Nollan và Dolan, vụ án tạo thành bộ ba về khoản đòi kèm giấy phép, và Sheetz (2024) mở rộng cùng phép thử sang phí lập pháp.
+
+### हिन्दी (प्रारंभिक अनुवाद, समीक्षा शेष है)
+
+Koontz v. St. Johns River Water Management District, 570 U.S. 595 (2013) अमेरिकी सुप्रीम कोर्ट का 5–4 निर्णय है, जिसमें बहुमत राय Alito, J. ने और असहमति Kagan, J. ने लिखी। Coy Koontz Sr. के पास फ़्लोरिडा में लगभग 15 एकड़ भूमि थी, जिसका बड़ा भाग आर्द्रभूमि था, और उन्होंने लगभग 3.7 एकड़ पर विकास की अनुमति माँगी; जल प्रबंधन ज़िले ने शर्त रखी कि या तो परियोजना छोटी करके शेष भूमि पर संरक्षण अधिकार रखा जाए, या कहीं और सरकारी आर्द्रभूमि के जीर्णोद्धार व सुधार हेतु धन दिया जाए (स्थल-बाह्य शमन)। Koontz ने धन की माँग को अत्यधिक व असंगत कहकर ठुकरा दिया और अनुमति अस्वीकृत हो गई, और फ़्लोरिडा सुप्रीम कोर्ट ने कहा कि माँगी गई वस्तु भूमि-हित नहीं, धन था, और अनुमति जारी ही नहीं हुई अतः कुछ लिया ही नहीं गया, इसलिए Nollan/Dolan लागू नहीं होता। सुप्रीम कोर्ट ने तय किया कि विशिष्ट अनुमति से जुड़ी धन-माँग और अनुमति-अस्वीकृति भी Nollan/Dolan के दायरे में हैं, सामान्य कर नहीं, और मुआवज़ा स्वतः न देकर मामला लौटा दिया। Nollan और Dolan के साथ यह त्रयी बनती है, और Sheetz (2024) ने उसी परीक्षण को विधायी शुल्कों तक बढ़ाया।

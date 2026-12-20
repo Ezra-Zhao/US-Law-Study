@@ -58,3 +58,19 @@ Khi việc chuyển nhà vượt ranh bang, hãy tách hai câu hỏi: ai đư�
 ---
 
 个人学习笔记，不构成法律、税务或医疗建议。
+
+## 补译增量（2026-12-20 09:55轮）
+
+本节为存量补译：以下韩语、越南语、印地语摘要只复述本篇原文已有事实，不新增事实；三语均为初译待校。
+
+### 한국어 (초역, 교정 대기)
+
+미국의 이혼 후 자녀 이사에는 두 갈래가 있습니다. 캘리포니아 경로는 In re Marriage of Burgess, 13 Cal.4th 25 (1996)와 In re Marriage of LaMusga, 32 Cal.4th 1072 (2004)에 따라 실제 양육자의 선의의 이사를 허용되는 것으로 추정하고, 반대 측이 먼저 해를 증명한 뒤에야 최선의 이익 저울질에 들어가며, 캘리포니아 좌표는 가족법 제7501조와 제3400조 이하(UCCJEA)입니다. 뉴욕 경로는 Tropea v. Tropea, 87 N.Y.2d 727 (1996)에 따라 어떤 추정도 인정하지 않고 이사가 자녀의 삶의 질에 미치는 실제 영향과 대체 면접의 현실성을 포함해 최선의 이익을 직접 저울질합니다. 다른 많은 주는 사전 서면 통지(보통 30–60일)와 이의 기간을 요구합니다. 국경을 넘는 이사에서는 변경 관할이 UCCJEA를 따라 자녀의 본거지 주(6개월 거주)와 원 명령 주의 전속 계속 관할이 정하고, 집행은 연방 PKPA(28 U.S.C. § 1738A)를 따라 다른 주가 유효한 양육 명령에 완전한 신뢰와 신용을 부여해야 합니다.
+
+### Tiếng Việt (bản dịch sơ bộ, chờ hiệu đính)
+
+Việc chuyển nhà của con sau ly hôn ở Hoa Kỳ đi theo hai hướng. Hướng California, theo In re Marriage of Burgess, 13 Cal.4th 25 (1996) và In re Marriage of LaMusga, 32 Cal.4th 1072 (2004), suy đoán việc chuyển nhà thiện chí của bên thực tế nuôi con là được phép, bên phản đối phải chứng minh thiệt hại trước rồi mới cân nhắc lợi ích tốt nhất, với tọa độ California là điều 7501 và từ điều 3400 của Bộ luật Gia đình (UCCJEA). Hướng New York, theo Tropea v. Tropea, 87 N.Y.2d 727 (1996), không cho suy đoán nào và cân nhắc trực tiếp lợi ích tốt nhất, gồm tác động thật của việc chuyển nhà tới chất lượng sống của trẻ và việc thăm nom thay thế có khả thi không. Nhiều bang khác yêu cầu thông báo trước bằng văn bản (thường 30–60 ngày) kèm thời hạn phản đối. Khi việc chuyển nhà vượt ranh bang, thẩm quyền sửa lệnh theo UCCJEA thuộc bang quê nhà của trẻ (cư trú sáu tháng) và thẩm quyền tiếp tục độc quyền của bang đã ra lệnh, còn việc thi hành theo PKPA liên bang, 28 U.S.C. § 1738A, buộc các bang khác phải công nhận đầy đủ lệnh nuôi con hợp lệ.
+
+### हिन्दी (प्रारंभिक अनुवाद, समीक्षा शेष है)
+
+अमेरिका में तलाक के बाद बच्चे का स्थानांतरण दो रास्तों से चलता है। कैलिफ़ोर्निया रास्ता, In re Marriage of Burgess, 13 Cal.4th 25 (1996) और In re Marriage of LaMusga, 32 Cal.4th 1072 (2004) के अनुसार, वास्तविक अभिरक्षक के सद्भावपूर्ण स्थानांतरण को अनुमत मानता है; आपत्तिकर्ता को पहले हानि दिखानी होगी, उसके बाद ही सर्वोत्तम हित तौला जाता है, और कैलिफ़ोर्निया निर्देशांक परिवार संहिता § 7501 और § 3400 से आगे (UCCJEA) हैं। न्यूयॉर्क रास्ता, Tropea v. Tropea, 87 N.Y.2d 727 (1996) के अनुसार, कोई अनुमान नहीं देता और सर्वोत्तम हित को सीधे तौलता है — स्थानांतरण का बच्चे के जीवन-गुणवत्ता पर वास्तविक असर और वैकल्पिक मुलाक़ात यथार्थवादी है या नहीं। कई अन्य राज्य अग्रिम लिखित सूचना (अक्सर 30–60 दिन) और आपत्ति-अवधि माँगते हैं। राज्य-सीमा पार स्थानांतरण में बदलाव का क्षेत्राधिकार UCCJEA से बच्चे के गृह-राज्य (छह महीने निवास) और मूल आदेश देने वाले राज्य के अनन्य सतत क्षेत्राधिकार से तय होता है, जबकि प्रवर्तन संघीय PKPA, 28 U.S.C. § 1738A से चलता है, जिसके तहत अन्य राज्यों को वैध अभिरक्षा आदेशों को पूर्ण विश्वास और मान्यता देनी होगी।
