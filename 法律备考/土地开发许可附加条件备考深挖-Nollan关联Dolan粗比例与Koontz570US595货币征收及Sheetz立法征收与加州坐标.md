@@ -45,3 +45,29 @@ Sheetz v. County of El Dorado, 601 U.S. 267 (2024) nhất trí phán rằng phí
 Sheetz v. County of El Dorado, 601 U.S. 267 (2024) ने सर्वसम्मति से विधायी मार्ग भी बंद कर दिया: विधायिका द्वारा तय विकास प्रभाव शुल्क को भी दोनों द्वार पार करने होंगे, जिससे विधायी शुल्कों के प्रति कैलिफ़ोर्निया का पूर्व नरम रुख समाप्त हुआ। आम भूलें: व्यक्तिगत अनुमति-माँग को सामान्य कर से मिलाना (Koontz ने कर-शक्ति को नहीं छुआ); द्वारों का क्रम उलटना या यह भूलना कि Dolan में प्रमाण-भार सरकार पर है; यह मानना कि Koontz से स्वतः मुआवज़ा मिलता है — मामला पुनः विचार हेतु लौटाया गया था; और संघीय व राज्य मार्ग न अलग करना: कैलिफ़ोर्निया का Mitigation Fee Act (Gov. Code § 66000 आदि) अपनी "उचित संबंध" शर्त रखता है, और Ehrlich v. City of Culver City, 12 Cal.4th 854 (1996) की विधायी-शुल्क नरमी Sheetz के बाद नहीं टिकती।
 
 > 个人学习笔记，不构成法律建议。Personal study notes, not legal advice.
+
+---
+
+## 补译增量（2026-12-19 19:55轮）
+
+中文引导：本节只把原文已有事实再用五语各作一遍核心摘要，不新增事实。原文两关顺序不变：先 Nollan 关联、后 Dolan 比例，Koontz 扩到货币与拒绝，Sheetz 扩到立法收费，加州另有 Ehrlich 与《缓解费法》坐标。
+
+### English
+
+Core restatement of the original text only: permit exactions run through Nollan/Dolan, not general Penn Central balancing. Nollan v. California Coastal Commission, 483 U.S. 825 (1987) requires an essential nexus — a lateral beach-access easement had none with protecting the beach view. Dolan v. City of Tigard, 512 U.S. 374 (1994) requires rough proportionality, with the burden on the government. Koontz v. St. Johns River Water Management District, 570 U.S. 595 (2013), decided 5 to 4 (Alito, J.), extends the test to monetary exactions and to permits denied because the applicant refused the condition, without disturbing the taxing power and without automatically awarding compensation. Sheetz v. County of El Dorado, 601 U.S. 267 (2024) holds unanimously that legislatively set impact fees must also pass both gates. California: Ehrlich v. City of Culver City, 12 Cal.4th 854 (1996), and the Mitigation Fee Act (Gov. Code § 66000 et seq.) with its own reasonable-relationship requirement.
+
+### Español（初译待校）
+
+Resumen del texto original, sin hechos nuevos: las exacciones vinculadas a permisos siguen el test de Nollan/Dolan, no el balance de Penn Central. Nollan v. California Coastal Commission, 483 U.S. 825 (1987) exige un nexo esencial —la servidumbre de paso por la playa no lo tenía con proteger la vista—. Dolan v. City of Tigard, 512 U.S. 374 (1994) exige proporcionalidad aproximada, con la carga en el gobierno. Koontz v. St. Johns River Water Management District, 570 U.S. 595 (2013), por 5 a 4 (Alito), extiende el test a las exacciones monetarias y a los permisos denegados por rechazo de la condición, sin tocar el poder tributario ni conceder indemnización automática. Sheetz v. County of El Dorado, 601 U.S. 267 (2024) decide por unanimidad que las tasas de impacto fijadas por ley también deben pasar ambas puertas. California: Ehrlich v. City of Culver City, 12 Cal.4th 854 (1996) y la Mitigation Fee Act (Gov. Code § 66000 y ss.) con su propio requisito de relación razonable. (初译待校)
+
+### 한국어（初译待校）
+
+원문 사실만의 핵심 재진술입니다. 허가 부과는 일반 Penn Central 형량이 아니라 Nollan/Dolan 검사를 따릅니다. Nollan v. California Coastal Commission, 483 U.S. 825 (1987)은 본질적 연관성을 요구합니다. 해변 통행 지역권은 경관 보호와 그 연관성이 없었습니다. Dolan v. City of Tigard, 512 U.S. 374 (1994)는 대략적 비례성을 요구하고 입증 책임은 정부에 있습니다. Koontz v. St. Johns River Water Management District, 570 U.S. 595 (2013)는 5대 4(Alito 대법관)로 검사를 금전적 부과와 조건 거부로 인한 허가 거부에도 확장하되, 과세권은 건드리지 않고 자동 배상도 주지 않았습니다. Sheetz v. County of El Dorado, 601 U.S. 267 (2024)는 만장일치로 입법부가 정한 영향 부담금도 두 관문을 통과해야 한다고 했습니다. 캘리포니아 좌표는 Ehrlich v. City of Culver City, 12 Cal.4th 854 (1996)와 자체 '합리적 관계' 요건을 둔 Mitigation Fee Act(Gov. Code §66000 이하)입니다. (초역, 감수 대기)
+
+### Tiếng Việt（初译待校）
+
+Chỉ tóm tắt lại sự kiện đã có trong nguyên văn: khoản đòi gắn với giấy phép đi theo phép thử Nollan/Dolan, không phải cân nhắc Penn Central thông thường. Nollan v. California Coastal Commission, 483 U.S. 825 (1987) đòi mối liên hệ thiết yếu — quyền đi qua bãi biển không có liên hệ đó với việc bảo vệ tầm nhìn. Dolan v. City of Tigard, 512 U.S. 374 (1994) đòi tỉ lệ tương xứng thô, gánh nặng chứng minh thuộc về chính quyền. Koontz v. St. Johns River Water Management District, 570 U.S. 595 (2013), tỉ lệ 5–4 (Thẩm phán Alito), mở rộng phép thử sang khoản đòi bằng tiền và trường hợp giấy phép bị từ chối vì người nộp đơn không chấp nhận điều kiện, mà không động tới quyền đánh thuế và không tự động cho bồi thường. Sheetz v. County of El Dorado, 601 U.S. 267 (2024) nhất trí phán rằng phí tác động do cơ quan lập pháp đặt ra cũng phải qua cả hai cổng. California: Ehrlich v. City of Culver City, 12 Cal.4th 854 (1996) và Mitigation Fee Act (Gov. Code § 66000 trở đi) với yêu cầu «quan hệ hợp lý» riêng. (Bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी（初译待校）
+
+केवल मूल पाठ के तथ्यों का सार-पुनर्कथन: अनुमति से जुड़ी माँगें सामान्य Penn Central तौल से नहीं, Nollan/Dolan परीक्षण से चलती हैं। Nollan v. California Coastal Commission, 483 U.S. 825 (1987) आवश्यक संबंध माँगता है — समुद्र-तट से गुज़रने के अधिकार का दृश्य-संरक्षण से वह संबंध नहीं था। Dolan v. City of Tigard, 512 U.S. 374 (1994) मोटी आनुपातिकता माँगता है और प्रमाण-भार सरकार पर है। Koontz v. St. Johns River Water Management District, 570 U.S. 595 (2013) ने 5–4 (Alito, J.) से परीक्षण को धन-माँगों और शर्त ठुकराने पर अनुमति-अस्वीकृति तक बढ़ाया, कर-शक्ति को छुए बिना और स्वतः मुआवज़ा दिए बिना। Sheetz v. County of El Dorado, 601 U.S. 267 (2024) ने सर्वसम्मति से कहा कि विधायिका द्वारा तय प्रभाव शुल्क को भी दोनों द्वार पार करने होंगे। कैलिफ़ोर्निया: Ehrlich v. City of Culver City, 12 Cal.4th 854 (1996) और अपनी «उचित संबंध» शर्त वाला Mitigation Fee Act (Gov. Code § 66000 आदि)। (प्रारंभिक अनुवाद, समीक्षा लंबित)
