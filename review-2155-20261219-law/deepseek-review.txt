@@ -1,0 +1,19 @@
+DeepSeek 异模型审记录（2026-12-19 21:55轮，法律仓）
+模型：deepseek-chat（经 custom.deepseek chat.py 调用，prompt 由 stdin 文件喂入）
+断言清单：L1-L14（地理围栏备考篇＋Smith 案例篇）
+结果：13 条 CONFIRMED，1 条 FLAG（L8，经一手源裁定为审方误报、驳回，稿件无改动），终局 PASS。
+
+L1 CONFIRMED - 389 U.S. 347 (1967) is correct and Katz established the reasonable-expectation-of-privacy test.
+L2 CONFIRMED - 585 U.S. 296 (2018) is correct and Carpenter held acquisition of seven days or more of CSLI is a search.
+L3 CONFIRMED - 442 U.S. 735 (1979) is correct and Smith is the pen-register/third-party doctrine case.
+L4 CONFIRMED - This accurately describes the standard three-step Google geofence warrant process.
+L5 CONFIRMED - 110 F.4th 817 (5th Cir. 2024), No. 23-60321, decided Aug. 9, 2024, Judge King writing, with Ho and Engelhardt on the panel.
+L6 CONFIRMED - The robbery was Feb. 5, 2018 in Mississippi of USPS contract driver Sylvester Cobbs, with a 98,192-square-meter fence around the post office and a 5-6 p.m. window.
+L7 CONFIRMED - Smith, Ayodele, and McThunel II were convicted of robbery and conspiracy, the N.D. Miss. denied suppression, and sentences ranged 121-136 months.
+L8 FLAG - Smith held the geofence warrant was a search and was not a particularized warrant (and expressed concerns about general-warrant characteristics), but it did not hold such warrants are categorically prohibited general warrants, nor did it expressly "part ways" with the Fourth Circuit's Chatrie majority; the panel noted the Fourth Circuit's contrary search holding but resolved the case on other grounds.
+L9 CONFIRMED - Smith affirmed denial of suppression under the Leon good-faith exception, leaving the convictions intact.
+L10 CONFIRMED - 107 F.4th 319 (4th Cir. 2024) majority held two hours of voluntarily exposed location data was not a search; 590 F. Supp. 3d 901 (E.D. Va. 2022) found the warrant lacked probable cause but applied good faith.
+L11 CONFIRMED - The Warrant Clause's probable-cause/oath/particularity language and Fed. R. Crim. P. 41 are accurately stated.
+L12 CONFIRMED - CalECPA § 1546.1(b)(1) requires a warrant under the chapter beginning at § 1523, and § 1546.1(d) imposes warrant-content requirements.
+L13 CONFIRMED - Penal Code § 1546.4 provides a motion to suppress for CalECPA violations.
+L14 CONFIRMED - The arithmetic is correct (24-19-2=3; 2024-2018=6; 2024-2022=2) and these are identities, not factual assertions.
