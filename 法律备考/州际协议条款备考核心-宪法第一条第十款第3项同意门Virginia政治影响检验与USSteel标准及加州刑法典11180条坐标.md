@@ -59,3 +59,24 @@ Phép thử vận hành hiện đại đến từ U.S. Steel Corp. v. Multistate
 来源：U.S. Const. art. I, § 10, cls. 1, 3；Virginia v. Tennessee, 148 U.S. 503 (1893)（Cornell LII 判决原文，含 148 U.S. at 519 的政治影响表述与判例提要）；U.S. Steel Corp. v. Multistate Tax Comm'n, 434 U.S. 452 (1978)；Northeast Bancorp, Inc. v. Board of Governors, 472 U.S. 159 (1985)；Cuyler v. Adams, 449 U.S. 433 (1981)；28 U.S.C. § 1251(a)；4 U.S.C. § 112；43 U.S.C. § 617；Cal. Penal Code §§ 11180–11181（leginfo／Justia 文本，协议第一条引 4 U.S.C. § 112）。
 
 声明：个人学习笔记，不构成法律建议；条文、标准与期限以官方当期文本为准。六语对照：中文主文，English 次之，Español、한국어、Tiếng Việt、हिन्दी 为初译待校。
+
+
+## 补译增量（2026-12-20 11:55轮）
+
+> 本节为存量补译：中文引导＋韩／越／印核心摘要，只复述本篇原文已有事实，不新增事实；后三语为初译待校。
+
+### 中文引导
+
+本篇骨架是两层禁止加三型同意：宪法第一条第十款第 1 项对条约、同盟、邦联是绝对禁止，第 3 项对协议或协定是相对禁止，缺同意无效、有同意有效；Virginia v. Tennessee, 148 U.S. 503, 519 (1893) 用政治影响检验拒绝字面读法，同意可事前明示、事后明示或事后默示。现代检验看 U.S. Steel, 434 U.S. 452 (1978) 与 Northeast Bancorp, 472 U.S. 159 (1985)，经同意协议兼具州际合同与联邦法双重身份（Cuyler, 449 U.S. 433 (1981)），州际争端走 28 U.S.C. § 1251(a) 初审管辖；加州坐标是《刑法典》第 11180、11181 条的 ICAOS 与 4 U.S.C. § 112 事前同意、《博尔德峡谷工程法》43 U.S.C. § 617 对《科罗拉多河协议》的批准。
+
+### 한국어 (초译待校)
+
+이 편의 골격은 두 층의 금지와 세 유형의 동의입니다. 헌법 제1조 제10절 제1항은 조약·동맹·연합을 절대 금지하고, 제3항은 협정이나 협약을 상대적으로 금지하므로 동의가 없으면 무효이고 있으면 유효합니다. Virginia v. Tennessee, 148 U.S. 503, 519 (1893)는 정치적 영향 검사를 써서 문자 그대로의 해석을 거부했고, 동의는 사전 명시, 사후 명시, 사후 묵시가 모두 가능합니다. 현대 검사는 U.S. Steel, 434 U.S. 452 (1978)와 Northeast Bancorp, 472 U.S. 159 (1985)를 보며, 동의를 받은 협정은 주 간 계약이자 연방법이라는 이중 성격을 가집니다(Cuyler, 449 U.S. 433 (1981)). 주 간 분쟁은 28 U.S.C. § 1251(a)의 원심 관할로 갑니다. 캘리포니아 좌표는 《형법》 제11180조와 제11181조의 ICAOS와 4 U.S.C. § 112의 사전 동의, 그리고 《콜로라도강 협정》에 대한 《볼더캐니언 사업법》 43 U.S.C. § 617의 승인입니다.（初译待校）
+
+### Tiếng Việt (初译待校)
+
+Khung của bài này là hai tầng cấm cộng ba loại đồng ý: khoản 1, mục 10, điều I Hiến pháp cấm tuyệt đối điều ước, liên minh và liên bang; khoản 3 cấm tương đối thỏa thuận hay hiệp ước — không có đồng ý thì vô hiệu, có đồng ý thì hiệu lực. Virginia v. Tennessee, 148 U.S. 503, 519 (1893) dùng phép thử ảnh hưởng chính trị để bác cách đọc theo mặt chữ, và sự đồng ý có thể là minh thị trước, minh thị sau, hoặc mặc thị sau. Phép thử hiện đại xem U.S. Steel, 434 U.S. 452 (1978) và Northeast Bancorp, 472 U.S. 159 (1985); hiệp ước đã được đồng ý mang tính kép, vừa là hợp đồng liên bang vừa là luật liên bang (Cuyler, 449 U.S. 433 (1981)), và tranh chấp liên bang thuộc thẩm quyền sơ thẩm theo 28 U.S.C. § 1251(a). Tọa độ California là ICAOS tại điều 11180 và 11181 Bộ luật Hình sự cùng sự đồng ý trước tại 4 U.S.C. § 112, và việc Đạo luật Dự án Boulder Canyon, 43 U.S.C. § 617, phê chuẩn Hiệp ước sông Colorado.（初译待校）
+
+### हिन्दी (初译待校)
+
+इस लेख का ढाँचा दो-स्तरीय निषेध और तीन प्रकार की सहमति है: संविधान अनुच्छेद I, धारा 10, खंड 1 संधि, गठबंधन व परिसंघ को पूर्णतः वर्जित करता है, जबकि खंड 3 करार या समझौते को सापेक्ष रूप से वर्जित करता है — सहमति बिना अमान्य, सहमति सहित मान्य। Virginia v. Tennessee, 148 U.S. 503, 519 (1893) ने राजनीतिक-प्रभाव परीक्षण से शाब्दिक पाठ को अस्वीकार किया, और सहमति पूर्व-स्पष्ट, पश्चात-स्पष्ट या पश्चात-मौन हो सकती है। आधुनिक परीक्षण U.S. Steel, 434 U.S. 452 (1978) व Northeast Bancorp, 472 U.S. 159 (1985) में है; सहमति-प्राप्त समझौता अंतर-राज्य अनुबंध और संघीय कानून दोनों है (Cuyler, 449 U.S. 433 (1981)), और अंतर-राज्य विवाद 28 U.S.C. § 1251(a) के मूल क्षेत्राधिकार में जाते हैं। कैलिफ़ोर्निया निर्देशांक हैं: दंड संहिता धारा 11180 व 11181 का ICAOS और 4 U.S.C. § 112 की पूर्व सहमति, तथा कोलोराडो नदी समझौते को बोल्डर कैनियन परियोजना अधिनियम, 43 U.S.C. § 617, का अनुमोदन।（初译待校）
