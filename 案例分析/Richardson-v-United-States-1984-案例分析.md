@@ -57,3 +57,16 @@ Mệnh đề cốt lõi của đa số: điều khoản cấm xử hai lần b�
 ---
 
 *声明：本文为个人学习笔记，不构成法律建议。This article is personal study notes and does not constitute legal advice.*
+
+## 补译增量（2026-12-20 14:55轮）
+
+本节为存量补译：以韩语、越南语、印地语复述上文已有事实的核心摘要，不新增事实、不改变原文结论；其余语言与原文各节对照阅读。
+
+### 한국어 핵심 요약（初译待校）
+Richardson v. United States, 468 U.S. 317 (1984): 피고인은 공모와 지속적 범죄기업 등 연방 마약 혐의로 기소됐고, 첫 재판에서 배심은 일부 공소사실은 판단했으나 나머지는 교착되어 법원이 그 부분에 무효심리를 선언하고 재심리를 잡았습니다. 피고인은 교착된 공소사실에 대한 증거가 불충분했으니 무죄와 같아야 하며 재심리는 이중위험 조항 위반이라고 주장했습니다. 대법원은 Rehnquist 대법관의 다수 의견으로 6대 3으로 재심리를 확정했습니다. 핵심 명제: 배심 교착은 종결 사건이 아니며, 증거의 강약과 무관하게 원래 위험이 계속되고 재심리는 그 위험의 연장일 뿐이므로, 재심리 전에 교착된 공소사실의 증거 충분성을 심사할 수 없습니다. 경계 좌표 둘: Burks v. United States, 437 U.S. 1 (1978)는 그대로여서 진정한 증거 불충분 파기는 위험을 종료시키고, Arizona v. Washington, 434 U.S. 497 (1978)의 명백한 필요성 틀도 그대로여서 무효심리 선언 자체는 그 관문을 먼저 통과해야 합니다.
+
+### Tiếng Việt — Tóm tắt cốt lõi（初译待校）
+Richardson v. United States, 468 U.S. 317 (1984): bị cáo bị truy tố các tội ma túy liên bang gồm âm mưu và doanh nghiệp tội phạm liên tục; phiên xử đầu, bồi thẩm đoàn quyết được một số tội danh nhưng bế tắc ở các tội còn lại, tòa tuyên xét xử vô hiệu phần đó và ấn định xử lại. Bị cáo lập luận chứng cứ trên các tội bế tắc là không đủ, lẽ ra tương đương tha bổng, nên xử lại vi phạm điều khoản cấm xử hai lần. Tòa Tối cao, với ý kiến đa số của thẩm phán Rehnquist, giữ nguyên việc xử lại với tỷ lệ 6–3. Mệnh đề cốt lõi: bồi thẩm đoàn bế tắc không phải sự kiện chấm dứt; dù chứng cứ mạnh hay yếu, tình trạng nguy hiểm ban đầu vẫn tiếp tục và xử lại chỉ là sự tiếp nối, nên không được xét tính đầy đủ của chứng cứ trên các tội bế tắc trước khi xử lại. Hai tọa độ biên không đổi: Burks v. United States, 437 U.S. 1 (1978) — hủy án thật sự vì chứng cứ không đủ vẫn chấm dứt nguy hiểm; và Arizona v. Washington, 434 U.S. 497 (1978) — tuyên mistrial vẫn phải qua cửa cần thiết hiển nhiên.
+
+### हिन्दी — मुख्य सार（初译待校）
+Richardson v. United States, 468 U.S. 317 (1984): प्रतिवादी पर षड्यंत्र और सतत आपराधिक उद्यम सहित संघीय नशीली-दवा आरोप थे; पहले विचारण में जूरी ने कुछ आरोपों पर निर्णय दिया किंतु शेष पर गतिरोध रहा, न्यायालय ने उस भाग में मिस्ट्रायल घोषित कर पुनः विचारण तय किया। प्रतिवादी ने तर्क दिया कि गतिरोध वाले आरोपों पर साक्ष्य अपर्याप्त था, अतः वह बरी होने के समतुल्य था और पुनः विचारण दोहरी-ख़तरा खंड का उल्लंघन है। सर्वोच्च न्यायालय ने न्यायमूर्ति Rehnquist के बहुमत मत से 6–3 से पुनः विचारण की पुष्टि की। मूल प्रतिपादन: जूरी-गतिरोध कोई समापन-घटना नहीं है — साक्ष्य चाहे जैसा हो, मूल ख़तरा जारी रहता है और पुनः विचारण उसी की निरंतरता है, इसलिए पुनः विचारण से पहले गतिरोध वाले आरोपों की पर्याप्तता-जाँच नहीं हो सकती। दो सीमा-चिह्न अछूते हैं: Burks v. United States, 437 U.S. 1 (1978) — वास्तविक अपर्याप्तता-आधारित उलटना ख़तरा समाप्त करता है; और Arizona v. Washington, 434 U.S. 497 (1978) — मिस्ट्रायल घोषणा को पहले स्पष्ट आवश्यकता की कसौटी पार करनी होती है।
