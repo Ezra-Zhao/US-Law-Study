@@ -44,3 +44,16 @@ El Quinto Circuito había declarado que los miembros son funcionarios principale
 
 
 > 声明：个人学习笔记，不构成法律、税务或医疗建议。 / Disclaimer: Personal study notes; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-21 04:55轮）
+
+本节为存量补译增量，只复述上文已有事实、不新增事实：以韩语、越南语、印地语（天城文）核心摘要补强原文较薄的语种段落，条号、案名与数字均与原文一致。
+
+### 한국어（初译待校）
+Kennedy v. Braidwood Management, Inc.는 2025년 6월 27일 연방대법원이 6대 3으로 선고한 판결로, Kavanaugh 대법관이 다수 의견을 쓰고 Thomas 대법관이 반대 의견(Alito·Gorsuch 합류)을 썼습니다. ACA 제2713조(42 U.S.C. § 300gg-13(a)(1))는 USPSTF가 A 또는 B 등급을 매긴 예방 서비스를 본인부담 없이 보장하도록 요구하는데, 도전 측은 구성원이 임명 조항상 상원의 동의를 받아 대통령이 임명해야 하는 주요 공무원이라고 주장했습니다. 법원은 구성원이 하위 공무원이라고 봤습니다. HHS 장관이 그들을 임의로 해임할 수 있고, 권고가 발효되는 것을 막거나 구속력 있는 보장 규칙을 내는 등 권고를 심사할 수 있으며, 상급자의 지휘·감독이야말로 하위 공무원의 표지이기 때문입니다. 장관이 앞서 권고를 추인한 점도 언급됐고, 아래에서 제5순회는 구성원을 주요 공무원으로 봐 임명을 위헌이라 했으나 대법원은 임명 문제에서 이를 뒤집었으며, 이 추론은 United States v. Arthrex, 594 U.S. 1 (2021)의 감독 논리에 기대고 있습니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+Kennedy v. Braidwood Management, Inc. được Tòa Tối cao phán quyết ngày 27 tháng 6 năm 2025 với tỉ lệ 6–3, thẩm phán Kavanaugh viết ý kiến đa số, thẩm phán Thomas bất đồng với sự tham gia của Alito và Gorsuch. Điều 2713 của ACA (42 U.S.C. § 300gg-13(a)(1)) yêu cầu bao trả không chia sẻ chi phí các dịch vụ dự phòng mà USPSTF xếp hạng A hoặc B; phía thách thức cho rằng các thành viên là quan chức chính yếu theo Điều khoản Bổ nhiệm, chỉ có thể do Tổng thống đề cử với sự đồng ý của Thượng viện. Tòa bác bỏ: họ là quan chức cấp dưới vì Bộ trưởng HHS có thể bãi nhiệm tùy ý và có thể xét duyệt các khuyến nghị — kể cả ngăn chúng có hiệu lực và ban hành quy tắc bao trả ràng buộc — và sự chỉ đạo, giám sát của cấp trên chính là dấu hiệu của quan chức cấp dưới; việc Bộ trưởng trước đó phê chuẩn các khuyến nghị cũng được nhắc tới. Trước đó Vòng 5 từng coi các thành viên là quan chức chính yếu và tuyên bố cách bổ nhiệm là vi hiến, nhưng Tòa Tối cao đã đảo ngược ở vấn đề bổ nhiệm, dựa trên lập luận giám sát của United States v. Arthrex, 594 U.S. 1 (2021). (初译待校)
+
+### हिन्दी（初译待校）
+Kennedy v. Braidwood Management, Inc. का निर्णय सर्वोच्च न्यायालय ने 27 जून 2025 को 6–3 से दिया; बहुमत राय न्यायमूर्ति Kavanaugh ने लिखी और न्यायमूर्ति Thomas ने असहमति दी, जिसमें Alito व Gorsuch जुड़े। ACA धारा 2713 (42 U.S.C. § 300gg-13(a)(1)) USPSTF द्वारा A या B श्रेणी दी गई निवारक सेवाओं को बिना लागत-साझेदारी के कवर करना अनिवार्य करती है; चुनौती देने वालों का कहना था कि सदस्य नियुक्ति खंड के तहत प्रधान अधिकारी हैं, जिन्हें केवल राष्ट्रपति सीनेट की सहमति से नियुक्त कर सकता है। न्यायालय ने असहमति जताई: सदस्य अधीनस्थ अधिकारी हैं क्योंकि HHS सचिव उन्हें इच्छानुसार हटा सकता है और उनकी सिफ़ारिशों की समीक्षा कर सकता है — जिसमें उन्हें प्रभावी होने से रोकना व बाध्यकारी कवरेज नियम जारी करना शामिल है — और वरिष्ठ अधिकारी का निर्देशन व पर्यवेक्षण ही अधीनस्थ अधिकारी की पहचान है; सचिव द्वारा सिफ़ारिशों की पूर्व पुष्टि का भी उल्लेख हुआ। नीचे, पाँचवें सर्किट ने सदस्यों को प्रधान अधिकारी मानकर नियुक्ति को असंवैधानिक ठहराया था, किंतु सर्वोच्च न्यायालय ने नियुक्ति प्रश्न पर उसे उलट दिया, और उसका तर्क United States v. Arthrex, 594 U.S. 1 (2021) के पर्यवेक्षण तर्क पर आधारित है। (初译待校)
