@@ -51,3 +51,15 @@ Ranh giới được vạch ra: bãi bỏ miễn trừ chủ quyền của bang 
 ---
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 *Disclaimer: Personal study notes only; not legal, tax, or medical advice.*
+
+## 补译增量（2026-12-20 23:55轮）
+
+> 本节为存量补译：中文引导＋韩／越／印核心摘要，只复述上文已有事实，不新增事实。
+
+中文引导：Seminole Tribe v. Florida, 517 U.S. 44 (1996)，Rehnquist 首席大法官执笔、5 比 4——国会不能依宪法第一条印第安商业条款废止第十一修正案州主权豁免，Pennsylvania v. Union Gas Co., 491 U.S. 1 (1989) 被明确推翻，IGRA 起诉授权无效；废止通道只剩第十四修正案第 5 款（须相称一致），Ex parte Young, 209 U.S. 123 (1908) 诉官员求前瞻救济的旁道与内政部长代定程序（25 C.F.R. Part 291）仍在；Stevens 与 Souter 分别异议；与 Alden v. Maine, 527 U.S. 706 (1999) 连读；加州同受豁免保护。
+
+한국어（초역 대기）: Seminole Tribe v. Florida, 517 U.S. 44 (1996), Rehnquist 대법원장 집필, 5대 4. 의회는 헌법 제1조 인디언 상거래 조항으로 수정헌법 제11조의 주권면책을 폐지할 수 없고, Pennsylvania v. Union Gas Co., 491 U.S. 1 (1989)는 명시적으로 번복됐으며, IGRA의 소송 승인 조항은 무효이다. 폐지 경로는 수정헌법 제14조 제5항(비례·합치 요건)뿐이고, Ex parte Young, 209 U.S. 123 (1908)의 공무원 상대 장래적 구제 우회로와 내무장관 대체 절차(25 C.F.R. Part 291)는 살아 있다. Stevens와 Souter가 각각 반대의견을 썼고, Alden v. Maine, 527 U.S. 706 (1999)와 함께 읽는다. 캘리포니아도 같은 면책을 누린다.
+
+Tiếng Việt（bản dịch sơ bộ）: Seminole Tribe v. Florida, 517 U.S. 44 (1996), do Chánh án Rehnquist viết, tỉ lệ 5–4: Quốc hội không thể dựa vào điều khoản thương mại với người bản địa của Điều I để bãi bỏ miễn trừ chủ quyền theo Tu chính án 11; Pennsylvania v. Union Gas Co., 491 U.S. 1 (1989) bị lật lại rõ ràng và điều khoản cho phép kiện của IGRA vô hiệu. Con đường bãi bỏ chỉ còn Mục 5 Tu chính án 14 (phải tương xứng); lối vòng Ex parte Young, 209 U.S. 123 (1908) kiện quan chức xin cứu trợ hướng tương lai và thủ tục thay thế của Bộ trưởng Nội vụ (25 C.F.R. Part 291) vẫn còn. Stevens và Souter lần lượt bất đồng; đọc cùng Alden v. Maine, 527 U.S. 706 (1999); California cũng hưởng miễn trừ tương tự.
+
+हिन्दी（प्रारंभिक अनुवाद）: Seminole Tribe v. Florida, 517 U.S. 44 (1996), मुख्य न्यायाधीश Rehnquist द्वारा लिखित, 5–4: कांग्रेस अनुच्छेद I के भारतीय वाणिज्य खंड से ग्यारहवें संशोधन की राज्य संप्रभु छूट समाप्त नहीं कर सकती; Pennsylvania v. Union Gas Co., 491 U.S. 1 (1989) स्पष्ट रूप से पलटा गया और IGRA का मुकदमा-प्रावधान अमान्य हुआ। समाप्ति का मार्ग केवल चौदहवें संशोधन की धारा 5 है (अनुरूपता सहित); Ex parte Young, 209 U.S. 123 (1908) का अधिकारी-विरुद्ध भावी राहत मार्ग और गृह सचिव की वैकल्पिक प्रक्रियाएँ (25 C.F.R. भाग 291) बची रहीं। Stevens और Souter ने अलग-अलग असहमति लिखी; Alden v. Maine, 527 U.S. 706 (1999) के साथ पढ़ें; कैलिफ़ोर्निया को भी यही छूट है।
