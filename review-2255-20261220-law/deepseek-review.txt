@@ -1,0 +1,15 @@
+L1: CONFIRMED — VC 557 defines a snowmobile/OSV substantially as described (designed to travel over ice or snow on skis, belts, or cleats).
+L2: CONFIRMED — VC 38012(b)(2) expressly includes vehicles designed to travel over snow or ice as defined in section 557 within off-highway motor vehicles.
+L3: CONFIRMED — VC 38010(a) requires an identification plate/device for such unregistered off-highway vehicles, and VC 38020 bars operating/transporting/leaving standing a vehicle neither registered nor identified.
+L4: CONFIRMED — VC 38026 addresses identification device display (including snowmobile left tunnel back quadrant), the 3-mile combined-use highway segment cap, and no freeway designation; VC 38025 covers highway crossings.
+L5: FLAG — Snowmobiles are not issued DMV "green stickers"; they are subject to OHV identification, and the "red sticker" seasonal restrictions apply to off-highway motorcycles/ATVs, not snowmobiles as stated.
+L6: CONFIRMED — 40 CFR 1051.103 Table 1 shows Phase 1 (2006 50%, 2007-2009 100%; HC 100, CO 275), Phase 2 (2010-2011 HC 75, CO 275), and Phase 3 (2012+ corporate-average/FEL with HC 150, CO 400 max).
+L7: CONFIRMED — 40 CFR 1051.103(c) sets snowmobile useful life at 8,000 km, 400 hours, or 5 years, whichever comes first.
+L8: CONFIRMED — 36 CFR 212.80-212.81 (Subpart C, 80 FR 4511) require OSV designations and use maps, 261.14 prohibits nonconforming OSV use, with the stated emergency exceptions.
+L9: CONFIRMED — EO 11644 (1972) established the federal off-road vehicle management framework on public lands.
+L10: CONFIRMED — 36 CFR 7.13 contains Yellowstone special regulations, including oversnow vehicle provisions.
+L11: CONFIRMED — Kyles v. Whitley (Souter, J.) holds Brady materiality by cumulative effect, reasonable probability/confidence standard, police knowledge imputed, and no separate harmless-error review; the cited Brady/Giglio/Bagley and PC 1054.1 propositions are accurate.
+L12: CONFIRMED — Pennsylvania v. Mimms was a per curiam 6-3 decision (Stevens, Brennan, Marshall dissenting), decided Dec. 5, 1977 without oral argument, allowing exit orders as a per se matter based on officer safety vs. de minimis intrusion.
+L13: CONFIRMED — Brendlin (passenger seized), Wilson (exit orders to passengers), Johnson (seizure of occupants; Terry frisk on reasonable suspicion), and Rodriguez (no mission extension without reasonable suspicion/consent) are accurately stated.
+L14: CONFIRMED — VC 2800(a) duty to obey lawful officer orders, PC 1538.5 suppression motion, and California seizure law generally tracks Fourth Amendment standards.
+L15: CONFIRMED — 100-75=25; 8000-7600=400; 3-2=1; 2015-1972=43; 38026-38010=16.

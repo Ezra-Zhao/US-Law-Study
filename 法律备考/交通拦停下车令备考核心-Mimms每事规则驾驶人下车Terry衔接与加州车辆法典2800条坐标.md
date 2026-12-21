@@ -45,3 +45,15 @@ Phép cân chỉ có hai ô: phía nhà nước là an toàn của cảnh sát (
 ---
 
 声明：本文为个人学习笔记，不构成法律建议；具体事项请咨询持牌律师。 / Disclaimer: Personal study notes only; not legal advice.
+
+## 补译增量（2026-12-20 22:55轮）
+
+> 本节为存量补译：中文引导＋韩／越／印核心摘要，只复述上文已有事实，不新增事实。
+
+中文引导：Pennsylvania v. Mimms, 434 U.S. 106 (1977) 以 per curiam、6 比 3 立 per se 规则——合法交通拦停中命令驾驶人下车不需额外怀疑，衡量只有执法安全对 de minimis 侵扰两格；拦停本身必须先合法。乘客线三步：Brendlin 定乘客同被扣押、Wilson 把下车令扩及乘客、Johnson 定扣押全体乘员至任务结束；时长受 Rodriguez 的拦停任务边界约束。加州坐标：《车辆法典》第 2800 条 (a) 款服从合法命令义务、《刑法典》第 1538.5 条压制动议，加州扣押判断大体与联邦第四修正案标准对齐。
+
+한국어（초역 대기）: Pennsylvania v. Mimms, 434 U.S. 106 (1977)은 per curiam 6대3으로 per se 규칙을 세웠다. 적법한 교통 단속에서 운전자 하차 명령에는 추가 혐의가 필요 없고,衡量은 집행 안전 대 de minimis 침해 두 칸뿐이며 단속 자체가 먼저 적법해야 한다. 승객 라인은 Brendlin(승객도 압수됨), Wilson(하차 명령의 승객 확장), Johnson(임무 종료까지 전원 압수) 세 단계이고, 기간은 Rodriguez의 단속 임무 경계에 묶인다. 캘리포니아 좌표는 차량법 제2800조(a)의 적법 명령 복종 의무와 형법 제1538.5조의 억제 신청이며, 주 압수 판단은 연방 수정헌법 제4조 기준과 대체로 정렬한다.
+
+Tiếng Việt（bản dịch sơ bộ）: Pennsylvania v. Mimms, 434 U.S. 106 (1977) lập quy tắc per se bằng ý kiến per curiam tỉ lệ 6-3: trong lần dừng xe hợp pháp, lệnh cho tài xế ra khỏi xe không cần thêm nghi ngờ; phép cân chỉ có an toàn thi hành công vụ đối với xâm phạm de minimis, và lần dừng tự nó phải hợp pháp trước. Tuyến hành khách gồm ba bước: Brendlin (hành khách cũng bị giữ), Wilson (mở rộng lệnh xuống xe cho hành khách), Johnson (giữ mọi người trên xe đến khi nhiệm vụ kết thúc); thời lượng bị giới hạn bởi ranh giới nhiệm vụ dừng xe của Rodriguez. Tọa độ California: Điều 2800(a) Bộ luật Xe cộ về nghĩa vụ tuân lệnh hợp pháp và Điều 1538.5 Bộ luật Hình sự về đơn xin loại chứng cứ;判断 giữ người của bang nhìn chung khớp chuẩn Tu chính án thứ Tư liên bang.
+
+हिन्दी（प्रारंभिक अनुवाद）: Pennsylvania v. Mimms, 434 U.S. 106 (1977) ने per curiam रूप में 6-3 से per se नियम बनाया: वैध यातायात रोक में चालक को बाहर आने का आदेश अतिरिक्त संदेह नहीं माँगता; संतुलन केवल प्रवर्तन सुरक्षा बनाम de minimis हस्तक्षेप है, और रोक स्वयं पहले वैध होनी चाहिए। यात्री रेखा तीन चरणों में है: Brendlin (यात्री भी अधिगृहीत), Wilson (निकास-आदेश यात्रियों तक), Johnson (मिशन समाप्ति तक सभी अधिगृहीत); अवधि Rodriguez की रोक-मिशन सीमा से बँधी है। कैलिफ़ोर्निया निर्देशांक: वाहन संहिता धारा 2800(a) का वैध आदेश पालन कर्तव्य और दंड संहिता धारा 1538.5 का दमन प्रस्ताव; राज्य अधिग्रहण आकलन मोटे तौर पर संघीय चौथे संशोधन मानक से संरेखित है।
