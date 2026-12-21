@@ -76,3 +76,21 @@ Tòa Tối cao phán quyết 7-2, thẩm phán Brennan viết ý kiến đa số
 
 ---
 *个人学习笔记，不构成法律建议。*
+
+
+---
+
+## 补译增量（2026-12-21 07:55轮）
+
+中文引导：本节只复述原文已有事实，不新增事实——Monell v. Department of Social Services, 436 U.S. 658 (1978)，最高法院 7 比 2、Brennan 大法官执笔：纽约市要求怀孕女员工在医学上确有必要之前即开始无薪休假的正式政策引发集体诉讼；市镇与县是 42 U.S.C. § 1983 所称的「人」，Monroe v. Pape, 365 U.S. 167 (1961) 的相反部分被推翻；但市镇只对执行其自身政策或惯例造成的侵权负责，转承责任（respondeat superior）不适用；Rehnquist 大法官异议，理由大意为尊重先例、立法史的另一种读法与地方财政负担之忧。
+
+### 한국어（初译待校）
+Monell v. Department of Social Services, 436 U.S. 658 (1978)에서 대법원은 7대 2로, Brennan 대법관의 다수의견으로 판결했습니다. 뉴욕시가 임신한 여성 직원에게 의학적으로 필요해지기 훨씬 전에 무급휴가를 시작하도록 한 공식 정책이 집단소송을 낳았습니다. 시와 카운티 등 지방정부는 42 U.S.C. § 1983이 말하는 「사람(person)」에 해당하며, Monroe v. Pape, 365 U.S. 167 (1961)의 반대 부분은 뒤집혔습니다. 다만 지방정부는 자기 자신의 정책이나 관행의 집행으로 발생한 침해에 대해서만 책임을 지고, 사용자책임(respondeat superior)은 적용되지 않습니다. Rehnquist 대법관은 선례 존중, 입법사에 대한 다른 해석, 지방 재정에 대한 부담 우려를 대략의 이유로 반대했습니다.
+
+### Tiếng Việt（初译待校）
+Trong Monell v. Department of Social Services, 436 U.S. 658 (1978), Tòa Tối cao phán quyết 7–2 theo ý kiến đa số của Thẩm phán Brennan. Chính sách chính thức của Thành phố New York buộc nhân viên nữ mang thai phải nghỉ không lương từ rất sớm, trước khi thật sự cần thiết về y tế, đã dẫn tới vụ kiện tập thể. Các thành phố và quận là «người» (persons) theo 42 U.S.C. § 1983, và phần trái ngược của Monroe v. Pape, 365 U.S. 167 (1961) bị bác bỏ. Tuy nhiên, chính quyền địa phương chỉ chịu trách nhiệm về các xâm hại do việc thi hành chính sách hoặc tập quán của chính mình gây ra, và trách nhiệm thay thế (respondeat superior) không áp dụng. Thẩm phán Rehnquist bất đồng, đại ý dựa trên việc tôn trọng tiền lệ, cách đọc khác về lịch sử lập pháp và lo ngại về gánh nặng tài chính địa phương.
+
+### हिन्दी（初译待校）
+Monell v. Department of Social Services, 436 U.S. 658 (1978) में सर्वोच्च न्यायालय ने न्यायमूर्ति Brennan की बहुमत राय से 7–2 से निर्णय दिया। न्यूयॉर्क शहर की उस आधिकारिक नीति से वर्ग-वाद उत्पन्न हुआ जिसमें गर्भवती महिला कर्मचारियों को चिकित्सकीय रूप से आवश्यक होने से बहुत पहले अवैतनिक अवकाश शुरू करना पड़ता था। नगर और काउंटी जैसे स्थानीय निकाय 42 U.S.C. § 1983 के अर्थ में «व्यक्ति» (persons) हैं, और Monroe v. Pape, 365 U.S. 167 (1961) का विपरीत भाग पलट दिया गया। परंतु नगरपालिका केवल अपनी ही नीति या प्रथा के क्रियान्वयन से हुई हानि के लिए उत्तरदायी है, और respondeat superior लागू नहीं होता। न्यायमूर्ति Rehnquist ने असहमति में, सार रूप में, पूर्वनिर्णय के सम्मान, विधायी इतिहास की भिन्न व्याख्या और स्थानीय वित्त पर बोझ की चिंता रखी।
+
+*个人学习笔记，不构成法律建议。*
