@@ -64,3 +64,13 @@ Phán quyết: Tòa từ chối để nhãn «indispensable» quyết định v�
 
 *声明：本文为个人学习笔记，不构成法律建议。*
 *Disclaimer: Personal study notes only; not legal advice.*
+
+## 补译增量（2026-12-21 11:55轮）
+
+中文引导：本节为存量补译，只复述原文已有事实——Provident Tradesmens Bank v. Patterson, 390 U.S. 102 (1968) 中车主 Cionci 未被加入诉讼、加入会破坏完全多样性，第三巡回以「不可或缺」为由拟驳回，最高法院改采 FRCP 第 19(b) 条四方利益权衡推翻之。不新增事实。
+
+**한국어（初译待校）**: Provident Tradesmens Bank v. Patterson, 390 U.S. 102 (1968)에서 차량 소유자 Cionci는 소송에 참가되지 않았습니다. 그를 참가시키면 완전 다양성이 깨져 연방 관할권이 사라지기 때문입니다. 제3순회법원은 그를 불가결 당사자로 보아 각하하려 했으나, 대법원은 Harlan 대법관의 의견으로 이를 뒤집고 FRCP 제19(b)조의 네 이익 — 이미 얻은 판결을 지키려는 원고의 이익, 반복 소송을 피하려는 피고의 이익, 자기 보호를 위한 부재자의 이익, 분쟁의 완전하고 효율적인 해결이라는 법원과 공중의 이익 — 을 형량했습니다. 판결은 Cionci를 법적으로 구속하지 않고 주법원 재소는 적절한 대체재가 아니어서 사건은 계속 진행됐습니다. 본 판결은 1966년 제19조 개정의 기초 판례로, 먼저 19(a)에서 정성하고 다음에 19(b)에서 형량한다는 순서가 핵심입니다.
+
+**Tiếng Việt（初译待校）**: Trong Provident Tradesmens Bank v. Patterson, 390 U.S. 102 (1968), chủ xe Cionci không được đưa vào vụ kiện vì việc đưa vào sẽ phá vỡ tính đa dạng hoàn toàn và làm mất thẩm quyền liên bang. Tòa Phúc thẩm Khu vực 3 coi ông là bên không thể thiếu và định bác đơn, nhưng Tòa án Tối cao, với ý kiến của thẩm phán Harlan, đã lật lại và cân nhắc bốn lợi ích theo FRCP Điều 19(b): lợi ích của nguyên đơn trong việc giữ phán quyết đã thắng, lợi ích của bị đơn trong việc tránh kiện tụng lặp lại, lợi ích của người vắng mặt trong việc tự bảo vệ, và lợi ích của tòa án cùng công chúng trong việc giải quyết tranh chấp trọn vẹn và hiệu quả. Phán quyết không ràng buộc Cionci về mặt pháp lý và việc kiện lại ở tòa bang không phải là thay thế thỏa đáng, nên vụ kiện được tiếp tục. Đây là án lệ nền tảng của bản sửa đổi Điều 19 năm 1966: trước tiên định tính theo 19(a), sau đó cân nhắc theo 19(b), nhãn mác không quyết định kết quả.
+
+**हिन्दी（初译待校）**: Provident Tradesmens Bank v. Patterson, 390 U.S. 102 (1968) में कार-मालिक Cionci को वाद में शामिल नहीं किया गया था, क्योंकि उसे शामिल करने से पूर्ण विविधता टूटती और संघीय अधिकार-क्षेत्र समाप्त हो जाता. तीसरे सर्किट ने उसे अपरिहार्य पक्ष मानकर वाद खारिज करना चाहा, किंतु सर्वोच्च न्यायालय ने न्यायाधीश Harlan के मत से उसे उलट दिया और FRCP नियम 19(b) के चार हितों को तौला — प्राप्त निर्णय बचाने में वादी का हित, बार-बार के मुकदमों से बचने में प्रतिवादी का हित, स्वयं की रक्षा में अनुपस्थित पक्ष का हित, और विवादों के पूर्ण व कुशल निपटारे में न्यायालयों व जनता का हित. निर्णय Cionci को विधिक रूप से बाध्य नहीं करता था और राज्य-न्यायालय में पुनः वाद पर्याप्त विकल्प नहीं था, इसलिए कार्रवाई जारी रही. यह 1966 के नियम 19 संशोधन का आधार-निर्णय है: पहले 19(a) में वर्गीकरण, फिर 19(b) में तौल; लेबल परिणाम तय नहीं करता.
