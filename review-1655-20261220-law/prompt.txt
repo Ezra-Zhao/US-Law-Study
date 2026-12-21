@@ -1,0 +1,7 @@
+You are an independent legal fact-checker. For each assertion reply CONFIRMED or FLAG with one-line reason. Assertions:
+L1 Horton v. California, 496 U.S. 128 (1990), Stevens opinion, 7-2, three prongs: lawful vantage, immediately apparent incriminating character, lawful right of access; rejected inadvertent discovery requirement from Coolidge.
+L2 Arizona v. Hicks, 480 U.S. 321 (1987), Scalia: immediately apparent requires probable cause; moving stereo equipment on suspicion alone was a separate search.
+L3 Texas v. Brown, 460 U.S. 730 (1983), decided April 19, 1983, Rehnquist plurality joined by Burger, White, O'Connor; Fort Worth Officer Maples at license checkpoint saw tied-off green balloon with white powder, heroin.
+L4 In Brown the plurality said immediately apparent requires probable cause not certainty, and flashlight observation is not a search.
+L5 People v. Bradford is 15 Cal.4th 1229 (1997), a California case discussing plain view.
+L6 Proposition 8 is Cal. Const. art. I, sec. 28(f)(2).
