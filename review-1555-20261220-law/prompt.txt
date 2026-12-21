@@ -1,0 +1,16 @@
+You are an independent legal-accuracy reviewer. For each numbered assertion, answer CONFIRMED or FLAG with a one-line reason. Do not rewrite the text.
+
+L1: Section 42 of the Consumer Product Safety Act is codified at 15 U.S.C. section 2089 and implemented at 16 C.F.R. Part 1420.
+L2: 16 C.F.R. section 1420.2(a) defines an ATV as a motorized, off-highway vehicle designed to travel on 3 or 4 wheels, having a seat designed to be straddled by the operator and handlebars for steering control, excluding a research-and-development prototype not offered for sale.
+L3: 16 C.F.R. section 1420.3 requires four-wheel ATVs to comply with ANSI/SVIA 1-2017 if manufactured before January 1, 2025 and ANSI/SVIA 1-2023 if manufactured on or after that date, except section 4.21 (owner's manual) which remains under 1-2017; each ATV must be subject to a CPSC-filed and approved ATV action plan and bear a compliance label.
+L4: 16 C.F.R. section 1420.4 bars new three-wheel ATVs from being imported into or distributed in commerce, effective September 13, 2008.
+L5: California off-highway vehicle law is Vehicle Code Division 16.5, sections 38000-38604, and its ATV chapter is Chapter 7, sections 38500-38506.
+L6: Vehicle Code section 38001 applies Division 16.5 to off-highway motor vehicles on lands, other than a highway, that are open and accessible to the public.
+L7: Vehicle Code section 38010 requires a vehicle operated exclusively off-highway to be issued and display a DMV identification plate.
+L8: Vehicle Code section 38505, on and after January 1, 1989, bars operating or riding an ATV on section 38001 public lands without a safety helmet meeting section 27802 requirements; current text amended by Stats. 2019, Ch. 469, effective January 1, 2020.
+L9: Vehicle Code section 38503 sets conditions (training course, safety certificate, or qualified adult direct supervision) for ATV operators under 18 on public lands; section 38504 requires under-14 operators to be accompanied and directly supervised by a parent, guardian, or responsible adult; section 38504.1(a) reaches a parent or guardian who allows an under-14 violation.
+L10: Vehicle Code section 38506 bars carrying a passenger on an ATV unless the ATV is designed to carry one passenger; section 38025(a) permits crossing a highway only at approximately a 90-degree angle, quickly and safely.
+L11: Vehicle Code sections 38601 and 38602 impose, for recreational off-highway vehicles, helmet and in-motion seatbelt/harness requirements respectively.
+L12: Arithmetic: 2025-2008=17; 18-14=4; 4-1=3; 38604-38000=604; 38506-38500=6.
+L13: Supplement A restates only facts from its source article: 18 U.S.C. section 2265 full faith and credit for foreign protection orders; California Family Code sections 6400-6409; NCIC Protection Order File verification; Penal Code section 273.6; 18 U.S.C. sections 2261, 2261A, 2262.
+L14: Supplement B restates only facts from its source article: common-law name change by usage; California Code of Civil Procedure sections 1275-1279.7 (1277 publication, 1277.5 confidentiality); Family Code section 2080 and section 2081 et seq.; SSA Numident update on court decree; green card replacement via Form I-90 and naturalization certificate via Form N-565.

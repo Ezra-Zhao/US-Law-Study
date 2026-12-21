@@ -1,0 +1,14 @@
+L1: CONFIRMED — CPSA §42 is codified at 15 U.S.C. §2089 and implemented at 16 C.F.R. Part 1420.
+L2: CONFIRMED — §1420.2(a) definition matches the stated three/four-wheel, straddle-seat, handlebar language and R&D prototype exclusion.
+L3: CONFIRMED — §1420.3 sets the 1-2017/1-2023 split with the §4.21 carve-out and action-plan/label requirements.
+L4: CONFIRMED — §1420.4 bars new three-wheel ATVs, effective September 13, 2008.
+L5: CONFIRMED — Veh. Code Div. 16.5 spans §§38000–38604, with ATV chapter 7 at §§38500–38506.
+L6: CONFIRMED — §38001 limits Div. 16.5 to off-highway motor vehicles on non-highway lands open and accessible to the public.
+L7: CONFIRMED — §38010 requires DMV identification for vehicles operated exclusively off-highway.
+L8: CONFIRMED — §38505 helmet mandate applies on and after Jan. 1, 1989, with the 2019 amendment (Ch. 469) effective Jan. 1, 2020.
+L9: CONFIRMED — §§38503, 38504, and 38504.1(a) match the described under-18, under-14, and parental-liability provisions.
+L10: CONFIRMED — §38506 passenger restriction and §38025(a) 90-degree crossing rule match.
+L11: CONFIRMED — §§38601 and 38602 impose ROV helmet and in-motion seatbelt/harness requirements.
+L12: CONFIRMED — All five subtractions are arithmetically correct.
+L13: FLAG — Cannot verify "restates only facts from its source article" without the source article; the cited authorities themselves are accurately named.
+L14: FLAG — Same unverifiable "only facts from its source article" claim; cited authorities (CCP §§1275–1279.7, Fam. Code §2080/2081 et seq., I-90/N-565) are accurately named.
