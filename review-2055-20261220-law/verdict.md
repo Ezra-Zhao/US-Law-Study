@@ -1,0 +1,1 @@
+DeepSeek异模型审（deepseek-chat）L1-L12：全部 CONFIRMED、零 FLAG，算例本地复算闭环（12-10=2、1872-1864=8、125x0=0），终局 PASS、无改稿。写前另以一手/权威源自查修正1处：Sherwood v. Walker 引注由误记改为 66 Mich. 568, 33 N.W. 919 (1887)（经判例原文核对后写入案例篇来源行，DeepSeek L7 复核 CONFIRMED）。
