@@ -1,0 +1,7 @@
+You are an independent legal fact-checker. For each assertion reply CONFIRMED or FLAG with one-line reason. Assertions:
+L1 46 U.S.C. section 12301 establishes vessel numbering, run through state systems for undocumented powered vessels; documented vessels go through the Coast Guard documentation center.
+L2 California Vehicle Code section 9850 and following place registration of undocumented vessels with the DMV.
+L3 California Harbors and Navigation Code section 678.11 created the California Boater Card, and from January 1, 2025 it applies to motorized vessel operators of all ages.
+L4 Harbors and Navigation Code section 655 prohibits operating a recreational vessel under the influence and sets a 0.08 percent blood-alcohol per se line.
+L5 Harbors and Navigation Code section 656 requires reporting of boating accidents involving death, disappearance, or injury beyond first aid.
+L6 33 C.F.R. section 175.15 and California Harbors and Navigation Code section 658.3 require children under 13 to wear life jackets on moving recreational vessels.
