@@ -1,0 +1,14 @@
+L1: CONFIRMED
+L2: CONFIRMED
+L3: CONFIRMED
+L4: CONFIRMED
+L5: CONFIRMED
+L6: CONFIRMED
+L7: CONFIRMED
+L8: FLAG - The guns were found in a handbag, but the record describes them as in a woman's purse on the floor/back seat, not "in plain view"; the Court's description was that the handbag was open and guns visible, but "plain view" framing is imprecise and the stop was for a traffic violation with the purse in the back seat—minor but the "plain view inside the car" characterization overstates.
+L9: FLAG - The Court did not require that the presumed fact be "more likely than not" to flow from the basic fact; it required a rational connection and that the inference not be arbitrary, and it evaluated the presumption as applied (permissive inference) under that standard—the "more likely than not" formulation is the Morgan-type burden-shifting standard, not the Ulster standard.
+L10: CONFIRMED
+L11: CONFIRMED
+L12: CONFIRMED
+L13: CONFIRMED
+VERDICT: FAIL

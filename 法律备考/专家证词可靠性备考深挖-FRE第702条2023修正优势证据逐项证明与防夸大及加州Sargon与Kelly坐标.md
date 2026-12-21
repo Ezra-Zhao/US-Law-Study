@@ -57,3 +57,17 @@ California không theo Daubert. Các kỹ thuật khoa học mới trước hế
 ---
 
 > 声明：个人学习笔记，不构成法律、税务或医疗建议。 / Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+
+## 补译增量（2026-12-21 03:55轮）
+
+本节为存量补译增量，只复述上文已有事实、不新增事实：以韩语、越南语、印地语（天城文）核心摘要补强原文较薄的语种段落，条号、案名与数字均与原文一致。
+
+### 한국어（初译待校）
+2023년 12월 1일 시행된 FRE 제702조 수정은 전문가 증언의 제안자가 (a)–(d) 네 요건 전부를 우세 증거(more likely than not) 기준으로 법원에 증명하도록 명시합니다. 의심은 더 이상 자동으로 배심원의 무게 재기 문제로 넘어가지 않습니다. (d)항은 의견이 신뢰할 수 있는 적용을 「반영」해야 한다고 하여, 방법이 뒷받침할 수 있는 범위를 넘는 과장(overstatement)을 겨냥합니다. Daubert v. Merrell Dow Pharmaceuticals, 509 U.S. 579 (1993)의 요소들은 체크리스트가 아닌 분석 도구로 남고, Joiner의 재량 남용 심사와 Kumho Tire의 전 전문가 증언 확장은 그대로입니다. 캘리포니아는 Daubert를 따르지 않습니다. 새로운 과학 기술은 People v. Kelly, 17 Cal.3d 24 (1976)의 일반 수용 검사를 먼저 거치고, 그 밖의 전문가 증언은 《증거법전》 제801·802조의 문지기 심사와 Sargon Enterprises, Inc. v. University of Southern California, 55 Cal.4th 747 (2012)의 추론·방법 심사를 받습니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+Sửa đổi FRE 702 có hiệu lực ngày 1 tháng 12 năm 2023 quy định bên đề xuất chứng cứ chuyên gia phải chứng minh với tòa, theo tiêu chuẩn ưu thế chứng cứ (more likely than not), rằng cả bốn yêu cầu (a)–(d) đều thỏa mãn; nghi ngờ không còn mặc nhiên là chuyện cân lượng cho bồi thẩm đoàn. Khoản (d) nay đòi hỏi ý kiến phải «phản ánh» việc áp dụng đáng tin cậy, nhắm vào sự cường điệu vượt quá những gì phương pháp có thể hỗ trợ. Các yếu tố của Daubert v. Merrell Dow Pharmaceuticals, 509 U.S. 579 (1993) vẫn là công cụ phân tích chứ không phải danh sách kiểm tra; Joiner và Kumho Tire không đổi. California không theo Daubert: kỹ thuật khoa học mới trước hết qua kiểm tra chấp nhận chung của People v. Kelly, 17 Cal.3d 24 (1976), còn chứng cứ chuyên gia khác chịu sự gác cổng theo Điều 801 và 802 Bộ luật Chứng cứ cùng phán quyết Sargon Enterprises, Inc. v. University of Southern California, 55 Cal.4th 747 (2012). (初译待校)
+
+### हिन्दी（初译待校）
+1 दिसंबर 2023 से प्रभावी FRE 702 संशोधन कहता है कि विशेषज्ञ गवाही का प्रस्तावक अदालत को यह सिद्ध करे कि चारों आवश्यकताएँ (a)–(d) प्रबल साक्ष्य (more likely than not) से पूरी होती हैं; संदेह अब स्वतः जूरी के तौल का प्रश्न नहीं रहता। खंड (d) अब कहता है कि राय विश्वसनीय अनुप्रयोग को «प्रतिबिंबित» करे — यह उस अतिशयोक्ति को निशाना बनाता है जो विधि के समर्थन से आगे जाए। Daubert v. Merrell Dow Pharmaceuticals, 509 U.S. 579 (1993) के कारक विश्लेषण-उपकरण हैं, चेकलिस्ट नहीं; Joiner व Kumho Tire अपरिवर्तित हैं। कैलिफ़ोर्निया Daubert नहीं अपनाता: नवीन वैज्ञानिक तकनीक पहले People v. Kelly, 17 Cal.3d 24 (1976) की सामान्य स्वीकृति परीक्षा से गुज़रती है, और अन्य विशेषज्ञ गवाही साक्ष्य संहिता §801 व §802 की द्वारपाल-जाँच तथा Sargon Enterprises, Inc. v. University of Southern California, 55 Cal.4th 747 (2012) की तर्क व विधि समीक्षा के अधीन है। (初译待校)
