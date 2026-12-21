@@ -129,3 +129,13 @@ Kennedy ने भविष्य के मज़बूत-संपर्क �
 कैलिफ़ोर्निया में राज्य-स्तरीय ATS नहीं है; वैकल्पिक मार्ग व्यक्तिगत अधिकार-क्षेत्र और forum non conveniens (धारा 410.30) से छनते हैं।
 
 *व्यक्तिगत अध्ययन नोट्स; कानूनी सलाह नहीं है। स्रोत: Kiobel, 569 U.S. 108 (2013); Sosa, 542 U.S. 692 (2004); RJR Nabisco, 579 U.S. 325 (2016)। (प्रारंभिक अनुवाद, समीक्षा लंबित)*
+
+## 补译增量（2026-12-21 10:55轮）
+
+中文引导：本节为存量补译，只复述原文已有事实——Kiobel 案中尼日利亚原告依 ATS 起诉外国石油公司，最高法院 5 比 4 以反域外推定驳回，Kennedy 与 Alito 协同、Breyer 四人协同理由各异，后续 Jesner 与 Nestlé 继续收窄 ATS。不新增事实。
+
+**한국어（初译待校）**: Kiobel 사건에서 나이지리아 원고들은 외국 석유회사를 상대로 ATS(28 U.S.C. § 1350)에 따라 소송을 제기했습니다. 대법원은 5대 4로 역외 적용 반대 추정을 적용해 기각했고, Roberts 대법원장이 다수 의견을 썼습니다. Kennedy와 Alito의 동의 의견, Breyer 등 네 명의 판단 동의 의견은 이유가 서로 달랐습니다. 이후 Jesner(2018)와 Nestlé(2021)가 ATS의 문을 더 좁혔습니다.
+
+**Tiếng Việt（初译待校）**: Trong vụ Kiobel, các nguyên đơn Nigeria kiện các công ty dầu mỏ nước ngoài theo ATS (28 U.S.C. § 1350). Tòa án Tối cao bác đơn với tỷ lệ 5–4 dựa trên suy đoán chống áp dụng ngoài lãnh thổ; Chánh án Roberts viết ý kiến đa số. Các ý kiến đồng tình của Kennedy và Alito, cùng ý kiến đồng tình theo phán quyết của Breyer và ba thẩm phán khác, khác nhau về lý do. Về sau Jesner (2018) và Nestlé (2021) tiếp tục thu hẹp ATS.
+
+**हिन्दी（初译待校）**: Kiobel मामले में नाइजीरियाई वादियों ने विदेशी तेल कंपनियों के विरुद्ध ATS (28 U.S.C. § 1350) के तहत मुकदमा किया. सर्वोच्च न्यायालय ने 5–4 से क्षेत्र-बाह्य अनुप्रयोग के विरुद्ध अनुमान लगाकर खारिज किया; मुख्य न्यायाधीश Roberts ने बहुमत राय लिखी. Kennedy और Alito की सहमति रायों तथा Breyer समेत चार न्यायाधीशों की निर्णय-सहमति के कारण अलग-अलग थे. बाद में Jesner (2018) और Nestlé (2021) ने ATS को और संकरा किया.
