@@ -1,0 +1,16 @@
+L1: CONFIRMED — 第250条两款与"含糊抱怨/改约请求不构成拒绝履行"的官方评注一致。
+L2: CONFIRMED — 第251条与UCC §2-609（含30天上限）表述相符。
+L3: FLAG — 第253条第(1)款要求拒绝履行发生在"尚未以不履行违约且尚未受领全部约定对价前"，但该条实际措辞为"when the obligor has not yet committed a breach by non-performance and has not received all of the agreed exchange"，L3表述基本正确；真正问题是第(2)款：互易承诺下拒绝履行"解除对方余下履行义务"（discharges the other party's remaining duties）确为原文，故此条无误；然L3漏掉"拒绝本身不产生整体违约损害赔偿请求权，除非第243条标准满足"这一限定——第253(1)原文为"repudiation...gives rise to a claim for damages for total breach"仅当该不履行构成total breach，故L3的"拒绝本身即产生整体违约损害赔偿请求权"过度绝对化。→ FLAG: 第253(1)并非任何拒绝履行本身即产生整体违约损害赔偿请求权，须该拒绝构成第243条意义上的整体违约。
+L4: CONFIRMED — 第256条要件（撤回通知在受损方实质改变地位或表明视拒绝为终局之前到达）与原文一致。
+L5: CONFIRMED — §2-610与§2-611内容及"同构"描述相符（§2-611须在下一履行到期前撤回）。
+L6: CONFIRMED — Cal. Civ. Code §1440（1872年制定）内容与所述一致。
+L7: FLAG — Taylor v. Johnston (1975) 15 Cal.3d 130 中加州最高法院认定被告行为构成预期违约（拒绝履行），判决原告胜诉，并非"未达门槛、不构成预期违约"；且该案执笔法官为 Clark 法官（或需核实），非 Sullivan 全院一致意见。
+L8: CONFIRMED — Cal. Com. Code §§2609–2611与UCC对应条文一致，30天上限正确。
+L9: CONFIRMED — Hochster v. De La Tour (1853) 2 El. & Bl. 678, 118 E.R. 922，Queen's Bench，Lord Campbell C.J.，1853年6月25日判决，原告胜诉。
+L10: CONFIRMED — 案情日期、月薪10英镑、5月11日拒信、5月22日起诉、Lord Ashburton处新职7月4日开始均与判决记载一致。
+L11: CONFIRMED — 判决要旨（履行期前拒绝本身即违约、可选择立即起诉、无须待命、另职所得计入减损、驳回被告抗辩）与判决一致。
+L12: CONFIRMED — 算术均正确；1852年5月11日至6月1日（含首尾）为21天。
+L13: CONFIRMED — TCJA §11051废止§71/§215并清理§682，适用于2018年12月31日后文书及明示采用的修改文书；§1041财产分割；§71(f)追回仅旧文书；加州不跟随、FTB口径与Schedule CA差异均属实。
+L14: FLAG — 2 U.S.C. §192规定的刑事藐视国会刑罚为"罚款不超过1,000美元或监禁1至12个月，或两者并科"，L14漏掉罚款上限且表述为"并科罚金"不准确；另Watkins v. United States (1957) 354 U.S. 178 确立的是正当程序下传唤须与立法目的相关（pertinency）且证人知情权，表述"pertinency知情权"尚可，但§192刑罚描述有误。→ FLAG: §192罚金上限1,000美元且为"或"并科选择，非单纯"并科罚金"。
+
+VERDICT: FAIL
