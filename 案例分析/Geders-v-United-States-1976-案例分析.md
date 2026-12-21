@@ -45,3 +45,16 @@ Lập luận dựa trên hai điểm. Thứ nhất, cấu trúc thời gian: gi�
 *来源与依据：Geders v. United States, 425 U.S. 80 (1976)（Burger, C.J.）；Perry v. Leeke, 488 U.S. 272 (1989)；U.S. Const. amend. VI。*
 
 *声明：个人学习笔记，不构成法律建议。*
+
+## 补译增量（2026-12-21 12:55轮）
+
+中文引导：本节只复述原文已有事实，不新增事实。Geders v. United States, 425 U.S. 80 (1976)，最高法院一致判决、首席法官 Burger 执笔，撤销定罪：主审法官禁止出庭作证的被告在约 17 小时隔夜休庭期间与任何人（包括自己的律师）商量本案，整夜切断咨询通道，侵害第六修正案辩护权，超出法官管理审判的权限。
+
+### 한국어（初译待校）
+Geders v. United States, 425 U.S. 80 (1976), 연방대법원 만장일치 판결, Burger 대법원장 집필, 유죄를 파기했습니다: 증언한 피고에게 약 17시간의 밤샘 휴정 동안 자신의 변호인을 포함해 누구와도 사건을 상의하지 못하게 한 재판장의 명령은 제6수정헌법의 변호인 조력권을 침해하고 재판 관리 권한을 넘었습니다.
+
+### Tiếng Việt（初译待校）
+Geders v. United States, 425 U.S. 80 (1976), Tòa Tối cao nhất trí, Chánh án Burger viết ý kiến, hủy bản án kết tội: lệnh của thẩm phán cấm bị cáo đã ra làm chứng trao đổi về vụ án với bất kỳ ai — kể cả luật sư của mình — trong khoảng nghỉ qua đêm khoảng 17 giờ đã cắt đứt kênh tư vấn suốt đêm, xâm phạm quyền được luật sư bào chữa theo Tu chính án thứ Sáu và vượt quá thẩm quyền quản lý phiên tòa.
+
+### हिन्दी（初译待校）
+Geders v. United States, 425 U.S. 80 (1976), सर्वोच्च न्यायालय का सर्वसम्मत निर्णय, मुख्य न्यायाधीश Burger की राय, दोषसिद्धि रद्द: गवाही देने वाले प्रतिवादी को लगभग 17 घंटे के रात्रि-अवकाश में अपने वकील समेत किसी से भी मामले पर परामर्श करने से रोकने का आदेश छठे संशोधन के वकील-अधिकार का उल्लंघन था और न्यायाधीश के विचारण-प्रबंधन अधिकार से बाहर था।

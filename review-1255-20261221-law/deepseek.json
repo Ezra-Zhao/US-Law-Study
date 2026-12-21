@@ -1,0 +1,1 @@
+{"ok": true, "text": "L1: CONFIRMED\nL2: CONFIRMED\nL3: CONFIRMED\nL4: CONFIRMED\nL5: CONFIRMED\nL6: CONFIRMED", "usage": {"prompt_tokens": 289, "completion_tokens": 41, "total_tokens": 330, "prompt_tokens_details": {"cached_tokens": 0}, "prompt_cache_hit_tokens": 0, "prompt_cache_miss_tokens": 289}}
