@@ -55,3 +55,13 @@ Quy tắc bắt giữ có ba đường hiệu chỉnh. Đất đai: Keeble v. Hi
 ---
 
 *声明：本文为个人学习笔记，不构成法律建议。This article is personal study notes and does not constitute legal advice.*
+
+## 补译增量（2026-12-21 21:55轮）
+
+中文引导：本节为补译增量，只复述上文已有事实——Pierson 捕捉规则、致命伤中间格与加州《民法典》第 656 条坐标，不新增事实。
+
+한국어（初译待校）: 야생동물은 점유 전에 누구의 것도 아니며 권리는 점유로만 생깁니다. Pierson v. Post, 3 Cai. 175 (N.Y. Sup. Ct. 1805)에 따르면 단순한 추격만으로는 재산권이 생기지 않고, 실제로 잡았거나, 치명상을 입히고 추격을 포기하지 않았거나, 덫 등으로 자연의 자유를 빼앗아 확실한 통제 아래 두어야 합니다. Tompkins 법관의 다수의견은 확실성을 이유로 듭니다. 치명상과 추격 지속은 다수의견이 인정한 중간 단계이며, 이 규칙은 토지 소유자의 권리와는 별개이고, 캘리포니아 좌표는 민법 제656조입니다.
+
+Tiếng Việt（初译待校）: Động vật hoang dã không thuộc về ai trước khi bị chiếm hữu; quyền chỉ phát sinh qua chiếm hữu. Theo Pierson v. Post, 3 Cai. 175 (N.Y. Sup. Ct. 1805), chỉ truy đuổi đơn thuần không tạo quyền sở hữu; phải thực sự bắt được, hoặc làm bị thương chí mạng mà không bỏ cuộc truy đuổi, hoặc bẫy bắt khiến con vật mất tự do tự nhiên và nằm dưới sự kiểm soát chắc chắn. Ý kiến đa số của thẩm phán Tompkins nêu lý do là tính chắc chắn. Làm bị thương chí mạng kèm truy đuổi liên tục là bậc trung gian được đa số thừa nhận; quy tắc này tách biệt với quyền của chủ đất, và tọa độ California là Điều 656 Bộ luật Dân sự.
+
+हिन्दी（初译待校）: जंगली जानवर कब्ज़े से पहले किसी के नहीं होते; अधिकार केवल अधिग्रहण (occupancy) से उत्पन्न होता है। Pierson v. Post, 3 Cai. 175 (N.Y. Sup. Ct. 1805) के अनुसार केवल पीछा करने से संपत्ति अधिकार नहीं बनता; पीछा करने वाले को जानवर को वास्तव में पकड़ना होगा, या घातक रूप से घायल करके पीछा जारी रखना होगा, या इस प्रकार फँसाना होगा कि उसकी प्राकृतिक स्वतंत्रता समाप्त होकर वह निश्चित नियंत्रण में आ जाए। न्यायाधीश Tompkins के बहुमत मत का तर्क निश्चितता है। घातक घाव के साथ निरंतर पीछा बहुमत द्वारा स्वीकृत मध्यवर्ती स्थिति है; यह नियम भूमि-स्वामी के अधिकारों से अलग है, और कैलिफ़ोर्निया निर्देशांक सिविल कोड §656 है।
