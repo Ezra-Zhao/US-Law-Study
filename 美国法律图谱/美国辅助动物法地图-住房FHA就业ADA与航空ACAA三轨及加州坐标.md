@@ -43,3 +43,21 @@ Việc làm là mảnh thứ tư: phân tích điều chỉnh hợp lý theo Tit
 ---
 
 声明：本文为个人学习笔记，不构成法律建议；具体事项请咨询持牌律师。 / Disclaimer: Personal study notes only; not legal advice.
+
+---
+
+## 补译增量（2026-12-22 11:55轮）
+
+本节为存量补译增量，只复述上文已有事实（无通用辅助动物证、住房 FHA 与 24 C.F.R. § 100.204 合理便利轨道最宽、ADA 公共场所轨道只认任务训练犬且商家只能问两个问题、ACAA 下 14 C.F.R. Part 382 航空轨道 2021 年收紧、就业为第四块拼图、加州 AB 468 只管 ESA 文件与《刑法典》第 365.7 条冒充罚则），不新增事实；韩／越／印三语核心摘要如下，供初译待校对照。
+
+### 한국어 (초역 · 初译待校)
+
+요약: 미국에는 통용되는 보조동물증이 없으며 같은 동물도 궤도마다 지위가 다릅니다. 주거 궤도는 FHA와 24 C.F.R. § 100.204의 합리적 편의 틀로 가장 넓어 서비스 동물과 ESA를 모두 덮고, 공공장소 궤도는 ADA상 과업 훈련을 받은 개만 인정하며 사업자는 장애로 필요한 서비스 동물인지와 훈련받은 과업이 무엇인지 두 가지만 물을 수 있습니다. 항공 궤도는 ACAA에 따른 14 C.F.R. Part 382의 2021년 규칙으로 과업 훈련견으로 좁혀졌고, 고용은 네 번째 조각으로 개안별 합리적 편의 분석을 따릅니다. 캘리포니아에서는 AB 468이 ESA 문서만을 겨냥하고 서비스 동물 사칭은 《형법전》 제365.7조로 경범죄가 될 수 있습니다.
+
+### Tiếng Việt (bản dịch sơ bộ · 初译待校)
+
+Tóm tắt: Hoa Kỳ không có thẻ động vật hỗ trợ dùng chung; cùng một con vật có vị thế khác nhau trên từng đường. Đường nhà ở là rộng nhất theo FHA và khung điều chỉnh hợp lý của 24 C.F.R. § 100.204, bao phủ cả động vật phục vụ và ESA; đường nơi công cộng theo ADA chỉ công nhận chó đã huấn luyện nhiệm vụ, và cơ sở kinh doanh chỉ được hỏi hai câu — có phải động vật phục vụ vì khuyết tật không và được huấn luyện làm nhiệm vụ gì. Đường hàng không đã bị siết theo quy định 2021 tại 14 C.F.R. Part 382 dưới ACAA, giới hạn ở chó huấn luyện nhiệm vụ; việc làm là mảnh thứ tư, xử lý theo phân tích điều chỉnh hợp lý từng trường hợp. Tại California, AB 468 chỉ nhắm vào giấy tờ ESA, và mạo danh động vật phục vụ có thể là tội nhẹ theo Bộ luật Hình sự § 365.7.
+
+### हिन्दी (प्रारंभिक अनुवाद · 初译待校)
+
+सारांश: अमेरिका में कोई सार्वभौमिक assistance animal card नहीं है; एक ही पशु की स्थिति हर मार्ग पर अलग है। आवास मार्ग FHA और 24 C.F.R. § 100.204 के reasonable-accommodation ढाँचे के तहत सबसे चौड़ा है और service animals व ESA दोनों को ढकता है; सार्वजनिक-स्थान मार्ग ADA के तहत केवल कार्य-प्रशिक्षित कुत्तों को मानता है, और व्यवसाय केवल दो प्रश्न पूछ सकता है — क्या पशु दिव्यांगता के कारण आवश्यक service animal है और वह किस कार्य के लिए प्रशिक्षित है। हवाई मार्ग ACAA के तहत 14 C.F.R. Part 382 के 2021 नियम से कार्य-प्रशिक्षित कुत्तों तक सीमित हो गया; रोज़गार चौथा टुकड़ा है और मामले-दर-मामला reasonable-accommodation विश्लेषण से चलता है। कैलिफ़ोर्निया में AB 468 केवल ESA दस्तावेज़ों को लक्षित करता है और service animal का स्वांग Penal Code § 365.7 के तहत दुष्कर्म (misdemeanor) हो सकता है।
