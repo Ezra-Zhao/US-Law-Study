@@ -1,0 +1,5 @@
+# 裁定（2026-12-21 22:55轮，法律仓）
+DeepSeek（deepseek-chat）异模型审 L1–L9：L1–L8 共 8 条 CONFIRMED；L9 一条 FLAG 分两肢裁定——
+- Davis 肢：部分成立（表述精度）。回 Justia 刊载 Davis v. Davis, 842 S.W.2d 588, 604 (Tenn. 1992) 判决原文核对：原文为「Ordinarily, the party wishing to avoid procreation should prevail, assuming that the other party has a reasonable possibility of achieving parenthood by means other than use of the preembryos in question. If no other reasonable alternatives exist, then the argument in favor of using the preembryos to achieve pregnancy should be considered.」——即「通常占优」以对方另有合理生育可能为前提，无其他合理替代时只是「使用方主张应被考虑」、并非自动翻盘。本轮补译增量韩／越／印三语已按此原文结构改准（改稿仅限本轮新增的补译行，原文未动，git diff 仍为 +10 行、0 删除），此肢按实质成立处理、改稿后通过。
+- § 125315 肢：驳回（审方误报）。回《健康与安全法典》第 125315 条 (b) 款原文：提供生育治疗的医师或其他医疗提供者须向伴侣双方（或无伴侣的个人）提供载明胚胎处置事先书面指示的表格，至少涵盖一方死亡、双方死亡、分居或离婚、放弃等情形的选项——与补译节「生育治疗中事先书面选择表、涵盖死亡／离婚／分居」表述逐项对应；该条适用场景本就是接受生育治疗者，与常识篇主题（IVF 胚胎处置）完全同域，审方所称「范围限定」不构成与补译表述的矛盾。
+终局 PASS（L9 经一肢改稿、一肢驳回后通过）。两篇新文各 2 小节×六语、后四语标初译待校、文末声明，经本地 grep 机检（每篇 Español/한국어/Tiếng Việt/हिन्दी 标记各 2 处）；算例 10－3＝7、2－2＝0、90－10＝80、1960－1955＝5 本地复算闭环；补译 2 篇 git diff 各 +10 行、0 删除。
