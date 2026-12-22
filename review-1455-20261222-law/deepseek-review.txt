@@ -1,0 +1,10 @@
+L1: CONFIRMED
+L2: CONFIRMED
+L3: CONFIRMED
+L4: CONFIRMED
+L5: CONFIRMED
+L6: CONFIRMED
+L7: CONFIRMED
+L8: FLAG - Cannot verify structure of the two new articles from the text; no basis to confirm the 3-section/multilingual-block/disclaimer claim.
+L9: CONFIRMED
+L10: CONFIRMED
