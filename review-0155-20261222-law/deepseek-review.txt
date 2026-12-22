@@ -1,0 +1,10 @@
+L1: CONFIRMED
+L2: CONFIRMED
+L3: CONFIRMED
+L4: CONFIRMED
+L5: FLAG - The claim conflates two different rules. BAAQMD Regulation 5 (Open Burning) does not itself prohibit outdoor wood-burning devices during a Winter Spare the Air Alert; the mandatory curtailment of wood-burning devices (including fire pits and chimineas) is imposed under Regulation 6, Rule 3. Additionally, the cited exemption sections (110-112) and the precise 2025 amendment threshold change (35 to 25 µg/m³) cannot be verified as stated from the primary sources; Rule 6-3 exemptions are limited and the specific section numbering/amendment details are not confirmed.
+L6: CONFIRMED
+L7: CONFIRMED
+L8: FLAG - Jonathan L. v. Superior Court, 165 Cal.App.4th 1074 (2008) did not "confirm parents may educate their children at home under the private school exemption without a teaching credential" as a holding; the court addressed whether parents claiming a private school exemption were subject to truancy proceedings and held the private school exemption was potentially available, but the case is more accurately described as addressing the private school affidavit/exemption framework rather than squarely confirming a credential-free home-school right. The characterization overstates the holding.
+L9: CONFIRMED
+L10: FLAG - Cannot verify from primary sources; this is a claim about the internal structure of "the two new articles" (presumably the user's own draft articles), which are not primary legal sources. The claim about six languages, labeling of draft translations, and disclaimer language is unverifiable against cited primary sources and appears to describe the reviewer's own document rather than any cited authority.
