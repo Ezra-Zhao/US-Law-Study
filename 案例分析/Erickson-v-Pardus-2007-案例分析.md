@@ -82,3 +82,17 @@ Ba điểm thi cần nhớ. Thứ nhất, tách thủ tục khỏi nội dung: E
 ---
 
 *声明：本文为个人学习笔记，不构成法律建议，具体案件请咨询执业律师。Disclaimer: personal study notes, not legal advice.*
+
+---
+
+## 补译增量（2026-12-22 12:55轮）
+
+> 本节为存量补译：只把原文已有事实再以韩语、越南语、印地语各作一段核心摘要复述，不新增任何事实、数字或引注；中文引导句只作定位。
+
+中文引导：Erickson v. Pardus, 551 U.S. 89 (2007)——科罗拉多在押人员 Keith Erickson 的丙肝治疗在约一年疗程中途被停，他无律师自诉（pro se）依 42 U.S.C. § 1983 主张第八修正案故意漠视，却被地区法院以损害主张太空泛驳回、第十巡回维持；联邦最高法院全体简式裁决（per curiam）未经辩论即撤销发回：FRCP 第 8(a)(2) 条只要求简短清楚的陈述、具体事实并非不可或缺（Twombly, 550 U.S. 544 (2007)），且自诉人诉状须宽松解释；后续坐标为 Iqbal, 556 U.S. 662 (2009) 与 Estelle v. Gamble, 429 U.S. 97 (1976)，加州对照为《民事诉讼法典》第 430.10 条 demurrer 与事实诉答传统。
+
+한국어 핵심 요약: Erickson v. Pardus, 551 U.S. 89 (2007)는 콜로라도 수감자 Keith Erickson의 사건입니다. C형 간염으로 약 1년 치료를 받던 그는 주사기 사건 뒤 치료에서 제외됐고, 변호사 없이 42 U.S.C. § 1983에 따라 수정헌법 제8조 고의적 무관심을 주장했으나, 지방법원은 손해 주장이 단정적이라며 각하했고 제10순회법원도 유지했습니다. 연방대법원은 전원 간략판결(per curiam)로 구두변론 없이 파기환송했습니다. Bell Atlantic Corp. v. Twombly, 550 U.S. 544 (2007)가 확인하듯 규칙 8(a)(2)는 짧고 명료한 진술만을 요구하고 구체적 사실은 필수적이지 않으며, 본인소송 소장은 관대하게 해석해야 합니다. 후속 좌표는 Ashcroft v. Iqbal, 556 U.S. 662 (2009)와 Estelle v. Gamble, 429 U.S. 97 (1976)이고, 캘리포니아 대조는 《민사소송법전》 제430.10조의 demurrer와 사실 소답 전통입니다.
+
+Tóm tắt cốt lõi tiếng Việt: Erickson v. Pardus, 551 U.S. 89 (2007) là vụ của tù nhân Colorado Keith Erickson: liệu trình điều trị viêm gan C khoảng một năm của ông bị cắt giữa chừng sau một sự cố ống tiêm; ông tự kiện (pro se) theo 42 U.S.C. § 1983, cho rằng đó là thờ ơ cố ý theo Tu chính án thứ Tám, nhưng tòa quận bác đơn vì cho rằng cáo buộc thiệt hại quá chung chung và Tòa Phúc thẩm Khu vực 10 giữ nguyên. Tòa Tối cao bằng phán quyết per curiam đã hủy bỏ và chuyển hồ sơ về mà không cần tranh luận miệng: theo Bell Atlantic Corp. v. Twombly, 550 U.S. 544 (2007), Quy tắc 8(a)(2) chỉ đòi hỏi trình bày ngắn gọn và rõ ràng, các tình tiết cụ thể không phải là điều bắt buộc, và đơn của người tự kiện phải được diễn giải rộng rãi. Các tọa độ tiếp nối là Ashcroft v. Iqbal, 556 U.S. 662 (2009) và Estelle v. Gamble, 429 U.S. 97 (1976); đối chiếu California là demurrer theo Điều 430.10 Bộ luật Tố tụng Dân sự và truyền thống khởi kiện theo tình tiết.
+
+हिन्दी मूल सार: Erickson v. Pardus, 551 U.S. 89 (2007) कोलोराडो के कैदी Keith Erickson का मामला है: हेपेटाइटिस C का उसका लगभग एक वर्ष का उपचार एक सिरिंज घटना के बाद बीच में रोक दिया गया; उसने बिना वकील (pro se) 42 U.S.C. § 1983 के तहत आठवें संशोधन की जानबूझकर उदासीनता का दावा किया, किंतु ज़िला अदालत ने क्षति के आरोपों को निष्कर्षात्मक कहकर वाद खारिज कर दिया और दसवें सर्किट ने बरकरार रखा। सर्वोच्च न्यायालय ने per curiam निर्णय से बिना मौखिक बहस के उलटकर मामला वापस भेजा: Bell Atlantic Corp. v. Twombly, 550 U.S. 544 (2007) के अनुसार नियम 8(a)(2) केवल संक्षिप्त और स्पष्ट कथन माँगता है, विशिष्ट तथ्य आवश्यक नहीं हैं, और pro se वाद का उदार अर्थ लगाया जाता है। आगे के निर्देशांक Ashcroft v. Iqbal, 556 U.S. 662 (2009) और Estelle v. Gamble, 429 U.S. 97 (1976) हैं; कैलिफ़ोर्निया का对照 सिविल प्रक्रिया संहिता धारा 430.10 का demurrer और तथ्य-अभिवचन परंपरा है।

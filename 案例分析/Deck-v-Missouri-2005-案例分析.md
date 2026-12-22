@@ -55,3 +55,17 @@ Tòa hủy án tử hình với tỉ lệ 7–2 (thẩm phán Breyer; thẩm ph�
 ---
 
 *声明：本文为个人学习笔记，不构成法律建议。This article is personal study notes and does not constitute legal advice.*
+
+---
+
+## 补译增量（2026-12-22 12:55轮）
+
+> 本节为存量补译：只把原文已有事实再以韩语、越南语、印地语各作一段核心摘要复述，不新增任何事实、数字或引注；中文引导句只作定位。
+
+中文引导：Deck v. Missouri, 544 U.S. 622 (2005)——重审量刑时被告戴着手铐、腰链与腿镣明晃晃地站在陪审团面前，法官未作任何个案必要性认定；联邦最高法院 7 比 2（Breyer 执笔，Thomas 异议、Scalia 加入）撤销量刑：可见束缚损害无罪推定、妨碍与律师沟通、侵蚀法庭尊严，属内在偏见，州须以排除合理怀疑证明无害；谱系含 Estelle v. Williams, 425 U.S. 501 (1976) 与 Holbrook v. Flynn, 475 U.S. 560 (1986)，加州坐标为 People v. Duran, 16 Cal.3d 282 (1976) 与《刑法典》第 688 条。
+
+한국어 핵심 요약: Deck v. Missouri, 544 U.S. 622 (2005)에서 Carman Deck는 강도 중 James Long과 Zelma Long을 살해해 사형을 선고받았고, 첫 양형이 취소된 재양형 청문에서 수갑·복부 체인·족쇄가 배심 눈에 확연히 보이는 상태로 입장했습니다. 판사는 안전이나 도주 위험에 대한 개별 판단을 전혀 하지 않았고, 연방대법원은 7대 2(Breyer 대법관; Thomas 반대, Scalia 합류)로 양형을 취소했습니다. 보이는 구속은 무죄 추정을 해치고 변호인과의 소통을 방해하며 절차의 위엄을 손상하는 본질적으로 편견적인 조치라서, 판사가 특정 국가 이익상 필요하다는 개별 판단을 내린 경우에만 허용되고, 주가 합리적 의심을 넘어 무해함을 증명해야 합니다. Estelle v. Williams, 425 U.S. 501 (1976), Holbrook v. Flynn, 475 U.S. 560 (1986)와 한 계보이며, 캘리포니아 좌표는 People v. Duran, 16 Cal.3d 282 (1976)와 형법 제688조입니다.
+
+Tóm tắt cốt lõi tiếng Việt: Trong Deck v. Missouri, 544 U.S. 622 (2005), Carman Deck — bị kết án tử hình vì giết James Long và Zelma Long trong một vụ cướp — được dẫn vào phiên định hình phạt lại với còng tay, xích bụng và cùm chân lộ rõ trước bồi thẩm đoàn, mà thẩm phán không hề đưa ra xác định nhu cầu riêng cho vụ án. Tòa Tối cao với tỉ lệ 7–2 (thẩm phán Breyer; thẩm phán Thomas bất đồng, thẩm phán Scalia tham gia) đã hủy hình phạt: trói buộc nhìn thấy được làm suy yếu suy đoán vô tội, cản trở trao đổi với luật sư và tổn hại phẩm giá tố tụng, nên vốn mang định kiến; nó chỉ được phép khi thẩm phán xác định riêng rằng một lợi ích cụ thể của nhà nước đòi hỏi, và nhà nước phải chứng minh tính vô hại vượt khỏi nghi ngờ hợp lý. Dòng án lệ gồm Estelle v. Williams, 425 U.S. 501 (1976) và Holbrook v. Flynn, 475 U.S. 560 (1986); tọa độ California là People v. Duran, 16 Cal.3d 282 (1976) và Điều 688 Bộ luật Hình sự.
+
+हिन्दी मूल सार: Deck v. Missouri, 544 U.S. 622 (2005) में Carman Deck — डकैती के दौरान James Long और Zelma Long की हत्या के लिए मृत्युदंड पाया हुआ — पुनः सज़ा-सुनवाई में हथकड़ी, पेट-शृंखला और बेड़ियों में जूरी के सामने स्पष्ट दिखता हुआ लाया गया, और न्यायाधीश ने आवश्यकता का कोई मामले-विशिष्ट निष्कर्ष नहीं दिया था। सर्वोच्च न्यायालय ने 7–2 से (न्यायमूर्ति Breyer; न्यायमूर्ति Thomas असहमत, न्यायमूर्ति Scalia साथ) सज़ा रद्द की: दिखने वाला बंधन निर्दोषता की धारणा को कमज़ोर करता है, वकील से संवाद में बाधा डालता है और कार्यवाही की गरिमा घटाता है, इसलिए वह स्वाभाविक रूप से पूर्वाग्रही है; वह तभी अनुमत है जब न्यायाधीश मामले-विशिष्ट निष्कर्ष दे कि कोई विशिष्ट राज्य-हित उसे माँगता है, और राज्य को हानिरहितता उचित संदेह से परे सिद्ध करनी होती है। शृंखला में Estelle v. Williams, 425 U.S. 501 (1976) और Holbrook v. Flynn, 475 U.S. 560 (1986) हैं; कैलिफ़ोर्निया निर्देशांक People v. Duran, 16 Cal.3d 282 (1976) और दंड संहिता धारा 688 हैं।
