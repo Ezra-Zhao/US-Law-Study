@@ -1,0 +1,14 @@
+L1: CONFIRMED
+L2: CONFIRMED
+L3: CONFIRMED
+L4: CONFIRMED
+L5: CONFIRMED
+L6: CONFIRMED
+L7: CONFIRMED
+L8: CONFIRMED
+L9: CONFIRMED
+L10: CONFIRMED
+L11: CONFIRMED
+L12: CONFIRMED
+L13: CONFIRMED
+L14: FLAG - The claim asserts specific structural details about two unnamed articles that cannot be verified from the numbered claims provided, and "exactly 2 sections times 6 languages" is an unverifiable assertion about document formatting.
