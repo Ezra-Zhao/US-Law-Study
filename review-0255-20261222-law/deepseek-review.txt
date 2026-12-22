@@ -1,0 +1,12 @@
+L1: CONFIRMED
+L2: CONFIRMED
+L3: CONFIRMED
+L4: CONFIRMED
+L5: CONFIRMED
+L6: CONFIRMED
+L7: FLAG - Downey v. City of Riverside is a 2024 California Court of Appeal decision (4th Dist., Div. 2), not a California Supreme Court decision; the Supreme Court denied review, so it is not a high-court holding.
+L8: CONFIRMED
+L9: CONFIRMED
+L10: CONFIRMED
+L11: CONFIRMED
+L12: FLAG - the described articles state six languages but list only five (Chinese, English, Spanish, Korean, Vietnamese, Hindi is a sixth but "the last four" labeling is internally inconsistent with six languages where only the last four would be draft); additionally, I cannot verify the internal formatting of "new articles" not provided in the claims, so this claim is unverifiable as stated and internally inconsistent as to the count/order.
