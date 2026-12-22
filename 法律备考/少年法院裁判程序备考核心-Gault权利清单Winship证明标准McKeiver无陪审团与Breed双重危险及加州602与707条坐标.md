@@ -59,3 +59,16 @@ Breed v. Jones, 421 U.S. 519 (1975), क्रम का मामला है:
 来源：In re Gault, 387 U.S. 1 (1967)；In re Winship, 397 U.S. 358 (1970)；McKeiver v. Pennsylvania, 403 U.S. 528 (1971)；Breed v. Jones, 421 U.S. 519 (1975)；Kent v. United States, 383 U.S. 541 (1966)；加州《福利与机构法典》第 602、701、707 条。
 
 声明：个人学习笔记，不构成法律、税务或医疗建议；条文、标准与期限以官方当期文本为准。六语对照：中文主文，English 次之，Español、한국어、Tiếng Việt、हिन्दी 为初译待校。
+
+## 补译增量（2026-12-21 16:55轮）
+
+本节为存量补译增量，只复述上文已有事实、不新增事实：Gault (1967) 给通知、律师、对质与沉默权，Winship (1970) 定排除合理怀疑标准，McKeiver (1971) 不把陪审团列入宪法下限；Breed v. Jones (1975) 定双重危险自裁判听证开始听证据时附着、转送听证必须在前，Kent (1966) 管转送听证本身；加州以《福利与机构法典》第 602 条启动、第 707 条走法官转送听证（Prop. 57 后）。
+
+### 한국어（初译待校）
+Gault(1967)는 통지·변호사·대질·침묵권을, Winship(1970)는 합리적 의심을 넘는 증명 기준을, McKeiver(1971)는 배심원을 헌법상 하한에서 제외함을 정했습니다. Breed v. Jones(1975)는 이중위험이 재판 심리가 증거를 듣기 시작할 때 부착되므로 이송 심리가 먼저여야 한다고 했고, Kent(1966)는 이송 심리 자체를 다룹니다. 캘리포니아는 《복지·기관법전》 제602조로 시작해 제707조의 판사 이송 심리(Prop. 57 이후)를 따릅니다.
+
+### Tiếng Việt（初译待校）
+Gault (1967) cho quyền được thông báo, có luật sư, đối chất và im lặng; Winship (1970) đặt chuẩn chứng minh vượt quá nghi ngờ hợp lý; McKeiver (1971) không đưa bồi thẩm đoàn vào mức sàn hiến pháp. Breed v. Jones (1975) quy định double jeopardy gắn vào khi phiên xét xử bắt đầu nghe chứng cứ, nên phiên chuyển tòa phải đi trước; Kent (1966) xử lý chính phiên chuyển tòa. California khởi động theo Điều 602 và chuyển tòa qua phiên điều trần của thẩm phán theo Điều 707 Bộ luật Phúc lợi và Thể chế (sau Prop. 57).
+
+### हिन्दी（初译待校）
+Gault (1967) ने सूचना, वकील, confront और मौन के अधिकार दिए; Winship (1970) ने beyond a reasonable doubt मानक तय किया; McKeiver (1971) ने जूरी को संवैधानिक न्यूनतम में नहीं रखा। Breed v. Jones (1975) ने कहा कि double jeopardy तब जुड़ता है जब adjudicatory hearing साक्ष्य सुनना शुरू करे, इसलिए transfer hearing पहले होनी चाहिए; Kent (1966) स्वयं transfer hearing से संबंधित है। कैलिफ़ोर्निया Welfare and Institutions Code धारा 602 से शुरू होता है और धारा 707 की न्यायाधीश transfer hearing (Prop. 57 के बाद) अपनाता है।

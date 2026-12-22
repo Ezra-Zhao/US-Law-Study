@@ -59,3 +59,16 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. (初译待校)
 
 अस्वीकरण: व्यक्तिगत अध्ययन नोट्स; यह कानूनी, कर या चिकित्सा सलाह नहीं है। (初译待校)
+
+## 补译增量（2026-12-21 16:55轮）
+
+本节为存量补译增量，只复述上文已有事实、不新增事实：FRCP 第 14 条 impleader 只拉衍生责任（分摊与追偿/补偿），第三方诉状在原始答辩状送达后 14 天内免许可、逾窗须法院许可；第 14(a)(2)(3)(b) 条给第三方被告防御、反诉与交叉请求地位；加州走《民诉法典》第 428.10、428.50 条交叉诉状，两套系统不要混用。
+
+### 한국어（初译待校）
+FRCP 제14조 impleader는 분담(contribution)과 면책·보상(indemnity) 같은 파생 책임만 끌어들입니다. 제3자 소장은 원 답변서 송달 후 14일 이내에는 허가 없이, 그 이후에는 법원 허가를 받아야 합니다. 제14(a)(2)·(a)(3)·(b)조는 제3자 피고에게 방어·반소·교차청구의 지위를 줍니다. 캘리포니아는 《민사소송법전》 제428.10조·제428.50조의 교차소장(cross-complaint) 제도를 쓰며, 두 체계를 혼용하면 안 됩니다.
+
+### Tiếng Việt（初译待校）
+Impleader theo FRCP Điều 14 chỉ kéo vào trách nhiệm phái sinh — đóng góp (contribution) và bồi hoàn (indemnity). Đơn kiện bên thứ ba trong 14 ngày sau khi tống đạt bản trả lời gốc thì không cần phép, quá hạn phải xin phép tòa. Điều 14(a)(2), (a)(3), (b) cho bị đơn bên thứ ba vị thế phòng thủ, phản tố và kiện chéo. California dùng chế độ cross-complaint tại Điều 428.10 và 428.50 Bộ luật Tố tụng Dân sự; hai hệ thống không được trộn lẫn.
+
+### हिन्दी（初译待校）
+FRCP Rule 14 का impleader केवल व्युत्पन्न दायित्व — contribution और indemnity — को ही लाता है। मूल उत्तर की तामील के बाद 14 दिनों के भीतर तीसरे पक्ष की शिकायत बिना अनुमति के, उसके बाद न्यायालय की अनुमति से दाखिल होती है। Rule 14(a)(2), (a)(3), (b) तीसरे पक्ष के प्रतिवादी को बचाव, counterclaim और crossclaim का दर्जा देते हैं। कैलिफ़ोर्निया Code of Civil Procedure धारा 428.10 व 428.50 की cross-complaint प्रणाली अपनाता है; दोनों प्रणालियों को मिलाना नहीं चाहिए।

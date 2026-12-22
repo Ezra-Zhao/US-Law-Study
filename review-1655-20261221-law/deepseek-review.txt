@@ -1,0 +1,12 @@
+L1: CONFIRMED
+L2: CONFIRMED
+L3: CONFIRMED
+L4: CONFIRMED
+L5: CONFIRMED
+L6: CONFIRMED
+L7: CONFIRMED
+L8: FLAG - 43 C.F.R. § 8365.1-2 does not itself leave camping periods to the authorized officer; the 14-day/28-day rule and the 25-mile relocation practice come from individual BLM field-office supplementary rules and land-use plans, not the regulation.
+L9: CONFIRMED
+L10: CONFIRMED
+L11: FLAG - Rule 14(a)(1) permits impleader of a nonparty "who is or may be liable" to the defendant for the plaintiff's claim, and courts allow it for related claims beyond strict derivative contribution/indemnity, so "only derivative liability" overstates the rule.
+L12: CONFIRMED
