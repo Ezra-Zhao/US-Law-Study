@@ -59,3 +59,21 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. (初译待校)
 
 अस्वीकरण: व्यक्तिगत अध्ययन नोट्स; यह कानूनी, कर या चिकित्सा सलाह नहीं है। (初译待校)
+
+---
+
+## 补译增量（2026-12-22 03:55轮）
+
+中文引导：本节为存量补译，只复述上文已有事实，不新增事实——本图两条主线：其一，联邦 FRCP 第 14 条以衍生责任为核心，分摊与追偿是两大入口，第 14 条 (c) 款的海事变体更强，第三方被告可被要求直接对原告负责；其二，州层和解抵扣分两大谱系——pro tanto 按和解金额一美元抵一美元，proportionate share 按和解被告的过失比例份额扣减、与实付金额无关。加州坐标：American Motorcycle Assn. v. Superior Court, 20 Cal.3d 578 (1978) 的比较过失分摊框架，加上 1986 年 Proposition 51 编入《民法典》第 1431.2 条——非经济损失按过失比例单独责任，经济损失仍可连带。以下为韩／越／印核心摘要（初译待校）。
+
+### 한국어 핵심 요약（初译待校）
+
+두 줄기가 핵심입니다. 첫째, 연방 민사소송규칙 제14조는 파생 책임을 중심으로 하며 분담과 면책·보상이 두 진입로이고, 제14(c)조의 해사 변형은 더 강해서 제3자 피고가 원고에게 직접 책임을 지도록 요구될 수 있습니다. 둘째, 주법상 화해 상계는 두 계열입니다. Pro tanto는 화해 금액을 달러 대 달러로 공제하고, proportionate share는 실제 지급액과 무관하게 화해 피고의 과실 비율만큼 줄입니다. 캘리포니아 좌표는 American Motorcycle Assn. v. Superior Court, 20 Cal.3d 578 (1978)의 비교과실 분담 틀과, 민법전 제1431.2조로 성문화된 1986년 Proposition 51(비경제적 손해는 과실 비율에 따른 분리 책임, 경제적 손해는 연대 가능)입니다.
+
+### Tóm tắt cốt lõi Tiếng Việt（初译待校）
+
+Hai trục chính: thứ nhất, Quy tắc 14 FRCP xoay quanh trách nhiệm phái sinh, với đóng góp và bồi hoàn là hai cửa chính, và biến thể hàng hải tại Quy tắc 14(c) mạnh hơn — bị đơn bên thứ ba có thể bị buộc chịu trách nhiệm trực tiếp với nguyên đơn. Thứ hai, khấu trừ hòa giải cấp bang có hai họ: pro tanto trừ số tiền hòa giải theo tỷ lệ một đô la trừ một đô la, còn proportionate share giảm theo tỷ lệ lỗi của bị đơn đã hòa giải, bất kể thực tế đã trả bao nhiêu. Tọa độ California: khung phân chia theo lỗi so sánh của American Motorcycle Assn. v. Superior Court, 20 Cal.3d 578 (1978), cộng Proposition 51 (1986) được codify tại Bộ luật Dân sự § 1431.2 — thiệt hại phi kinh tế chịu trách nhiệm riêng theo tỷ lệ lỗi, thiệt hại kinh tế vẫn có thể liên đới.
+
+### हिन्दी मुख्य सारांश（初译待校）
+
+दो मुख्य धाराएँ हैं। पहली, संघीय FRCP Rule 14 व्युत्पन्न दायित्व पर टिका है, contribution और indemnity दो मुख्य द्वार हैं, और Rule 14(c) का admiralty रूप अधिक मज़बूत है — third-party defendant को सीधे plaintiff के प्रति उत्तरदायी बनाया जा सकता है। दूसरी, राज्य-स्तरीय समझौता setoff की दो परंपराएँ हैं: pro tanto समझौते की राशि को डॉलर-दर-डॉलर घटाता है, जबकि proportionate share वास्तविक भुगतान से निरपेक्ष समझौता-प्रतिवादी के दोष-अंश के अनुपात में वसूली घटाता है। California निर्देशांक: American Motorcycle Assn. v. Superior Court, 20 Cal.3d 578 (1978) का comparative fault ढाँचा, और Proposition 51 (1986), Civil Code § 1431.2 में संहिताबद्ध — non-economic damages में दोष-अनुपातिक several दायित्व, economic damages joint रह सकते हैं।
