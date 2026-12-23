@@ -49,3 +49,20 @@
 ---
 
 *声明：个人学习笔记，不构成法律建议。*
+
+---
+
+## 补译增量（2026-12-23 04:55轮）
+
+> 本节为存量补译：中文引导＋韩／越／印核心摘要，只复述原文已有事实，不新增结论。
+
+中文引导：本篇两步走——Reed v. Town of Gilbert, 576 U.S. 155 (2015) 立面值门：法典按主题分类差别设限即基于内容、直接严格审查，Gilbert 招牌法典思想类 20、政治类 32、临时指引类 6 平方英尺与 12＋1＝13 小时展示窗，差额 32－20＝12、20－6＝14；City of Austin v. Reagan National Advertising, 596 U.S. 61 (2022) 立场所例外：在地／异地之分只问地点、主题中立，过中间审查并留目的审查发回。
+
+### 한국어（初译待校）
+Reed v. Town of Gilbert, 576 U.S. 155 (2015): 법령이 문면상 주제별로 분류해 차등하면 내용 기반이며 곧바로 엄격 심사를 받는다. 간판 수치 20, 32, 6제곱피트, 전시 창 12+1=13시간, 차이 32-20=12, 20-6=14. City of Austin, 596 U.S. 61 (2022): on-premises/off-premises 구분은 장소만을 묻고 주제 중립적이어서 중간 심사를 받고, 목적 심사를 위해 환송된다.
+
+### Tiếng Việt（初译待校）
+Reed v. Town of Gilbert, 576 U.S. 155 (2015): quy định phân loại theo chủ đề ngay trên văn bản là dựa trên nội dung và chịu kiểm tra nghiêm ngặt ngay; số liệu biển hiệu 20, 32 và 6 feet vuông, cửa sổ trưng bày 12+1=13 giờ, chênh lệch 32-20=12 và 20-6=14. City of Austin, 596 U.S. 61 (2022): phân biệt tại chỗ/ngoài chỗ chỉ hỏi về địa điểm, trung lập về chủ đề, chịu kiểm tra trung gian và được gửi lại để xét mục đích.
+
+### हिन्दी（初译待校）
+Reed v. Town of Gilbert, 576 U.S. 155 (2015): जो नियम पाठ में ही विषय के आधार पर वर्गीकृत कर भेद करे, वह content-based है और सीधे strict scrutiny में जाता है; sign आँकड़े 20, 32 व 6 वर्ग फुट, प्रदर्शन-खिड़की 12+1=13 घंटे, अंतर 32-20=12 व 20-6=14। City of Austin, 596 U.S. 61 (2022): on-premises/off-premises भेद केवल स्थान पूछता है, विषय-तटस्थ है, intermediate scrutiny पाता है और purpose जाँच के लिए remand होता है।
