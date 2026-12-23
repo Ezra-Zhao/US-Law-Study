@@ -45,3 +45,19 @@ Glenshaw का सीधा निष्कर्ष: दंडात्मक 
 ---
 
 声明：本文为个人学习笔记，不构成法律建议；具体事项请咨询持牌律师。 / Disclaimer: Personal study notes only; not legal advice.
+
+## 补译增量（2026-12-23 05:55轮）
+
+本节为存量补译增量，只复述原文已有事实，把韩／越／印三语的核心摘要再收紧补强，不新增原文之外的事实。
+
+### 한국어（初译待校）
+
+핵심 요약: 26 U.S.C. § 61(a)의 총소득은 '어떤 출처에서든 발생한 모든 소득'이며 목록은 예시이고, 2017년 TCJA(Pub. L. 115-97)가 구 (8)호를 삭제해 현행 14개 항목입니다. 소득 판정은 Commissioner v. Glenshaw Glass Co., 348 U.S. 426 (1955)의 3요건 — 부인할 수 없는 부의 증가, 명확한 실현, 완전한 지배 — 으로 하고, Eisner v. Macomber, 252 U.S. 189 (1920)의 문구는 시금석이 아닙니다. 가상 계산: 100,000 + 200,000 = 300,000달러. 징벌적 손해배상은 면세 횡재가 아니며, 캘리포니아는 세입·과세법전 제17071조(개인)와 제24271조(은행·법인)가 IRC 제61조에 연결됩니다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: tổng thu nhập theo 26 U.S.C. § 61(a) là «mọi thu nhập từ bất kỳ nguồn nào», danh sách chỉ là minh họa và hiện có 14 khoản sau khi TCJA 2017 (Pub. L. 115-97) bỏ khoản (8) cũ. Phép thử là bộ ba của Commissioner v. Glenshaw Glass Co., 348 U.S. 426 (1955): tăng tài sản không thể phủ nhận, đã thực hiện rõ ràng, và thuộc quyền chi phối hoàn toàn; câu chữ của Eisner v. Macomber, 252 U.S. 189 (1920) không phải đá thử vàng. Tính hư cấu: 100.000 + 200.000 = 300.000 đô la. Bồi thường trừng phạt không phải khoản miễn thuế; California nối với § 61 IRC qua Điều 17071 (cá nhân) và Điều 24271 (ngân hàng và công ty) của Bộ luật Doanh thu và Thuế.
+
+### हिन्दी（初译待校）
+
+मुख्य सार: 26 U.S.C. § 61(a) के अनुसार कुल आय «किसी भी स्रोत से प्राप्त समस्त आय» है, सूची केवल उदाहरण है और 2017 TCJA (Pub. L. 115-97) द्वारा पुरानी मद (8) हटाए जाने के बाद वर्तमान में 14 मदें हैं। कसौटी Commissioner v. Glenshaw Glass Co., 348 U.S. 426 (1955) की त्रयी है — निर्विवाद संपत्ति-वृद्धि, स्पष्ट प्राप्ति, और पूर्ण प्रभुत्व; Eisner v. Macomber, 252 U.S. 189 (1920) का वाक्यांश सार्वभौमिक कसौटी नहीं है। काल्पनिक गणना: 100,000 + 200,000 = 300,000 डॉलर। दंडात्मक हर्जाना कर-मुक्त नहीं है; कैलिफ़ोर्निया में राजस्व एवं कराधान संहिता धारा 17071 (व्यक्तिगत) और धारा 24271 (बैंक व निगम) IRC § 61 से जुड़ती हैं।

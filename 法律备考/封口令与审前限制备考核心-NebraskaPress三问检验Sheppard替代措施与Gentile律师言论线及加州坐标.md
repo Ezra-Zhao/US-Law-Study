@@ -61,3 +61,19 @@ Lời nói của luật sư theo Gentile v. State Bar of Nevada, 501 U.S. 1030 (
 वकील के वक्तव्य हेतु Gentile v. State Bar of Nevada, 501 U.S. 1030 (1991) मानक है: «सामग्रीक पूर्वाग्रह की पर्याप्त संभावना» वाले न्यायालय-बाह्य कथन रोके जा सकते हैं — प्रेस-मानक से ढीला, क्योंकि वकील प्रतिभागी है और उसकी बात प्रामाणिक लगती है; परंतु Nevada की safe-harbor धारा भ्रम फैलाने के कारण अस्पष्टता पर रद्द हुई। कैलिफ़ोर्निया में व्यावसायिक आचरण नियम 3.6 उसी ढाँचे में trial publicity नियंत्रित करता है, सीमित प्रत्युत्तर-अधिकार सहित। Gentile-सीमा मीडिया पर लगाना वस्तु-भ्रम है। (प्रारंभिक अनुवाद, समीक्षा लंबित · 初译待校)
 
 > 声明：个人学习笔记，不构成法律/税务/医疗建议。／ Disclaimer: personal study notes, not legal/tax/medical advice.
+
+## 补译增量（2026-12-23 05:55轮）
+
+本节为存量补译增量，只复述原文已有事实，把韩／越／印三语的核心摘要再收紧补强，不新增原文之外的事实。
+
+### 한국어（初译待校）
+
+핵심 요약: 언론에 대한 사전제한은 Nebraska Press Assn. v. Stuart, 427 U.S. 539 (1976)의 3단계 심사 — 공판 전 보도의 성격과 범위, 대안 조치의 유무, 명령의 실제 효력 — 를 통과해야 하며 위헌 추정의 무거운 부담을 집니다. Sheppard v. Maxwell, 384 U.S. 333 (1966)은 재판지 변경·연기·배심원 선정·격리 같은 대체 수단을 먼저 쓰라고 하고, 공개 접근권은 Richmond Newspapers, 448 U.S. 555 (1980)의 별도 노선입니다. 변호사 발언은 Gentile v. State Bar of Nevada, 501 U.S. 1030 (1991)의 '중대한 해악의 실질적 가능성' 기준을 따르고, 캘리포니아 좌표는 직업행위규칙 3.6조입니다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: hạn chế trước đối với báo chí phải qua phép thử ba bước của Nebraska Press Assn. v. Stuart, 427 U.S. 539 (1976) — bản chất và mức độ đưa tin trước xét xử, có biện pháp thay thế hay không, và lệnh có thực sự hiệu quả không — đồng thời mang giả định nặng nề về tính không hợp hiến. Sheppard v. Maxwell, 384 U.S. 333 (1966) yêu cầu dùng trước các biện pháp thay thế như đổi nơi xét xử, hoãn, thẩm vấn bồi thẩm và cách ly bồi thẩm đoàn; quyền tiếp cận công khai đi theo tuyến riêng của Richmond Newspapers, 448 U.S. 555 (1980). Phát biểu của luật sư theo ngưỡng «khả năng đáng kể gây thiệt hại trọng yếu» của Gentile v. State Bar of Nevada, 501 U.S. 1030 (1991), và tọa độ California là Quy tắc 3.6 về đạo đức nghề nghiệp.
+
+### हिन्दी（初译待校）
+
+मुख्य सार: प्रेस पर पूर्व-प्रतिबंध को Nebraska Press Assn. v. Stuart, 427 U.S. 539 (1976) के त्रि-चरणीय परीक्षण — विचारण-पूर्व कवरेज की प्रकृति व सीमा, वैकल्पिक उपायों की उपलब्धता, और आदेश की वास्तविक प्रभावशीलता — से गुज़रना होता है, और उस पर असंवैधानिकता की भारी धारणा रहती है। Sheppard v. Maxwell, 384 U.S. 333 (1966) पहले स्थल-परिवर्तन, स्थगन, voir dire और जूरी-पृथक्करण जैसे विकल्पों का प्रयोग कहता है; सार्वजनिक पहुँच Richmond Newspapers, 448 U.S. 555 (1980) की अलग रेखा है। वकीलों के कथन Gentile v. State Bar of Nevada, 501 U.S. 1030 (1991) की «सामग्रीक पूर्वाग्रह की पर्याप्त संभावना» सीमा से बँधे हैं, और कैलिफ़ोर्निया निर्देशांक व्यावसायिक आचरण नियम 3.6 है।
