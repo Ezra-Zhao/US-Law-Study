@@ -1,0 +1,10 @@
+L1: FLAG - The court struck the ordinance under the California Constitution's free speech clause but did not hold the federal First Amendment an independent ground; it expressly declined to reach the federal issue.
+L2: FLAG - Section 332(a) sets punishment as for larceny of like value with no statutory $5,000/$10,000 fine caps; the fine amounts derive from general larceny provisions, not the stated caps.
+L3: CONFIRMED
+L4: FLAG - Nefedro was decided June 4, 2010, not June 10, 2010.
+L5: CONFIRMED
+L6: CONFIRMED
+L7: FLAG - MGL ch. 140, § 185I prohibits fortune telling for consideration and provides an exception for entertainment; it does not establish local licensing of fortune tellers.
+L8: CONFIRMED
+L9: CONFIRMED
+L10: CONFIRMED
