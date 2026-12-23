@@ -49,3 +49,21 @@
 ---
 
 *声明：个人学习笔记，不构成法律建议。*
+
+---
+
+## 补译增量（2026-12-23 06:55轮）
+
+本节为存量补译增量，只复述原文已有事实，把韩／越／印三语的核心摘要再收紧补强，不新增原文之外的事实。
+
+### 한국어（初译待校）
+
+핵심 요약: Reed v. Town of Gilbert, 576 U.S. 155 (2015), Thomas 대법관 다수 의견, 2015년 1월 12일 변론·6월 18일 판결로 제9순회 항소법원을 파기했습니다. Gilbert 간판법은 23개 범주를 면제하면서 사상 간판 최대 20제곱피트·시간 제한 없음, 정치 간판 최대 32제곱피트·선거철 한정, 자격 행사용 임시 방향 간판은 부지당 최대 4개·각 6제곱피트·행사 전 12시간부터 행사 후 1시간까지로 가장 엄격했습니다(검산: 32 − 20 = 12; 20 − 6 = 14; 12 + 1 = 13시간). Clyde Reed 목사의 교회는 두 차례 적발됐습니다. 문면상 내용 기반이면 선의의 동기와 무관하게 엄격 심사를 받으며, 마을은 과소포함으로 패했습니다. City of Austin v. Reagan National Advertising of Austin, LLC, 596 U.S. 61 (2022)(Sotomayor 대법관, 6대 3)은 7년 뒤(2022 − 2015 = 7) 부지 내/외 구분을 문면상 내용 중립으로 보아 Reed에 경계를 그었습니다. 캘리포니아 좌표는 주 헌법 제1조 제2항 (a)호입니다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: Reed v. Town of Gilbert, 576 U.S. 155 (2015), Thẩm phán Thomas viết ý kiến đa số, tranh luận ngày 12/1/2015 và phán quyết ngày 18/6/2015, đảo ngược Tòa Phúc thẩm Khu vực 9. Bộ luật biển hiệu của Gilbert miễn trừ 23 loại: biển tư tưởng tối đa 20 foot vuông, không giới hạn thời gian; biển chính trị tối đa 32 foot vuông, chỉ mùa bầu cử; biển chỉ đường tạm thời cho sự kiện đủ điều kiện nghiêm ngặt nhất — mỗi lô tối đa bốn biển, mỗi biển sáu foot vuông, chỉ trưng từ 12 giờ trước đến 1 giờ sau sự kiện (kiểm tra: 32 − 20 = 12; 20 − 6 = 14; 12 + 1 = 13 giờ). Hội thánh của Mục sư Clyde Reed bị lập biên bản hai lần. Dựa trên nội dung ngay trên văn bản thì phải qua kiểm tra nghiêm ngặt bất kể động cơ lành tính, và thành phố thua vì thiếu bao quát. City of Austin v. Reagan National Advertising of Austin, LLC, 596 U.S. 61 (2022) (Thẩm phán Sotomayor, 6–3), bảy năm sau (2022 − 2015 = 7), coi phân biệt tại chỗ / ngoài chỗ là trung lập nội dung trên văn bản, vạch ranh giới cho Reed. Tọa độ California là Hiến pháp bang, Điều I, § 2(a).
+
+### हिन्दी（初译待校）
+
+मुख्य सार: Reed v. Town of Gilbert, 576 U.S. 155 (2015), न्यायमूर्ति Thomas की बहुमत राय, 12 जनवरी 2015 को बहस और 18 जून 2015 को निर्णय, नौवें सर्किट को पलटा गया। Gilbert की साइन संहिता 23 श्रेणियों को छूट देती थी: वैचारिक साइन अधिकतम 20 वर्ग फ़ुट, कोई समय-सीमा नहीं; राजनीतिक साइन अधिकतम 32 वर्ग फ़ुट, केवल चुनाव-काल में; योग्य कार्यक्रम के अस्थायी दिशा-साइन सबसे कठोर — प्रति भूखंड अधिकतम चार, प्रत्येक छह वर्ग फ़ुट, कार्यक्रम से 12 घंटे पहले से 1 घंटे बाद तक (जाँच: 32 − 20 = 12; 20 − 6 = 14; 12 + 1 = 13 घंटे)। Pastor Clyde Reed की चर्च दो बार चालानित हुई। पाठ्यतः सामग्री-आधारित होने पर नेक इरादे के बावजूद कठोर समीक्षा लागू होती है, और नगर अल्प-समावेश के कारण हारा। सात वर्ष बाद (2022 − 2015 = 7) City of Austin v. Reagan National Advertising of Austin, LLC, 596 U.S. 61 (2022) (न्यायमूर्ति Sotomayor, 6–3) ने परिसर-पर / परिसर-बाहर भेद को पाठ्यतः सामग्री-तटस्थ ठहराकर Reed की सीमा खींची। कैलिफ़ोर्निया निर्देशांक राज्य संविधान अनुच्छेद I, § 2(a) है।
