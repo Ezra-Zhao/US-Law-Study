@@ -59,3 +59,19 @@ Lập luận của Tòa dựa trên tự do tư tưởng, trong một câu đế
 ## 免责声明
 
 个人学习笔记，不构成法律建议。Personal study notes only, not legal advice.
+
+## 补译增量（2026-12-22 18:55轮）
+
+中文引导：本节只复述原文已有事实，供韩语、越南语、印地语读者抓核心。Stanley v. Georgia, 394 U.S. 557 (1969)，Marshall 执笔一致推翻定罪：联邦人员为查赌博搜查 Atlanta 住所、发现三卷影片并扣押，州以私人持有淫秽品定罪；第一修正案经第十四修正案适用于各州，私人持有不受州刑罚追及。边界：Roth v. United States, 354 U.S. 476 (1957) 未被推翻，分发与公开展示仍可禁止；Reidel, 402 U.S. 351 (1971) 否认分发权，Osborne v. Ohio, 495 U.S. 103 (1990) 把儿童色情私人持有排除在 Stanley 之外，差别在制作环节对儿童的现实伤害。
+
+### 한국어 (초역·검토 대기)
+
+Stanley v. Georgia, 394 U.S. 557 (1969)은 Marshall 대법관의 만장일치 의견으로 유죄를 뒤집었습니다. 도박 도구를 찾기 위해 Atlanta의 집을 수색한 연방 요원들이 필름 세 롤을 발견해 압수했고, 주는 사적 음란물 소지를 처벌했습니다. 수정헌법 제14조를 통해 주에 적용되는 제1조는 사적 소지를 주의 형사 처벌 밖에 둡니다. Roth v. United States, 354 U.S. 476 (1957)은 뒤집히지 않아 배포와 공개 전시는 여전히 금지할 수 있습니다. Reidel, 402 U.S. 351 (1971)은 배포권을 부정했고, Osborne v. Ohio, 495 U.S. 103 (1990)은 아동 포르노그래피의 사적 소지를 제외했습니다. 그 차이는 제작 단계에서 아동에게 가해지는 현실의 해악에 있습니다.
+
+### Tiếng Việt (初译待校)
+
+Stanley v. Georgia, 394 U.S. 557 (1969), do Thẩm phán Marshall viết cho Tòa nhất trí, đã đảo ngược bản án. Các đặc vụ liên bang khám nhà ở Atlanta để tìm dụng cụ cá cược, thấy ba cuộn phim và tịch thu; bang đã trừng phạt việc sở hữu riêng tư tài liệu tục tĩu. Tu chính án thứ Nhất, áp dụng cho các bang qua Tu chính án thứ Mười bốn, đặt việc sở hữu riêng tư ra ngoài trừng phạt hình sự của bang. Roth v. United States, 354 U.S. 476 (1957) không bị bác bỏ, nên phân phối và trưng bày công khai vẫn có thể bị cấm. Reidel, 402 U.S. 351 (1971), phủ nhận quyền phân phối, và Osborne v. Ohio, 495 U.S. 103 (1990), loại việc sở hữu riêng tư nội dung khiêu dâm trẻ em ra ngoài Stanley, với khác biệt nằm ở tổn hại thực tế gây cho trẻ em trong quá trình sản xuất. (初译待校)
+
+### हिन्दी (初译待校)
+
+Stanley v. Georgia, 394 U.S. 557 (1969) में न्यायमूर्ति Marshall ने सर्वसम्मत न्यायालय की ओर से दोषसिद्धि पलट दी। सट्टेबाज़ी के सामान की तलाश में Atlanta स्थित घर की तलाशी लेने वाले संघीय एजेंटों को फ़िल्म की तीन रील मिलीं और उन्होंने उन्हें ज़ब्त किया; राज्य ने अश्लील सामग्री के निजी कब्ज़े को दंडित किया था। चौदहवें संशोधन द्वारा राज्यों पर लागू पहला संशोधन निजी कब्ज़े को राज्य के आपराधिक दंड से बाहर रखता है। Roth v. United States, 354 U.S. 476 (1957) पलटा नहीं गया, इसलिए वितरण और सार्वजनिक प्रदर्शन अब भी रोका जा सकता है। Reidel, 402 U.S. 351 (1971), ने वितरण का अधिकार नकारा, और Osborne v. Ohio, 495 U.S. 103 (1990), ने बाल अश्लील सामग्री के निजी कब्ज़े को Stanley से बाहर रखा; अंतर निर्माण के दौरान बच्चों को होने वाली वास्तविक हानि में है। (初译待校)
