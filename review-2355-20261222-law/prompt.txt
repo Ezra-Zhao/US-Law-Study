@@ -1,0 +1,16 @@
+You are an independent legal fact-checker. For each claim below, answer CONFIRMED or FLAG with a one-line reason, based on the cited primary sources (49 CFR Part 395, 49 CFR 390.13, 49 USC 31105, 13 CCR 1212.5, CA Vehicle Code 34501/34501.2). Do not invent; if unsure say FLAG-uncertain.
+
+L1: 49 CFR 395.3(a) property-carrying: 10 consecutive hours off before driving; no driving after 14 consecutive hours on duty; max 11 hours driving in that window.
+L2: 49 CFR 395.3(a)(3)(ii): after more than 8 hours of driving time, no driving without a consecutive 30-minute interruption of driving status, satisfiable by off-duty, sleeper berth, or on-duty not driving; short-haul exceptions in 395.1(e) carved out.
+L3: 49 CFR 395.3(b)(c): no driving after 60 on-duty hours in 7 consecutive days, or 70 in 8 if carrier operates every day; 34+ consecutive hours off restarts the period.
+L4: 49 CFR 395.5 passenger-carrying: max 10 hours driving after 8 consecutive hours off; no driving after 15th on-duty hour; weekly 60/70 also applies.
+L5: 49 CFR 395.1(g) sleeper split: periods of at least 7 consecutive hours in sleeper berth plus at least 2 consecutive hours (off duty/sleeper/combined), totaling at least 10, and a qualifying pair is excluded from the 14-hour window calculation.
+L6: 49 CFR 395.1(e) short-haul: 150 air-mile radius exception relieves ELD and 30-minute break requirements (subject to conditions); 395.1(b) adverse driving conditions extend driving time and window by up to 2 hours for conditions not known at dispatch.
+L7: 49 CFR 395.8 requires record of duty status and ELD for most interstate property carriage; 395.8(e) prohibits false reports/records.
+L8: 49 CFR 390.13 prohibits carriers, shippers, receivers, brokers from coercing drivers to violate HOS; coercion complaint to FMCSA within 90 days. 49 USC 31105 (STAA) anti-retaliation, OSHA complaint within 180 days.
+L9: CA 13 CCR 1212.5: (b) interstate and hazardous-substance/waste drivers follow federal Part 395; (a) purely intrastate truck drivers: after 10 consecutive hours off, max 12 cumulative driving hours, no driving after end of 16th hour on duty, 80 on-duty hours in any 8 consecutive days, 34-hour restart available.
+L10: CA 13 CCR 1212.5(a)(2)(A): intrastate tank vehicle over 500 gallons carrying flammable liquid capped at 10 driving hours. CA Vehicle Code 34501 empowers CHP rulemaking on hours of service; 34501.2 requires consistency with federal rules with intrastate non-hazmat exception.
+B1 (backfill summary, garage sale article): CA occasional sale of own used household goods generally does not make seller a retailer; frequent sales or buying for resale may require CDTFA seller's permit and sales tax reporting; recalled products must not be sold; fictional example 3-2=1 over a 2-per-year limit.
+B2 (backfill summary, burial-at-sea map article): MPRSA sec.102 / 33 USC 1412 permit framework; EPA general permit at 40 CFR 229.1: cremated remains at least 3 nautical miles, non-cremated at least 3 nm and 600 ft deep (1,800 ft in three Florida areas), report within 30 days; CA Health & Safety Code 7116 land rule and 7117 sea rule (500 yards, endorsed copy within 10 days), stricter rule governs overlap.
+
+Arithmetic to verify: 14-11=3; 70-60=10; 11-10=1; 12-11=1; 16-14=2; 12-10=2.
