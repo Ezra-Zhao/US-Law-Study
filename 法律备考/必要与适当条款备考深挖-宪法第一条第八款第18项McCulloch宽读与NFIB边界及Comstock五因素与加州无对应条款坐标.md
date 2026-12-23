@@ -69,3 +69,19 @@ Phía mở rộng gồm Gonzales v. Raich, 545 U.S. 1 (2005) — một chương 
 ---
 
 *声明：本文为个人学习笔记，不构成法律建议。This article is personal study notes and does not constitute legal advice.*
+
+## 补译增量（2026-12-22 17:55轮）
+
+本节为存量补译，只复述上文已有事实，把核心结论再以韩、越、印三语摘要补齐，方便跨语检索对照。
+
+### 한국어（初译待校）
+
+요약: 필요적절조항(헌법 제1조 제8항 제18호)은 독립된 대권력이 아니라 열거된 권력에 붙는 부수 조항으로, 먼저 근거 권력을 찾아야 합니다. McCulloch v. Maryland, 17 U.S. (4 Wheat.) 316 (1819)에서 Marshall 대법원장의 만장일치 의견은 '목적이 정당하고 헌법 범위 안에 있으며, 수단이 적절하고 그 목적에 명백히 부합하며 금지되지 않고 헌법의 문언과 정신에 어긋나지 않으면 합헌'이라는 검사 문구와, necessary는 '절대적으로 필수적'이라는 뜻이 아니라는 해석, 그리고 주세가 연방 은행을 방해할 수 없다는 결론을 세웠습니다. United States v. Comstock, 560 U.S. 126 (2010)의 Breyer 다수의견은 다섯 가지 고려 요소를 제시했고, NFIB v. Sebelius, 567 U.S. 519 (2012)는 이 조항이 권력 자체를 창조할 수 없으며 '중대하고 실질적인 독립 권력'을 위장해 가져올 수 없다고 선을 그었습니다. 캘리포니아 헌법에는 대응 조항이 없고, 주 의회의 입법권은 제4조 제1항 아래 원칙적으로 완전(plenary)합니다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt: Điều khoản Cần thiết và Thích hợp (Hiến pháp, Điều I, mục 8, khoản 18) không phải một đại quyền độc lập mà là điều khoản phụ thuộc, phải bám vào một quyền đã được liệt kê. Trong McCulloch v. Maryland, 17 U.S. (4 Wheat.) 316 (1819), ý kiến nhất trí của Chánh án Marshall đặt ra công thức kiểm tra — mục đích hợp pháp, trong phạm vi hiến pháp, phương tiện thích hợp, rõ ràng phù hợp với mục đích, không bị cấm và không trái văn bản lẫn tinh thần hiến pháp — đồng thời giải thích "necessary" không có nghĩa là tuyệt đối không thể thiếu, và kết luận bang không thể đánh thuế ngân hàng liên bang. United States v. Comstock, 560 U.S. 126 (2010), ý kiến đa số của Thẩm phán Breyer, nêu năm yếu tố cân nhắc; NFIB v. Sebelius, 567 U.S. 519 (2012) vạch giới hạn: điều khoản này không thể tạo ra chính quyền lực mà nó thi hành, và không thể ngụy trang để lấy một "đại quyền thực chất và độc lập" chưa từng được trao. Hiến pháp California không có điều khoản tương ứng; quyền lập pháp của nghị viện bang theo Điều IV, mục 1 về nguyên tắc là toàn vẹn (plenary).
+
+### हिन्दी（初译待校）
+
+सारांश: आवश्यक और उचित खंड (संविधान, अनुच्छेद I, धारा 8, खंड 18) कोई स्वतंत्र महाशक्ति नहीं है; यह एक सहायक खंड है जिसे पहले किसी गणन-शक्ति से जुड़ना होता है। McCulloch v. Maryland, 17 U.S. (4 Wheat.) 316 (1819) में मुख्य न्यायाधीश Marshall की सर्वसम्मत राय ने परीक्षा-सूत्र दिया — उद्देश्य वैध हो, संविधान के दायरे में हो, साधन उपयुक्त हों, उद्देश्य से स्पष्ट रूप से मेल खाते हों, निषिद्ध न हों और संविधान के अक्षर व भावना से असंगत न हों — साथ ही यह भी कहा कि "necessary" का अर्थ 'नितांत अपरिहार्य' नहीं है, और राज्य संघीय बैंक पर कर नहीं लगा सकता। United States v. Comstock, 560 U.S. 126 (2010) में न्यायाधीश Breyer की बहुमत राय ने पाँच विचार-बिंदु दिए; NFIB v. Sebelius, 567 U.S. 519 (2012) ने सीमा खींची: यह खंड उस शक्ति को सृजित नहीं कर सकता जिसे वह क्रियान्वित करता है, और बहाने से कोई 'महान, वास्तविक और स्वतंत्र शक्ति' नहीं ली जा सकती जो कभी दी ही नहीं गई। कैलिफ़ोर्निया संविधान में कोई समानांतर खंड नहीं है; अनुच्छेद IV, धारा 1 के तहत वहाँ की विधायिका की शक्ति पूर्ण (plenary) है।
