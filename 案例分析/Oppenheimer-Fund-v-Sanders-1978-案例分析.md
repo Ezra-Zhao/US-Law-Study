@@ -46,3 +46,19 @@ El segundo punto es la división con Eisen v. Carlisle & Jacquelin, 417 U.S. 156
 出处：Oppenheimer Fund, Inc. v. Sanders, 437 U.S. 340 (1978)（美国最高法院）；Eisen v. Carlisle & Jacquelin, 417 U.S. 156 (1974)；FRCP 第 23、26 条；《加州民事诉讼法典》第 2019.030、2031.060 条。
 
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议。/ Disclaimer: personal study notes only; not legal, tax, or medical advice.
+
+
+## 补译增量（2026-12-22 22:55轮）
+
+> 本节为存量补译增量：以中文引导，补齐韩语、越南语、印地语核心摘要，只复述原文已有事实，不新增内容。后四语仍标「初译待校」。
+
+中文引导：本篇两条主线——Oppenheimer Fund, Inc. v. Sanders, 437 U.S. 340 (1978) 确立的一般推定是开示成本原则上由被请求开示的一方承担，但把原始记录加工成可直接用于通知的集体成员名册属于原告自身的诉讼准备，成本应由原告承担，地区法院把编制费压给被告的做法被推翻；本案与 Eisen v. Carlisle & Jacquelin, 417 U.S. 156 (1974) 分工对读（Eisen 管第 23 条通知成本与禁止为分配费用预审胜诉可能），今天还要与 2015 年后第 26 条 (b)(1) 项比例要素对读；加州坐标为《加州民事诉讼法典》第 2019.030 条与第 2031.060 条；原文虚构示意为名册编制估费 12,000 美元、一般记录导出估费 3,000 美元，差额 12,000－3,000＝9,000 美元来自定性之差。
+
+### 한국어（初译待校）
+핵심 요약: Oppenheimer Fund, Inc. v. Sanders, 437 U.S. 340 (1978)의 일반 추정은 응답 당사자가 개시 비용을 부담한다는 것이지만, 원시 기록을 통지에 쓸 수 있는 집단 명부로 가공하는 일은 원고 자신의 소송 준비라서 그 비용은 원고가 부담하고, 작성비를 피고에게 지운 지방법원 명령은 파기됐습니다. Eisen v. Carlisle & Jacquelin, 417 U.S. 156 (1974)과 나눠 읽고, 오늘날에는 2015년 이후 26(b)(1) 비례성과 함께 읽습니다. 캘리포니아 좌표는 《민사소송법전》 제2019.030조와 제2031.060조입니다. 가상 검산: 12,000 − 3,000 = 9,000달러. (초역, 교정 대기 중 · 初译待校)
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: suy đoán chung trong Oppenheimer Fund, Inc. v. Sanders, 437 U.S. 340 (1978) là bên đáp ứng chịu chi phí discovery, nhưng việc chế biến hồ sơ gốc thành danh sách thành viên tập thể dùng được cho thông báo là chuẩn bị kiện tụng của chính nguyên đơn nên chi phí thuộc về nguyên đơn; lệnh của tòa quận dồn chi phí lập danh sách sang bị đơn bị hủy. Đọc đối chiếu với Eisen v. Carlisle & Jacquelin, 417 U.S. 156 (1974) và ngày nay cùng tính tương xứng của 26(b)(1) sau 2015. Tọa độ California: Bộ luật Tố tụng Dân sự §§ 2019.030 và 2031.060. Minh họa hư cấu: 12.000 − 3.000 = 9.000 đô la. (Bản dịch sơ bộ, chờ hiệu đính · 初译待校)
+
+### हिन्दी（初译待校）
+मुख्य सार: Oppenheimer Fund, Inc. v. Sanders, 437 U.S. 340 (1978) का सामान्य अनुमान है कि discovery का खर्च उत्तर देने वाला पक्ष उठाता है, किंतु कच्चे records को सूचना हेतु उपयोगी class सूची में बदलना वादी की अपनी मुकदमा-तैयारी है, इसलिए उसका खर्च वादी पर पड़ा और सूची-लागत प्रतिवादी पर डालने वाला ज़िला आदेश रद्द हुआ। इसे Eisen v. Carlisle & Jacquelin, 417 U.S. 156 (1974) के साथ बाँटकर और आज 2015-पश्चात 26(b)(1) आनुपातिकता के साथ पढ़ें। कैलिफ़ोर्निया निर्देशांक: सिविल प्रक्रिया संहिता §§ 2019.030 व 2031.060। काल्पनिक जाँच: 12,000 − 3,000 = 9,000 डॉलर। (प्रारंभिक अनुवाद, समीक्षा लंबित · 初译待校)
