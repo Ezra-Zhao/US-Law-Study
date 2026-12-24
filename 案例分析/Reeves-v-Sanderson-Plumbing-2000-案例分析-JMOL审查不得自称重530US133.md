@@ -53,3 +53,23 @@ Roger Reeves 在密西西比州的 Sanderson Plumbing Products 公司工作了 4
 ---
 
 声明：个人学习笔记，不构成法律建议。
+
+---
+
+## 补译增量（2026-12-23 20:55轮）
+
+### 中文引导
+
+本节为存量补译增量，只复述原文已有事实，为韩语、越南语、印地语读者补出核心摘要：Reeves v. Sanderson Plumbing Products, Inc., 530 U.S. 133 (2000)（美国联邦最高法院，O'Connor 法官执笔，一致裁决）——57 岁、任职 40 年的装配线主管被解雇、陪审团依 ADEA 判歧视成立、第五巡回推翻、最高法院再推翻第五巡回；JMOL 审查三步：审查全部记录、推论朝非动议方、剔除陪审团无义务相信的动议方证据，且审查法院不得自称重证据、不得自行裁断证人可信度。
+
+### 한국어（初译待校）
+
+Reeves v. Sanderson Plumbing Products, Inc., 530 U.S. 133 (2000)(연방대법원, O'Connor 대법관 집필, 만장일치): 40년간 근무한 57세 조립라인 감독자가 해고되고 배심이 ADEA상 연령차별을 인정했으나 제5순회법원이 뒤집었고, 대법원이 다시 제5순회 판결을 뒤집었습니다. JMOL 심사 3단계는 전체 기록 검토, 비신청인에게 유리한 추론, 배심이 믿을 의무가 없는 신청인 측 증거의 배제이며, 심사 법원은 증거의 무게를 스스로 재거나 증인 신빙성을 스스로 판단할 수 없습니다. (초역, 감수 대기)
+
+### Tiếng Việt（初译待校）
+
+Reeves v. Sanderson Plumbing Products, Inc., 530 U.S. 133 (2000) (Tòa Tối cao liên bang, Thẩm phán O'Connor viết, nhất trí): giám sát dây chuyền lắp ráp 57 tuổi, làm việc 40 năm, bị sa thải; bồi thẩm đoàn tuyên bố có phân biệt tuổi tác theo ADEA, Tòa Phúc thẩm Khu vực 5 lật lại, và Tòa Tối cao lại lật lại Khu vực 5. Ba bước xét JMOL: xem toàn bộ hồ sơ, suy luận theo hướng có lợi cho bên không đề nghị, loại bỏ chứng cứ của bên đề nghị mà bồi thẩm đoàn không buộc phải tin; tòa xét lại không được tự cân chứng cứ hay tự phán xét độ tin cậy của nhân chứng. (Bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी（初译待校）
+
+Reeves v. Sanderson Plumbing Products, Inc., 530 U.S. 133 (2000) (संघीय सर्वोच्च न्यायालय, न्यायमूर्ति O'Connor, सर्वसम्मत): 40 वर्ष कार्यरत 57 वर्षीय असेंबली-लाइन पर्यवेक्षक को निकाला गया; जूरी ने ADEA के तहत आयु-भेद माना, पाँचवें सर्किट ने पलटा, और सर्वोच्च न्यायालय ने पाँचवें सर्किट को फिर पलट दिया। JMOL समीक्षा के तीन चरण: संपूर्ण अभिलेख देखना, अनुमान ग़ैर-प्रस्तावक के पक्ष में करना, और प्रस्तावक का वह साक्ष्य हटाना जिसे मानने के लिए जूरी बाध्य नहीं; समीक्षा न्यायालय स्वयं साक्ष्य नहीं तौल सकता और गवाहों की विश्वसनीयता स्वयं तय नहीं कर सकता। (प्रारंभिक अनुवाद, समीक्षा लंबित)
