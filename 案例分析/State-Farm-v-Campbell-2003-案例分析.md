@@ -44,3 +44,19 @@ Aplicando las tres guías de *BMW v. Gore*, 517 U.S. 559 (1996): (1) **reprochab
 
 
 > 声明：个人学习笔记，不构成法律、税务或医疗建议。 / Disclaimer: Personal study notes; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-24 02:55轮）
+
+本节为存量补译增量，只复述本篇原文已有事实，把韩语、越南语、印地语的核心摘要补厚；原文一字未删、未改，新增事实为零。
+
+### 中文引导
+本篇原文要点：Campbell 在犹他州驾驶致致命车祸，State Farm 拒绝在保单限额内和解，被保险人夫妇诉恶意拒赔（bad faith）；陪审团判补偿性赔偿 260 万美元、惩罚性赔偿 1.45 亿美元，试审法院减至 100 万与 2,500 万，犹他州最高法院恢复 1.45 亿；联邦最高法院 6 比 3（Kennedy 执笔，Scalia、Thomas、Ginsburg 分别异议）以第十四修正案正当程序撤销并发回，145 比 1 过线、个位数倍率更可能合宪、补偿金已含惩罚成分时 1 比 1 也可能是上限；适用 BMW v. Gore, 517 U.S. 559 (1996) 三导则（可谴责程度、比例、可比制裁——犹他州同类欺诈民事罚仅 1 万美元量级），被告财富不能独立撑起过分数额；加州坐标为《民法典》第 3294 条与 Simon v. San Paolo U.S. Holding Co., 35 Cal.4th 1159 (2005) 约 1 比 1 的说明。
+
+### 한국어 — 初译待校
+핵심 요약(원문 사실만 재진술): Campbell이 유타주에서 치명적 교통사고를 냈고, 보험사 State Farm이 보험 한도 내 합의를 거부하자 피보험자 부부가 악의적 거부(bad faith)로 소송을 제기했습니다. 배심원은 보상적 손해배상 260만 달러와 징벌적 손해배상 1억 4,500만 달러를 인정했고, 1심 법원은 각각 100만 달러와 2,500만 달러로 줄였으나 유타주 대법원이 1억 4,500만 달러를 복원했습니다. 연방대법원은 6대 3(Kennedy 집필, Scalia·Thomas·Ginsburg 각각 반대)으로 수정헌법 제14조의 적법절차를 이유로 파기·환송했습니다. 145대 1의 비율은 선을 넘었고, 한 자릿수 배수가 적법절차에 부합할 가능성이 더 크며, 보상금 자체에 이미 징벌 요소가 들어 있으면 1대 1이 상한일 수도 있습니다. 적용된 기준은 BMW v. Gore, 517 U.S. 559 (1996)의 세 가지 지침——비난 가능성, 비율, 비교 가능한 제재(유타주의 동종 사기 민사 벌금은 1만 달러 수준)——이며, 피고의 재산은 그 자체로 과도한 금액을 떠받칠 수 없습니다. 캘리포니아 좌표는 《민법전》 제3294조와 Simon v. San Paolo U.S. Holding Co., 35 Cal.4th 1159 (2005)의 약 1대 1 설명입니다. (初译待校)
+
+### Tiếng Việt — 初译待校
+Tóm tắt cốt lõi (chỉ nhắc lại sự kiện đã có trong bài gốc): Campbell gây tai nạn giao thông chết người ở Utah, hãng bảo hiểm State Farm từ chối hòa giải trong hạn mức bảo hiểm, và vợ chồng người được bảo hiểm kiện về hành vi từ chối bồi thường thiếu thiện chí (bad faith). Bồi thẩm đoàn tuyên bồi thường thiệt hại 2,6 triệu đô la và bồi thường trừng phạt 145 triệu đô la; tòa sơ thẩm giảm xuống còn 1 triệu và 25 triệu đô la, nhưng Tòa án Tối cao Utah khôi phục mức 145 triệu. Tòa án Tối cao liên bang, với tỷ lệ 6–3 (Kennedy viết ý kiến đa số, Scalia, Thomas và Ginsburg lần lượt bất đồng), đã hủy bỏ và trả lại hồ sơ vì vi phạm thủ tục hợp lệ của Tu chính án thứ 14: tỷ lệ 145 trên 1 đã vượt giới hạn, hệ số một chữ số có nhiều khả năng đáp ứng thủ tục hợp lệ hơn, và khi khoản bồi thường thiệt hại đã chứa yếu tố trừng phạt thì tỷ lệ 1 trên 1 cũng có thể là trần. Chuẩn áp dụng là ba kim chỉ nam của BMW v. Gore, 517 U.S. 559 (1996) — mức độ đáng trách, tỷ lệ, và chế tài có thể so sánh (mức phạt dân sự của Utah cho gian lận tương tự chỉ ở mức 10.000 đô la) — và tài sản của bị đơn không thể tự mình chống đỡ một con số quá mức. Tọa độ California là Điều 3294 Bộ luật Dân sự và phần giải thích khoảng 1 trên 1 trong Simon v. San Paolo U.S. Holding Co., 35 Cal.4th 1159 (2005). (初译待校)
+
+### हिन्दी — 初译待校
+मूल सारांश (केवल मूल लेख के तथ्य दोहराए गए हैं): Campbell ने Utah में घातक सड़क दुर्घटना की, बीमाकर्ता State Farm ने पॉलिसी सीमा के भीतर समझौता करने से इनकार किया, और बीमित दंपति ने दुर्भावनापूर्ण इनकार (bad faith) का मुक़दमा किया। जूरी ने 26 लाख डॉलर क्षतिपूर्ति और 14.5 करोड़ डॉलर दंडात्मक हर्जाना दिया; विचारण न्यायालय ने इन्हें घटाकर 10 लाख और 2.5 करोड़ डॉलर किया, परंतु Utah सर्वोच्च न्यायालय ने 14.5 करोड़ बहाल कर दिए। संघीय सर्वोच्च न्यायालय ने 6–3 से (Kennedy ने बहुमत लिखा, Scalia, Thomas और Ginsburg अलग-अलग असहमत रहे) चौदहवें संशोधन की उचित प्रक्रिया के आधार पर निर्णय रद्द कर मामला वापस भेजा: 145:1 का अनुपात सीमा से बाहर था, एकल-अंकों के गुणक उचित प्रक्रिया को संतुष्ट करने की अधिक संभावना रखते हैं, और जब क्षतिपूर्ति में पहले से दंडात्मक तत्व हो तो 1:1 भी अधिकतम हो सकता है। लागू मानदंड BMW v. Gore, 517 U.S. 559 (1996) के तीन मार्गदर्शक हैं — निंदनीयता की मात्रा, अनुपात, और तुलनीय प्रतिबंध (Utah में समान धोखाधड़ी पर नागरिक दंड केवल लगभग 10,000 डॉलर के स्तर का था) — और प्रतिवादी की संपत्ति अपने आप अत्यधिक राशि को सहारा नहीं दे सकती। कैलिफ़ोर्निया निर्देशांक सिविल कोड § 3294 और Simon v. San Paolo U.S. Holding Co., 35 Cal.4th 1159 (2005) की लगभग 1:1 वाली व्याख्या है। (初译待校)
