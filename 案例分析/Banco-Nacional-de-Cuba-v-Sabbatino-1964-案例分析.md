@@ -61,3 +61,19 @@ Tiếng Việt (初译待校): Đời sau của Sabbatino có hai chương, cả
 ---
 
 出处与声明：Banco Nacional de Cuba v. Sabbatino, 376 U.S. 398 (1964)（Harlan 多数意见、White 异议，1964-03-23 判决）；下级法院：地区法院（S.D.N.Y.）与第二巡回（307 F.2d 845）；22 U.S.C. § 2370(e)(2)；Banco Nacional de Cuba v. Farr, 383 F.2d 166 (2d Cir. 1966)；W.S. Kirkpatrick & Co. v. Environmental Tectonics Corp., 493 U.S. 400 (1990)；Underhill v. Hernandez, 168 U.S. 250 (1897)。声明：本文为个人学习笔记，不构成法律建议。
+
+## 补译增量（2026-12-24 07:55轮）
+
+本节为存量补译增量，只复述原文已有事实、不新增事实，以韩语、越南语、印地语三语核心摘要补齐本篇的初译待校覆盖。
+
+### 한국어 (초译待校)
+
+Banco Nacional de Cuba v. Sabbatino, 376 U.S. 398 (1964)의 핵심은 다음과 같다. 본문에서 확인한 바와 같이, 이 사건은 국가행위 원칙(act of state doctrine)의 현대 좌표이며, Harlan 대법관이 다수의견을 쓰고 White 대법관이 반대의견을 냈다. 연방대법원은 제2순회법원의 판단을 뒤집고, 외국 정부가 자국 영토 안에서 행한 행위의 효력을 미국 법원이 심사하지 않는다는 원칙을 확인했다. 이후 의회는 Hickenlooper 수정(Second Hickenlooper Amendment)으로 본 판결의 결과 규칙을 바꾸었고, W.S. Kirkpatrick 사건은 이 원칙이 작동하는 촉발 문턱(trigger)을 좁혔다. 즉 원칙은 외국 행위의 효력 자체를 판단해야 할 때만 작동하고, 동기나 배경 사실의 심사만으로는 작동하지 않는다. (초역, 교정 대기)
+
+### Tiếng Việt (初译待校)
+
+Cốt lõi của Banco Nacional de Cuba v. Sabbatino, 376 U.S. 398 (1964) như sau. Như phần chính văn đã xác nhận, đây là vụ án tọa độ hiện đại của học thuyết hành vi nhà nước (act of state doctrine), với thẩm phán Harlan viết ý kiến đa số và thẩm phán White viết ý kiến bất đồng. Tòa án Tối cao đã đảo ngược phán quyết của Tòa phúc thẩm khu vực 2, khẳng định tòa án Hoa Kỳ không xét hiệu lực của hành vi mà một chính phủ nước ngoài thực hiện trong lãnh thổ của mình. Sau đó Quốc hội đã thay đổi quy tắc kết quả của phán quyết này bằng Tu chính Hickenlooper (Second Hickenlooper Amendment), và vụ W.S. Kirkpatrick đã thu hẹp ngưỡng kích hoạt (trigger) để học thuyết vận hành. Nghĩa là học thuyết chỉ vận hành khi tòa phải phán xét chính hiệu lực của hành vi nước ngoài, chứ không vận hành chỉ vì phải xét động cơ hay sự kiện nền. (Bản dịch sơ bộ)
+
+### हिन्दी (初译待校)
+
+Banco Nacional de Cuba v. Sabbatino, 376 U.S. 398 (1964) का सार इस प्रकार है। जैसा मूल पाठ में सत्यापित है, यह राज्य-कार्य सिद्धांत (act of state doctrine) का आधुनिक निर्देशांक मामला है, जिसमें न्यायमूर्ति Harlan ने बहुमत मत और न्यायमूर्ति White ने असहमति लिखी। सुप्रीम कोर्ट ने द्वितीय सर्किट का निर्णय पलट दिया और पुष्टि की कि अमेरिकी अदालतें किसी विदेशी सरकार के अपने क्षेत्र में किए गए कार्य की वैधता की समीक्षा नहीं करतीं। बाद में कांग्रेस ने Hickenlooper संशोधन (Second Hickenlooper Amendment) से इस निर्णय के परिणाम-नियम को बदल दिया, और W.S. Kirkpatrick ने उस द्वार (trigger) को संकुचित कर दिया जिस पर यह सिद्धांत सक्रिय होता है। अर्थात सिद्धांत तभी सक्रिय होता है जब निर्णय को स्वयं विदेशी कार्य की वैधता परखनी पड़े, केवल प्रेरणा या पृष्ठभूमि तथ्यों की समीक्षा पर नहीं। (प्रारंभिक अनुवाद)

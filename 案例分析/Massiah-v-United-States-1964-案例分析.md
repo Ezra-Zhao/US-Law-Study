@@ -89,3 +89,19 @@ Massiah, एक व्यापारी नाविक, पर 1958 में 
 ---
 
 *声明：本文为个人学习笔记，不构成法律建议；具体案件请咨询持牌律师。*
+
+## 补译增量（2026-12-24 07:55轮）
+
+本节为存量补译增量，只复述原文已有事实、不新增事实，以韩语、越南语、印地语三语核心摘要补齐本篇的初译待校覆盖。
+
+### 한국어 (초译待校)
+
+Massiah v. United States, 377 U.S. 201 (1964)의 핵심은 다음과 같다. 제6수정조항 변호인 권리는 정식 기소(indictment) 시점에 부착(attach)하며, 정부는 기소된 피고인으로부터 변호인을 우회하여 고의로(deliberately elicit) 자백성 진술을 끌어낼 수 없다. 공범 Colson이 정부에 협력하여 자신의 차에 송신기를 설치하게 했고, 연방 요원이 수신 장비로 Massiah의 불리한 진술을 들었으며, 변호인은 그 자리에 없었고 알지도 못했다. 대법원은 1964년 6대 3으로 Stewart 대법관의 의견에 따라 유죄 판결을 취소했다. White 대법관은 반대의견을 냈다. 이 규칙은 Miranda(제5수정조항, 구금 심문)와 분업하며, Kansas v. Ventris의 탄핵 예외, Brewer, Henry, Kuhlmann, Cobb, Montejo가 그 경계를 정한다. (초역, 교정 대기)
+
+### Tiếng Việt (初译待校)
+
+Cốt lõi của Massiah v. United States, 377 U.S. 201 (1964) như sau. Quyền luật sư theo Tu chính án thứ Sáu gắn vào (attach) tại thời điểm truy tố chính thức (indictment), và chính phủ không được cố ý moi (deliberately elicit) lời khai buộc tội từ bị cáo đã bị truy tố bằng cách vòng qua luật sư của họ. Đồng bị cáo Colson hợp tác với chính phủ, cho lắp máy phát sóng trong xe của mình, và một đặc vụ liên bang nghe bằng thiết bị thu những lời bất lợi của Massiah, trong khi luật sư không có mặt và không hề biết. Tòa án Tối cao năm 1964, với tỉ lệ 6–3 và ý kiến do thẩm phán Stewart chấp bút, đã hủy bản án kết tội. Thẩm phán White viết ý kiến bất đồng. Quy tắc này phân công với Miranda (Tu chính án thứ Năm, thẩm vấn khi giam giữ), và ngoại lệ luận tội của Kansas v. Ventris cùng Brewer, Henry, Kuhlmann, Cobb, Montejo ấn định các ranh giới của nó. (Bản dịch sơ bộ)
+
+### हिन्दी (初译待校)
+
+Massiah v. United States, 377 U.S. 201 (1964) का सार इस प्रकार है। छठे संशोधन का वकील-अधिकार औपचारिक अभियोग (indictment) के समय संलग्न (attach) होता है, और सरकार अभियुक्त से उसके वकील को दरकिनार करके जानबूझकर (deliberately elicit) दोषारोपक कथन नहीं निकलवा सकती। सह-आरोपी Colson ने सरकार से सहयोग किया, अपनी कार में ट्रांसमीटर लगवाया, और एक संघीय एजेंट ने रिसीवर से Massiah की प्रतिकूल बातें सुनीं, जबकि उसका वकील न मौजूद था न जानता था। सुप्रीम कोर्ट ने 1964 में 6–3 से, न्यायमूर्ति Stewart के मत से, दोषसिद्धि रद्द कर दी। न्यायमूर्ति White ने असहमति लिखी। यह नियम Miranda (पाँचवाँ संशोधन, हिरासत-पूछताछ) से कार्य बाँटता है, और Kansas v. Ventris का अभ्यारोप-अपवाद तथा Brewer, Henry, Kuhlmann, Cobb, Montejo इसकी सीमाएँ तय करते हैं। (प्रारंभिक अनुवाद)
