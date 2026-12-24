@@ -44,3 +44,19 @@ Học thuyết tại chốt cưỡng chế của tòa: vụ Oklahoma Press Publi
 
 ---
 *声明：本文为个人学习笔记，不构成法律建议。*
+
+## 补译增量（2026-12-23 18:55轮）
+
+本节为存量补译增量，只复述原文已有事实，为韩语、越南语、印地语读者补齐核心摘要：行政传票是「行政机关签发、司法机关执行」的跨枝结构，签发层在机构（FTC 法第 9 条即 15 U.S.C. § 49、证券交易法第 21 条即 15 U.S.C. § 78u、第七编第 709(a) 条即 42 U.S.C. § 2000e-8(a) 等点状授权），执行层在法院；审查门是 Oklahoma Press Publishing Co. v. Walling, 327 U.S. 186 (1946) 三要素（权限内、合理相关、足够明确），United States v. Morton Salt Co., 338 U.S. 632 (1950) 把机构比作大陪审团；加州坐标为《政府法典》第 11180 条授权、第 11188 条由高等法院命令执行。
+
+### 한국어（初译待校）
+
+행정소환장은 「행정기관이 발부하고 사법기관이 집행하는」 교차 구조입니다. 발부 층은 기관에 있습니다(FTC법 제9조 15 U.S.C. § 49, 증권거래법 제21조 15 U.S.C. § 78u, 제7편 제709(a)조 42 U.S.C. § 2000e-8(a) 같은 점 단위 수권). 집행 층은 법원에 있습니다. 심사 관문은 Oklahoma Press Publishing Co. v. Walling, 327 U.S. 186 (1946)의 세 요소(권한 내, 합리적 관련성, 충분한 특정성)이고, United States v. Morton Salt Co., 338 U.S. 632 (1950)는 기관을 대배심에 비유했습니다. 캘리포니아 좌표는 정부법전 제11180조가 권한을 주고 제11188조가 상급법원의 명령으로 집행한다는 것입니다. (초역, 감수 대기)
+
+### Tiếng Việt（初译待校）
+
+Trát hành chính là cấu trúc liên quyền: cơ quan hành pháp ban hành, cơ quan tư pháp cưỡng chế. Tầng ban hành thuộc về cơ quan (Điều 9 Luật FTC tức 15 U.S.C. § 49, Điều 21 Luật Giao dịch Chứng khoán tức 15 U.S.C. § 78u, § 709(a) Đề mục VII tức 42 U.S.C. § 2000e-8(a) — các trao quyền riêng lẻ). Tầng cưỡng chế thuộc về tòa án. Chốt xét duyệt là ba yếu tố của Oklahoma Press Publishing Co. v. Walling, 327 U.S. 186 (1946): trong thẩm quyền, liên quan hợp lý, đủ rõ ràng; vụ United States v. Morton Salt Co., 338 U.S. 632 (1950) ví cơ quan như đại bồi thẩm đoàn. Tọa độ California: Bộ luật Chính quyền § 11180 trao quyền, § 11188 để tòa thượng thẩm ra lệnh cưỡng chế. (Bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी（初译待校）
+
+प्रशासनिक सम्मन एक अंतर-शाखा संरचना है: कार्यपालिका जारी करती है, न्यायपालिका प्रवर्तित करती है। जारी करने का स्तर एजेंसियों के पास है (FTC अधिनियम § 9 अर्थात 15 U.S.C. § 49, विनिमय अधिनियम § 21 अर्थात 15 U.S.C. § 78u, शीर्षक VII § 709(a) अर्थात 42 U.S.C. § 2000e-8(a) जैसी बिंदुवार अनुमतियाँ)। प्रवर्तन का स्तर न्यायालयों के पास है। समीक्षा-द्वार Oklahoma Press Publishing Co. v. Walling, 327 U.S. 186 (1946) की तीन शर्तें हैं — अधिकार के भीतर, युक्तियुक्त प्रासंगिकता, पर्याप्त निश्चितता; United States v. Morton Salt Co., 338 U.S. 632 (1950) ने एजेंसी को ग्रैंड जूरी जैसा माना। कैलिफ़ोर्निया निर्देशांक: शासन संहिता § 11180 अधिकार देती है, § 11188 उच्च न्यायालय के आदेश से प्रवर्तन कराती है। (प्रारंभिक अनुवाद, समीक्षा लंबित)
