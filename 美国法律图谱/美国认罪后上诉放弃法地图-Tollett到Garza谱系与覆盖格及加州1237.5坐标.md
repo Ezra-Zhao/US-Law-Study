@@ -81,3 +81,21 @@ waiver को छह खानों में रखें। तीन खा�
 ## 免责声明（六语）
 
 中文：个人学习笔记，不构成法律建议。 / English: Study notes only; not legal advice. / Español: Notas de estudio; no es asesoría legal. (初译待校) / 한국어: 학습 노트이며 법률 조언이 아닙니다. (初译待校) / Tiếng Việt: Ghi chú học tập, không phải tư vấn pháp lý. (初译待校) / हिन्दी: यह अध्ययन-टिप्पणी है, कानूनी सलाह नहीं। (初译待校)
+
+---
+
+## 补译增量（2026-12-24 14:55轮）
+
+中文引导：本节只把上文已经画过的谱系与覆盖格再用韩、越、印三语各作一段摘要，事实、案名与年份均与上文一致，不新增内容。主线有三：一是谱系四站——Tollett v. Henderson, 411 U.S. 258 (1973) 的总闸、United States v. Mezzanatto, 513 U.S. 196 (1995) 的可谈判性、Class v. United States, 583 U.S. 174 (2018) 保留的成文法合宪性挑战、Garza v. Idaho, 139 S. Ct. 738 (2019) 的提交上诉通知推定偏见，1973 到 2019 共 46 年；二是覆盖格——放弃通常盖住协议射程内的量刑上诉（18 U.S.C. § 3742(a)）、认罪前程序瑕疵与 28 U.S.C. § 2255 条附带攻击，盖不住超法定最高刑、认罪自愿性与 Class、Garza 两道侧门；三是加州坐标——《刑法典》第 1237.5 条证书门、People v. Mendez, 19 Cal.4th 1084 (1999)、People v. Panizzon, 13 Cal.4th 68 (1996) 与第 1538.5 条 (m) 款。
+
+### 한국어 핵심 요약（初译待校）
+
+계보는 네 정거장입니다. Tollett v. Henderson, 411 U.S. 258 (1973)의 큰 문, United States v. Mezzanatto, 513 U.S. 196 (1995)의 협상 가능성, Class v. United States, 583 U.S. 174 (2018)가 남긴 유죄 법률 위헌성 다툼, Garza v. Idaho, 139 S. Ct. 738 (2019)의 항소 통지 제출에 대한 편견 추정으로, 1973년부터 2019년까지 46년입니다. 포기 조항은 보통 합의 범위 안의 형량 항소(18 U.S.C. § 3742(a)), 답변 전 절차적 흠결, 28 U.S.C. § 2255의 부수적 공격을 덮지만, 법정 최고형을 넘는 형량과 답변의 자발성은 덮지 못합니다. 캘리포니아 좌표는 형법전 제1237.5조의 증명서, People v. Mendez, 19 Cal.4th 1084 (1999), People v. Panizzon, 13 Cal.4th 68 (1996), 제1538.5조 (m)항입니다. (初译待校)
+
+### Tiếng Việt tóm tắt cốt lõi（初译待校）
+
+Dòng dõi gồm bốn trạm: cổng chính Tollett v. Henderson, 411 U.S. 258 (1973); tính có thể thương lượng trong United States v. Mezzanatto, 513 U.S. 196 (1995); bảo lưu thách thức tính hợp hiến của đạo luật kết án trong Class v. United States, 583 U.S. 174 (2018); và suy đoán thiệt hại khi luật sư từ chối nộp thông báo kháng cáo trong Garza v. Idaho, 139 S. Ct. 738 (2019) — từ 1973 đến 2019 là 46 năm. Điều khoản từ bỏ thường bao phủ kháng cáo hình phạt trong phạm vi thỏa thuận (18 U.S.C. § 3742(a)), khiếm khuyết tố tụng trước lời nhận tội và tấn công phụ theo 28 U.S.C. § 2255, nhưng không bao phủ hình phạt vượt mức tối đa luật định hay tính tự nguyện của lời nhận tội. Tọa độ California: giấy chứng nhận theo Điều 1237.5 Bộ luật Hình sự, People v. Mendez, 19 Cal.4th 1084 (1999), People v. Panizzon, 13 Cal.4th 68 (1996) và Điều 1538.5(m). (初译待校)
+
+### हिन्दी मुख्य सार（初译待校）
+
+वंशावली के चार पड़ाव हैं: Tollett v. Henderson, 411 U.S. 258 (1973) का मुख्य द्वार; United States v. Mezzanatto, 513 U.S. 196 (1995) की सौदेबाज़ी-योग्यता; Class v. United States, 583 U.S. 174 (2018) द्वारा सुरक्षित रखी गई दोषसिद्धि-कानून की संवैधानिक चुनौती; और Garza v. Idaho, 139 S. Ct. 738 (2019) का notice of appeal पर presumed prejudice — 1973 से 2019 तक 46 वर्ष। waiver सामान्यतः सहमत सीमा के भीतर सज़ा की अपील (18 U.S.C. § 3742(a)), plea से पहले के प्रक्रियात्मक दोष और 28 U.S.C. § 2255 के collateral attack को ढकता है, परंतु वैधानिक अधिकतम से ऊपर की सज़ा और plea की स्वेच्छा को नहीं ढकता। California निर्देशांक: Penal Code § 1237.5 का प्रमाणपत्र, People v. Mendez, 19 Cal.4th 1084 (1999), People v. Panizzon, 13 Cal.4th 68 (1996) और § 1538.5(m)। (初译待校)
