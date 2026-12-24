@@ -76,3 +76,21 @@ Chính sách hoặc tập quán có thể được chứng minh bằng quyết �
 
 ---
 *个人学习笔记，不构成法律建议。*
+
+---
+
+## 补译增量（2026-12-23 15:55轮）
+
+本节为韩／越／印三语核心摘要补译，只复述上文已有事实，不新增内容；补后本篇六语齐套口径不变。
+
+### 한국어（初译待校）
+
+핵심 요약: Monell v. Department of Social Services, 436 U.S. 658 (1978)은 시와 군 등 지방정부 단체가 42 U.S.C. § 1983이 말하는 「사람」에 해당해 직접 소송당할 수 있다고 했고, Monroe v. Pape, 365 U.S. 167 (1961)의 반대 부분을 뒤집었습니다. 그러나 책임에는 단단한 경계가 있습니다. 지자체는 자신의 정책이나 관행(policy or custom)을 집행하다 생긴 침해에 대해서만 책임지고, 직원의 개인 침해를 사용자의 전가책임(respondeat superior)으로 자동 전가할 수 없습니다. Board of County Commissioners v. Brown, 520 U.S. 397 (1997)은 정책 자체가 침해의 「추동력(moving force)」이어야 한다고 요구합니다. 정책 증명 경로에는 정식 결정, 최종 정책결정권자의 단일 결정(Pembaur v. Cincinnati, 475 U.S. 469 (1986)), 법률에 준하는 관행이 있고, 훈련 부족 책임은 City of Canton v. Harris, 489 U.S. 378 (1989)의 고의적 무관심(deliberate indifference) 문턱을 넘어야 합니다. 시간 검산: 2026－1978＝48년, 1978－1961＝17년. 캘리포니아에서는 《정부법전》 제810조 이하의 정부청구 절차가 먼저이고, 제911.2조의 제출 기간은 통상 6개월입니다. (초역, 감수 대기)
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: Monell v. Department of Social Services, 436 U.S. 658 (1978) phán rằng các thành phố, quận và các thực thể chính quyền địa phương khác là «người» theo 42 U.S.C. § 1983 và có thể bị kiện trực tiếp, lật ngược phần trái ngược của Monroe v. Pape, 365 U.S. 167 (1961). Nhưng trách nhiệm có ranh giới cứng: đô thị chỉ chịu trách nhiệm về xâm phạm gây ra khi thi hành chính sách hoặc tập quán (policy or custom) của chính mình, và xâm phạm cá nhân của nhân viên không tự động chuyển lên đô thị theo respondeat superior. Board of County Commissioners v. Brown, 520 U.S. 397 (1997) đòi chính sách tự nó phải là «lực đẩy» (moving force) của xâm phạm. Các đường chứng minh chính sách gồm quyết định chính thức, một quyết định duy nhất của viên chức có thẩm quyền hoạch định cuối cùng (Pembaur v. Cincinnati, 475 U.S. 469 (1986)), và tập quán có hiệu lực như luật; trách nhiệm vì đào tạo thiếu sót phải vượt ngưỡng thờ ơ cố ý (deliberate indifference) của City of Canton v. Harris, 489 U.S. 378 (1989). Kiểm tra thời gian: 2026－1978＝48 năm, 1978－1961＝17 năm. Ở California, thủ tục khiếu nại chính phủ theo Bộ luật Chính phủ § 810 trở đi đi trước, và thời hạn nộp của § 911.2 thường là 6 tháng. (Bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी（初译待校）
+
+मूल सारांश: Monell v. Department of Social Services, 436 U.S. 658 (1978) ने माना कि नगर, काउंटी और अन्य स्थानीय सरकारी इकाइयाँ 42 U.S.C. § 1983 के तहत «व्यक्ति» हैं और सीधे मुकदमा झेल सकती हैं, और Monroe v. Pape, 365 U.S. 167 (1961) के विपरीत भाग को पलट दिया। पर दायित्व की कठोर सीमा है: नगरपालिका केवल अपनी ही नीति या प्रथा (policy or custom) के क्रियान्वयन से हुए उल्लंघन के लिए उत्तरदायी है, और कर्मचारी का व्यक्तिगत उल्लंघन respondeat superior से स्वतः नगरपालिका पर नहीं चढ़ता। Board of County Commissioners v. Brown, 520 U.S. 397 (1997) ने माँगा कि नीति स्वयं उल्लंघन की «प्रेरक शक्ति» (moving force) हो। नीति सिद्ध करने के मार्गों में औपचारिक निर्णय, अंतिम नीति-निर्माण अधिकार वाले अधिकारी का एकल निर्णय (Pembaur v. Cincinnati, 475 U.S. 469 (1986)), और विधि-समान प्रथा शामिल हैं; अपर्याप्त प्रशिक्षण का दायित्व City of Canton v. Harris, 489 U.S. 378 (1989) की जानबूझकर उदासीनता (deliberate indifference) दहलीज़ पार करे तभी बनता है। समय-जाँच: 2026−1978=48 वर्ष, 1978−1961=17 वर्ष। कैलिफ़ोर्निया में Government Code § 810 आदि की सरकारी दावा प्रक्रिया पहले आती है, और § 911.2 की दाखिल अवधि सामान्यतः 6 महीने है। (प्रारंभिक अनुवाद, समीक्षा लंबित)
