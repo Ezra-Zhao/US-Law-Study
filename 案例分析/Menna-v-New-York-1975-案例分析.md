@@ -57,3 +57,20 @@ Lập luận của Tòa gồm hai bước. Một, thừa nhận quy tắc chung:
 ---
 
 *声明：本文为个人学习笔记，不构成法律建议。This article is personal study notes and does not constitute legal advice.*
+
+
+## 补译增量（2026-12-24 11:55轮）
+
+本节为存量补译增量，只复述原文已有事实、不新增事实，以韩语、越南语、印地语三语核心摘要补齐本篇的初译待校覆盖。
+
+### 한국어（初译待校）
+
+Menna v. New York, 423 U.S. 61 (1975)의 핵심은 다음과 같다. 1967년 Louis Menna는 면책을 받고도 대배심 증언을 거부해 법정모욕으로 30일을 복역했고, 주는 같은 거부를 다시 형사 기소했다. Menna는 이중위험을 주장했으나 신청이 기각되자 유죄 답변을 했고, 연방대법원은 약식 의견(per curiam)으로 파기·환송했다. 일반 원칙은 Tollett v. Henderson, 411 U.S. 258 (1973)처럼 유죄 답변이 선행 헌법상 권리를 포기시키지만, 성립하면 주가 기소할 권한 자체가 없게 되는 이중위험 주장은 답변이 포기시키지 않으며, 기소장과 기존 기록만으로 판단할 수 있을 때 살아남는다. 이후 United States v. Broce, 488 U.S. 563 (1989)는 예외를 기록으로 해결 가능한 주장으로 제한했고, Class v. United States, 583 U.S. 174 (2018)는 같은 논리를 유죄 법률 자체에 대한 헌법상 도전으로 넓혔다.
+
+### Tiếng Việt（初译待校）
+
+Cốt lõi của Menna v. New York, 423 U.S. 61 (1975) như sau. Năm 1967, Louis Menna từ chối làm chứng trước đại bồi thẩm đoàn dù đã được miễn trừ, bị khinh tòa và chấp hành 30 ngày; sau đó bang truy tố hình sự ông vì chính hành vi từ chối đó. Menna nêu yêu sách cấm xử hai lần, thỉnh cầu bị bác, ông nhận tội, và Tòa Tối cao theo ý kiến per curiam đã hủy và chuyển lại. Nguyên tắc chung theo Tollett v. Henderson, 411 U.S. 258 (1973) là nhận tội từ bỏ nhiều quyền hiến định trước đó, nhưng yêu sách cấm xử hai lần — nếu đúng thì bang hoàn toàn không có quyền truy tố — không bị nhận tội từ bỏ, và còn sống khi nó có thể quyết định ngay trên mặt cáo trạng và hồ sơ hiện có. Sau này United States v. Broce, 488 U.S. 563 (1989) giới hạn ngoại lệ vào các yêu sách giải quyết được bằng hồ sơ, và Class v. United States, 583 U.S. 174 (2018) mở rộng cùng logic sang thách thức hợp hiến đối với đạo luật kết tội.
+
+### हिन्दी（初译待校）
+
+Menna v. New York, 423 U.S. 61 (1975) का सार इस प्रकार है। 1967 में Louis Menna ने प्रतिरक्षा मिलने पर भी ग्रैंड जूरी के समक्ष गवाही से इनकार किया, अवमानना में 30 दिन काटे, और फिर राज्य ने उसी इनकार पर आपराधिक अभियोग लगाया। Menna ने दोहरी-ख़तरा दावा किया; प्रस्ताव ठुकरने पर उन्होंने दोष स्वीकार किया, और सर्वोच्च न्यायालय ने per curiam राय से निर्णय रद्द कर वापस भेजा। Tollett v. Henderson, 411 U.S. 258 (1973) का सामान्य नियम है कि दोष-स्वीकृति कई पूर्व संवैधानिक अधिकार छुड़ाती है, किंतु ऐसा दोहरी-ख़तरा दावा — जो सही हो तो राज्य को अभियोग चलाने का अधिकार ही नहीं था — स्वीकृति से नहीं छूटता, और वह तब जीवित रहता है जब अभियोग-पत्र और मौजूदा अभिलेख के मुख से ही तय हो सके। बाद में United States v. Broce, 488 U.S. 563 (1989) ने अपवाद को अभिलेख-समाधेय दावों तक सीमित किया, और Class v. United States, 583 U.S. 174 (2018) ने वही तर्क दोषसिद्धि-कानून की संवैधानिक चुनौती तक बढ़ाया।
