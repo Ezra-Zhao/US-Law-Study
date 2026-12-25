@@ -57,3 +57,19 @@ Bồi thẩm đoàn bế tắc là sự cần thiết hiển nhiên kinh điển
 ---
 
 *声明：本文为个人学习笔记，不构成法律建议。This article is personal study notes and does not constitute legal advice.*
+
+## 补译增量（2026-12-25 10:55轮）
+
+本节为存量补译增量，只复述本篇原文已有事实，把核心结论再用韩语、越南语、印地语各作一段摘要，便于三语读者直接抓住分界：无效审判的发动门是「明显必要」，悬而未决陪审团的判断受高度尊重，被告自己挑动的无效审判则可能反过来封死重审。
+
+### 한국어（초역, 교정 대기）
+
+요약: 무효심리(mistrial)는 평결 전에 재판이 종료되는 것이고, 그 원천 판례는 United States v. Perez, 22 U.S. (9 Wheat.) 579 (1824)로, 사형 사건에서 배심이 교착되자 법원은 「명백한 필요성(manifest necessity)」이 있으면 피고인의 동의 없이 무효심리를 선언하고 재심리할 수 있다고 인정했습니다. Arizona v. Washington, 434 U.S. 497 (1978)은 존중의 정도를 층위화했습니다. 검사나 증인의 행위로 촉발된 무효심리 판단도, 배심 교착으로 인한 판단도, 현장의 법관이 교착이 진짜인지를 가장 잘 판단할 수 있으므로 「상당한 존중(great deference)」을 받습니다. 절차적으로 연방형사소송규칙 제26.3조는 법원이 무효심리를 명하기 전에 피고인과 검찰에게 의견을 진술할 기회를 주고 다른 대안을 고려하도록 요구합니다. 거울상의 예외는 Oregon v. Kennedy, 456 U.S. 667 (1982)입니다. 피고인이 스스로 요청하거나 동의한 무효심리는 원칙적으로 재심리가 가능하지만, 검사의 행위가 그 요청을 「유도하려는 의도」였다면 이중위험이 재심리를 막습니다. 캘리포니아 좌표: 형법전 제1140조는 동의나 법적 사유 없이 평결 전 배심 해산을 금지하고, 제687조는 주의 이중위험 일반 원칙입니다.
+
+### Tiếng Việt（Bản dịch sơ bộ, chờ hiệu đính）
+
+Tóm tắt: xét xử vô hiệu (mistrial) là việc phiên tòa chấm dứt trước khi có phán quyết, và án lệ nguồn là United States v. Perez, 22 U.S. (9 Wheat.) 579 (1824): khi bồi thẩm đoàn bế tắc trong một vụ án tử hình, Tòa công nhận quyền tuyên bố mistrial và xử lại mà không cần sự đồng ý của bị cáo khi có «sự cần thiết hiển nhiên» (manifest necessity). Arizona v. Washington, 434 U.S. 497 (1978) phân tầng mức độ tôn trọng: phán quyết mistrial do hành vi của công tố hoặc nhân chứng gây ra, cũng như do bồi thẩm đoàn bế tắc, đều nhận «sự tôn trọng lớn» (great deference), vì thẩm phán tại phiên tòa là người ở vị trí tốt nhất để xét xem bế tắc có thật hay không. Về thủ tục, Quy tắc 26.3 của Tố tụng Hình sự Liên bang yêu cầu tòa, trước khi ra lệnh mistrial, cho bị cáo và chính phủ cơ hội phát biểu ý kiến về lệnh dự kiến và cân nhắc các phương án thay thế. Ngoại lệ đối xứng là Oregon v. Kennedy, 456 U.S. 667 (1982): mistrial do chính bị cáo yêu cầu hoặc đồng ý thì về nguyên tắc được xử lại, nhưng nếu hành vi của công tố nhằm «cố ý khiêu khích» bị cáo đưa ra yêu cầu đó, thì nguyên tắc cấm xử hai lần (double jeopardy) sẽ chặn việc xử lại. Tọa độ California: Bộ luật Hình sự mục 1140 cấm giải tán bồi thẩm đoàn trước phán quyết nếu không có đồng ý hoặc căn cứ pháp luật; mục 687 là quy tắc chung của bang về cấm xử hai lần.
+
+### हिन्दी（प्रारंभिक अनुवाद, समीक्षा लंबित）
+
+सारांश: mistrial वह स्थिति है जब trial फ़ैसले से पहले समाप्त हो जाता है, और इसका स्रोत-निर्णय United States v. Perez, 22 U.S. (9 Wheat.) 579 (1824) है: एक capital मामले में jury के अटक जाने पर Court ने माना कि «manifest necessity» हो तो न्यायालय अभियुक्त की सहमति के बिना mistrial घोषित कर पुनः सुनवाई कर सकता है। Arizona v. Washington, 434 U.S. 497 (1978) ने deference को स्तरों में रखा: अभियोजन या गवाह के आचरण से उत्पन्न mistrial निर्णय को भी, और deadlocked jury से उत्पन्न निर्णय को भी, «great deference» मिलता है, क्योंकि trial judge ही सबसे अच्छी स्थिति में होता है यह判断ने में कि गतिरोध वास्तविक है या नहीं। प्रक्रियात्मक रूप से, Federal Rule of Criminal Procedure 26.3 चाहता है कि mistrial का आदेश देने से पहले न्यायालय अभियुक्त और सरकार को प्रस्तावित आदेश पर टिप्पणी का अवसर दे और अन्य विकल्पों पर विचार करे। इसका दर्पण-अपवाद Oregon v. Kennedy, 456 U.S. 667 (1982) है: अभियुक्त के अपने अनुरोध या सहमति से हुआ mistrial सामान्यतः पुनः सुनवाई की अनुमति देता है, किंतु यदि अभियोजन का आचरण उस अनुरोध को «provoke करने के इरादे» से किया गया था, तो double jeopardy पुनः सुनवाई रोक देता है। California निर्देशांक: Penal Code धारा 1140 सहमति या कानूनी कारण के बिना फ़ैसले से पहले jury को भंग करने से रोकती है; धारा 687 राज्य का सामान्य double-jeopardy नियम है।
