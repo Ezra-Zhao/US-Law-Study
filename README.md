@@ -4904,3 +4904,13 @@
 - 交叉验证：DeepSeek（deepseek-chat）异模型审 L1–L14 与 B1–B2 共 16 条，14 条 CONFIRMED；2 条 FLAG（L1、L6）逐条回一手源裁定均为审方误报、驳回——L1 经 Cornell LII 刊载 21 U.S.C. § 321 修订注逐字核对（Pub. L. 117-103 § 111(a)(1) 正是把「, or containing nicotine from any source,」插入「from tobacco」之后）；L6 经第 387f 条 (d) 款 (5) 项条文原文与 FDA 官方 Tobacco 21 说明页核对（联邦最低销售年龄对一切零售场所与个人适用、无任何例外），终局 PASS、无改稿（记录存 review-1055-20261225-law/，含 claims.md、prompt.txt、deepseek-raw.json、deepseek-review.txt、adjudication.md、verdict.md，不 git add）。
 - 下一轮断点：法律备考＋案例分析各 1 篇新文。
 - 推送状态：文件已落盘待主代理统一推送（本轮按分工不 commit、不 push）。
+
+## 2026-12-25 11:55轮
+
+- 选题实查：本轮断点为法律备考＋案例分析各 1 篇新文（承 10:55 轮记录的断点）。候选 Crawford 对质权（备考已有《对质条款备考核心》、案例已有 Crawford 专篇）、Gideon（两板块均有专篇）、Melendez-Diaz／Bullcoming／Giles／Ohio v. Clark／Smith v. Arizona（案例均已有专篇）、Maryland v. Craig（备考与案例均有专篇）经文件名实查全部弃题；再扫「Hemphill／开门规则／opening the door／治愈性可采」法律备考与案例分析两板块文件名全数零专篇（仓内对质条款备考核心只管 Crawford 陈述性检验、无开门规则本体备考篇与 Hemphill 案例专篇），故定题对质权「开门」规则成对写、案例落 Hemphill；写前已回一手源核对 Cornell LII 刊载 Hemphill v. New York 判决 syllabus 与意见原文（No. 20-637）及 People v. Reid, 19 N.Y.3d 382 (2012) 规则表述，算例本地复算闭环。
+- 法律备考新文：[《对质权开门规则备考深挖》](法律备考/对质权开门规则备考深挖-Hemphill驳回治愈性可采与Crawford无衡平例外及加州证据法典356条和352条坐标.md)——Crawford 底线（陈述性陈述只有「不可得＋曾有交叉询问机会」双要件一门、Roberts 可靠性路线已废）、Reid 定性之争（开门规则是决定可采性的实质证据原则而非程序规则、法官不得称量可靠性／可信性／纠正必要性，Melendez-Diaz 通知—要求规则属另一类）、真理发现抗辩边界（Ventris／Harris／Walder 只管弹劾被告本人证言、不创宪法例外；正路是 Holmes 式排除规则；完整性规则本案不适用且留白）与加州坐标单独注明（宪法第一条第 15 款对质、《证据法典》第 356 条完整性限于同一陈述、第 352 条衡量在排除一侧、第 1200 条传闻门与对质层并行）；算例 2022－2006＝16、2022－2004＝18 本地复算闭环，4 大节×六语对照（后四语标初译待校）。
+- 案例分析新文（成对）：[《Hemphill-v-New-York-2022-案例分析》](案例分析/Hemphill-v-New-York-2022-案例分析.md)——Hemphill v. New York, 595 U.S. 734 (2022)（联邦最高法院，Sotomayor 执笔，2021-10-05 辩论、2022-01-20 宣判，8 比 1，撤销并发回）：2006 年 4 月布朗克斯流弹杀死两岁幼童、Gilliam 先指认 Morris 后改口指其表亲 Hemphill、Morris 住处 9 毫米弹壳与 .357 子弹及「撤销谋杀指控换 .357 持枪认罪」的协商、Hemphill 因 DNA 与蓝色毛衣吻合被诉；初审依 Reid 开门规则采纳 Morris 认罪答辩笔录纠正「误导印象」、纽约两级法院维持，最高法院以定性（实质而非程序）＋后果（可靠性称量即 Crawford 所废）双步拆掉 Reid，并点名正路（排除规则）与留白（完整性规则）；Alito 协同（Kavanaugh 加入）强调窄度、Thomas 单独异议，及与 Giles 不当行为没收的结构区别与加州坐标；算例同备考篇复算闭环，六语对照（4 大节×六语，后四语标初译待校）。
+- 存量补译 2 篇：《瞬间在场管辖备考深挖》（无「补译增量」标记旧文中韩＋越＋印字符合计最薄弱，2,241；Pennoyer, 95 U.S. 714 (1878) 领土逻辑、Burnham, 495 U.S. 604 (1990) 9 比 0 维持管辖而理由三分、加州《民事诉讼法典》第 410.10／415.10(a)(1) 条与 Marin 县来源）与《记录回忆传闻例外备考深挖》（次薄弱，2,278；FRE 第 803(5)(A)–(C) 三要件、只读入证据与对方提出才收证物、与第 612 条刷新记忆分工、第 602／805 条基础门与 Johnson v. Lutz, 253 N.Y. 124 (1930)、加州《证据法典》第 1237／771 条）文末各追加「补译增量（2026-12-25 11:55轮）」一节（中文引导＋韩／越／印核心摘要，只复述原文已有事实），原文只增不删（git diff：2 篇各 +19 行、0 删除）。
+- 交叉验证：DeepSeek（deepseek-chat）异模型审 L1–L14 与 B1–B2 共 16 条全部 CONFIRMED、零 FLAG，终局 PASS、无改稿（记录存 review-1155-20261225-law/，含 claims.md、prompt.txt、deepseek-review.txt、adjudication.md、verdict.md，不 git add）。
+- 下一轮断点：常用法律常识＋美国法律图谱各 1 篇新文。
+- 推送状态：文件已落盘待主代理统一推送（本轮未 commit/push）。
