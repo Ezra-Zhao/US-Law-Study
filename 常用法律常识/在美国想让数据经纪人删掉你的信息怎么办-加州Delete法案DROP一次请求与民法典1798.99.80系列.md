@@ -119,3 +119,16 @@ Lưu ý: Ghi chú học tập cá nhân, không phải tư vấn pháp lý.
 DROP केवल पंजीकृत ब्रोकरों तक पहुँचता है। बाकी के लिए: सीधे संबंध वाले व्यवसायों को CCPA § 1798.105 विलोपन अनुरोध और § 1798.120 बिक्री-इनकार; क्रेडिट-रिपोर्ट डेटा के लिए FCRA विवाद और फ्रीज़; और people-search व सार्वजनिक रिकॉर्ड साइटों पर साइट-दर-साइट opt-out, स्क्रीनशॉट सहित। सुझाया क्रम: पहले DROP, फिर व्यक्तिगत CCPA अनुरोध, अंत में बिखरी हुई रिकॉर्ड साइटें।
 
 टिप्पणी: व्यक्तिगत अध्ययन नोट; कानूनी सलाह नहीं।
+
+## 补译增量（2026-12-25 04:55轮）
+
+本节为存量补译增量：只复述上文已有事实，不新增数字、日期或案名，三语均为初译待校。
+
+### 한국어（初译待校）
+데이터 브로커는 직접 관계가 없는 소비자의 개인정보를 알면서 수집해 제3자에게 파는 사업자이며, 캘리포니아 민법전 제1798.99.80조 이하와 2023년 Delete Act(SB 362)가 그 틀을 제공합니다. 브로커는 연례 등록, 집중 삭제 메커니즘의 정기 처리, 정기적인 독립 감사 의무를 지고, 소비자는 DROP(Delete Request and Opt-out Platform)에서 한 번의 제출로 등록된 모든 브로커에게 삭제 요청을 보낼 수 있습니다. DROP이 닿지 않는 곳은 CCPA 삭제 요청과 사이트별 opt-out로 메웁니다.
+
+### Tiếng Việt（初译待校）
+Nhà môi giới dữ liệu là doanh nghiệp cố ý thu thập và bán cho bên thứ ba thông tin cá nhân của người tiêu dùng không có quan hệ trực tiếp, theo Bộ luật Dân sự California § 1798.99.80 và tiếp theo cùng Delete Act năm 2023 (SB 362). Nhà môi giới có nghĩa vụ đăng ký hằng năm, xử lý định kỳ qua cơ chế xóa tập trung và kiểm toán độc lập định kỳ; người tiêu dùng có thể gửi một yêu cầu duy nhất qua DROP (Delete Request and Opt-out Platform) tới mọi nhà môi giới đã đăng ký. Phần DROP không phủ tới được bổ sung bằng yêu cầu xóa CCPA và opt-out từng trang.
+
+### हिन्दी（初译待校）
+डेटा ब्रोकर वह व्यवसाय है जो बिना सीधे संबंध वाले उपभोक्ताओं की व्यक्तिगत जानकारी जानबूझकर एकत्र करके तीसरे पक्षों को बेचता है, जिसका ढाँचा California नागरिक संहिता § 1798.99.80 आदि और 2023 का Delete Act (SB 362) देते हैं। ब्रोकर पर वार्षिक पंजीकरण, केंद्रीकृत विलोपन तंत्र का नियमित प्रसंस्करण और आवधिक स्वतंत्र लेखापरीक्षा के कर्तव्य हैं, और उपभोक्ता DROP (Delete Request and Opt-out Platform) के माध्यम से एक ही अनुरोध सभी पंजीकृत ब्रोकरों को भेज सकता है। DROP से बाहर की जगह CCPA विलोपन अनुरोधों और साइट-दर-साइट opt-out से भरी जाती है।
