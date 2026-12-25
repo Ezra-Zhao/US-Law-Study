@@ -4864,3 +4864,13 @@
 - 交叉验证：DeepSeek（deepseek-chat）异模型审 L1–L12 与 B1–B2 共 14 条，10 条 CONFIRMED；4 条 FLAG（L4、L8、L10、B2）经 leginfo 第 7923.625／832.7 条原文与 ilga.gov 50 ILCS 706/10-20 原文逐条裁定均为审方误报、全部驳回（L8 审方称「10 小时以上」表述不符，条文原文即 «capable of recording for a period of 10 hours or more»；L10 审方称行政调查 180 天非条文表述，(b)(8)(C) 原文即 «no longer than 180 days»），终局 PASS、无改稿（记录存 review-0655-20261225-law/，不 commit）。
 - 下一轮断点：法律备考＋案例分析各 1 篇新文。
 - 推送状态：见本轮 commit 与远端回读记录（push 后回读验证在线）。
+
+## 2026-12-25 07:55轮
+
+- 选题实查：本轮断点为法律备考＋案例分析成对新文。经 `ls` 四板块文件名实查，候选 Gideon、Sullivan、Terry、Brown、Marbury、Chevron／Loper、Katz、Kelo、Heller、Obergefell、Citizens United、Youngstown、Chadha、Printz、Seila 等经典判例均已有案例专篇而弃题；「Betts」在四板块文件名全数零专篇（仓内 Gideon 案例篇与律师权备考篇只作谱系旁及，无 Betts 本体专篇），故定题 Betts v. Brady 成对写；写前回一手源核对 Cornell LII 刊载 Betts, 316 U.S. 455 (1942) 判决原文（事实、Roberts 多数、Powell 区分、人身保护程序）与 Gideon, 372 U.S. 335 (1963) 判决原文（调卷指定争点、明示推翻），及加州《刑法典》第 987 条文本。
+- 法律备考新文：[《指定律师权备考深挖》](法律备考/指定律师权备考深挖-Betts特殊情境规则与Gideon推翻及加州刑法典686与987条坐标.md)——联邦与州两条线分工（Johnson v. Zerbst, 304 U.S. 458 (1938) 联邦指定对 Powell, 287 U.S. 45 (1932) 特殊情境）、Betts 整体情境检验三步、Gideon 基本权利路径推翻（1963－1942＝21 算例本地复算闭环）、加州坐标单独注明（《刑法典》第 686 条权利宣示与第 987 条 (a) 提审指定及 (c) 财力询问），六语对照（4 大节×六语，后四语标初译待校）。
+- 案例分析新文（成对）：[《Betts v. Brady, 316 U.S. 455 (1942) 案例分析》](案例分析/Betts-v-Brady-1942-案例分析.md)——Carroll County 抢劫案事实（县惯例只给谋杀与强奸案指定、无罪答辩法官审、不在场证言、8 年刑）、两次人身保护令与 Bond 首席法官及调卷管辖门、Roberts 6 比 3 多数整体情境对 Black 异议（Douglas、Murphy 加入）、21 年后被 Gideon 全体一致明示推翻的遗产，六语对照（4 大节×六语，后四语标初译待校）。
+- 存量补译 2 篇：《United States v. Aguilar, 515 U.S. 593 (1995) 案例分析》（无「补译增量」标记旧文中韩＋越＋印字符合计最薄弱，2,103；18 U.S.C. § 1503 关联性门、FBI 虚假陈述与大陪审团无连接、Marinello 类推与 § 1512 对照）与《美国休闲船舶与水上安全法地图》（次薄弱，2,105；1971 年联邦船舶安全法与 46 U.S.C. 第 43 章装备层、33 C.F.R. Part 175、第 121 章联邦文档、加州第 678.11／655／658.3 条与《车辆法典》第 9850 条）文末各追加「补译增量（2026-12-25 07:55轮）」一节（中文引导＋韩／越／印核心摘要，只复述原文已有事实），原文只增不删（git diff：2 篇各 +16 行、0 删除）。
+- 交叉验证：DeepSeek（deepseek-chat）异模型审 L1–L11 与 B1–B2 共 13 条，13 条全部 CONFIRMED、0 条 FLAG，无裁定争议、无改稿，终局 PASS（记录存 review-0755-20261225-law/，不 commit）。
+- 下一轮断点：常用法律常识＋美国法律图谱各 1 篇新文。
+- 推送状态：见本轮 commit 与远端回读记录（push 后回读验证在线）。
