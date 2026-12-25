@@ -65,3 +65,16 @@ Lập luận gồm hai bước. Thứ nhất, nguồn quyền lực: Quốc hộ
 > 고지（初译待校）: 개인 학습 노트이며 법률 조언이 아닙니다.
 > Tuyên bố (初译待校): Ghi chú học tập cá nhân; không phải tư vấn pháp lý.
 > अस्वीकरण (初译待校): व्यक्तिगत अध्ययन नोट; कानूनी सलाह नहीं है।
+
+## 补译增量（2026-12-25 08:55轮）
+
+本节为存量补译：用韩语、越南语、印地语对上文核心事实作摘要复述，只复述原文已有事实，不新增事实，帮助三语读��补齐本篇要点。
+
+### 한국어（초역, 교정 대기）
+요약: 미니애폴리스 부동산 개발업자 Bassam Nidal Sabri는 자신의 개발 사업을 도와달라며 시의원에게 5,000달러 뇌물을 세 차례 제공한 혐의로 18 U.S.C. § 666(a)(2) 위반으로 기소되었습니다. 시가 속한 Hennepin 카운티는 해당 연도에 10,000달러를 훨씬 넘는 연방 자금을 받았습니다. 연방대법원은 Scalia 대법관 주필의 전원일치 의견으로 유죄를 유지했습니다. § 666은 지출권을 실행하는 필요적절 입법으로, 의회는 연방 자금이 지방 대리인의 부패로 침식되지 않도록 보호할 수 있으며, § 666(b)의 기관 단위 문턱(1년에 10,000달러 초과 연방 혜택)만 충족되면 뇌물과 연방 자금 사이의 일일이의 연결(거래 단위 연결)을 증명할 필요가 없습니다. 본문에 따르면 § 666의 연방 연결은 기관급이고, § 201의 구체적 공무행위나 § 844(i)의 상업 사용 재산 같은 거래급 연결과 다릅니다. 기관의 그 해 연방 혜택이 10,000달러에 못 미치면 § 666은 적용되지 않고 주법(예: 캘리포니아 형법 제68조)만 남습니다.
+
+### Tiếng Việt（bản dịch sơ bộ, chờ hiệu đính）
+Tóm tắt: Bassam Nidal Sabri, nhà phát triển bất động sản ở Minneapolis, bị truy tố ba tội danh chào hối lộ 5.000 đô la cho một ủy viên hội đồng thành phố để tạo thuận lợi cho các dự án của mình, theo 18 U.S.C. § 666(a)(2). Quận Hennepin, nơi có thành phố này, đã nhận hơn 10.000 đô la tiền liên bang rất nhiều trong năm liên quan. Tòa Tối cao, với phán quyết nhất trí do Thẩm phán Scalia viết, giữ nguyên bản án: § 666 là đạo luật Cần thiết và Thích hợp để thực thi quyền chi tiêu — Quốc hội có thể bảo vệ tiền liên bang khỏi bị tham nhũng bởi các đại diện địa phương, và khi ngưỡng cấp tổ chức của § 666(b) (hơn 10.000 đô la lợi ích liên bang trong một năm) đã đạt, chính phủ không cần chứng minh mối liên hệ từng khoản giữa hối lộ và tiền liên bang. Theo bài gốc, mối liên hệ liên bang của § 666 là cấp tổ chức, khác với mối liên hệ cấp giao dịch của § 201 (hành vi công vụ cụ thể) hay § 844(i) (tài sản thực tế dùng trong thương mại). Nếu lợi ích liên bang năm đó của tổ chức dưới 10.000 đô la, § 666 hoàn toàn không áp dụng và chỉ còn luật bang (như California Penal Code § 68).
+
+### हिन्दी（प्रारंभिक अनुवाद, संशोधन प्रतीक्षित）
+सारांश: Minneapolis का रियल-एस्टेट डेवलपर Bassam Nidal Sabri 18 U.S.C. § 666(a)(2) के तहत नगर परिषद सदस्य को अपनी परियोजनाओं की सुविधा के लिए $5,000 रिश्वत देने के तीन आरोपों में अभियुक्त था। शहर वाला Hennepin County संबंधित वर्ष में $10,000 से कहीं अधिक संघीय धन प्राप्त कर चुका था। सर्वोच्च न्यायालय ने Justice Scalia द्वारा लिखित सर्वसम्मत राय में दोषसिद्धि बरकरार रखी: § 666 व्यय-शक्ति को कार्यान्वित करने वाला Necessary and Proper कानून है — कांग्रेस संघीय धन को स्थानीय एजेंटों के भ्रष्टाचार से बचा सकती है, और § 666(b) की संस्था-स्तरीय सीमा (एक वर्ष में $10,000 से अधिक संघीय लाभ) पूरी होते ही सरकार को रिश्वत और संघीय धन के बीच लेन-देन-दर-लेन-देन संबंध सिद्ध करने की आवश्यकता नहीं। मूल लेख के अनुसार § 666 का संघीय संबंध संस्था-स्तरीय है, § 201 के विशिष्ट आधिकारिक कार्य या § 844(i) की वाणिज्य में प्रयुक्त संपत्ति जैसे लेन-देन-स्तरीय संबंध से भिन्न। यदि उस वर्ष संस्था के संघीय लाभ $10,000 से कम हों, तो § 666 बिल्कुल लागू नहीं होता और केवल राज्य कानून (जैसे California Penal Code § 68) शेष रहता है।
