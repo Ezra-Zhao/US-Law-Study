@@ -63,3 +63,21 @@ Tòa Tối cao nhất trí tuyên luật này vi hiến, với ý kiến do Chá
 ---
 
 > 个人学习笔记，不构成法律建议。/ Personal study notes; not legal advice.
+
+---
+
+## 补译增量（2026-12-25 12:55轮）
+
+本节为存量补译增量，只复述原文已有事实，补强韩／越／印三语核心摘要：佛罗里达州法典第 104.38 条的候选人答辩权、Pat Tornillo 要求《迈阿密先驱报》刊登答辩被拒、联邦最高法院一致裁定该法违宪（Burger 首席大法官执笔）、编辑裁量与寒蝉效应判理、与 Red Lion Broadcasting Co. v. FCC, 395 U.S. 367 (1969) 的划界，及加州无同类强制报纸答辩法的坐标。
+
+### 한국어（初译待校）
+
+핵심 요약: 플로리다주 법전 §104.38은 신문이 후보자의 인격이나 공적 기록을 공격하면 후보자가 공격보다 작지 않은 지면에 무료 반론 게재를 요구할 수 있고 거부는 경범죄라고 정했습니다. 후보자 Pat Tornillo가 《마이애미 헤럴드》에 반론 게재를 요구했다가 거부당해 소송을 냈고, 연방대법원은 Burger 대법원장 집필로 만장일치 위헌을 선언했습니다. 판리는 세 층입니다. 무엇을 싣고 무엇을 뺄지는 편집 재량의 핵심이라 게재 강제는 금지와 마찬가지로 편집 판단을 침범하고, 반론권법은 논란성 보도를 피하게 만들어 공적 토론을 위축시키며, 언론 집중의 해법은 정부의 편집 접수가 될 수 없습니다. 법원은 주파수 희소성을 전제로 한 Red Lion Broadcasting Co. v. FCC, 395 U.S. 367 (1969)과 선을 그었습니다. 캘리포니아에는 신문에 대한 동종의 강제 반론법이 없습니다. 출처: Tornillo, 418 U.S. 241 (1974).
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: §104.38 Bộ luật Florida quy định nếu báo công kích nhân cách hoặc hồ sơ công vụ của ứng cử viên, ứng cử viên có thể đòi báo đăng bài trả lời miễn phí trong diện tích không nhỏ hơn bài công kích, và từ chối là tội nhẹ. Ứng cử viên Pat Tornillo đòi Miami Herald đăng bài trả lời, bị từ chối và kiện; Tòa Tối cao nhất trí tuyên luật vi hiến, ý kiến do Chánh án Burger viết. Lập luận ba lớp: báo đăng gì bỏ gì là cốt lõi quyền quyết định biên tập, ép đăng xâm phạm phán đoán biên tập như cấm đăng; luật quyền trả lời làm lạnh phát ngôn khiến báo tránh tin gây tranh cãi và thu hẹp tranh luận công cộng; và tập trung báo chí không thể chữa bằng việc chính quyền tiếp quản quyết định biên tập. Tòa phân biệt Red Lion Broadcasting Co. v. FCC, 395 U.S. 367 (1969), vốn dựa trên khan hiếm phổ tần. California không có luật ép trả lời tương tự cho báo chí. Nguồn: Tornillo, 418 U.S. 241 (1974).
+
+### हिन्दी（初译待校）
+
+मूल सार: फ़्लोरिडा विधान §104.38 कहता था कि समाचार-पत्र उम्मीदवार के चरित्र या आधिकारिक रिकॉर्ड पर हमला करे तो उम्मीदवार हमले से कम स्थान में नहीं, निःशुल्क उत्तर छपवाने की माँग कर सकता है, और इनकार हल्का अपराध था। उम्मीदवार Pat Tornillo ने Miami Herald से स्थान माँगा, इनकार मिला और वाद किया; सर्वोच्च न्यायालय ने मुख्य न्यायाधीश Burger के मत से सर्वसम्मति से विधि को असंवैधानिक ठहराया। तर्क तीन परतों में है: पत्र क्या छापे और क्या छोड़े, यह संपादकीय विवेक का सार है, अतः प्रकाशन-बाध्यता प्रकाशन-प्रतिबंध जैसा ही आक्रमण है; उत्तर-अधिकार विधि अभिव्यक्ति को ठंडा कर सार्वजनिक बहस घटाती है; और प्रेस-संकेंद्रण का उपाय सरकारी संपादकीय अधिग्रहण नहीं हो सकता। न्यायालय ने Red Lion Broadcasting Co. v. FCC, 395 U.S. 367 (1969) से भेद किया, जो स्पेक्ट्रम-दुर्लभता पर टिका था। कैलिफ़ोर्निया में समाचार-पत्रों के लिए तुलनीय बाध्यकारी-उत्तर विधि नहीं है। स्रोत: Tornillo, 418 U.S. 241 (1974)।
