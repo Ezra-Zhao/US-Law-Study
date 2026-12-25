@@ -31,3 +31,13 @@
 ---
 
 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。 / Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-24 19:55轮）
+
+**中文引导**：本节为韩语、越南语、印地语核心摘要补译，只复述原文已有事实，不新增规则。原文要点：美国没有一部联邦清雪法，责任地图由条例转移、自然积累、合理注意三模型拼成；伊利诺伊州《除雪除冰法》（745 ILCS 75）给自愿清雪除冰者一般过失豁免，但故意或肆意（willful or wanton）行为除外；Papadopoulos v. Target Corp., 457 Mass. 368 (2010) 废除自然与非自然积累之分、统一按合理注意判断；加州无全州清雪成文法，坐标是《民法典》第 1714(a) 条一般过失与对公共实体索赔时《政府法典》第 911.2 条的 6 个月书面索赔前置。
+
+**한국어（初译待校）**：미국에는 연방 제설법이 없으며, 책임 지도는 조례 전가, 자연적 쌓임, 합리적 주의 세 모델로 구성된다. 일리노이주 제설·제빙법(745 ILCS 75)은 자발적 제설·제빙자에게 일반 과실 면책을 주지만 고의 또는 무모(willful or wanton)한 행위는 제외한다. Papadopoulos v. Target Corp., 457 Mass. 368 (2010)은 자연적/비자연적 쌓임의 구분을 폐지하고 단일한 합리적 주의 기준으로 통일했다. 캘리포니아에는 주 전체 제설 성문법이 없으며, 좌표는 민법 제1714조(a)의 일반 과실과 공공기관 상대 청구 시 정부법전 제911.2조의 6개월 서면 청구 전치다.
+
+**Tiếng Việt（初译待校）**: Hoa Kỳ không có luật dọn tuyết liên bang; bản đồ trách nhiệm gồm ba mô hình: sắc lệnh chuyển nghĩa vụ, tích tụ tự nhiên và cẩn trọng hợp lý. Đạo luật dọn tuyết và băng của Illinois (745 ILCS 75) cho người tự nguyện dọn tuyết, băng miễn trừ lỗi thông thường, nhưng trừ hành vi cố ý hoặc liều lĩnh (willful or wanton). Papadopoulos v. Target Corp., 457 Mass. 368 (2010) bãi bỏ phân biệt tích tụ tự nhiên và phi tự nhiên, thống nhất theo cẩn trọng hợp lý. California không có luật dọn tuyết cấp bang; tọa độ là lỗi chung theo Điều 1714(a) Bộ luật Dân sự và điều kiện khiếu nại bằng văn bản trong sáu tháng của Điều 911.2 Bộ luật Chính quyền đối với khiếu nại chống cơ quan công.
+
+**हिन्दी（初译待校）**: अमेरिका में कोई संघीय बर्फ़-हटाने का कानून नहीं है; दायित्व-मानचित्र तीन मॉडलों से बनता है: अध्यादेश द्वारा दायित्व-हस्तांतरण, प्राकृतिक जमाव, और उचित सावधानी। Illinois का बर्फ़ और पाला हटाने का कानून (745 ILCS 75) स्वेच्छा से बर्फ़-पाला हटाने वालों को सामान्य लापरवाही से छूट देता है, किंतु जानबूझकर या उतावले (willful or wanton) आचरण को छोड़कर। Papadopoulos v. Target Corp., 457 Mass. 368 (2010) ने प्राकृतिक/अप्राकृतिक जमाव का भेद समाप्त कर एक ही उचित-सावधानी कसौटी अपनाई। कैलिफ़ोर्निया में राज्य-स्तरीय बर्फ़-हटाने का कानून नहीं है; निर्देशांक हैं नागरिक संहिता धारा 1714(a) की सामान्य लापरवाही और सार्वजनिक संस्थाओं के विरुद्ध दावों के लिए सरकारी संहिता धारा 911.2 की छह महीने की लिखित दावा पूर्व-शर्त।
