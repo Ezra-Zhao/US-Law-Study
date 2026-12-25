@@ -41,3 +41,19 @@ Cohen과 New Hampshire Lottery Commission v. Rosen, 986 F.3d 38 (1st Cir. 2021)�
 
 ### हिन्दी（初译待校）
 Cohen और New Hampshire Lottery Commission v. Rosen, 986 F.3d 38 (1st Cir. 2021) को साथ पढ़ने से Wire Act के दो प्रश्न अलग हो जाते हैं। Cohen पहुँच का उत्तर देता है: प्रसारण घरेलू ग्राहक-सिरे को छूता है और विदेशी ढांचा § 1084 को नहीं काटता — यह Rosen के बाद भी सही है, क्योंकि Rosen ने खेल-सट्टेबाजी पर अनुप्रयोग को कभी नहीं हिलाया। Rosen दायरे का उत्तर देता है: बार-बार आए «खेल आयोजन या प्रतियोगिता» विशेषण, पाठ्य व ऐतिहासिक रूप से पढ़े जाएँ तो कानून को खेल-जुए तक सीमित रखते हैं, इसलिए राज्य लॉटरी के गैर-खेल प्रसारण बाहर हैं। परीक्षा-क्रम: पहले Rosen से दायरा (क्या यह खेल है?), फिर Cohen से पहुँच (क्या प्रसारण अमेरिका को छूता है?), अंत में § 1084(b) के सुरक्षित बंदरगाह (समाचार; दोनों सिरों पर वैध जानकारी)। कैलिफ़ोर्निया निर्देशांक अपरिवर्तित है: स्थानीय बुकमेकिंग दंड संहिता § 337a के तहत अलग से दंडनीय है, और संघीय प्रसारण-अपराध व राज्य संचालन-अपराध एक ही व्यवसाय का समानांतर मूल्यांकन कर सकते हैं।
+
+## 补译增量（2026-12-25 06:55轮）
+
+本节为存量补译：以下韩／越／印三语核心摘要只复述本篇原文已有事实，不新增事实——Jay Cohen 经营在安提瓜持牌的 World Sports Exchange、经电话与互联网接受美国顾客体育投注，联邦依 18 U.S.C. § 1084(a) 起诉、纽约南区定罪，第二巡回 United States v. Cohen, 260 F.3d 68 (2d Cir. 2001) 维持，离岸持牌不构成护身符，Cohen 被判约 21 个月监禁；与 New Hampshire Lottery Commission v. Rosen, 986 F.3d 38 (1st Cir. 2021) 并读分工为 Cohen 管可达性、Rosen 管对象范围，再看 § 1084(b) 安全港，加州另有《刑法典》第 337a 条本地坐庄罪并行评价。
+
+### 한국어（初译待校）
+
+핵심 요약: Jay Cohen은 안티과 면허를 받은 북메이커 World Sports Exchange의 경영자 중 한 명으로, 전화와 인터넷으로 미국 고객의 스포츠 베팅을 받았습니다. 연방정부는 18 U.S.C. § 1084(a)로 기소했고 뉴욕 남부 연방지방법원이 유죄를 선고했으며, 제2순회법원은 United States v. Cohen, 260 F.3d 68 (2d Cir. 2001)에서 이를 유지했습니다. 해외 면허는 방패가 되지 못했고, Cohen은 약 21개월의 실형을 받았습니다. New Hampshire Lottery Commission v. Rosen, 986 F.3d 38 (1st Cir. 2021)과 함께 읽으면 분담이 나뉩니다. Cohen은 전송의 도달 가능성을, Rosen은 대상 범위(스포츠로 한정)를 답하고, 마지막에 § 1084(b)의 안전항을 봅니다. 캘리포니아에서는 《형법전》 제337a조의 현지 북메이킹죄가 같은 사업을 병행 평가할 수 있습니다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: Jay Cohen là một trong những người điều hành World Sports Exchange, nhà cái có giấy phép Antigua nhận cược thể thao từ khách hàng Mỹ qua điện thoại và internet. Chính phủ liên bang truy tố theo 18 U.S.C. § 1084(a), Tòa Quận Nam New York kết án, và Tòa Phúc thẩm Khu vực 2 giữ nguyên trong United States v. Cohen, 260 F.3d 68 (2d Cir. 2001); giấy phép nước ngoài không phải lá chắn, và Cohen bị tuyên án tù khoảng 21 tháng. Đọc cùng New Hampshire Lottery Commission v. Rosen, 986 F.3d 38 (1st Cir. 2021) thì phân công tách bạch: Cohen trả lời về tầm với của việc truyền tin, Rosen trả lời về phạm vi đối tượng (chỉ khóa vào cá cược thể thao), cuối cùng xét bến an toàn § 1084(b). Ở California, tội bookmaking tại chỗ theo Bộ luật Hình sự § 337a có thể đánh giá cùng một hoạt động kinh doanh song song.
+
+### हिन्दी（初译待校）
+
+मूल सारांश: Jay Cohen, Antigua-लाइसेंस प्राप्त बुकमेकर World Sports Exchange के संचालकों में से एक थे, जो फ़ोन और इंटरनेट से अमेरिकी ग्राहकों के खेल-दांव लेते थे। संघीय सरकार ने 18 U.S.C. § 1084(a) के तहत आरोप लगाया, न्यूयॉर्क के दक्षिणी ज़िले ने दोषी ठहराया, और द्वितीय सर्किट ने United States v. Cohen, 260 F.3d 68 (2d Cir. 2001) में उसे बरकरार रखा; विदेशी लाइसेंस ढाल नहीं बना और Cohen को लगभग 21 माह के कारावास की सज़ा हुई। New Hampshire Lottery Commission v. Rosen, 986 F.3d 38 (1st Cir. 2021) के साथ पढ़ने पर बँटवारा स्पष्ट होता है: Cohen प्रसारण की पहुँच का उत्तर देता है, Rosen दायरे का (केवल खेल-सट्टेबाजी तक सीमित), और अंत में § 1084(b) के सुरक्षित बंदरगाह देखे जाते हैं। California में दंड संहिता § 337a के तहत स्थानीय बुकमेकिंग उसी व्यवसाय का समानांतर मूल्यांकन कर सकती है।

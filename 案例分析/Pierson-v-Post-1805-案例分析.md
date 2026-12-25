@@ -55,3 +55,19 @@ Năm 1805, tòa hủy phán quyết sơ thẩm và xử cho Pierson thắng. Ý 
 ---
 
 *声明：本文为个人学习笔记，不构成法律建议。This article is personal study notes and does not constitute legal advice.*
+
+## 补译增量（2026-12-25 06:55轮）
+
+本节为存量补译：以下韩／越／印三语核心摘要只复述本篇原文已有事实，不新增事实——1802 年 12 月 10 日 Southampton 荒滩上 Post 率猎犬追狐将获、Pierson 明知追逐中当面杀狐带走，治安法官处 Post 胜诉后 Pierson 以调卷令上诉纽约州最高司法法院；1805 年法院撤销一审判 Pierson 胜诉，Tompkins 多数意见认定单纯追逐不生权利、致命击伤加确定控制且不放弃追逐才可构成占有，并以确定性与社会安宁为政策落脚点，Livingston 异议主张按猎手习惯仲裁、以可及范围加合理捕获展望加据为己有意图为标准；本地复算 1805－1802＝3 年，并与 Keeble v. Hickeringill (1707)、Ghen v. Rich, 8 F. 159 (D. Mass. 1881) 对读。
+
+### 한국어（初译待校）
+
+핵심 요약: 1802년 12월 10일 뉴욕 Southampton의 황량한 해변 빈터에서 Lodowick Post가 사냥개와 함께 여우를 거의 잡을 참이었는데, Jesse Pierson이 추격 중임을 알면서 Post가 보는 앞에서 여우를 죽여 가져갔습니다. Post는 치안판사 앞에서 승소했지만, Pierson이 certiorari로 뉴욕주 최고사법법원에 상소했고, 법원은 1805년에 원심을 취소하고 Pierson의 손을 들어줬습니다. Tompkins 대법관의 다수의견은 단순 추격만으로는 권리가 생기지 않고, 치명상을 입혀 자연적 자유를 빼앗고 확실한 통제 아래 두며 추격을 포기하지 않은 경우에만 점유가 성립할 수 있다고 했으며, 근거는 확실성과 사회의 평화·질서라는 정책이었습니다. Livingston 대법관은 반대의견에서 이 문제를 사냥꾼들의 관습에 맡겼어야 한다고 하며, 도달 범위 내에 있고 포획의 합리적 전망이 있으며 전유 의사가 표시된 경우 권리가 생긴다는 기준을 제시했습니다. 사건 발생 1802년과 판결 1805년의 차이는 3년이며, 본건은 Keeble v. Hickeringill (1707), Ghen v. Rich, 8 F. 159 (D. Mass. 1881)와 함께 읽어야 합니다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: Ngày 10 tháng 12 năm 1802, tại bãi biển hoang vắng ở Southampton, New York, Lodowick Post cùng đàn chó săn sắp bắt được một con cáo thì Jesse Pierson — biết rõ con cáo đang bị truy đuổi — đã giết và mang nó đi ngay trước mắt Post. Post thắng kiện trước thẩm phán hòa giải, nhưng Pierson đưa vụ việc bằng certiorari lên Tòa Tối cao Tư pháp New York, và năm 1805 tòa hủy phán quyết sơ thẩm, xử cho Pierson thắng. Ý kiến đa số của thẩm phán Tompkins kết luận chỉ truy đuổi không sinh quyền; chỉ khi gây thương tích chí tử làm con vật mất tự do tự nhiên, rơi vào kiểm soát chắc chắn và không bỏ cuộc truy đuổi mới cấu thành chiếm hữu, với lý do chính sách là tính chắc chắn và trật tự xã hội. Thẩm phán Livingston bất đồng, cho rằng vấn đề nên giao cho tập quán của giới săn bắn, với tiêu chuẩn: đã trong tầm với, có triển vọng hợp lý bắt được, và đã biểu lộ ý định chiếm hữu. Khoảng cách giữa năm xảy ra (1802) và năm phán quyết (1805) là 3 năm; vụ án nên đọc cùng Keeble v. Hickeringill (1707) và Ghen v. Rich, 8 F. 159 (D. Mass. 1881).
+
+### हिन्दी（初译待校）
+
+मूल सारांश: 10 दिसंबर 1802 को न्यूयॉर्क के Southampton में एक वीरान समुद्र-तट पर Lodowick Post अपने शिकारी कुत्तों के साथ एक लोमड़ी को लगभग पकड़ने वाला था कि Jesse Pierson ने — यह जानते हुए कि लोमड़ी का पीछा हो रहा है — Post की आँखों के सामने उसे मारकर उठा लिया। Post न्याय-शांति अधिकारी के समक्ष जीता, किंतु Pierson certiorari द्वारा न्यूयॉर्क के Supreme Court of Judicature पहुँचा और 1805 में न्यायालय ने निचला निर्णय पलटकर Pierson के पक्ष में फैसला दिया। न्यायमूर्ति Tompkins के बहुमत ने कहा कि केवल पीछा कोई अधिकार नहीं देता; कब्ज़ा तभी माना जा सकता है जब घातक घाव से जानवर की प्राकृतिक स्वतंत्रता छिन जाए, वह निश्चित नियंत्रण में आ जाए और पीछा न छोड़ा गया हो — घोषित आधार निश्चितता और सामाजिक शांति-व्यवस्था की नीति था। न्यायमूर्ति Livingston असहमत थे: उनके अनुसार प्रश्न शिकारियों की प्रथा को सौंपना चाहिए था, और उनका परीक्षण था पहुँच के भीतर होना, पकड़ की उचित संभावना और अपनाने का प्रकट आशय। घटना (1802) और निर्णय (1805) के बीच अंतर 3 वर्ष है; यह मामला Keeble v. Hickeringill (1707) और Ghen v. Rich, 8 F. 159 (D. Mass. 1881) के साथ पढ़ा जाना चाहिए।
