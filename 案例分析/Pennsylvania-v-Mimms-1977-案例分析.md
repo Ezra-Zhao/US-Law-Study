@@ -65,3 +65,25 @@ Mimms के बाद रोक का अधिकार दो दिशा�
 ---
 
 声明：本文为个人学习笔记，不构成法律建议；具体事项请咨询持牌律师。 / Disclaimer: Personal study notes only; not legal advice.
+
+---
+
+## 补译增量（2026-12-25 13:55轮）
+
+> 本节为存量补译，只复述本篇原文已有事实与规则，把韩语、越南语、印地语的核心摘要补厚；原文内容一字未删改。
+
+### 中文引导
+
+本篇核心：Pennsylvania v. Mimms, 434 U.S. 106 (1977)（美国联邦最高法院，1977-12-05 以 per curiam 意见 6 比 3 推翻宾夕法尼亚州最高法院，Stevens 异议、Brennan 与 Marshall 加入）——合法拦停后命令驾驶人下车只是 de minimis 的极微小侵扰，与警察安全的恒常利益相对称，故下车令是合法拦停的当然附随权力，无须个案另行举证。后续谱系：Maryland v. Wilson, 519 U.S. 408 (1997) 把下车令扩及乘客；Brendlin v. California, 551 U.S. 249 (2007) 确认乘客同被扣押、得挑战拦停；Arizona v. Johnson, 555 U.S. 323 (2009) 确认拦停期间对有合理怀疑指向武器的乘客可搜身；Rodriguez v. United States, 575 U.S. 431 (2015) 以「任务」范围收束拦停时长，不得为等警犬而无据延长。
+
+### 한국어（초译待校）
+
+Pennsylvania v. Mimms, 434 U.S. 106 (1977): 합법적 차량 정지 후 운전자에게 하차를 명령하는 것은 극히 미미한(de minimis) 침해이며, 경찰 안전이라는 항시적 이익과 균형을 이루어, 하차 명령은 합법적 정지의 당연한 부수 권한으로서 개별적 근거 제시가 필요 없습니다. 연방대법원은 1977년 12월 5일 per curiam 6대3으로 펜실베이니아 대법원을 뒤집었습니다(Stevens 반대, Brennan·Marshall 동조). 후속 계보: Maryland v. Wilson, 519 U.S. 408 (1997)은 하차 명령을 동승자에게 확장했고, Brendlin v. California, 551 U.S. 249 (2007)은 동승자도 압수되어 정지의 적법성을 다툴 수 있음을 확인했으며, Arizona v. Johnson, 555 U.S. 323 (2009)은 무기 소지에 대한 합리적 의심이 있는 동승자에 대한 몸수색을 허용했고, Rodriguez v. United States, 575 U.S. 431 (2015)은 정지의 "임무" 범위로 지속 시간을 제한해 탐지견 대기를 위한 근거 없는 연장을 금지했습니다. (초역, 교정 대기)
+
+### Tiếng Việt（初译待校）
+
+Pennsylvania v. Mimms, 434 U.S. 106 (1977): lệnh cho tài xế xuống xe sau một lần dừng xe hợp pháp chỉ là sự xâm phạm cực kỳ nhỏ (de minimis), cân xứng với lợi ích an toàn thường trực của cảnh sát, nên lệnh xuống xe là quyền đương nhiên phụ thuộc của lần dừng hợp pháp, không cần biện minh riêng từng vụ. Tòa Tối cao liên bang ngày 05-12-1977, bằng ý kiến per curiam với tỉ lệ 6-3, đã lật lại Tòa Tối cao Pennsylvania (Stevens phản đối, Brennan và Marshall tham gia). Dòng án lệ tiếp nối: Maryland v. Wilson, 519 U.S. 408 (1997) mở rộng lệnh xuống xe tới hành khách; Brendlin v. California, 551 U.S. 249 (2007) xác nhận hành khách cũng bị giữ và có quyền thách thức tính hợp pháp của lần dừng; Arizona v. Johnson, 555 U.S. 323 (2009) cho phép khám người hành khách khi có nghi ngờ hợp lý về vũ khí; Rodriguez v. United States, 575 U.S. 431 (2015) giới hạn thời lượng dừng xe trong phạm vi "nhiệm vụ", cấm kéo dài vô căn cứ để chờ chó nghiệp vụ. (Bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी（初译待校）
+
+Pennsylvania v. Mimms, 434 U.S. 106 (1977): वैध यातायात-रोक के बाद चालक को वाहन से उतरने का आदेश केवल अत्यल्प (de minimis) हस्तक्षेप है, जो पुलिस सुरक्षा के स्थायी हित से संतुलित है; अतः उतरने का आदेश वैध रोक की स्वतः आनुषंगिक शक्ति है, जिसके लिए प्रत्येक मामले में अलग औचित्य आवश्यक नहीं। संघीय सर्वोच्च न्यायालय ने 5 दिसंबर 1977 को per curiam मत से 6-3 से पेन्सिलवेनिया सर्वोच्च न्यायालय को पलट दिया (Stevens असहमत, Brennan व Marshall सहमत)। उत्तरवर्ती श्रृंखला: Maryland v. Wilson, 519 U.S. 408 (1997) ने आदेश यात्रियों तक बढ़ाया; Brendlin v. California, 551 U.S. 249 (2007) ने माना कि यात्री भी अधिगृहीत होते हैं और रोक को चुनौती दे सकते हैं; Arizona v. Johnson, 555 U.S. 323 (2009) ने हथियार की युक्तियुक्त शंका वाले यात्री की तलाशी अनुमत की; Rodriguez v. United States, 575 U.S. 431 (2015) ने रोक की अवधि को उसके "कार्य" तक सीमित कर, खोजी कुत्ते की प्रतीक्षा हेतु आधारहीन विस्तार पर रोक लगाई। (प्रारंभिक अनुवाद, समीक्षा लंबित)
