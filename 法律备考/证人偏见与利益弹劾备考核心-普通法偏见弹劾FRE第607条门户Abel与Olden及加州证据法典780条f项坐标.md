@@ -59,3 +59,19 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. (初译待校 / Bản dịch sơ bộ, chờ hiệu đính)
 
 अस्वीकरण: व्यक्तिगत अध्ययन नोट्स; यह कानूनी, कर या चिकित्सा सलाह नहीं है। (初译待校 / प्रारंभिक अनुवाद, समीक्षा लंबित)
+
+## 补译增量（2026-12-25 17:55轮）
+
+中文引导：本节为韩语、越南语、印地语核心摘要补译，只复述本篇原文已有事实——偏见弹劾无法专条、靠 FRE 第 607 条门户与 United States v. Abel, 469 U.S. 45 (1984) 立足；偏见非品格证据，可用外在证据证明；Olden v. Kentucky, 488 U.S. 227 (1988) 定对质权底线；第 613(b) 条外证前置程序与偏见外证的区别；加州《证据法典》第 780(f) 条与第 785 条坐标。不新增任何事实。
+
+### 한국어 핵심 요약（初译待校）
+
+연방증거규칙에는 편견(bias) 탄핵 전용 조문이 없습니다. 제607조가 그 증인을 부른 당사자를 포함해 어느 당사자든 증인의 신용성을 공격할 수 있게 하며, 편견 탄핵은 이 관문으로 들어갑니다. United States v. Abel, 469 U.S. 45 (1984)는 증인과 당사자가 「동료를 돕기 위해 위증까지 감수한다」는 신조를 공유하는 같은 조직에 속했다는 증명이 편견을 보이기 위해 허용된다고 확정했습니다. 편견은 성격증거가 아니므로 제608조의 좁은 길을 따르지 않고 통상 외부증거로 증명할 수 있습니다. Olden v. Kentucky, 488 U.S. 227 (1988)(per curiam)은 동거 동기에서 비롯된 편견 반대신문을 전면 차단하는 것이 수정헌법 제6조 대면권을 침해한다고 했습니다. 제613(b)조의 설명·부인 기회 요건은 선행 불일치 진술의 외부증거에 붙는 것이고 편견 외부증거에는 그런 성문 전제가 없습니다. 캘리포니아 증거법전 제780(f)조는 「편견·이익·기타 동기의 존재 여부」를 신용성 판단 요소로 직접 적고, 제785조는 어느 당사자든 신용성을 공격하거나 지지할 수 있음을 확인합니다. (초역, 교정 대기)
+
+### Tiếng Việt — Tóm tắt cốt lõi（初译待校）
+
+Quy tắc Chứng cứ Liên bang không có điều khoản riêng về bác bỏ vì thiên vị (bias); Rule 607 cho phép bất kỳ bên nào, kể cả bên đã gọi nhân chứng, tấn công độ tin cậy của nhân chứng, và bác bỏ vì thiên vị đi qua cửa này. United States v. Abel, 469 U.S. 45 (1984) đã chốt rằng chứng cứ cho thấy nhân chứng và một bên cùng thuộc một tổ chức cam kết giúp đồng bọn kể cả bằng khai man là được chấp nhận để chứng minh thiên vị. Thiên vị không phải chứng cứ về tính cách, nên không đi theo lối hẹp của Rule 608 mà thường có thể chứng minh bằng chứng cứ bên ngoài. Olden v. Kentucky, 488 U.S. 227 (1988) (per curiam) phán quyết rằng việc chặn đứng thẩm vấn chéo về động cơ xuất phát từ việc sống chung đã vi phạm Điều khoản Đối chất của Tu chính án 6. Yêu cầu cho cơ hội giải thích hoặc phủ nhận tại Rule 613(b) gắn với chứng cứ bên ngoài về lời khai trước mâu thuẫn, còn chứng cứ bên ngoài về thiên vị không có tiền điều kiện thành văn như vậy. Tại California, Bộ luật Chứng cứ § 780(f) ghi thẳng "sự tồn tại hay không tồn tại của thiên vị, lợi ích hoặc động cơ khác" là yếu tố xét độ tin cậy, và § 785 xác nhận bất kỳ bên nào cũng có thể tấn công hoặc ủng hộ độ tin cậy. (Bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी — मुख्य सार（初译待校）
+
+संघीय साक्ष्य नियमों में पक्षपात (bias) अभियोजन का कोई स्वतंत्र नियम नहीं है; नियम 607 किसी भी पक्ष को — गवाह को बुलाने वाले पक्ष को भी — गवाह की विश्वसनीयता पर हमला करने देता है, और पक्षपात-अभियोजन इसी द्वार से आता है। United States v. Abel, 469 U.S. 45 (1984) ने तय किया कि यह प्रमाण — कि गवाह और एक पक्ष एक ही संगठन के सदस्य थे जो साथियों की मदद के लिए झूठी गवाही तक को प्रतिबद्ध था — पक्षपात दिखाने के लिए स्वीकार्य है। पक्षपात चरित्र-साक्ष्य नहीं है, इसलिए यह नियम 608 के संकरे मार्ग पर नहीं चलता और सामान्यतः बाहरी साक्ष्य से साबित किया जा सकता है। Olden v. Kentucky, 488 U.S. 227 (1988) (per curiam) ने माना कि सह-निवास से उत्पन्न प्रेरक पर जिरह को पूरी तरह रोकना छठे संशोधन के सामना-खंड का उल्लंघन था। नियम 613(b) की स्पष्टीकरण या इनकार के अवसर की शर्त पूर्व असंगत कथन के बाहरी प्रमाण से जुड़ी है; पक्षपात के बाहरी प्रमाण पर ऐसी संहिताबद्ध पूर्व-शर्त नहीं है। California में साक्ष्य संहिता § 780(f) 'पक्षपात, हित या अन्य प्रेरक का होना या न होना' को विश्वसनीयता का कारक सीधे लिखती है और § 785 पुष्टि करता है कि कोई भी पक्ष विश्वसनीयता पर हमला या समर्थन कर सकता है। (प्रारंभिक अनुवाद, समीक्षा लंबित)
