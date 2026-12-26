@@ -49,3 +49,18 @@
 ---
 
 *声明：个人学习笔记，不构成法律建议。*
+
+---
+
+## 补译增量（2026-12-25 15:55轮）
+
+> 本节为韩／越／印三语核心摘要增量，只复述上文已有事实，补齐六语对照：量尺在 Broadrick v. Oklahoma, 413 U.S. 601, 615 (1973)——过度宽泛须达实质性、且相对法规「明显合法的射程」判断，第 613 页称面值失效为只能 sparing 使用的「猛药」；Virginia v. Hicks, 539 U.S. 113 (2003) 一致败诉、United States v. Stevens, 559 U.S. 460 (2010) 以 8 比 1 就 18 U.S.C. § 48 判整条失效；加州坐标为《加州宪法》第一条第 2 款 (a) 项与 Tobe, 9 Cal.4th 1069, 1109 (1995)。
+
+### 한국어（初译待校）
+핵심 요약: 과잉금지(overbreadth)의 척도는 Broadrick v. Oklahoma, 413 U.S. 601, 615 (1973)에 있습니다. 과잉은 실질적(substantial)이어야 하며 법령의 「명백히 정당한 적용 범위」에 견주어 판단하고, 613면은 법률 전체 무효를 아껴 써야 할 「강한 약」이라고 했습니다. Virginia v. Hicks, 539 U.S. 113 (2003)은 만장일치로 도전이 패했고, United States v. Stevens, 559 U.S. 460 (2010)은 8 대 1로 18 U.S.C. § 48 전체를 무효로 했습니다. 캘리포니아 좌표는 주 헌법 제1조 제2항 (a)호와 Tobe, 9 Cal.4th 1069, 1109 (1995)입니다. 개인 학습 노트이며 법률 자문이 아닙니다. (초역, 교정 대기)
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: thước đo của học thuyết quá rộng (overbreadth) nằm ở Broadrick v. Oklahoma, 413 U.S. 601, 615 (1973): mức quá rộng phải đáng kể và được xét tương đối với 「phạm vi áp dụng rõ ràng hợp lệ」 của đạo luật; trang 613 gọi việc vô hiệu toàn bộ luật là 「liều thuốc mạnh」 chỉ dùng hạn chế. Virginia v. Hicks, 539 U.S. 113 (2003) bác thách thức với tỉ lệ nhất trí; United States v. Stevens, 559 U.S. 460 (2010) với tỉ lệ 8–1 tuyên 18 U.S.C. § 48 vô hiệu toàn bộ. Tọa độ California: Hiến pháp bang, Điều I § 2(a) và Tobe, 9 Cal.4th 1069, 1109 (1995). Ghi chép học tập cá nhân, không phải tư vấn pháp lý. (Bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी（初译待校）
+मुख्य सार: overbreadth का माप Broadrick v. Oklahoma, 413 U.S. 601, 615 (1973) में है — अतिव्याप्ति सारभूत होनी चाहिए और विधि के 「स्पष्टतः वैध विस्तार」 के सापेक्ष परखी जाती है; पृष्ठ 613 पूर्ण अमान्यता को संयम से प्रयोग होने वाली 「कड़ी दवा」 कहता है। Virginia v. Hicks, 539 U.S. 113 (2003) में चुनौती सर्वसम्मति से हारी; United States v. Stevens, 559 U.S. 460 (2010) ने 8–1 से 18 U.S.C. § 48 को पूर्णतः अमान्य किया। California निर्देशांक: राज्य संविधान अनुच्छेद I § 2(a) और Tobe, 9 Cal.4th 1069, 1109 (1995)। व्यक्तिगत अध्ययन नोट; कानूनी सलाह नहीं। (प्रारंभिक अनुवाद, समीक्षा लंबित)
