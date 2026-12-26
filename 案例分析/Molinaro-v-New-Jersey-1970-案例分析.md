@@ -59,3 +59,19 @@ Câu trả lời có ba lớp. Thứ nhất, định tính: việc bỏ trốn �
 来源：Molinaro v. New Jersey, 396 U.S. 365 (1970)（per curiam，1970 年 1 月 19 日，govinfo 官方判例文本与 Cornell LII）；Smith v. United States, 94 U.S. 97 (1876)；Bonahan v. Nebraska, 125 U.S. 692 (1887)；Ortega-Rodriguez v. United States, 507 U.S. 234 (1993)；Degen v. United States, 517 U.S. 820 (1996)；People v. Kubby, 97 Cal.App.4th 619 (2002)（附条件驳回对照）；28 U.S.C. § 1257(2)（当时文本）。
 
 声明：个人学习笔记，不构成法律建议；条文、标准与期限以官方当期文本为准。六语对照：中文主文，English 次之，Español、한국어、Tiếng Việt、हिन्दी 为初译待校。
+
+## 补译增量（2026-12-25 21:55轮）
+
+本节为存量补译增量：以韩语、越南语、印地语复述本篇原文已有事实的核心摘要，不新增事实。Molinaro v. New Jersey, 396 U.S. 365 (1970)（per curiam，No. 663，1970-01-19）：被告保释在外拒绝投案、保释被撤销并被视为逃犯，最高法院认定逃亡不剥夺案件的可裁判性、但使被告无权调用法院资源审查定罪，且驳回可以立即生效、无须等庭期结束；后续 Ortega-Rodriguez, 507 U.S. 234 (1993) 要求逃犯身份与上诉程序有关联，Degen, 517 U.S. 820 (1996) 拒绝扩张到关联民事没收案。
+
+**한국어（初译待校）**
+
+핵심 요약: Molinaro v. New Jersey, 396 U.S. 365 (1970)(per curiam, No. 663, 1970-01-19)에서 피고는 낙태 및 낙태 공모로 유죄가 확정된 뒤(54 N.J. 246, 254 A.2d 792) 당시 28 U.S.C. § 1257(2)에 따라 상소했으나, 보석 중 출두를 거부해 보석이 취소되고 도망자로 취급됐습니다. 법원은 도주가 사건의 재판 가능성을 없애지는 않지만 피고가 법원의 자원을 불러 유죄를 심사받을 자격을 박탈한다고 했고, 각하는 회기 종료나 고정 기간을 기다릴 필요 없이 즉시 가능하다고 했습니다(Smith v. United States, 94 U.S. 97 (1876); Bonahan v. Nebraska, 125 U.S. 692 (1887)). 후속 경계로 Ortega-Rodriguez v. United States, 507 U.S. 234 (1993)는 도주와 항소 절차의 연관성을 요구했고, Degen v. United States, 517 U.S. 820 (1996)은 관련 민사 몰수 사건으로의 확장을 거부했습니다. 원문의 가상 산례 21＋63＝84일＝12주도 그대로입니다. (초역, 교정 대기)
+
+**Tiếng Việt（初译待校）**
+
+Tóm tắt cốt lõi: Trong Molinaro v. New Jersey, 396 U.S. 365 (1970) (per curiam, số 663, ngày 19/01/1970), bị cáo — bị kết tội phá thai và âm mưu phá thai, bản án được giữ nguyên tại 54 N.J. 246, 254 A.2d 792 — kháng cáo theo 28 U.S.C. § 1257(2) khi đó, nhưng đang tại ngoại nhờ bảo lãnh lại từ chối trình diện, bảo lãnh bị thu hồi và bị coi là kẻ bỏ trốn. Tòa phán rằng việc bỏ trốn không làm mất tính có thể xét xử của vụ án, nhưng tước quyền của bị cáo trong việc kêu gọi nguồn lực của tòa để xét lại bản án, và việc bác bỏ có thể hiệu lực ngay, không cần chờ hết kỳ họp (Smith v. United States, 94 U.S. 97 (1876); Bonahan v. Nebraska, 125 U.S. 692 (1887)). Ranh giới về sau: Ortega-Rodriguez v. United States, 507 U.S. 234 (1993) đòi hỏi mối liên hệ giữa việc bỏ trốn và thủ tục kháng cáo; Degen v. United States, 517 U.S. 820 (1996) từ chối mở rộng sang vụ tịch thu dân sự liên quan. Ví dụ tính toán hư cấu trong bản gốc, 21 + 63 = 84 ngày = 12 tuần, được giữ nguyên. (Bản dịch sơ bộ, chờ hiệu đính)
+
+**हिन्दी（初译待校）**
+
+मूल सार: Molinaro v. New Jersey, 396 U.S. 365 (1970) (per curiam, सं. 663, 19 जनवरी 1970) में प्रतिवादी — गर्भपात और गर्भपात की साज़िश में दोषी, दोषसिद्धि 54 N.J. 246, 254 A.2d 792 पर बरकरार — तत्कालीन 28 U.S.C. § 1257(2) के तहत अपील में था, परंतु ज़मानत पर रहते हुए आत्मसमर्पण से इनकार किया, ज़मानत रद्द हुई और वह भगोड़ा माना गया। न्यायालय ने कहा कि पलायन मामले की न्याय-योग्यता समाप्त नहीं करता, किंतु प्रतिवादी को दोषसिद्धि की समीक्षा हेतु न्यायालय के संसाधन बुलाने के अधिकार से वंचित कर देता है, और ख़ारिजगी तुरंत प्रभावी हो सकती है, सत्र-समाप्ति की प्रतीक्षा आवश्यक नहीं (Smith v. United States, 94 U.S. 97 (1876); Bonahan v. Nebraska, 125 U.S. 692 (1887))। बाद की सीमाएँ: Ortega-Rodriguez v. United States, 507 U.S. 234 (1993) ने पलायन और अपील-प्रक्रिया के बीच संबंध माँगा; Degen v. United States, 517 U.S. 820 (1996) ने संबंधित दीवानी ज़ब्ती मामले तक विस्तार ठुकराया। मूल पाठ का काल्पनिक हिसाब 21 + 63 = 84 दिन = 12 सप्ताह यथावत है। (प्रारंभिक अनुवाद, समीक्षा लंबित)
