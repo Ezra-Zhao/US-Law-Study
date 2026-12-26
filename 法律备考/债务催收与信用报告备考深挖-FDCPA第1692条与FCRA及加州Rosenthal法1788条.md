@@ -51,3 +51,13 @@ La Ley de Informes Crediticios Justos (FCRA), 15 U.S.C. §1681 y ss., regula a l
 ---
 
 *个人学习笔记，不构成法律/税务/医疗建议。Personal study notes only; not legal, tax, or medical advice.*
+
+## 补译增量（2026-12-25 23:55轮）
+
+中文引导：本节只复述原文已有事实，为韩语、越南语、印地语读者补上核心摘要——FDCPA（15 U.S.C. §§ 1692–1692p）只管第三方债务催收者（§1692a(6)）与消费者债务（§1692a(5)），§1692g 验证通知为首次沟通后 5 日内发出、消费者 30 日内书面争议即暂停催收，§1692k 法定损害个人诉讼上限 1,000 美元，Henson v. Santander Consumer USA, 582 U.S. 79 (2018) 分清定义两支；FCRA 一侧 §1681i 争议复查一般 30 日、§1681c 多数负面信息报告期 7 年与破产 10 年；加州 Rosenthal 法（《民法典》第 1788 条起）覆盖面宽于联邦法，另有第 1785.1 条起与第 1786 条起两部州法坐标。
+
+한국어（初译待校）：원문 요지 — FDCPA(15 U.S.C. §§ 1692–1692p)는 제3자 채권추심자(§1692a(6))와 소비자 채권(§1692a(5))만을 규율합니다. §1692g의 검증 통지는 첫 연락 후 5일 이내에 보내야 하고, 소비자가 30일 이내 서면으로 이의하면 검증까지 추심이 멈춥니다. §1692k의 법정 손해는 개인 소송에서 최대 1,000달러이며, Henson v. Santander Consumer USA, 582 U.S. 79 (2018)는 정의의 두 갈래를 구분했습니다. FCRA 쪽에서는 §1681i의 분쟁 재조사가 통상 30일, §1681c상 대부분 부정 정보의 보고 기간은 7년, 파산은 10년입니다. 캘리포니아 Rosenthal법(《민법전》 제1788조 이하)은 연방보다 적용 범위가 넓고, 제1785.1조 이하와 제1786조 이하의 주법이 별도로 있습니다.
+
+Tiếng Việt（初译待校）：Tóm tắt từ nguyên văn — FDCPA (15 U.S.C. §§ 1692–1692p) chỉ điều chỉnh người thu nợ bên thứ ba (§1692a(6)) và nợ tiêu dùng (§1692a(5)). Thông báo xác thực theo §1692g phải gửi trong 5 ngày sau lần liên hệ đầu; người tiêu dùng tranh chấp bằng văn bản trong 30 ngày thì việc thu nợ tạm dừng đến khi xác minh. Thiệt hại theo luật theo §1692k tối đa 1.000 đô la trong vụ kiện cá nhân, và Henson v. Santander Consumer USA, 582 U.S. 79 (2018) phân biệt hai nhánh của định nghĩa. Phía FCRA, §1681i cho tái điều tra tranh chấp thường trong 30 ngày; §1681c quy định đa số thông tin bất lợi được báo cáo 7 năm, phá sản 10 năm. Luật Rosenthal của California (Bộ luật Dân sự § 1788 trở đi) có phạm vi rộng hơn luật liên bang, cùng với hai đạo luật bang tại § 1785.1 trở đi và § 1786 trở đi.
+
+हिन्दी（初译待校）：मूल पाठ का सार — FDCPA (15 U.S.C. §§ 1692–1692p) केवल तृतीय-पक्ष ऋण वसूलकर्ताओं (§1692a(6)) और उपभोक्ता ऋण (§1692a(5)) को नियंत्रित करता है। §1692g की सत्यापन सूचना पहले संपर्क के 5 दिनों के भीतर भेजनी होती है; 30 दिनों के भीतर लिखित विवाद पर सत्यापन तक वसूली रुक जाती है। §1692k की वैधानिक क्षति व्यक्तिगत वाद में अधिकतम $1,000 है, और Henson v. Santander Consumer USA, 582 U.S. 79 (2018) ने परिभाषा की दो शाखाएँ अलग कीं। FCRA पक्ष में §1681i की विवाद पुनः जाँच सामान्यतः 30 दिनों में होती है; §1681c के तहत अधिकांश प्रतिकूल जानकारी 7 वर्ष और दिवालियापन 10 वर्ष रिपोर्ट होता है। California का Rosenthal अधिनियम (सिविल संहिता §1788 आदि) संघीय कानून से व्यापक है, साथ में §1785.1 आदि और §1786 आदि के राज्य नियम हैं।
