@@ -59,3 +59,19 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. (初译待校)
 
 अस्वीकरण: व्यक्तिगत अध्ययन नोट्स; यह कानूनी, कर या चिकित्सा सलाह नहीं है। (初译待校)
+
+## 补译增量（2026-12-28 21:55轮）
+
+> 本节为存量补译增量：中文引导＋韩／越／印核心摘要，只复述原文已有事实，不新增结论。
+
+### 中文
+核心摘要复述：Murray v. UBS Securities LLC, 601 U.S. 23 (2024)，2024 年 2 月 5 日一致裁决，Sotomayor 大法官执笔。UBS 的 CMBS 研究策略师 Murray 主张上司施压要他把报告写得对交易部门更有利、他向合规部门报告后被解雇；陪审团原本判他胜诉，第二巡回却以原告还须证明雇主怀有「报复意图」为由撤销。最高法院撤销第二巡回：《萨班斯-奥克斯利法》第 806 条（18 U.S.C. § 1514A）借用的举证框架（源自 49 U.S.C. § 42121(b)）只要求吹哨人证明受保护活动是「促成因素」，雇主再以明显且令人信服的证据证明同一决定抗辩，条文没有再加一道报复意图门槛。
+
+### 한국어（初译待校）
+핵심 요약 복술: Murray v. UBS Securities LLC, 601 U.S. 23 (2024)은 2024년 2월 5일 만장일치 판결로 Sotomayor 대법관이 의견을 썼습니다. UBS의 CMBS 리서치 전략가 Murray는 상사가 트레이딩 데스크에 유리하게 보고서를 쓰라고 압박했고, 이를 컴플라이언스 부서에 보고한 뒤 해고되었다고 주장했습니다. 배심은 그의 손을 들어주었으나 제2순회법원은 원고가 고용주의 '보복 의도'까지 입증해야 한다며 판결을 파기했습니다. 대법원은 제2순회를 뒤집었습니다. 사베인스-옥슬리법 제806조(18 U.S.C. § 1514A)가 차용한 입증 틀(49 U.S.C. § 42121(b) 유래)은 내부고발자에게 보호 활동이 '기여 요인'이었음만을 요구하고, 고용주는 명백하고 설득력 있는 증거로 동일 결정 항변을 입증하면 되며, 법문은 보복 의도라는 문턱을 따로 두지 않았습니다.
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: Murray v. UBS Securities LLC, 601 U.S. 23 (2024), phán quyết nhất trí ngày 5 tháng 2 năm 2024 do Thẩm phán Sotomayor viết ý kiến. Chiến lược gia nghiên cứu CMBS của UBS, Murray, cho rằng cấp trên gây áp lực buộc ông viết báo cáo có lợi hơn cho bộ phận giao dịch, ông đã báo cáo lên bộ phận tuân thủ rồi bị sa thải; bồi thẩm đoàn vốn xử cho ông thắng, nhưng Tòa Vòng 2 hủy phán quyết vì đòi nguyên đơn phải chứng minh thêm 'ý định trả đũa' của người sử dụng lao động. Tòa Tối cao đảo ngược Tòa Vòng 2: khung chứng minh mà Mục 806 của Đạo luật Sarbanes-Oxley (18 U.S.C. § 1514A) dẫn chiếu (từ 49 U.S.C. § 42121(b)) chỉ đòi người tố giác chứng minh hoạt động được bảo vệ là 'yếu tố góp phần', và người sử dụng lao động thoát trách nhiệm bằng bằng chứng rõ ràng và thuyết phục về việc vẫn sẽ ra quyết định như vậy; văn bản luật không cộng thêm một ngưỡng ý định trả đũa nào.
+
+### हिन्दी（初译待校）
+मूल सार पुनर्कथन: Murray v. UBS Securities LLC, 601 U.S. 23 (2024) 5 फरवरी 2024 का सर्वसम्मत निर्णय है, जिसे न्यायमूर्ति Sotomayor ने लिखा। UBS के CMBS शोध रणनीतिकार Murray का कहना था कि वरिष्ठों ने trading desk के पक्ष में रिपोर्ट लिखने का दबाव डाला, उन्होंने यह compliance को बताया और फिर उन्हें निकाल दिया गया; jury ने उनके पक्ष में निर्णय दिया था, किंतु Second Circuit ने यह कहकर उसे रद्द कर दिया कि वादी को नियोक्ता का 'retaliatory intent' भी सिद्ध करना होगा। सर्वोच्च न्यायालय ने Second Circuit को पलट दिया: Sarbanes-Oxley Act की धारा 806 (18 U.S.C. § 1514A) द्वारा अपनाया गया प्रमाण-ढाँचा (49 U.S.C. § 42121(b) से) व्हिसलब्लोअर से केवल यह माँगता है कि संरक्षित गतिविधि 'contributing factor' थी, और नियोक्ता clear and convincing evidence से same-decision बचाव सिद्ध कर सकता है; कानून में retaliatory intent की कोई अतिरिक्त दहलीज़ नहीं है।
