@@ -59,3 +59,21 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. (初译待校 / Bản dịch sơ bộ, chờ hiệu đính)
 
 अस्वीकरण: व्यक्तिगत अध्ययन नोट्स; यह कानूनी, कर या चिकित्सा सलाह नहीं है। (初译待校 / प्रारंभिक अनुवाद, समीक्षा लंबित)
+
+---
+
+## 补译增量（2026-12-29 04:55轮）
+
+本节为存量补译增量，只复述本篇原文已有事实，不新增事实：United States v. Robinson, 414 U.S. 218 (1973) 中，华盛顿特区警察确认 Robinson 明知驾照已被吊销仍驾驶后实施羁押逮捕，随即附带搜查其人身，从上衣口袋的香烟包里发现海洛因胶囊；本案确立类别规则——合法羁押逮捕本身即足，人身附带搜查无须再逐案证明武器或证据嫌疑，并与 Chimel v. California, 395 U.S. 752 (1969) 的即刻可及范围分工，后与 Riley v. California, 573 U.S. 373 (2014) 拒绝把该规则扩及手机数字内容相衔接。
+
+### 한국어 (초역, 교정 대기)
+
+United States v. Robinson, 414 U.S. 218 (1973)에서 워싱턴 D.C. 경찰은 Robinson이 면허 취소를 알면서 운전한 것을 확인하고 현행 체포를 한 뒤 부수적 신체 수색을 하여 상의 주머니의 담뱃갑에서 헤로인 캡슐을 발견했습니다. 이 판결은 범주적 규칙을 세웠습니다. 적법한 현행 체포 자체로 충분하고, 신체 부수 수색에는 무기나 증거에 대한 개별적 소명이 필요 없습니다. Chimel v. California, 395 U.S. 752 (1969)의 즉시 접근 범위와 분업하며, 뒤에 Riley v. California, 573 U.S. 373 (2014)는 이 규칙을 휴대전화 디지털 내용으로 확장하기를 거부했습니다.
+
+### Tiếng Việt (bản dịch sơ bộ, chờ hiệu đính)
+
+Trong United States v. Robinson, 414 U.S. 218 (1973), cảnh sát District of Columbia xác nhận Robinson lái xe dù biết giấy phép đã bị thu hồi, tiến hành bắt giữ giam giữ rồi khám người kèm theo vụ bắt, phát hiện các viên nang heroin trong bao thuốc lá ở túi áo khoác. Vụ án xác lập quy tắc theo loại: vụ bắt giữ giam giữ hợp lệ tự nó đã đủ, việc khám người kèm theo không cần chứng minh riêng về vũ khí hay bằng chứng trong từng vụ. Vụ án phân công với Chimel v. California, 395 U.S. 752 (1969) về phạm vi kiểm soát tức thời, và về sau Riley v. California, 573 U.S. 373 (2014) từ chối mở rộng quy tắc này sang nội dung số trong điện thoại di động.
+
+### हिन्दी (प्रारंभिक अनुवाद, समीक्षा प्रतीक्षित)
+
+United States v. Robinson, 414 U.S. 218 (1973) में, डिस्ट्रिक्ट ऑफ़ कोलंबिया के अधिकारी ने पुष्टि की कि Robinson लाइसेंस रद्द होने की जानकारी के बावजूद गाड़ी चला रहा था, उसे हिरासती गिरफ़्तारी में लिया और गिरफ़्तारी के साथ शरीर की तलाशी लेकर कोट की जेब के सिगरेट-पैकेट से हेरोइन के कैप्सूल पाए। निर्णय ने श्रेणीबद्ध नियम स्थापित किया — वैध हिरासती गिरफ़्तारी स्वयं पर्याप्त है; शरीर की आनुषंगिक तलाशी के लिए हथियार या साक्ष्य का मामले-विशेष प्रदर्शन आवश्यक नहीं। यह Chimel v. California, 395 U.S. 752 (1969) की तत्काल-नियंत्रण सीमा से विभाजित है, और बाद में Riley v. California, 573 U.S. 373 (2014) ने इस नियम को मोबाइल फ़ोन की डिजिटल सामग्री तक बढ़ाने से इनकार किया।
