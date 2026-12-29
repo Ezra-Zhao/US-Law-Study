@@ -77,3 +77,19 @@ Tuyên bố: Ghi chú học tập cá nhân; không phải tư vấn pháp lý.�
 California अपने अलग खाने में है। Yamaha Corp. of America v. State Board of Equalization, 19 Cal.4th 1 (1998) व्याख्या को प्रत्येक मामले में तौलता है — गहनता, तर्क की वैधता, संगति — अंतिम शब्द अदालत का होता है और कोई निश्चित पाँच-द्वार ढाँचा नहीं है; एजेंसी के वकीलों की रायों की टिप्पणियाँ अर्ध-विधायी विनियम नहीं हैं और उनका वज़न कम है। Yamaha, Kisor से 21 वर्ष और Loper Bright से 26 वर्ष पहले का है।
 
 अस्वीकरण: व्यक्तिगत अध्ययन नोट; कानूनी सलाह नहीं है।（初译待校）
+
+## 补译增量（2026-12-29 06:55轮）
+
+本节为存量补译：用韩语、越南语、印地语复述上文已有事实，不新增原文之外的事实。谱系主线：Skidmore v. Swift & Co., 323 U.S. 134 (1944) 的说服力弱档与 Bowles v. Seminole Rock & Sand Co., 325 U.S. 410 (1945) 对自家法规解释的强档公式只隔一年；Chevron, 467 U.S. 837 (1984) 把强尊让搬到法律解释，Auer v. Robbins, 519 U.S. 452 (1997) 在源头 52 年后重申强档，Christopher, 567 U.S. 142 (2012) 对诉讼中突袭式解读不给尊让；Kisor v. Wilkie, 588 U.S. 558 (2019) 以五步筛给 Auer 装门而不推翻，Loper Bright, 603 U.S. 369 (2024) 推翻 Chevron、法律解释依 5 U.S.C. § 706 回到法院独立判断但未动 Kisor；事实与裁量走 State Farm, 463 U.S. 29 (1983) 的任意武断审查；加州 Yamaha, 19 Cal.4th 1 (1998) 用个案称重法，比 Kisor 早 21 年、比 Loper Bright 早 26 年。
+
+### 한국어（초译, 교정 필요）
+
+이 지도의 계보를 다시 정리합니다. Skidmore v. Swift & Co., 323 U.S. 134 (1944)의 설득력 약한 단계와 Bowles v. Seminole Rock & Sand Co., 325 U.S. 410 (1945)가 정한 자기 규정에 대한 강한 존중 공식은 불과 1년 차이입니다. Chevron, 467 U.S. 837 (1984)는 강한 존중을 법률 해석으로 옮겼고, Auer v. Robbins, 519 U.S. 452 (1997)는 원천에서 52년 뒤 그 공식을 재확인했으며, Christopher, 567 U.S. 142 (2012)는 소송에서 나온 기습적 해석에 존중을 주지 않았습니다. Kisor v. Wilkie, 588 U.S. 558 (2019)는 Auer를 뒤집지 않고 다섯 단계의 체로 울타리를 쳤고, Loper Bright, 603 U.S. 369 (2024)는 Chevron을 뒤집어 법률 해석을 5 U.S.C. 제706조에 따른 법원의 독립 판단으로 돌렸지만 Kisor는 건드리지 않았습니다. 사실과 재량은 State Farm, 463 U.S. 29 (1983)의 자의성 심사로 재고, 캘리포니아의 Yamaha, 19 Cal.4th 1 (1998)은 사건별 저울질을 쓰며 Kisor보다 21년, Loper Bright보다 26년 앞섭니다.
+
+### Tiếng Việt（Bản dịch sơ bộ, chờ hiệu đính）
+
+Tóm tắt lại dòng chảy của bản đồ này: đầu yếu thuyết phục của Skidmore v. Swift & Co., 323 U.S. 134 (1944) và công thức tôn trọng mạnh đối với quy định của chính cơ quan trong Bowles v. Seminole Rock & Sand Co., 325 U.S. 410 (1945) chỉ cách nhau một năm. Chevron, 467 U.S. 837 (1984) mang sự tôn trọng mạnh sang diễn giải đạo luật; Auer v. Robbins, 519 U.S. 452 (1997) tái khẳng định công thức sau nguồn 52 năm; Christopher, 567 U.S. 142 (2012) từ chối tôn trọng cách diễn giải phục vụ kiện tụng gây bất ngờ. Kisor v. Wilkie, 588 U.S. 558 (2019) dựng hàng rào năm bước quanh Auer mà không lật nó; Loper Bright, 603 U.S. 369 (2024) lật Chevron, đưa diễn giải đạo luật về phán xét độc lập của tòa theo 5 U.S.C. Điều 706 nhưng không động tới Kisor. Sự kiện và quyền tùy nghi đo bằng kiểm tra tính tùy tiện của State Farm, 463 U.S. 29 (1983); Yamaha của California, 19 Cal.4th 1 (1998), cân trọng lượng theo từng vụ, sớm hơn Kisor 21 năm và sớm hơn Loper Bright 26 năm.
+
+### हिन्दी（प्रारंभिक अनुवाद, समीक्षा प्रतीक्षित）
+
+इस मानचित्र की वंशावली फिर से: Skidmore v. Swift & Co., 323 U.S. 134 (1944) का कमज़ोर प्रेरक सिरा और Bowles v. Seminole Rock & Sand Co., 325 U.S. 410 (1945) का अपने विनियम हेतु मज़बूत सम्मान सूत्र केवल एक वर्ष के अंतर पर हैं। Chevron, 467 U.S. 837 (1984) मज़बूत सम्मान को कानून की व्याख्या में ले गया; Auer v. Robbins, 519 U.S. 452 (1997) ने स्रोत के 52 वर्ष बाद सूत्र की पुष्टि की; Christopher, 567 U.S. 142 (2012) ने मुकदमेबाज़ी वाली आश्चर्यजनक व्याख्या को सम्मान देने से इनकार किया। Kisor v. Wilkie, 588 U.S. 558 (2019) ने Auer को गिराए बिना पाँच-चरण की छलनी लगाई; Loper Bright, 603 U.S. 369 (2024) ने Chevron को पलटकर कानून की व्याख्या को 5 U.S.C. धारा 706 के तहत अदालत के स्वतंत्र निर्णय में लौटाया, परंतु Kisor को नहीं छुआ। तथ्य और विवेक State Farm, 463 U.S. 29 (1983) की मनमानी-समीक्षा से मापे जाते हैं; California का Yamaha, 19 Cal.4th 1 (1998), मामले-दर-मामले तौलता है और Kisor से 21 वर्ष तथा Loper Bright से 26 वर्ष पहले का है।
