@@ -59,3 +59,19 @@ Có hai giới hạn cứng. Thứ nhất, yêu cầu liên hệ của Ortega-Ro
 来源：Smith v. United States, 94 U.S. 97 (1876)；Molinaro v. New Jersey, 396 U.S. 365 (1970)；Estelle v. Dorrough, 420 U.S. 534 (1975)；Ortega-Rodriguez v. United States, 507 U.S. 234 (1993)；Degen v. United States, 517 U.S. 820 (1996)；MacPherson v. MacPherson, 13 Cal.2d 271 (1939)；People v. Kubby, 97 Cal.App.4th 619 (2002)；People v. Puluc-Sique, 182 Cal.App.4th 894 (2010)；28 U.S.C. § 1257(2)（Molinaro 当时文本）。
 
 声明：个人学习笔记，不构成法律建议；条文、标准与期限以官方当期文本为准。六语对照：中文主文，English 次之，Español、한국어、Tiếng Việt、हिन्दी 为初译待校。
+
+## 补译增量（2026-12-29 10:55轮）
+
+本节为存量补译增量，只复述上文已有事实，为韩语、越南语、印地语读者补一份核心摘要，不新增事实。
+
+### 한국어 (初译待校)
+
+요약: 도망자 권리박탈 법리는 관할 규칙이 아니라 법원의 고유·형평상 재량입니다. Smith v. United States, 94 U.S. 97 (1876)이 집행 가능성을 근거로 한 기원이고, Molinaro v. New Jersey, 396 U.S. 365 (1970)(per curiam, 1970년 1월 19일)는 보석 중 출두를 거부해 도망자가 된 피고의 상소를 고정 기간을 기다리지 않고 즉시 기각할 수 있다고 했으며, Estelle v. Dorrough, 420 U.S. 534 (1975)는 이를 성문화한 텍사스식 규칙을 유지했습니다. 두 가지 한계가 있습니다. Ortega-Rodriguez v. United States, 507 U.S. 234 (1993)의 연결 요건은 도주와 상소 절차 사이의 연결을 요구하고, Degen v. United States, 517 U.S. 820 (1996)(Kennedy, 전원일치)은 관련 형사 기소에 출두하지 않았다는 이유로 약 550만 달러 재산의 민사 몰수 청구를 삭제할 수 없다고 했습니다. 캘리포니아 좌표는 MacPherson v. MacPherson, 13 Cal.2d 271, 277 (1939), 30일의 귀환 기간을 준 People v. Kubby, 97 Cal.App.4th 619 (2002), ICE 추방은 자발적 도주가 아니라고 한 People v. Puluc-Sique, 182 Cal.App.4th 894 (2010)입니다. 가상 산례: 21＋63＝84일, 84÷7＝12주입니다. (초역, 교정 대기)
+
+### Tiếng Việt (初译待校)
+
+Tóm tắt: học thuyết tước quyền của người bỏ trốn không phải quy tắc thẩm quyền mà là quyền cố hữu và công bằng tùy nghi của tòa. Smith v. United States, 94 U.S. 97 (1876) là nguồn gốc dựa trên khả năng thi hành; Molinaro v. New Jersey, 396 U.S. 365 (1970) (per curiam, ngày 19 tháng 1 năm 1970) cho phép bác ngay kháng cáo của bị cáo đang tại ngoại mà từ chối trình diện, không cần chờ một thời hạn cố định, và Estelle v. Dorrough, 420 U.S. 534 (1975) giữ nguyên phiên bản thành văn kiểu Texas. Có hai giới hạn: yêu cầu liên hệ của Ortega-Rodriguez v. United States, 507 U.S. 234 (1993) đòi hỏi mối liên hệ giữa việc bỏ trốn và quá trình kháng cáo, và Degen v. United States, 517 U.S. 820 (1996) (Kennedy, nhất trí) phán rằng không thể xóa hồ sơ khiếu nại tịch thu dân sự đối với tài sản khoảng 5,5 triệu đô la chỉ vì người đó không ra trình diện trong vụ hình sự liên quan. Tọa độ California: MacPherson v. MacPherson, 13 Cal.2d 271, 277 (1939); People v. Kubby, 97 Cal.App.4th 619 (2002) cho 30 ngày để quay lại; People v. Puluc-Sique, 182 Cal.App.4th 894 (2010) coi việc bị ICE trục xuất không phải bỏ trốn tự nguyện. Ví dụ hư cấu: 21 + 63 = 84 ngày, 84 ÷ 7 = 12 tuần. (bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी (初译待校)
+
+सारांश: भगोड़ा अधिकार-वंचन सिद्धांत क्षेत्राधिकार का नियम नहीं, न्यायालय की अंतर्निहित व साम्यिक विवेक-शक्ति है। Smith v. United States, 94 U.S. 97 (1876) प्रवर्तनीयता पर आधारित मूल है; Molinaro v. New Jersey, 396 U.S. 365 (1970) (per curiam, 19 जनवरी 1970) ने कहा कि ज़मानत पर आत्मसमर्पण से इनकार करने वाले भगोड़े की अपील किसी निश्चित अवधि की प्रतीक्षा किए बिना तत्काल ख़ारिज हो सकती है, और Estelle v. Dorrough, 420 U.S. 534 (1975) ने Texas के संहिताबद्ध रूप को बरकरार रखा। दो सीमाएँ हैं: Ortega-Rodriguez v. United States, 507 U.S. 234 (1993) की संबंध-शर्त भागने और अपीलीय प्रक्रिया के बीच संबंध माँगती है, और Degen v. United States, 517 U.S. 820 (1996) (Kennedy, सर्वसम्मत) ने कहा कि संबंधित आपराधिक मामले में उपस्थित न होने पर लगभग 55 लाख डॉलर की संपत्ति के नागरिक ज़ब्ती दावे नहीं मिटाए जा सकते। California निर्देशांक: MacPherson v. MacPherson, 13 Cal.2d 271, 277 (1939); People v. Kubby, 97 Cal.App.4th 619 (2002) ने लौटने हेतु 30 दिन दिए; People v. Puluc-Sique, 182 Cal.App.4th 894 (2010) ने ICE निर्वासन को स्वैच्छिक भागना नहीं माना। काल्पनिक गणना: 21 + 63 = 84 दिन, 84 ÷ 7 = 12 सप्ताह। (प्रारंभिक अनुवाद, समीक्षा प्रतीक्षित)
