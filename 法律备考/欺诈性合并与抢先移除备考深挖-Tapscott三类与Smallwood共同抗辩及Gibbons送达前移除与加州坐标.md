@@ -1,0 +1,135 @@
+# 欺诈性合并与抢先移除备考深挖——Tapscott 三类与 Smallwood 共同抗辩，及 Gibbons 送达前移除与加州坐标
+
+这篇解决一个具体问题：原告在州法院起诉时刻意拉进一名同州被告、把完全多样性（complete diversity）堵死，或者被告抢在同州被告被送达之前先把案子搬进联邦法院，联邦法院到底认不认？前者叫欺诈性合并（fraudulent joinder，现多称 improper joinder），后者叫抢先移除（snap removal）。本文先给两道暗门的总图，再拆欺诈性合并的三类与审查方法，然后讲抢先移除的文本之争，最后落到发回程序与加州坐标。与仓内《被告移送管辖备考核心》分工：那篇管第 1441、1446、1447 条的通常时钟，本篇只管「当事人名单被做手脚时」的两道暗门。条号出自《美国法典》第 28 编，算例本地复算。
+
+## 一、先分清两道暗门：名单做手脚有攻有防，攻在原告侧、防在被告侧
+
+### 中文
+
+结论先行：欺诈性合并是原告侧的攻、抢先移除是被告侧的防，方向相反但都围绕同一句话打转——第 1332 条的完全多样性与第 1441 条第 (b) 款第 (2) 项的论坛被告规则（forum defendant rule）。依据：28 U.S.C. § 1332(a) 要求争议金额超过 75,000 美元且当事人完全多样；原告若加入一名与自己同州的被告，完全多样性即被破坏，案件原则上只能留在州法院。被告主张该同州被告系「欺诈性合并」时，法院可以忽略其公民身份、照样受理移除；反过来，第 1441 条第 (b) 款第 (2) 项规定，仅以多样性为据的案件，若任一「已被适当列为被告并完成送达」（properly joined and served）的被告是起诉州公民，不得移除——被告抢在该同州被告被送达之前移除，就是抢先移除。实例：加州居民在加州起诉一名纽约公司与一名加州小经销商，前者会打欺诈性合并、后者若先被送达则全体被论坛被告规则挡住。易错点：两道暗门的前提都是案件本身满足金额门槛，多样性做通了、金额不够照样发回。
+
+### English
+
+Rule: fraudulent joinder is the plaintiff-side move and snap removal the defendant-side counter, and both turn on the same texts — complete diversity under 28 U.S.C. § 1332(a) (amount in controversy exceeding $75,000) and the forum-defendant rule of § 1441(b)(2). If the plaintiff joins a non-diverse defendant, complete diversity fails and the case stays in state court — unless the removing defendant proves fraudulent joinder, in which case the court disregards that defendant's citizenship. Section 1441(b)(2) bars diversity removal only if a defendant "properly joined and served" is a citizen of the forum state; removing before that defendant is served is snap removal. Pitfall: both doors presuppose the amount gate; fix diversity and fail the amount, and the case is still remanded.
+
+### Español (初译待校)
+
+Regla: la incorporación fraudulenta (fraudulent joinder) es la jugada del demandante y el traslado anticipado (snap removal) la respuesta del demandado; ambas giran sobre los mismos textos: la diversidad completa del 28 U.S.C. § 1332(a) (cuantía superior a 75.000 dólares) y la regla del demandado del foro del § 1441(b)(2). Si el demandante incorpora a un demandado no diverso, la diversidad completa fracasa y el caso queda en el tribunal estatal, salvo que el demandado que traslada pruebe la incorporación fraudulenta y el tribunal ignore la ciudadanía de ese demandado. El § 1441(b)(2) solo bloquea el traslado por diversidad si un demandado «debidamente incorporado y emplazado» (properly joined and served) es ciudadano del estado del foro; trasladar antes de ese emplazamiento es snap removal. Error común: ambas puertas presuponen la cuantía; sin ella, el caso se devuelve igual. (初译待校)
+
+### 한국어 (初译待校)
+
+규칙: 사기적 결합(fraudulent joinder)은 원고 측의 수이고, 스냅 이송(snap removal)은 피고 측의 대응입니다. 두 수 모두 같은 조문을 둘러쌉니다. 28 U.S.C. § 1332(a)의 완전 다양성(분쟁 금액 75,000달러 초과)과 § 1441(b)(2)의 법정지 피고 규칙입니다. 원고가 비다양 피고(non-diverse)를 결합하면 완전 다양성이 깨져 사건은 주 법원에 남지만, 이송 피고가 사기적 결합을 입증하면 법원은 그 피고의 시민권을 무시합니다. § 1441(b)(2)는 「적법하게 결합되고 송달된(properly joined and served)」 피고가 제기 주의 시민일 때만 다양성 이송을 막으므로, 그 피고가 송달되기 전에 이송하는 것이 스냅 이송입니다. 주의: 두 문 모두 금액 문턱을 전제합니다. 다양성을 고쳐도 금액이 모자라면 환송됩니다. (초역, 교정 대기)
+
+### Tiếng Việt (初译待校)
+
+Quy tắc: gộp bị đơn gian lận (fraudulent joinder) là nước đi của nguyên đơn, còn chuyển vụ án chớp nhoáng (snap removal) là đòn đáp của bị đơn; cả hai đều xoay quanh cùng văn bản — tính đa dạng hoàn toàn theo 28 U.S.C. § 1332(a) (số tiền tranh chấp vượt 75.000 đô la) và quy tắc bị đơn tại diễn đàn của § 1441(b)(2). Nếu nguyên đơn gộp một bị đơn không đa dạng, tính đa dạng hoàn toàn sụp đổ và vụ án ở lại tòa bang — trừ khi bị đơn chuyển vụ án chứng minh được gộp gian lận, khi đó tòa bỏ qua quốc tịch công dân của bị đơn đó. § 1441(b)(2) chỉ chặn chuyển vụ án theo đa dạng khi một bị đơn «được gộp hợp lệ và đã tống đạt» (properly joined and served) là công dân của bang nơi khởi kiện; chuyển trước khi bị đơn đó được tống đạt chính là snap removal. Lưu ý: cả hai cửa đều giả định đã qua ngưỡng số tiền. (bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी (初译待校)
+
+नियम: कपटपूर्ण संयोजन (fraudulent joinder) वादी की चाल है और स्नैप रिमूवल (snap removal) प्रतिवादी का जवाब; दोनों एक ही पाठ के इर्द-गिर्द घूमते हैं — 28 U.S.C. § 1332(a) की पूर्ण विविधता (विवाद राशि 75,000 डॉलर से अधिक) और § 1441(b)(2) का फोरम-प्रतिवादी नियम। यदि वादी किसी गैर-विविध प्रतिवादी को जोड़ दे, तो पूर्ण विविधता टूट जाती है और मामला राज्य न्यायालय में रहता है — जब तक कि हटाने वाला प्रतिवादी कपटपूर्ण संयोजन सिद्ध न कर दे, तब न्यायालय उस प्रतिवादी की नागरिकता को अनदेखा करता है। § 1441(b)(2) विविधता-आधारित रिमूवल तभी रोकता है जब कोई प्रतिवादी «properly joined and served» होकर फोरम राज्य का नागरिक हो; उस प्रतिवादी की तामील से पहले हटाना ही स्नैप रिमूवल है। भूल: दोनों दरवाज़े राशि-द्वार को पूर्वधारित करते हैं। (प्रारंभिक अनुवाद, समीक्षा प्रतीक्षित)
+
+## 二、欺诈性合并三类：管辖事实欺诈、无可能胜诉、恶劣错误合并
+
+### 中文
+
+结论先行：通说把欺诈性合并分三类，答题按类对号。依据：第十一巡回在 Tapscott v. MS Dealer Service Corp., 77 F.3d 1353 (11th Cir. 1996) 系统整理——第一类是原告对管辖事实本身作虚假陈述（如谎报被告住所地）；第二类是原告对同州被告根本不存在任何可能的诉因（no possibility of a cause of action），这是实务中最常用的一类；第三类由 Tapscott 本案新增：多样被告与非多样被告之间不存在共同、连带或选择性责任，且对多样被告的索赔与对非多样被告的索赔毫无真实关联，错误合并（misjoinder）恶劣到构成欺诈性合并——但判决同时明说「仅仅错误合并并不等于欺诈性合并」（mere misjoinder is not fraudulent joinder），见 77 F.3d at 1360。实例：把两批互不相干交易的被告用同一份诉状打包、只为塞进一名同州被告，即可能落入第三类。易错点：第三类是第十一巡回的少数派扩张，多数巡回只认前两类，答题须先标明所在巡回口径。
+
+### English
+
+Rule: fraudulent joinder comes in three boxes, systematized in Tapscott v. MS Dealer Service Corp., 77 F.3d 1353 (11th Cir. 1996). First, outright fraud in pleading jurisdictional facts. Second — the workhorse — the plaintiff has no possibility of a cause of action against the non-diverse defendant. Third, Tapscott's own addition: a diverse defendant is joined with a non-diverse defendant as to whom there is no joint, several, or alternative liability, and the claim against the diverse defendant has no real connection to the claim against the non-diverse one; misjoinder "so egregious as to constitute fraudulent joinder" counts, but "mere misjoinder is not fraudulent joinder," 77 F.3d at 1360. Pitfall: the third box is a minority, Eleventh Circuit extension; most circuits recognize only the first two, so name your circuit first.
+
+### Español (初译待校)
+
+Regla: la incorporación fraudulenta tiene tres casillas, sistematizadas en Tapscott v. MS Dealer Service Corp., 77 F.3d 1353 (11th Cir. 1996). Primera: fraude directo al alegar los hechos jurisdiccionales. Segunda —la más usada—: el demandante carece de toda posibilidad de acción contra el demandado no diverso. Tercera, la aportación de Tapscott: un demandado diverso se une a uno no diverso sin responsabilidad conjunta, solidaria ni alternativa entre ellos y sin conexión real entre ambas reclamaciones; la incorporación errónea «tan grave que constituye incorporación fraudulenta» cuenta, pero «la mera incorporación errónea no es incorporación fraudulenta», 77 F.3d en 1360. Error común: la tercera casilla es una extensión minoritaria del Undécimo Circuito; la mayoría solo reconoce las dos primeras. (初译待校)
+
+### 한국어 (初译待校)
+
+규칙: 사기적 결합은 세 상자로 나뉘며, Tapscott v. MS Dealer Service Corp., 77 F.3d 1353 (11th Cir. 1996)이 체계화했습니다. 첫째, 관할 사실의 소답 자체에 대한 명백한 사기. 둘째(가장 많이 쓰이는 유형), 원고가 비다양 피고에 대해 어떤 소인(cause of action)도 성립할 가능성이 없는 경우. 셋째, Tapscott가 추가한 유형으로, 다양 피고와 비다양 피고 사이에 공동·연대·선택적 책임이 없고 다양 피고에 대한 청구와 비다양 피고에 대한 청구 사이에 실제 연관이 없을 때, 「사기적 결합을 구성할 만큼 악질적인」 잘못된 결합(misjoinder)은 사기적 결합이 되지만 「단순한 잘못된 결합은 사기적 결합이 아니다」(77 F.3d at 1360). 주의: 셋째 상자는 제11순회만의 소수 확장으로, 다수 순회는 앞의 둘만 인정합니다. (초역, 교정 대기)
+
+### Tiếng Việt (初译待校)
+
+Quy tắc: gộp gian lận có ba ô, được hệ thống hóa trong Tapscott v. MS Dealer Service Corp., 77 F.3d 1353 (11th Cir. 1996). Thứ nhất: gian lận trực tiếp khi khai các sự kiện về thẩm quyền. Thứ hai — ô dùng nhiều nhất —: nguyên đơn không có bất kỳ khả năng nào về căn cứ khởi kiện đối với bị đơn không đa dạng. Thứ ba, đóng góp của chính Tapscott: bị đơn đa dạng được gộp với bị đơn không đa dạng mà giữa họ không có trách nhiệm chung, liên đới hay thay thế, và yêu cầu đối với bị đơn đa dạng không có liên hệ thực sự với yêu cầu đối với bị đơn không đa dạng; gộp sai «nghiêm trọng đến mức cấu thành gộp gian lận» thì tính, nhưng «gộp sai đơn thuần không phải gộp gian lận», 77 F.3d tại 1360. Lưu ý: ô thứ ba là mở rộng thiểu số của Vòng 11; đa số vòng chỉ công nhận hai ô đầu. (bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी (初译待校)
+
+नियम: कपटपूर्ण संयोजन तीन खानों में बँटा है, जिन्हें Tapscott v. MS Dealer Service Corp., 77 F.3d 1353 (11th Cir. 1996) ने व्यवस्थित किया। पहला: क्षेत्राधिकार-तथ्यों की दलील में सीधा कपट। दूसरा — सबसे अधिक प्रयुक्त —: वादी के पास गैर-विविध प्रतिवादी के विरुद्ध वाद-कारण की कोई संभावना ही नहीं। तीसरा, Tapscott का अपना योगदान: विविध प्रतिवादी को ऐसे गैर-विविध प्रतिवादी के साथ जोड़ा गया हो जिसके साथ कोई संयुक्त, पृथक या वैकल्पिक दायित्व नहीं है और दोनों दावों में कोई वास्तविक संबंध नहीं; «इतना घोर» ग़लत संयोजन कि वह कपटपूर्ण संयोजन बन जाए, गिना जाता है, परंतु «मात्र ग़लत संयोजन कपटपूर्ण संयोजन नहीं है», 77 F.3d at 1360। भूल: तीसरा खाना ग्यारहवें सर्किट का अल्पमत विस्तार है; अधिकांश सर्किट केवल पहले दो मानते हैं। (प्रारंभिक अनुवाद, समीक्षा प्रतीक्षित)
+
+## 三、审查方法：穿透诉状、沉重举证与共同抗辩例外
+
+### 中文
+
+结论先行：欺诈性合并由主张移除的被告举证、负担沉重，法院可有限「穿透诉状」，但一切事实争议与法律疑义作有利于原告的解释，稍有合理胜诉可能即发回。依据：第五巡回全体法官庭审（en banc）在 Smallwood v. Illinois Central Railroad Co., 385 F.3d 568 (5th Cir. 2004) 确认两步——法院可以穿透诉状（pierce the pleadings）审看简易判决式证据，但检验问的是依州法是否存在「合理依据可预测原告能获偿」（reasonable basis for predicting recovery）；更关键的是共同抗辩规则（common defense rule）：若被告用来否定对同州被告索赔的抗辩（如联邦优先占领）同样一并消灭对全体被告的索赔，则该抗辩指向的是全案实体而非合并本身，不构成欺诈性合并，全案必须发回——该规则源出 Chesapeake & Ohio Railway Co. v. Cockrell, 232 U.S. 146 (1914)。算例：2004－1914＝90，即 Smallwood 重申 Cockrell 时该规则已运行 90 年。实例：铁路公司称州交通厅与自己都被同一联邦法优先占领挡住索赔，正中共同抗辩例外，地区法院连实体抗辩都不该先判。易错点：穿透诉状不是提前打一场简易判决，法院只看「有无合理可能」、不裁决谁最终胜诉。
+
+### English
+
+Rule: the removing defendant bears a heavy burden; the court may pierce the pleadings and consider summary-judgment-type evidence, but contested facts and legal ambiguities resolve for the plaintiff, and any reasonable possibility of recovery means remand. Smallwood v. Illinois Central Railroad Co., 385 F.3d 568 (5th Cir. 2004) (en banc) asks whether there is a reasonable basis for predicting that state law would allow recovery against the in-state defendant — and adds the common-defense rule: if the defense used to defeat the claim against the in-state defendant (there, federal preemption) equally disposes of the claims against all defendants, it goes to the merits of the whole case, not to the joinder, so there is no improper joinder and the entire suit must be remanded. The rule traces to Chesapeake & Ohio Railway Co. v. Cockrell, 232 U.S. 146 (1914); 2004 − 1914 = 90 years separate the two. Pitfall: piercing the pleadings is not a mini summary judgment on who ultimately wins.
+
+### Español (初译待校)
+
+Regla: quien traslada carga con una carga probatoria pesada; el tribunal puede perforar los escritos (pierce the pleadings) y valorar prueba tipo juicio sumario, pero los hechos controvertidos y las ambigüedades se resuelven a favor del demandante, y cualquier posibilidad razonable de recuperación impone la devolución. Smallwood v. Illinois Central Railroad Co., 385 F.3d 568 (5th Cir. 2004) (en banc) pregunta si existe una base razonable para predecir que el derecho estatal permitiría recuperar contra el demandado local, y añade la regla de la defensa común: si la defensa usada contra ese demandado (allí, la preemption federal) dispone igualmente de las reclamaciones contra todos los demandados, atañe al fondo de todo el caso y no a la incorporación, de modo que no hay incorporación impropia y todo el pleito se devuelve. La regla viene de Chesapeake & Ohio Railway Co. v. Cockrell, 232 U.S. 146 (1914); 2004 − 1914 = 90 años las separan. Error común: perforar los escritos no es un mini juicio sumario sobre quién ganará al final. (初译待校)
+
+### 한국어 (初译待校)
+
+규칙: 이송 피고가 무거운 입증 부담을 지며, 법원은 소답을 꿰뚫어(pierce the pleadings) 약식판결식 증거를 볼 수 있지만, 다투어지는 사실과 법적 모호성은 원고에게 유리하게 해석하고, 회복의 합리적 가능성이 조금이라도 있으면 환송합니다. Smallwood v. Illinois Central Railroad Co., 385 F.3d 568 (5th Cir. 2004)(전원합의체)은 주법이 거주지 피고에 대한 회복을 허용할 것이라고 예측할 합리적 근거가 있는지를 묻고, 공동 항변 규칙을 더합니다. 거주지 피고에 대한 청구를 꺾는 데 쓰인 항변(그 사건에서는 연방 우선점유)이 전체 피고에 대한 청구를 똑같이 소멸시킨다면, 그 항변은 결합이 아니라 사건 전체의 본안을 향하므로 부적절한 결합이 아니고 전 사건을 환송해야 합니다. 이 규칙은 Chesapeake & Ohio Railway Co. v. Cockrell, 232 U.S. 146 (1914)에서 나왔고, 2004 − 1914 = 90년의 간격이 있습니다. 주의: 소답 꿰뚫기는 누가 최종 승소할지를 미리 가리는 약식판결이 아닙니다. (초역, 교정 대기)
+
+### Tiếng Việt (初译待校)
+
+Quy tắc: bị đơn chuyển vụ án gánh gánh nặng chứng minh nặng nề; tòa có thể xuyên qua đơn kiện (pierce the pleadings) và xem xét chứng cứ kiểu phán quyết tóm tắt, nhưng các sự kiện tranh chấp và mơ hồ pháp lý được giải quyết có lợi cho nguyên đơn, và chỉ cần có khả năng hợp lý về việc được bồi thường là phải trả vụ án về. Smallwood v. Illinois Central Railroad Co., 385 F.3d 568 (5th Cir. 2004) (en banc) hỏi liệu có cơ sở hợp lý để dự đoán luật bang sẽ cho phép thắng kiện bị đơn trong bang hay không — và thêm quy tắc phòng thủ chung: nếu lập luận dùng để đánh bại yêu cầu đối với bị đơn trong bang (ở đó là quyền ưu tiên liên bang) cũng xử lý luôn yêu cầu đối với mọi bị đơn, thì nó chạm tới nội dung toàn vụ chứ không phải việc gộp, nên không có gộp không đúng và toàn bộ vụ án phải được trả về. Quy tắc bắt nguồn từ Chesapeake & Ohio Railway Co. v. Cockrell, 232 U.S. 146 (1914); 2004 − 1914 = 90 năm cách nhau. Lưu ý: xuyên đơn kiện không phải là phán quyết tóm tắt thu nhỏ về người thắng cuối cùng. (bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी (初译待校)
+
+नियम: हटाने वाले प्रतिवादी पर भारी प्रमाण-भार होता है; न्यायालय दलीलों को भेदकर (pierce the pleadings) सारांश-निर्णय जैसी सामग्री देख सकता है, परंतु विवादित तथ्य और कानूनी अस्पष्टताएँ वादी के पक्ष में सुलझती हैं, और वसूली की कोई भी उचित संभावना हो तो मामला वापस भेजा जाता है। Smallwood v. Illinois Central Railroad Co., 385 F.3d 568 (5th Cir. 2004) (en banc) पूछता है कि क्या यह भविष्यवाणी करने का उचित आधार है कि राज्य विधि राज्य-निवासी प्रतिवादी के विरुद्ध वसूली देगी — और साझा बचाव नियम जोड़ता है: यदि राज्य-निवासी प्रतिवादी के विरुद्ध प्रयुक्त बचाव (वहाँ संघीय पूर्वअधिकार) सभी प्रतिवादियों के दावों को समान रूप से समाप्त कर दे, तो वह पूरे मामले के गुण-दोष से जुड़ा है, संयोजन से नहीं; अतः अनुचित संयोजन नहीं है और पूरा वाद वापस भेजा जाएगा। यह नियम Chesapeake & Ohio Railway Co. v. Cockrell, 232 U.S. 146 (1914) से आता है; 2004 − 1914 = 90 वर्ष का अंतर है। भूल: दलील-भेदन अंतिम विजेता पर लघु सारांश-निर्णय नहीं है। (प्रारंभिक अनुवाद, समीक्षा प्रतीक्षित)
+
+## 四、抢先移除：条文只挡「已送达」的论坛被告，三大巡回按文本放行
+
+### 中文
+
+结论先行：抢先移除的胜负全在第 1441 条第 (b) 款第 (2) 项的七个字——「properly joined and served」（已被适当列名并完成送达）；同州被告尚未被送达时，该款按文本尚不启动。依据：第三巡回先在 Encompass Insurance Co. v. Stone Mansion Restaurant Inc., 902 F.3d 147 (3d Cir. 2018) 按文本放行；第二巡回在 Gibbons v. Bristol-Myers Squibb Co., 919 F.3d 699, 705 (2d Cir. 2019) 跟进，明说成文法「明白规定」只有在本州被告已按州法完成送达后才禁止移除，并认定送达前移除「既不荒谬也不根本不公」；第五巡回在 Texas Brine Co. v. American Arbitration Association, 955 F.3d 482 (5th Cir. 2020) 完成三巡回合流。算例：2020－2018＝2，短短两年间三家巡回先后表态。原告侧的反论——这是靠电子案卷监控抢时间的博弈、结果荒谬——在上述巡回均未被接受，理由是送达要求本身可以理解为国会为限制博弈而设的可操作明线。实例：被告靠案卷提醒在起诉当日、送达之前提交移除通知，在第二、三、五巡回可守住；在尚无巡回判例的地区，地区法院分歧仍在，须逐区查判例。易错点：抢先移除只绕开论坛被告规则，不豁免完全多样性、金额门槛与第 1446 条的 30 天时钟，同州被告一旦先被送达，窗口立即关闭。
+
+### English
+
+Rule: snap removal turns on seven words in § 1441(b)(2) — "properly joined and served." Until the home-state defendant has been served, the forum-defendant bar by its text has not switched on. The Third Circuit so held in Encompass Insurance Co. v. Stone Mansion Restaurant Inc., 902 F.3d 147 (3d Cir. 2018); the Second Circuit followed in Gibbons v. Bristol-Myers Squibb Co., 919 F.3d 699, 705 (2d Cir. 2019), holding the statute "plainly provides" the bar applies only once a home-state defendant has been served in accordance with state law, and that pre-service removal is "neither absurd nor fundamentally unfair"; the Fifth Circuit completed the trio in Texas Brine Co. v. American Arbitration Association, 955 F.3d 482 (5th Cir. 2020) — 2020 − 2018 = 2 years for three circuits to align. The plaintiffs' gamesmanship and absurdity arguments lost in each: the service requirement can itself be read as Congress's administrable line. Pitfall: snap removal bypasses only the forum-defendant rule — complete diversity, the amount gate, and § 1446's 30-day clock still apply, and the window closes the moment the forum defendant is served first.
+
+### Español (初译待校)
+
+Regla: el traslado anticipado se decide en siete palabras del § 1441(b)(2): «properly joined and served». Hasta que el demandado del estado del foro no ha sido emplazado, la prohibición del demandado del foro, según su texto, aún no se activa. Así lo sostuvo el Tercer Circuito en Encompass Insurance Co. v. Stone Mansion Restaurant Inc., 902 F.3d 147 (3d Cir. 2018); el Segundo Circuito siguió en Gibbons v. Bristol-Myers Squibb Co., 919 F.3d 699, 705 (2d Cir. 2019): la ley «establece claramente» que la prohibición rige solo una vez emplazado el demandado local conforme al derecho estatal, y trasladar antes del emplazamiento «no es absurdo ni fundamentalmente injusto»; el Quinto Circuito completó el trío en Texas Brine Co. v. American Arbitration Association, 955 F.3d 482 (5th Cir. 2020) — 2020 − 2018 = 2 años para que tres circuitos coincidieran. Los argumentos de maniobra y absurdo perdieron en todos: el requisito de emplazamiento puede leerse como la línea administrable que fijó el Congreso. Error común: el snap removal solo esquiva la regla del demandado del foro; la diversidad completa, la cuantía y el plazo de 30 días del § 1446 siguen aplicando. (初译待校)
+
+### 한국어 (初译待校)
+
+규칙: 스냅 이송은 § 1441(b)(2)의 「properly joined and served」라는 표현에서 갈립니다. 법정지 피고가 송달되기 전까지는 법정지 피고 금지 조항이 문언상 아직 켜지지 않습니다. 제3순회는 Encompass Insurance Co. v. Stone Mansion Restaurant Inc., 902 F.3d 147 (3d Cir. 2018)에서 그렇게 판단했고, 제2순회는 Gibbons v. Bristol-Myers Squibb Co., 919 F.3d 699, 705 (2d Cir. 2019)에서 법이 「명백히 규정」하기를 본주 피고가 주법에 따라 송달된 뒤에야 금지가 적용되며 송달 전 이송은 「불합리하지도 근본적으로 불공정하지도 않다」고 했고, 제5순회는 Texas Brine Co. v. American Arbitration Association, 955 F.3d 482 (5th Cir. 2020)로 합류했습니다. 2020 − 2018 = 2년 만에 세 순회가 정렬한 셈입니다. 원고 측의 게임·불합리 주장은 모두 패했습니다. 송달 요건 자체가 의회가 정한 집행 가능한 선으로 읽힐 수 있기 때문입니다. 주의: 스냅 이송은 법정지 피고 규칙만 피할 뿐, 완전 다양성·금액 문턱·§ 1446의 30일 시계는 그대로 적용됩니다. (초역, 교정 대기)
+
+### Tiếng Việt (初译待校)
+
+Quy tắc: snap removal quyết định ở cụm từ «properly joined and served» trong § 1441(b)(2). Chừng nào bị đơn tại bang diễn đàn chưa được tống đạt, lệnh cấm bị đơn diễn đàn theo văn bản chưa bật. Vòng 3 quyết như vậy trong Encompass Insurance Co. v. Stone Mansion Restaurant Inc., 902 F.3d 147 (3d Cir. 2018); Vòng 2 theo sau trong Gibbons v. Bristol-Myers Squibb Co., 919 F.3d 699, 705 (2d Cir. 2019): luật «quy định rõ ràng» rằng lệnh cấm chỉ áp dụng khi bị đơn trong bang đã được tống đạt theo luật bang, và chuyển vụ án trước tống đạt «không vô lý cũng không căn bản bất công»; Vòng 5 hoàn tất bộ ba trong Texas Brine Co. v. American Arbitration Association, 955 F.3d 482 (5th Cir. 2020) — 2020 − 2018 = 2 năm để ba vòng cùng hướng. Lập luận về trò chơi thủ tục và sự vô lý đều thua: yêu cầu tống đạt tự nó có thể là đường ranh giới dễ áp dụng mà Quốc hội đã vạch. Lưu ý: snap removal chỉ tránh quy tắc bị đơn diễn đàn — đa dạng hoàn toàn, ngưỡng số tiền và đồng hồ 30 ngày của § 1446 vẫn áp dụng. (bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी (初译待校)
+
+नियम: स्नैप रिमूवल § 1441(b)(2) के शब्दों «properly joined and served» पर टिका है। जब तक गृह-राज्य प्रतिवादी की तामील नहीं होती, फोरम-प्रतिवादी प्रतिबंध पाठ के अनुसार सक्रिय ही नहीं होता। तीसरे सर्किट ने Encompass Insurance Co. v. Stone Mansion Restaurant Inc., 902 F.3d 147 (3d Cir. 2018) में यही कहा; दूसरे सर्किट ने Gibbons v. Bristol-Myers Squibb Co., 919 F.3d 699, 705 (2d Cir. 2019) में कहा कि कानून «स्पष्ट रूप से» यही कहता है कि प्रतिबंध तभी लागू होता है जब गृह-राज्य प्रतिवादी राज्य विधि के अनुसार तामील हो चुका हो, और तामील-पूर्व रिमूवल «न बेतुका है न मौलिक रूप से अनुचित»; पाँचवें सर्किट ने Texas Brine Co. v. American Arbitration Association, 955 F.3d 482 (5th Cir. 2020) से त्रिक पूरा किया — 2020 − 2018 = 2 वर्षों में तीन सर्किट एकमत हुए। खेलभावना और बेतुकापन के तर्क हर जगह हारे: तामील-शर्त स्वयं कांग्रेस की प्रशासनीय रेखा हो सकती है। भूल: स्नैप रिमूवल केवल फोरम-प्रतिवादी नियम को टालता है — पूर्ण विविधता, राशि-द्वार और § 1446 की 30-दिन की घड़ी बरकरार रहती है। (प्रारंभिक अनुवाद, समीक्षा प्रतीक्षित)
+
+## 五、发回出口、移除后追加被告与加州坐标
+
+### 中文
+
+结论先行：暗门之争最终都要回到第 1447 条的出口处理，加州口径单独注明如下。依据：其一，第 1447 条第 (c) 款——以管辖缺陷以外理由提出的发回动议须在移除通知备案后 30 天内提出，管辖缺陷则在终局判决前任何时候显出即必须发回；欺诈性合并之争属管辖问题、不受 30 天放弃线约束，抢先移除是否合规之争在多数法院亦按第 (b) 款第 (2) 项的管辖性条件处理，答题先定性再套时钟。其二，第 1447 条第 (e) 款——移除后原告申请追加会摧毁管辖的被告时，法院二选一：拒绝追加并继续审理，或准许追加并把全案发回州法院；这是原告在移除后试图重建非多样性的法定闸口，法院会审查追加动机。其三，加州坐标：加州州法院起诉的案件按起诉县落入中区、北区、南区、东区四个联邦司法区之一移除，发回即回到原受理的加州高等法院；第九巡回尚无与 Gibbons 同级的抢先移除终局判例可引，加州各地区法院判决口径不一，实务上须按目标地区法院逐案查近期判例，不得把第二、三、五巡回的文本口径直接当作加州定论。算例：2026－1914＝112，Cockrell 的共同抗辩源头距今 112 年仍在 Smallwood 框架内被援引。易错点：把第 (e) 款的「追加被告」与起诉时的「欺诈性合并」混为一谈——前者在移除后、由法官裁量二选一，后者在移除时、由被告负沉重举证。
+
+### English
+
+Rule: both doors exit through § 1447, and the California coordinates are these. First, § 1447(c): remand motions on non-jurisdictional grounds must be filed within 30 days of the notice of removal, while a jurisdictional defect requires remand at any time before final judgment; a fraudulent-joinder fight is jurisdictional and is not waived by the 30-day line. Second, § 1447(e): if after removal the plaintiff seeks to join additional defendants whose joinder would destroy subject-matter jurisdiction, the court may deny joinder and proceed, or permit joinder and remand the whole action — the statutory gate for rebuilding non-diversity after removal, with the plaintiff's motive examined. Third, California: a case filed in a California superior court is removed to whichever of the Central, Northern, Southern, or Eastern Districts embraces the county, and remand returns it to that superior court; the Ninth Circuit has no Gibbons-level snap-removal precedent, and California district courts are not uniform, so check the target district's recent cases rather than importing the Second, Third, and Fifth Circuits' textual rule as settled California law. Arithmetic: 2026 − 1914 = 112 years from Cockrell. Pitfall: do not conflate § 1447(e) post-removal joinder (judicial either/or discretion) with fraudulent joinder at removal (defendant's heavy burden).
+
+### Español (初译待校)
+
+Regla: ambas puertas salen por el § 1447, y las coordenadas de California son estas. Primero, § 1447(c): las mociones de devolución por motivos no jurisdiccionales deben presentarse dentro de los 30 días del aviso de traslado, mientras que un defecto jurisdiccional impone la devolución en cualquier momento antes de la sentencia definitiva; la disputa sobre incorporación fraudulenta es jurisdiccional y no se pierde por el plazo de 30 días. Segundo, § 1447(e): si tras el traslado el demandante pide incorporar demandados adicionales cuya incorporación destruiría la jurisdicción, el tribunal puede denegar la incorporación y seguir, o permitirla y devolver todo el caso — la puerta legal para reconstruir la no diversidad tras el traslado, examinando el motivo del demandante. Tercero, California: el caso presentado en un tribunal superior de California se traslada al distrito federal —Central, Norte, Sur o Este— que abarque el condado, y la devolución lo regresa a ese tribunal superior; el Noveno Circuito carece de un precedente de snap removal al nivel de Gibbons y los tribunales de distrito californianos no son uniformes, así que hay que revisar la jurisprudencia reciente del distrito destino. Cálculo: 2026 − 1914 = 112 años desde Cockrell. Error común: no confundir la incorporación posterior del § 1447(e) (discreción judicial alternativa) con la incorporación fraudulenta al trasladar (carga pesada del demandado). (初译待校)
+
+### 한국어 (初译待校)
+
+규칙: 두 문 모두 § 1447로 나가며, 캘리포니아 좌표는 다음과 같습니다. 첫째, § 1447(c): 비관할 사유의 환송 신청은 이송 통지 후 30일 이내에 해야 하지만, 관할 흠결은 최종 판결 전 어느 때라도 드러나면 환송해야 합니다. 사기적 결합 다툼은 관할 문제이므로 30일 포기선에 걸리지 않습니다. 둘째, § 1447(e): 이송 후 원고가 관할을 파괴할 추가 피고의 결합을 신청하면 법원은 결합을 거부하고 계속 진행하거나, 결합을 허가하고 전 사건을 주 법원으로 환송하는 양자택일을 합니다. 이는 이송 후 비다양성을 재건하려는 시도의 법정 관문이며 원고의 동기가 심사됩니다. 셋째, 캘리포니아: 캘리포니아 상급법원에 제기된 사건은 카운티를 관할하는 중부·북부·남부·동부 지구 중 하나로 이송되고, 환송되면 그 상급법원으로 돌아갑니다. 제9순회에는 Gibbons급의 스냅 이송 종국 판례가 없고 캘리포니아 지방법원들의 입장이 통일되어 있지 않으므로, 제2·3·5순회의 문언 논리를 캘리포니아의 정론으로 가져오지 말고 목표 지방법원의 최근 판례를 확인해야 합니다. 계산: 2026 − 1914 = 112년(Cockrell 이후). 주의: § 1447(e)의 이송 후 결합(법원의 양자택일 재량)과 이송 시점의 사기적 결합(피고의 무거운 입증)을 혼동하지 마십시오. (초역, 교정 대기)
+
+### Tiếng Việt (初译待校)
+
+Quy tắc: cả hai cửa đều ra qua § 1447, và tọa độ California như sau. Thứ nhất, § 1447(c): đơn xin trả vụ án vì lý do phi thẩm quyền phải nộp trong 30 ngày kể từ thông báo chuyển vụ án, còn khiếm khuyết thẩm quyền thì phải trả về bất cứ lúc nào trước phán quyết cuối cùng; tranh chấp về gộp gian lận là vấn đề thẩm quyền nên không bị mất theo mốc 30 ngày. Thứ hai, § 1447(e): nếu sau khi chuyển vụ án, nguyên đơn xin gộp thêm bị đơn mà việc gộp sẽ phá hủy thẩm quyền, tòa có thể từ chối việc gộp và tiếp tục, hoặc cho phép gộp và trả toàn bộ vụ án về tòa bang — cửa luật định cho việc tái dựng tính không đa dạng sau chuyển vụ án, với động cơ của nguyên đơn bị xem xét. Thứ ba, California: vụ án nộp tại tòa thượng thẩm California được chuyển tới một trong bốn quận liên bang Trung, Bắc, Nam, Đông bao phủ hạt đó, và khi trả về thì quay lại tòa thượng thẩm ấy; Vòng 9 chưa có tiền lệ snap removal ngang mức Gibbons và các tòa quận ở California không thống nhất, nên phải kiểm tra án lệ gần đây của quận đích. Tính: 2026 − 1914 = 112 năm kể từ Cockrell. Lưu ý: đừng nhầm việc gộp sau chuyển vụ án theo § 1447(e) (quyền lựa chọn của thẩm phán) với gộp gian lận tại thời điểm chuyển (gánh nặng nặng nề của bị đơn). (bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी (初译待校)
+
+नियम: दोनों दरवाज़े § 1447 से निकलते हैं, और California निर्देशांक ये हैं। पहला, § 1447(c): गैर-क्षेत्राधिकार आधारों पर वापसी-प्रस्ताव रिमूवल सूचना के 30 दिनों के भीतर दाखिल होना चाहिए, जबकि क्षेत्राधिकार दोष अंतिम निर्णय से पहले किसी भी समय दिखे तो वापसी अनिवार्य है; कपटपूर्ण संयोजन का विवाद क्षेत्राधिकार-संबंधी है और 30-दिन की रेखा से समाप्त नहीं होता। दूसरा, § 1447(e): यदि रिमूवल के बाद वादी ऐसे अतिरिक्त प्रतिवादी जोड़ना चाहे जिनका संयोजन क्षेत्राधिकार नष्ट कर दे, तो न्यायालय संयोजन अस्वीकार करके आगे बढ़ सकता है, या संयोजन स्वीकार करके पूरा मामला राज्य न्यायालय वापस भेज सकता है — यह रिमूवल के बाद गैर-विविधता पुनः बनाने का वैधानिक द्वार है, जिसमें वादी का उद्देश्य परखा जाता है। तीसरा, California: California उच्च न्यायालय में दाखिल मामला उस काउंटी को समेटने वाले Central, Northern, Southern या Eastern District में हटाया जाता है, और वापसी उसी उच्च न्यायालय को होती है; नौवें सर्किट के पास Gibbons-स्तर का स्नैप-रिमूवल पूर्वोदाहरण नहीं है और California ज़िला न्यायालय एकमत नहीं हैं, इसलिए लक्ष्य ज़िले के हालिया निर्णय जाँचें। गणना: 2026 − 1914 = 112 वर्ष Cockrell से। भूल: § 1447(e) के रिमूवल-पश्चात संयोजन (न्यायाधीश का द्विकल्प विवेक) को रिमूवल-समय के कपटपूर्ण संयोजन (प्रतिवादी का भारी भार) से न मिलाएँ। (प्रारंभिक अनुवाद, समीक्षा प्रतीक्षित)
+
+声明：个人学习笔记，不构成法律建议。 / Disclaimer: Personal study notes only; not legal advice.

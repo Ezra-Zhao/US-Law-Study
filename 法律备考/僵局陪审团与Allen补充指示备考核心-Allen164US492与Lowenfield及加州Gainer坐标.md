@@ -41,3 +41,19 @@ Thủ tục và tọa độ California khép lại chủ đề. Nếu nghị án
 प्रक्रिया और California निर्देशांक विषय को समाप्त करते हैं। यदि विचार-विमर्श सचमुच विफल हो जाए, तो न्यायाधीश mistrial घोषित करता है और अभियोजन सामान्यतः पुनः मुकदमा चला सकता है — United States v. Perez, 22 U.S. 579 (1824) के «स्पष्ट आवश्यकता» सिद्धांत के तहत दोहरी कार्यवाही बाधा नहीं है। संघीय स्तर पर, संघीय आपराधिक प्रक्रिया नियमों का नियम 31 सर्वसम्मति, आंशिक निर्णय और व्यक्तिगत पूछताछ को नियंत्रित करता है, और नियम 26.3 mistrial घोषित करने से पहले पक्षों को सुनने की माँग करता है। California दूसरा रास्ता लेता है: People v. Gainer, 19 Cal.3d 835 (1977) ने Allen निर्देश को अल्पमत पर दबाव की ओर झुका हुआ मानकर अस्वीकार किया और तटस्थ «विचार-विमर्श जारी रखें» निर्देश अपनाया (आज के CALCRIM No. 3551 का पूर्वरूप); California दंड संहिता § 1140 कहती है कि वैधानिक परिस्थितियों के सिवाय निर्णय से पहले जूरी भंग नहीं की जा सकती। परीक्षा-सूत्र: संघीय अदालतें संशोधित Allen उपयोग कर सकती हैं; California राज्य अदालतें नहीं — वही गतिरोध, दो निर्देशांक, इसलिए पहले क्षेत्राधिकार पहचानें। (प्रारंभिक अनुवाद, समीक्षा लंबित)
 
 声明：个人学习笔记，不构成法律建议。 / Disclaimer: Personal study notes only; not legal advice.
+
+## 补译增量（2026-12-29 09:55轮）
+
+本节为存量补译增量，只复述上文已有事实，为韩语、越南语、印地语读者补一份核心摘要，不新增事实。
+
+### 한국어 (初译待校)
+
+요약: Allen v. United States, 164 U.S. 492 (1896)의 Allen 지시는 세 부분으로 구성됩니다. 전체를 향한 표현, 합리적 의심을 넘는 입증과 검사의 부담 재확인, 정직한 확신을 버리지 말라는 명시입니다. Jenkins v. United States, 380 U.S. 445 (1965)는 시간 압박 아래 「반드시 결론에 도달해야 한다」는 지시를 강압적이라고 보았고, Lowenfield v. Phelps, 484 U.S. 231 (1988)은 사형 사건에서도 완화된 개량 지시를 인정했으며 강압성은 전체 정황으로 판단합니다. 평의가 실패하면 재판무효가 선언되고 United States v. Perez, 22 U.S. 579 (1824)의 명백한 필요성 법리에 따라 재심이 가능하며, 연방형사소송규칙 제31조와 제26.3조가 적용됩니다. 캘리포니아는 People v. Gainer, 19 Cal.3d 835 (1977)로 Allen 지시를 거부하고 중립적인 계속 평의 지시(현행 CALCRIM No. 3551)를 채택했고, 형법전 제1140조는 법정 사유가 없으면 평결 전 배심 해산을 금지합니다. (초역, 교정 대기)
+
+### Tiếng Việt (初译待校)
+
+Tóm tắt: hướng dẫn Allen trong Allen v. United States, 164 U.S. 492 (1896) gồm ba phần: lời lẽ hướng tới toàn thể bồi thẩm viên, nhắc lại việc chứng minh vượt qua nghi ngờ hợp lý và gánh nặng thuộc về công tố, và tuyên bố rõ không ai phải từ bỏ niềm tin trung thực. Jenkins v. United States, 380 U.S. 445 (1965) coi câu «các vị phải ra quyết định» dưới áp lực thời gian là cưỡng ép; Lowenfield v. Phelps, 484 U.S. 231 (1988) giữ nguyên hướng dẫn Allen cải tiến nhẹ nhàng ngay cả trong án tử hình, và tính cưỡng ép được xét theo toàn bộ hoàn cảnh. Nếu nghị án thất bại, tòa tuyên bố mistrial và việc xử lại được phép theo học thuyết sự cần thiết rõ ràng của United States v. Perez, 22 U.S. 579 (1824), với Điều 31 và Điều 26.3 của Bộ quy tắc Tố tụng Hình sự Liên bang. California đã bác hướng dẫn Allen trong People v. Gainer, 19 Cal.3d 835 (1977), và áp dụng hướng dẫn trung lập «tiếp tục nghị án» (tiền thân của CALCRIM No. 3551), và Bộ luật Hình sự § 1140 cấm giải tán bồi thẩm đoàn trước phán quyết trừ trường hợp luật định. (bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी (初译待校)
+
+सारांश: Allen v. United States, 164 U.S. 492 (1896) का Allen निर्देश तीन भागों का है: सभी जूरी सदस्यों को संबोधित भाषा, उचित संदेह से परे प्रमाण और अभियोजन के भार की पुनः पुष्टि, और स्पष्ट कथन कि कोई अपनी ईमानदार धारणा न छोड़े। Jenkins v. United States, 380 U.S. 445 (1965) ने समय-दबाव में «आपको निर्णय पर पहुँचना ही होगा» को बलप्रयोग माना; Lowenfield v. Phelps, 484 U.S. 231 (1988) ने मृत्युदंड मामले में भी सौम्य संशोधित निर्देश बरकरार रखा और बलप्रयोग संपूर्ण परिस्थितियों से आँका जाता है। विचार-विमर्श विफल होने पर mistrial घोषित होता है और United States v. Perez, 22 U.S. 579 (1824) के स्पष्ट आवश्यकता सिद्धांत के तहत पुनः विचारण संभव है, जिसमें नियम 31 और 26.3 लागू होते हैं। California ने People v. Gainer, 19 Cal.3d 835 (1977) में Allen निर्देश अस्वीकार कर तटस्थ «विचार-विमर्श जारी रखें» निर्देश (आज का CALCRIM No. 3551) अपनाया, और दंड संहिता § 1140 वैधानिक परिस्थितियों के सिवाय निर्णय से पहले जूरी भंग करने पर रोक लगाती है। (प्रारंभिक अनुवाद, समीक्षा प्रतीक्षित)
