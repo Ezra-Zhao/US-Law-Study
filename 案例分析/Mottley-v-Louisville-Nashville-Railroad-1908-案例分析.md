@@ -63,3 +63,18 @@ Holmes 대법관의 의견은 오늘까지 살아 있는 규칙을 세웠습니�
 ---
 
 > 个人学习笔记，不构成法律建议。/ Personal study notes; not legal advice.
+
+---
+
+## 补译增量（2026-12-28 15:55轮）
+
+本节为存量补译增量，只复述原文已有事实，把核心规则再以韩语、越南语、印地语各作一段摘要：1871 年和解换来的终身免费乘车证、1906 年 Hepburn 法自 1907 年 1 月 1 日起禁止免费乘车证、夫妇把联邦问题全写进对被告抗辩的预先拆招里，于是 Louisville & Nashville R.R. v. Mottley, 211 U.S. 149 (1908) 确立恰当提出规则——联邦问题必须出现在原告自己诉求陈述的正面，预想的抗辩不创设联邦管辖；Franchise Tax Board, 463 U.S. 1 (1983) 后来把规则重述为联邦问题须在诉状正面。
+
+### 한국어（初译待校）
+1871년 화해로 받은 평생 무료 승차권은 1906년 Hepburn 법이 1907년 1월 1일부터 무료 승차권을 금지하면서 갱신이 거부됐습니다. Mottley 부부는 연방 문제를 피고 항변의 예상 반박 안에만 적었고, Louisville & Nashville R.R. v. Mottley, 211 U.S. 149 (1908)는 적정 기재 규칙(well-pleaded complaint rule)을 세웠습니다. 연방 문제는 원고 자신의 청구 진술 표면에 나타나야 하며, 예상되는 항변은 연방 관할을 만들지 못합니다. Franchise Tax Board, 463 U.S. 1 (1983)은 이 규칙을 소장 표면의 문제로 재정식화했습니다.
+
+### Tiếng Việt（初译待校）
+Tấm vé miễn phí trọn đời nhận được từ hòa giải năm 1871 bị từ chối gia hạn khi Đạo luật Hepburn năm 1906 cấm vé miễn phí kể từ 1 tháng 1 năm 1907. Vợ chồng Mottley đặt mọi vấn đề liên bang bên trong phần đón trước biện hộ của bị đơn, và Louisville & Nashville R.R. v. Mottley, 211 U.S. 149 (1908) đã thiết lập quy tắc đơn kiện được soạn đúng (well-pleaded complaint rule): vấn đề liên bang phải xuất hiện trên mặt phần trình bày yêu cầu của chính nguyên đơn, và biện hộ được dự đoán trước không tạo ra thẩm quyền liên bang. Franchise Tax Board, 463 U.S. 1 (1983) về sau phát biểu lại quy tắc này như vấn đề nằm trên mặt đơn kiện.
+
+### हिन्दी（初译待校）
+1871 के समझौते से मिले आजीवन मुफ़्त पास का नवीनीकरण तब रुका जब 1906 के Hepburn Act ने 1 जनवरी 1907 से मुफ़्त पासों पर रोक लगा दी। Mottley दंपति ने हर संघीय प्रश्न प्रतिवादी के बचाव की पूर्व-कल्पना के भीतर रखा, और Louisville & Nashville R.R. v. Mottley, 211 U.S. 149 (1908) ने सु-प्रस्तुत वादपत्र नियम (well-pleaded complaint rule) स्थापित किया: संघीय प्रश्न वादी के अपने दावे-कथन के मुखपृष्ठ पर आना चाहिए, और पूर्वानुमानित बचाव संघीय क्षेत्राधिकार नहीं बनाता। Franchise Tax Board, 463 U.S. 1 (1983) ने बाद में इस नियम को वादपत्र के मुखपृष्ठ की बात के रूप में दोहराया।
