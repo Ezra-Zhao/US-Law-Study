@@ -1,3 +1,13 @@
+## 2026-12-29 07:55轮
+
+- 选题实查：本轮断点为法律备考＋案例分析各 1 篇新文（承 04:55 轮断点）。再扫「案件法则／law of the case／Christianson／Kowis」两板块文件名全数零专篇，故定题案件法则（law of the case）成对写、案例落 Christianson；写前已回一手源核对 govinfo 刊载 U.S. Reports 第 486 卷 Christianson 判决原文与 syllabus（Brennan 一致意见、1988-04-18 辩论、1988-06-17 宣判、822 F.2d 1544 被撤销并发回移送）、Arizona v. California, 460 U.S. 605, 618 与第 618 页注 8、Messenger v. Anderson, 225 U.S. 436, 444 (1912)，及 Kowis v. Howard, 3 Cal.4th 888, 892–893 (1992) 原文转引，算例本地复算闭环。
+- 法律备考新文：[《案件法则备考深挖》](法律备考/案件法则备考深挖-Christianson486US800与Arizona460US618及加州Kowis坐标.md)——本体（Arizona 定义、同案同问题、及于同级法院）、与既判力／争点排除的触发点与强度之别、与 mandate rule 的关系（指令规则为案件法则的具体应用、垂直服从）、自由裁量性质与例外五格（明显错误＋明显不公连体格、后续证据实质不同、控制性法律变更、移送场景 plausible 即止）、Christianson 三层定位与加州坐标单独注明（Kowis 定义与「令状简易驳回非经替代令状后书面意见不产生案件法则」线）；算例 2026－1988＝38、1992－1988＝4 本地复算闭环，5 大节×六语对照（后四语标初译待校）。
+- 案例分析新文（成对）：[《Christianson-v-Colt-Industries-1988-案例分析》](案例分析/Christianson-v-Colt-Industries-1988-案例分析.md)——Christianson v. Colt Industries Operating Corp., 486 U.S. 800 (1988)（联邦最高法院，Brennan 法官执笔一致意见，Stevens 法官协同、Blackmun 法官加入）：M16 专利与贸易秘密背景、反托拉斯（《谢尔曼法》第 1、2 条）州法干扰索赔与地区法院责任简易判决（609 F. Supp. 1174）、联邦巡回与第七巡回互称「明显错了」的移送乒乓（798 F.2d 1051；822 F.2d 1544）、诉状面索赔检验与专利抗辩不产生专利管辖（28 U.S.C. § 1338(a)、§ 1295(a)(1)、FRCP 第 15(b) 条）、案件法则三层判旨（第一个作决定的是联邦巡回、惯例而非权力限制、不能约束最高法院）与处置（撤销并发回、依第 1631 条只能驳回或移送）；算例 1988－1975＝13、1988－1983＝5、819－800＝19 本地复算闭环，5 大节×六语对照（后四语标初译待校）。
+- 存量补译 2 篇：《Nix v. Williams, 467 U.S. 431 (1984) 案例分析》（无「补译增量」标记旧文中韩文＋天城文字符合计最薄弱，并列 1,979；Brewer 续篇、约 200 名志愿者网格搜寻、Burger 首席大法官 6 比 3 确立必然发现例外、优势证据标准）与《美国全地形车与越野车法地图》（并列最薄弱，1,979；15 U.S.C. § 2089 与 16 C.F.R. Part 1420 三层拼图、加州《车辆法典》第 16.5 编第 38000–38604 条与第 38505 条头盔等坐标）文末各追加「补译增量（2026-12-29 07:55轮）」一节（中文引导＋韩／越／印核心摘要，只复述原文已有事实），原文只增不删（git diff：2 篇各 +18 行、0 删除）。
+- 交叉验证：DeepSeek（deepseek-chat）异模型审 C1–C16 与 B1–B2 共 18 条，17 条 CONFIRMED；1 条 FLAG（C13）经一手源裁定为审方误报、驳回——审方称本案 5 比 4、Stevens 异议，经 govinfo 刊载 U.S. Reports syllabus 逐字核对为「Brennan, J., delivered the opinion for a unanimous Court. Stevens, J., filed a concurring opinion, in which Blackmun, J., joined」，与新文一致，终局 PASS、无改稿（记录存 ~/workspace/goals/github-20000-stars/hidden_files/review-0755-20261229-law/，含 claims.md、prompt.txt、deepseek-raw.json、deepseek-review.txt、adjudication.md、verdict.md，不入仓）。
+- 下一轮断点：常用法律常识＋美国法律图谱各 1 篇新文。
+- 推送状态：待主代理统一推送（本轮按分工不 commit、不 push）。
+
 ## 2026-12-29 04:55轮
 
 - 选题实查：本轮断点为常用法律常识＋美国法律图谱各 1 篇新文（承 03:55 轮护照签证欺诈/Browder 断点）。候选竞选财务（图谱已有《美国竞选财务法地图》）、人脸识别（图谱已有《美国生物识别与基因隐私法地图》）经文件名实查弃题；再扫「公开会议／布朗法／Bagley-Keene／阳光法」两板块文件名全数零专篇（仓内仅官员社交账号拉黑篇旁及第54952.2条定义、信息公开地图旁及 Bagley-Keene，均非公开会议本体），故定题政府公开会议成对写；写前已回一手源核对 leginfo 刊载《政府法典》第54954.2、54952.2、54960.1条原文、Cornell LII 刊载 5 U.S.C. § 552b 原文与州官方刊载 Bagley-Keene 第11125条原文，算例本地复算闭环。
