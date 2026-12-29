@@ -65,3 +65,17 @@ Các bang không đi cùng một nhịp. Đa số bang sao chép mô hình liên
 ---
 
 *声明：本文为个人学习笔记，不构成法律、税务或医疗建议。*
+
+
+## 补译增量（2026-12-28 17:55轮）
+
+中文引导：本节为存量补译，只复述原文已有事实，核心摘要以韩语、越南语、印地语补足。原文要点：1938 年 FRCP 第 12(b) 条把普通法 demurrer 收编为答辩前动议清单；Conley v. Gibson, 355 U.S. 41 (1957) 的「无事实集合」宽松口径被 Twombly, 550 U.S. 544 (2007) 的合理性标准退役，Iqbal, 556 U.S. 662 (2009) 将两步法扩展到一切联邦民事案件；各州三格并存，加州以《民事诉讼法典》第 430.10 条保留 demurrer、第 430.41 条要求先协商，与第 425.16 条看证据、可立即上诉的反 SLAPP 特别驳回动议分工不同。
+
+### 한국어（初译待校）
+핵심 요약: 1938년 FRCP 제12(b)조는 보통법 demurrer를 답변 전 신청 목록으로 흡수했습니다. Conley v. Gibson, 355 U.S. 41 (1957)의 관대한 「사실 집합 없음」 기준은 Twombly, 550 U.S. 544 (2007)의 합리성(plausibility) 기준으로 퇴역했고, Iqbal, 556 U.S. 662 (2009)는 두 단계 방법을 모든 연방 민사 사건으로 확장했습니다. 주들은 세 칸으로 나뉘어 공존합니다. 캘리포니아는 《민사소송법전》 제430.10조로 demurrer를 남기고 제430.41조는 사전 협의를 요구하며, 증거를 보고 즉시 항소가 가능한 제425.16조의 반SLAPP 특별 삭제 신청과는 역할이 다릅니다.
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: Năm 1938, FRCP Rule 12(b) thu demurrer của thông luật vào danh mục đơn trước khi trả lời. Chuẩn rộng rãi «không tập hợp sự kiện nào» của Conley v. Gibson, 355 U.S. 41 (1957) đã bị Twombly, 550 U.S. 544 (2007) cho nghỉ hưu bằng chuẩn hợp lý (plausibility), và Iqbal, 556 U.S. 662 (2009) mở rộng phương pháp hai bước cho mọi vụ dân sự liên bang. Các bang tồn tại song song theo ba ô; California giữ demurrer tại Bộ luật Tố tụng Dân sự § 430.10, § 430.41 yêu cầu gặp gỡ thương lượng trước, và khác với đơn đặc biệt chống SLAPP theo § 425.16 — vốn xét chứng cứ và được kháng cáo ngay.
+
+### हिन्दी（初译待校）
+मुख्य सार: 1938 में FRCP Rule 12(b) ने common law demurrer को उत्तर-पूर्व प्रस्तावों की सूची में समेट लिया। Conley v. Gibson, 355 U.S. 41 (1957) का उदार «कोई तथ्य-समूह नहीं» मानक Twombly, 550 U.S. 544 (2007) के plausibility मानक से सेवानिवृत्त हुआ, और Iqbal, 556 U.S. 662 (2009) ने दो-चरणीय पद्धति को सभी संघीय दीवानी मामलों तक बढ़ाया। राज्य तीन खानों में साथ-साथ चलते हैं; California Civil Procedure Code § 430.10 में demurrer बनाए रखता है, § 430.41 पूर्व-परामर्श माँगता है, और यह § 425.16 के anti-SLAPP विशेष प्रस्ताव से भिन्न है, जो साक्ष्य देखता है और जिस पर तुरंत अपील संभव है।

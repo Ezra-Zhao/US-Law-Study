@@ -41,3 +41,17 @@ Erlinger v. United States, 602 U.S. 821 (2024) — 21 जून 2024 का न�
 ## 免责声明（六语）
 
 中文：个人学习笔记，不构成法律建议。 / English: Study notes only; not legal advice. / Español: Notas de estudio; no es asesoría legal. (初译待校) / 한국어: 학습 노트이며 법률 조언이 아닙니다. (初译待校) / Tiếng Việt: Ghi chú học tập, không phải tư vấn pháp lý. (初译待校) / हिन्दी: यह अध्ययन-टिप्पणी है, कानूनी सलाह नहीं। (初译待校)
+
+
+## 补译增量（2026-12-28 17:55轮）
+
+中文引导：本节为存量补译，只复述原文已有事实，核心摘要以韩语、越南语、印地语补足。原文要点：Erlinger v. United States, 602 U.S. 821 (2024)，2024 年 6 月 21 日判决；ACCA 第 924 条 (e)(1) 款的「不同场合」认定须由一致陪审团以排除合理怀疑标准作出，法官按优势证据认定被撤销发回；唯一例外是 Almendarez-Torres, 523 U.S. 224 (1998) 的「前科存在本身」；实体标准仍是 Wooden, 595 U.S. 360 (2022) 的多因素判断，证据限于 Shepard, 544 U.S. 13 (2005) 的司法记录；加州《刑法典》第 1025 条把前科指控交给陪审团、第 667 条 strike 须指控并证明。
+
+### 한국어（初译待校）
+핵심 요약: Erlinger v. United States, 602 U.S. 821 (2024)는 2024년 6월 21일 판결로, ACCA 18 U.S.C. § 924(e)(1)의 「서로 다른 기회」 인정은 만장일치 배심이 합리적 의심의 여지 없이 해야 하며, 판사가 증거 우세 기준으로 인정한 것은 파기·환송됐습니다. 유일한 예외는 Almendarez-Torres, 523 U.S. 224 (1998)의 「전과 존재 자체」이고, 실체 기준은 Wooden, 595 U.S. 360 (2022)의 다요소 판단 그대로이며 증거는 Shepard, 544 U.S. 13 (2005)의 사법 기록으로 제한됩니다. 캘리포니아 형법전 제1025조는 전과 주장을 배심에 맡기고 제667조의 strike도 기소·증명되어야 합니다.
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: Erlinger v. United States, 602 U.S. 821 (2024), tuyên ngày 21 tháng 6 năm 2024, phán quyết rằng việc xác định «các dịp khác nhau» theo ACCA, 18 U.S.C. § 924(e)(1), phải do bồi thẩm đoàn nhất trí thực hiện vượt qua nghi ngờ hợp lý; việc thẩm phán xác định theo preponderance đã bị hủy và vụ án được trả lại. Ngoại lệ duy nhất là «sự tồn tại của tiền án» theo Almendarez-Torres, 523 U.S. 224 (1998); tiêu chuẩn thực chất vẫn là phép thử đa yếu tố của Wooden, 595 U.S. 360 (2022), và chứng cứ giới hạn trong hồ sơ tư pháp Shepard, 544 U.S. 13 (2005). Bộ luật Hình sự California § 1025 giao cáo buộc tiền án cho bồi thẩm đoàn, và tiền án strike theo § 667 cũng phải được cáo buộc và chứng minh.
+
+### हिन्दी（初译待校）
+मुख्य सार: Erlinger v. United States, 602 U.S. 821 (2024), 21 जून 2024 का निर्णय, कहता है कि ACCA, 18 U.S.C. § 924(e)(1) के तहत «भिन्न अवसरों» का निर्धारण सर्वसम्मत जूरी द्वारा उचित संदेह से परे किया जाना चाहिए; न्यायाधीश का preponderance-आधारित निर्धारण रद्द करके मामला वापस भेजा गया। एकमात्र अपवाद Almendarez-Torres, 523 U.S. 224 (1998) के तहत «पूर्व-दोष का अस्तित्व मात्र» है; सारभूत मानक Wooden, 595 U.S. 360 (2022) की बहु-कारक जाँच ही है और प्रमाण Shepard, 544 U.S. 13 (2005) के न्यायिक अभिलेखों तक सीमित है। California Penal Code § 1025 पूर्व-दोष आरोपों को जूरी को सौंपता है और § 667 के strike भी आरोपित व सिद्ध होने चाहिए।
