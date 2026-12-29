@@ -69,3 +69,19 @@ Mức kiểm tra được tranh qua ba chặng. Reno v. ACLU, 521 U.S. 844 (1997
 *개인 학습 노트이며 법률 자문이 아닙니다.*
 *Ghi chép học tập cá nhân, không phải tư vấn pháp lý.*
 *व्यक्तिगत अध्ययन नोट, कानूनी सलाह नहीं।*
+
+## 补译增量（2026-12-29 03:55轮）
+
+中文引导：本节只把原文已有事实再用韩、越、印三语各作一段核心摘要，不新增事实。原文要点：Ginsberg v. New York, 390 U.S. 629 (1968) 的可变淫秽；得州 HB 1181（《得州民事实践与救济法典》第 129B.001 条起）以内容超过三分之一为门、核验 18 岁、核验信息不得留存、2023 年 9 月 1 日生效；Reno v. ACLU, 521 U.S. 844 (1997) 与 Ashcroft v. ACLU, 542 U.S. 656 (2004) 的严格审查谱系；Free Speech Coalition v. Paxton, 606 U.S. 461 (2025) 定版中间审查；加州无同式法律，工具为《刑法典》第 313.1 条与《民法典》第 1798.99.28 条起的适龄设计规范法（AB 2273，2022 年）。
+
+### 한국어（初译待校）
+
+요약: Ginsberg v. New York, 390 U.S. 629 (1968)의 가변 음란성에 따라, 성인에게 보호되는 성적 자료도 미성년자에게는 따로 규제할 수 있습니다. 텍사스 HB 1181(텍사스 민사실무·구제법전 § 129B.001 이하)은 콘텐츠의 3분의 1을 초과하는 부분이 미성년자에게 유해한 성적 자료인 상업 사이트에 18세 이상 확인을 요구하고, 확인 정보의 보관을 금지하며, 2023년 9월 1일 시행됐습니다. Reno v. ACLU, 521 U.S. 844 (1997)와 Ashcroft v. ACLU, 542 U.S. 656 (2004)는 엄격심사 계보이고, Free Speech Coalition v. Paxton, 606 U.S. 461 (2025)는 중간심사를 확정했습니다. 캘리포니아에는 같은 방식의 법이 없고, 형법 § 313.1과 민법 § 1798.99.28 이하의 연령적합 설계법(AB 2273, 2022년)이 있을 뿐입니다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt: Theo học thuyết khiêu dâm biến thiên trong Ginsberg v. New York, 390 U.S. 629 (1968), tài liệu tình dục được bảo vệ đối với người lớn vẫn có thể bị điều chỉnh riêng đối với trẻ vị thành niên. H.B. 1181 của Texas (Bộ luật Tố tụng Dân sự và Biện pháp khắc phục Texas, § 129B.001 trở đi) yêu cầu các trang thương mại có hơn một phần ba nội dung là tài liệu tình dục có hại cho trẻ vị thành niên phải xác minh khách truy cập đủ 18 tuổi, cấm lưu giữ thông tin xác minh, và có hiệu lực ngày 1 tháng 9 năm 2023. Reno v. ACLU, 521 U.S. 844 (1997) và Ashcroft v. ACLU, 542 U.S. 656 (2004) thuộc dòng rà soát nghiêm ngặt, còn Free Speech Coalition v. Paxton, 606 U.S. 461 (2025) ấn định rà soát trung gian. California không có luật tương tự; công cụ của bang là Bộ luật Hình sự § 313.1 và Đạo luật Thiết kế Phù hợp Độ tuổi tại Bộ luật Dân sự § 1798.99.28 trở đi (AB 2273, 2022).
+
+### हिन्दी（初译待校）
+
+सारांश: Ginsberg v. New York, 390 U.S. 629 (1968) के परिवर्तनीय अश्लीलता सिद्धांत के अनुसार, वयस्कों हेतु संरक्षित यौन सामग्री को नाबालिगों के लिए अलग से विनियमित किया जा सकता है। टेक्सास H.B. 1181 (टेक्सास सिविल प्रैक्टिस व रेमेडीज़ कोड, § 129B.001 आगे) उन वाणिज्यिक साइटों से — जिनकी सामग्री का एक-तिहाई से अधिक भाग नाबालिगों के लिए हानिकारक यौन सामग्री हो — 18 वर्ष या अधिक आयु का सत्यापन माँगता है, सत्यापन जानकारी रखने पर रोक लगाता है, और 1 सितंबर 2023 से प्रभावी है। Reno v. ACLU, 521 U.S. 844 (1997) और Ashcroft v. ACLU, 542 U.S. 656 (2004) कठोर परीक्षण की परंपरा हैं, जबकि Free Speech Coalition v. Paxton, 606 U.S. 461 (2025) ने मध्यवर्ती परीक्षण तय किया। कैलिफ़ोर्निया में ऐसा कानून नहीं है; वहाँ के साधन दंड संहिता § 313.1 और सिविल कोड § 1798.99.28 आगे का आयु-उपयुक्त डिज़ाइन कोड (AB 2273, 2022) हैं।
