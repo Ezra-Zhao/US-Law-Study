@@ -50,3 +50,16 @@ Thẩm phán Scalia, viết cho một Tòa án nhất trí, phán quyết rằng
 > 고지（한국어·初译待校）: 개인 학습 노트이며 법률 조언이 아닙니다.
 > Tuyên bố (Tiếng Việt·初译待校): Ghi chú học tập cá nhân; không phải tư vấn pháp lý.
 > अस्वीकरण (हिन्दी·初译待校): व्यक्तिगत अध्ययन नोट; कानूनी सलाह नहीं है।
+
+## 补译增量（2026-12-29 23:55轮）
+
+中文引导：本节为原文核心事实的韩／越／印三语摘要，只复述原文已有内容——United States v. Sun-Diamond Growers of California, 526 U.S. 398 (1999)，Scalia 法官主笔、一致裁定：加州农产品合作社 Sun-Diamond 在农业部长 Mike Espy 任内、农业部正处理与其利益相关的监管事项时，向 Espy 提供了总价值约 5,900 美元的物品（体育赛事门票、行李、餐食等）；政府依 18 U.S.C. § 201(c)(1)(A) 非法酬谢罪起诉，最高法院推翻哥伦比亚特区巡回法院维持的定罪，认定酬谢罪必须证明给付与一个可识别的具体官方行为（official act）相连接，仅与官员职位相连不足以定罪；本案不改变贿赂罪的交换要求，与 McDonnell v. United States, 579 U.S. 550 (2016) 合读构成联邦公职腐败的答题链。
+
+### 한국어（初译待校）
+요약: United States v. Sun-Diamond Growers of California, 526 U.S. 398 (1999), Scalia 대법관 집필, 만장일치. 캘리포니아 농산물 협동조합 Sun-Diamond는 농무장관 Mike Espy 재임 중, 농무부가 조합의 이익과 관련된 규제 사안을 다루고 있을 때 Espy에게 총 약 5,900달러 상당의 물품(스포츠 경기 티켓, 여행가방, 식사 등)을 제공했다. 정부는 18 U.S.C. § 201(c)(1)(A) 불법 사례(gratuity)죄로 기소했고, 대법원은 유죄를 유지한 컬럼비아 특별구 순회법원의 판결을 뒤집어, 사례죄는 제공이 식별 가능한 구체적 공식 행위(official act)와 연결되어야 하며 관직과의 연결만으로는 부족하다고 판시했다. 본 판결은 뇌물죄의 교환 요건을 바꾸지 않으며, McDonnell v. United States, 579 U.S. 550 (2016)와 함께 읽어야 연방 공직 부패의 답안 구조가 완성된다.
+
+### Tiếng Việt（初译待校）
+Tóm tắt: United States v. Sun-Diamond Growers of California, 526 U.S. 398 (1999), Thẩm phán Scalia viết, nhất trí. Hợp tác xã nông sản California Sun-Diamond, trong nhiệm kỳ của Bộ trưởng Nông nghiệp Mike Espy — khi Bộ đang xử lý các vấn đề quản lý liên quan đến lợi ích của hợp tác xã — đã tặng Espy các vật phẩm trị giá tổng cộng khoảng 5.900 đô la (vé thể thao, hành lý, bữa ăn, v.v.). Chính phủ truy tố theo tội quà biếu bất hợp pháp 18 U.S.C. § 201(c)(1)(A); Tòa Tối cao đảo ngược bản án mà Tòa Phúc thẩm Đặc khu Columbia đã giữ nguyên, phán rằng tội này đòi hỏi chứng minh món quà gắn với một hành vi công vụ cụ thể, có thể xác định (official act), chỉ gắn với chức vụ là không đủ. Vụ án không thay đổi yêu cầu trao đổi của tội hối lộ, và cần đọc cùng McDonnell v. United States, 579 U.S. 550 (2016) để có trọn chuỗi lập luận về tham nhũng công vụ liên bang.
+
+### हिन्दी（初译待校）
+सार: United States v. Sun-Diamond Growers of California, 526 U.S. 398 (1999), न्यायमूर्ति Scalia द्वारा लिखित, सर्वसम्मत। California की कृषि सहकारी संस्था Sun-Diamond ने कृषि मंत्री Mike Espy के कार्यकाल में, जब विभाग सहकारी के हितों से जुड़े नियामक मामले संभाल रहा था, Espy को कुल लगभग $5,900 मूल्य की वस्तुएँ (खेल टिकट, सामान, भोजन आदि) दीं। सरकार ने 18 U.S.C. § 201(c)(1)(A) अवैध उपहार (gratuity) अपराध में अभियोजन किया; सर्वोच्च न्यायालय ने दोषसिद्धि बरकरार रखने वाले D.C. Circuit के निर्णय को पलटकर कहा कि इस अपराध के लिए उपहार का किसी पहचान योग्य, विशिष्ट आधिकारिक कृत्य (official act) से जुड़ाव सिद्ध करना आवश्यक है, केवल पद से जुड़ाव पर्याप्त नहीं। यह निर्णय रिश्वत अपराध की विनिमय-आवश्यकता नहीं बदलता, और McDonnell v. United States, 579 U.S. 550 (2016) के साथ पढ़ने पर संघीय लोक-भ्रष्टाचार की उत्तर-शृंखला पूर्ण होती है।
