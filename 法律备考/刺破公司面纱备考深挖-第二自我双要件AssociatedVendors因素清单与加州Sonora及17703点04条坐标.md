@@ -83,3 +83,18 @@ California không có đạo luật riêng về xuyên thủng bức màn công 
 ---
 
 声明：本文为个人学习笔记，不构成法律建议。出处：Sonora Diamond Corp. v. Superior Court, 83 Cal.App.4th 523 (2000)；Associated Vendors, Inc. v. Oakland Meat Co., 210 Cal.App.2d 825 (1962)；Walkovszky v. Carlton, 18 N.Y.2d 414 (1966)；DeWitt Truck Brokers, Inc. v. W. Ray Flemming Fruit Co., 540 F.2d 681 (4th Cir. 1976)；Cal. Corp. Code § 17703.04。
+
+---
+
+## 补译增量（2026-12-30 06:55轮）
+
+本节为存量补译，只复述原文已有事实，补齐韩／越／印三语核心摘要：刺破公司面纱须过第二自我双要件（同一性＋不刺破将生不公平结果），Associated Vendors, 210 Cal.App.2d 825 (1962) 因素清单把同一性拆成可举证格子，Walkovszky, 18 N.Y.2d 414 (1966) 划资本不足加拆分公司的边界，Sonora Diamond, 83 Cal.App.4th 523 (2000) 为加州坐标，《公司法典》第 17703.04 条为 LLC 的成文锚点。
+
+### 한국어（初译待校）
+회사 베일 피어싱은 예외이며, 두 가지 alter ego 요건을 모두 충족해야 합니다. 동일성(통일성)과, 피어싱하지 않으면 불공평한 결과가 생긴다는 점입니다. Associated Vendors, 210 Cal.App.2d 825 (1962)의 요소 목록은 동일성을 입증 가능한 항목들로 나눕니다. Walkovszky, 18 N.Y.2d 414 (1966)는 자본 부족에 회사 분할을 더해도 부족할 수 있다는 경계를 그었고, Sonora Diamond, 83 Cal.App.4th 523 (2000)은 캘리포니아 좌표입니다. LLC에 대해서는 《회사법전》 제17703.04조가 성문 앵커로, 구성원은 구성원이라는 이유만으로 LLC 채무에 개인 책임을 지지 않습니다.
+
+### Tiếng Việt（初译待校）
+Xuyên thủng màn che công ty là ngoại lệ và phải qua hai yếu tố của alter ego: tính thống nhất (unity) và việc không xuyên thủng sẽ dẫn tới kết quả bất công. Danh mục yếu tố trong Associated Vendors, 210 Cal.App.2d 825 (1962) chia tính thống nhất thành các ô có thể chứng minh. Walkovszky, 18 N.Y.2d 414 (1966) vẽ ranh giới rằng vốn không đủ cộng với việc chia tách công ty vẫn có thể chưa đủ, và Sonora Diamond, 83 Cal.App.4th 523 (2000) là tọa độ California. Với LLC, Bộ luật Công ty § 17703.04 là neo luật định: thành viên không chịu trách nhiệm cá nhân về nợ của LLC chỉ vì tư cách thành viên.
+
+### हिन्दी（初译待校）
+कंपनी का पर्दा उठाना अपवाद है और alter ego की दो शर्तें पूरी करनी होती हैं: एकता (unity) और यह कि पर्दा न उठाने से अनुचित परिणाम होगा। Associated Vendors, 210 Cal.App.2d 825 (1962) की कारक-सूची एकता को प्रमाण-योग्य खानों में बाँटती है। Walkovszky, 18 N.Y.2d 414 (1966) यह सीमा खींचता है कि अपर्याप्त पूंजी और कंपनी-विभाजन मिलकर भी अपर्याप्त हो सकते हैं, और Sonora Diamond, 83 Cal.App.4th 523 (2000) कैलिफ़ोर्निया निर्देशांक है। LLC के लिए कंपनी संहिता § 17703.04 वैधानिक आधार है: सदस्य केवल सदस्य होने के कारण LLC के ऋणों के लिए व्यक्तिगत रूप से उत्तरदायी नहीं है।
