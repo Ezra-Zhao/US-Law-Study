@@ -63,3 +63,16 @@ Chỉ có một khe hẹp: khi luật bang tạo ra yêu cầu nhưng quyền đ
 ---
 
 > 个人学习笔记，不构成法律建议。/ Personal study notes; not legal advice.
+
+## 补译增量（2026-12-29 18:55轮）
+
+本节为存量补译：用韩语、越南语、印地语对上文核心事实作摘要复述，不新增事实。
+
+### 한국어（初译待校）
+적정 기재 소장 규칙(well-pleaded complaint rule)의 핵심은 28 U.S.C. §1331의 연방 문제 관할이 원고 자신의 소장 표면에서만 판단된다는 것입니다. 피고의 예상 연방 항변은 셈에 넣지 않습니다. 출처는 Louisville & Nashville R.R. v. Mottley, 211 U.S. 149 (1908)이고, Holmes 대법관의 American Well Works Co. v. Layne & Bowler, 241 U.S. 257 (1916)은 소송이 소권을 창설한 법에서 발생한다고 했습니다. 좁은 예외가 Grable & Sons Metal Products, Inc. v. Darue Engineering & Mfg., 545 U.S. 308 (2005)의 네 요소입니다. 필연적 제기, 실제 분쟁, 중대성, 연방—주 균형 무교란입니다. Gunn v. Minton, 568 U.S. 251 (2013)은 이를 좁혔고, Skelly Oil Co. v. Phillips Petroleum Co., 339 U.S. 667 (1950)은 확인 소송이 항변을 청구로 바꿀 수 없음을 보였습니다.
+
+### Tiếng Việt（初译待校）
+Cốt lõi của quy tắc đơn kiện trình bày đúng (well-pleaded complaint rule) là thẩm quyền vấn đề liên bang theo 28 U.S.C. §1331 chỉ được xét trên mặt đơn kiện của chính nguyên đơn; biện hộ liên bang dự kiến của bị đơn không được tính. Nguồn gốc là Louisville & Nashville R.R. v. Mottley, 211 U.S. 149 (1908), và vụ American Well Works Co. v. Layne & Bowler, 241 U.S. 257 (1916) của thẩm phán Holmes nói vụ kiện phát sinh từ luật tạo ra quyền khởi kiện. Ngoại lệ hẹp là bốn yếu tố của Grable & Sons Metal Products, Inc. v. Darue Engineering & Mfg., 545 U.S. 308 (2005): tất yếu được nêu ra, thực sự bị tranh chấp, trọng yếu, và không phá vỡ cân bằng liên bang—bang. Gunn v. Minton, 568 U.S. 251 (2013) đã thu hẹp ngoại lệ này, và Skelly Oil Co. v. Phillips Petroleum Co., 339 U.S. 667 (1950) cho thấy kiện tuyên bố không thể biến một biện hộ thành yêu cầu.
+
+### हिन्दी（初译待校）
+सु-प्रस्तुत वादपत्र नियम (well-pleaded complaint rule) का सार है कि 28 U.S.C. §1331 का संघीय-प्रश्न क्षेत्राधिकार केवल वादी के अपने वादपत्र के मुखपृष्ठ से तय होता है; प्रतिवादी का अपेक्षित संघीय बचाव गिना नहीं जाता। स्रोत Louisville & Nashville R.R. v. Mottley, 211 U.S. 149 (1908) है, और न्यायमूर्ति Holmes का American Well Works Co. v. Layne & Bowler, 241 U.S. 257 (1916) कहता है कि वाद उस विधि से उत्पन्न होता है जो वाद-कारण बनाती है। संकीर्ण अपवाद Grable & Sons Metal Products, Inc. v. Darue Engineering & Mfg., 545 U.S. 308 (2005) के चार तत्व हैं: अनिवार्यतः उठाया गया, वास्तव में विवादित, सारभूत, और संघीय-राज्य संतुलन अक्षुण्ण। Gunn v. Minton, 568 U.S. 251 (2013) ने इसे सीमित किया, और Skelly Oil Co. v. Phillips Petroleum Co., 339 U.S. 667 (1950) ने दिखाया कि घोषणात्मक वाद बचाव को दावे में नहीं बदल सकता।
