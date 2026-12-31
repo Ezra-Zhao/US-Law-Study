@@ -51,3 +51,21 @@ Vấn đề: không xem xét hiệu quả thực tế của luật sư tại phi
 ---
 
 > 个人学习笔记，不构成法律建议。案名与引证：United States v. Cronic, 466 U.S. 648 (1984)，与 Strickland v. Washington, 466 U.S. 668 (1984) 同日判决。
+
+---
+
+## 补译增量（2026-12-31 10:55轮）
+
+本节为存量补译增量，只复述原文已有事实，把韩语、越南语、印地语的核心摘要补齐，不新增事实。
+
+### 한국어 (초역, 교정 대기)
+
+핵심 요약: United States v. Cronic, 466 U.S. 648 (1984)은 Strickland v. Washington과 같은 날인 1984년 5월 14일에 선고된 자매 사건입니다. Cronic은 수표 부풀리기(check-kiting)에서 비롯된 우편사기 등 연방 범죄로 기소되었고, 선임 변호인이 사임한 뒤 공판 약 25일 전에 주로 부동산 업무를 하던 젊은 변호인이 지정되었는데, 그에게는 단독 배심 재판 경험이 없었습니다. 제10순회 항소법원은 준비 시간, 경험 부족, 사건의 복잡성과 혐의의 중대성을 이유로 편견을 추정해 유죄를 취소했지만, 대법원은 Stevens 대법관이 집필한 만장일치 의견으로 이를 파기했습니다. 일반 사건은 Strickland의 두 요건, 즉 객관적 합리성 기준에 미달하는 수행과 결과가 달라졌을 합리적 가능성을 따릅니다. 편견 추정은 세 가지 극단적 상황으로 한정됩니다. 중요한 단계에서 변호인이 완전히 부정된 경우, 변호인이 검찰 측 주장을 대항적 검증에 전혀 부치지 않은 경우, Powell v. Alabama처럼 어떤 유능한 변호인도 효과적으로 조력하기 매우 어려웠을 상황입니다. 이 사건에서 25일의 준비 기간은 기록의 실제 요구와 비교해 측정해야 하고, 젊은 변호인의 실제 수행에는 붕괴가 없었습니다.
+
+### Tiếng Việt (bản dịch sơ bộ)
+
+Tóm tắt cốt lõi: United States v. Cronic, 466 U.S. 648 (1984) là vụ án chị em được quyết định cùng ngày với Strickland v. Washington, ngày 14 tháng 5 năm 1984. Cronic bị truy tố về các tội liên bang gồm gian lận qua thư tín phát sinh từ thủ đoạn quay vòng séc (check-kiting); luật sư do ông ta thuê đã rút lui, và khoảng 25 ngày trước phiên tòa, tòa án chỉ định một luật sư trẻ hành nghề chủ yếu về bất động sản, chưa từng tự mình xử một vụ có bồi thẩm đoàn. Tòa Phúc thẩm Khu vực 10 đã hủy bản án kết tội bằng cách suy đoán thiệt hại từ thời gian chuẩn bị ít, luật sư thiếu kinh nghiệm, vụ án phức tạp và cáo buộc nghiêm trọng, nhưng Tòa án Tối cao, với ý kiến nhất trí do Thẩm phán Stevens viết, đã lật lại. Các vụ thông thường tuân theo hai nhánh của Strickland: hiệu quả dưới chuẩn khách quan về tính hợp lý, và khả năng hợp lý rằng kết quả đã khác nếu không có thiếu sót. Suy đoán thiệt hại chỉ dành cho ba tình huống cực đoan: bị cáo bị từ chối hoàn toàn luật sư ở giai đoạn then chốt; luật sư hoàn toàn không đưa vụ án của bên công tố qua kiểm tra đối kháng; và hoàn cảnh như trong Powell v. Alabama khiến bất kỳ luật sư có năng lực nào cũng rất khó trợ giúp hiệu quả. Trong vụ này, 25 ngày chuẩn bị phải được đo theo những gì hồ sơ thực sự đòi hỏi, và hiệu quả thực tế của luật sư trẻ không cho thấy sự sụp đổ nào.
+
+### हिन्दी (प्रारंभिक अनुवाद)
+
+मुख्य सारांश: United States v. Cronic, 466 U.S. 648 (1984) Strickland v. Washington की सहोदर वाद है, जिसका निर्णय उसी दिन, 14 मई 1984 को हुआ। Cronic पर चेक-काइटिंग योजना से जुड़े डाक धोखाधड़ी समेत संघीय अपराधों का आरोप था; उसने जिसे वकील रखा था वह हट गया, और मुकदमे से लगभग 25 दिन पहले न्यायालय ने एक युवा वकील नियुक्त किया जिसका अभ्यास मुख्यतः रियल एस्टेट में था और जिसने कभी स्वतंत्र रूप से जूरी मुकदमा नहीं लड़ा था। दसवें सर्किट ने तैयारी के कम समय, अनुभवहीन वकील, जटिल मामले और गंभीर आरोपों के आधार पर पूर्वाग्रह का अनुमान लगाकर दोषसिद्धि रद्द कर दी, लेकिन सर्वोच्च न्यायालय ने न्यायाधीश Stevens की सर्वसम्मत राय में उसे पलट दिया। सामान्य मामले Strickland की दो शाखाओं का पालन करते हैं: युक्तियुक्तता के वस्तुनिष्ठ मानक से नीचे का प्रदर्शन, और उचित संभावना कि कमी न होती तो परिणाम भिन्न होता। अनुमानित पूर्वाग्रह केवल तीन चरम स्थितियों के लिए है: किसी महत्वपूर्ण चरण में वकील से पूरी तरह वंचित रखा जाना; वकील का अभियोजन के मामले को विरोधात्मक परीक्षण के अधीन करने में पूरी तरह विफल रहना; और Powell v. Alabama जैसी परिस्थितियाँ जहाँ कोई सक्षम वकील भी प्रभावी सहायता देना बहुत कठिन पाए। इस मामले में 25 दिनों की तैयारी को रिकॉर्ड की वास्तविक आवश्यकता से मापना था, और युवा वकील के वास्तविक प्रदर्शन में कोई टूटन नहीं दिखी।
