@@ -51,3 +51,17 @@ Chào mời (solicitation) được phân tích tách khỏi quảng cáo. Ohral
 ---
 
 *个人学习笔记，不构成法律/税务/医疗建议。Personal study notes only; not legal, tax, or medical advice.*
+
+
+## 补译增量（2026-12-31 09:55轮）
+
+本节为存量补译，只复述上文已有事实，为韩语、越南语、印地语读者补一份核心摘要，不新增任何事实或结论。
+
+### 한국어（初译待校）
+핵심 요약입니다. 변호사 광고의 출발점은 Bates v. State Bar of Arizona, 433 U.S. 350 (1977)으로, 일상적 법률서비스의 신문 가격 광고는 수정헌법 제1조가 보호하는 상업적 표현이며 전면 금지는 위헌입니다. 심사는 Central Hudson 네 단계로 하며, Zauderer v. Office of Disciplinary Counsel, 471 U.S. 626 (1985)은 기만 방지와 합리적으로 관련된 고지 요구를 허용합니다. 권유는 따로 봅니다. Ohralik v. Ohio State Bar Association, 436 U.S. 447 (1978)은 영리 목적 대면 권유의 예방적 금지를 인정했고, Shapero v. Kentucky Bar Association, 486 U.S. 466 (1988)은 표적 우편 권유를 보호했으며, Florida Bar v. Went For It, Inc., 515 U.S. 618 (1995)은 사고 후 30일 우편 권유 금지를 유지했습니다. 캘리포니아에서는 직업행위규칙 제7장(규칙 7.1부터 7.5)과 사업·직업법전 § 6150 이하가 불법 모집책에 대한 책임을 정합니다.（초역, 교정 대기）
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi. Điểm khởi đầu của quảng cáo luật sư là Bates v. State Bar of Arizona, 433 U.S. 350 (1977): quảng cáo giá dịch vụ pháp lý thông thường trên báo là ngôn luận thương mại được Tu chính án thứ nhất bảo vệ, và lệnh cấm toàn diện là vi hiến. Việc xét duyệt theo bốn bước Central Hudson, và Zauderer v. Office of Disciplinary Counsel, 471 U.S. 626 (1985) cho phép yêu cầu tiết lộ liên quan hợp lý tới mục đích ngăn lừa dối. Việc chào mời xét riêng: Ohralik v. Ohio State Bar Association, 436 U.S. 447 (1978) chấp nhận cấm phòng ngừa chào mời trực tiếp vì lợi nhuận; Shapero v. Kentucky Bar Association, 486 U.S. 466 (1988) bảo vệ thư chào mời gửi đích danh qua bưu điện; Florida Bar v. Went For It, Inc., 515 U.S. 618 (1995) giữ lệnh cấm chào mời qua thư trong 30 ngày sau tai nạn. Tại California, Chương 7 của Quy tắc Ứng xử Nghề nghiệp (Quy tắc 7.1 đến 7.5) và Bộ luật Kinh doanh và Nghề nghiệp § 6150 trở đi quy định trách nhiệm đối với người môi giới chào mời bất hợp pháp.（Bản dịch sơ bộ, chờ hiệu đính）
+
+### हिन्दी（初译待校）
+मूल सारांश। वकील-विज्ञापन का आरंभ-बिंदु Bates v. State Bar of Arizona, 433 U.S. 350 (1977) है: अख़बार में नियमित कानूनी सेवाओं के मूल्य का विज्ञापन प्रथम संशोधन द्वारा संरक्षित वाणिज्यिक अभिव्यक्ति है और पूर्ण प्रतिबंध असंवैधानिक है। समीक्षा Central Hudson चार-चरणीय परीक्षण से होती है, और Zauderer v. Office of Disciplinary Counsel, 471 U.S. 626 (1985) धोखा-रोकथाम से युक्तियुक्त रूप से संबंधित प्रकटीकरण की माँग की अनुमति देता है। अनुरोध अलग से देखा जाता है: Ohralik v. Ohio State Bar Association, 436 U.S. 447 (1978) ने धन-लाभ हेतु व्यक्तिगत अनुरोध पर निवारक प्रतिबंध स्वीकार किया; Shapero v. Kentucky Bar Association, 486 U.S. 466 (1988) ने लक्षित डाक अनुरोध को संरक्षण दिया; Florida Bar v. Went For It, Inc., 515 U.S. 618 (1995) ने दुर्घटना के बाद 30 दिन के डाक-अनुरोध प्रतिबंध को बरकरार रखा। California में व्यावसायिक आचरण नियमों का अध्याय 7 (नियम 7.1 से 7.5) और Business and Professions Code धारा 6150 आदि अवैध दलालों पर दायित्व डालते हैं।（प्रारंभिक अनुवाद, संशोधन प्रतीक्षित）
