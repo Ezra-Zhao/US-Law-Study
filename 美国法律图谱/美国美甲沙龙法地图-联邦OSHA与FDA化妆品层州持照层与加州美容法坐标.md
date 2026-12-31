@@ -57,3 +57,19 @@ Tầng giấy phép cũng có biên hiến định. Patel v. Texas Department of
 ---
 
 *声明：本文为个人学习笔记，不构成法律建议。具体个案请咨询持照律师。This article is a personal study note, not legal advice.*
+
+## 补译增量（2026-12-30 16:55轮）
+
+本节为存量补译增量，只复述上文已有事实，不新增事实：美国没有一部联邦美甲法，版图分三层——产品层归联邦，指甲油等依 21 U.S.C. § 321(i) 属化妆品，FDA 管标示与掺假，除色素添加剂（§ 379e）外无上市前审批；工作场所层归联邦 OSHA，一般义务条款 29 U.S.C. § 654(a)(1)、危险通报标准 29 C.F.R. § 1910.1200、甲醛与甲苯与 DBP「有毒三重奏」指引，工资地板为 29 U.S.C. § 206；执照层归州，加州《商业与职业法典》第 7300 条起、第 7316 条执业范围、第 7317 条无照禁令，美甲师执照 400 小时课程对应消毒、化学品安全与感染控制；执照宪法边界看 Patel v. Texas Department of Licensing and Regulation, 469 S.W.3d 69 (Tex. 2015) 的 750 小时脱钩课时教训，算例 400 ÷ 40 ＝ 10 周、2 ÷ 6 ≈ 33.3% 均见上文。
+
+### 한국어（初译待校）
+
+연방 네일살롱법은 없고 지도는 세 층입니다. 제품 층은 연방 소관으로, 매니큐어 등은 21 U.S.C. § 321(i)상 화장품이며 FDA가 표시와 불량품을 감독하고 색소 첨가제(§379e)를 빼면 시판 전 승인이 없습니다. 작업장 층은 연방 OSHA 소관으로 일반 의무 조항 29 U.S.C. § 654(a)(1), 위험 고지 기준 29 C.F.R. § 1910.1200, 포름알데히드·톨루엔·DBP '유독 3종' 지침이 있고, 임금 바닥은 29 U.S.C. § 206입니다. 면허 층은 주 소관으로, 캘리포니아는 사업 및 직업법전 §7300 이하, §7316 업무 범위, §7317 무면허 금지이며 매니큐어리스트 400시간은 소독·화학 안전·감염 관리에 대응합니다. 면허의 헌법적 경계는 Patel v. Texas Department of Licensing and Regulation, 469 S.W.3d 69 (Tex. 2015)의 750시간 무관 교육 교훈으로 보고, 산식 400 ÷ 40 = 10주와 2 ÷ 6 ≈ 33.3%는 본문에 있습니다.（초역, 교정 대기）
+
+### Tiếng Việt（初译待校）
+
+Không có đạo luật tiệm nail liên bang duy nhất; bản đồ gồm ba tầng. Tầng sản phẩm thuộc liên bang: sơn móng và các sản phẩm tương tự là mỹ phẩm theo 21 U.S.C. § 321(i), FDA quản nhãn và hàng giả, và trừ chất tạo màu (§ 379e) thì không có phê duyệt trước khi bán. Tầng nơi làm việc thuộc OSHA liên bang, với điều khoản nghĩa vụ chung 29 U.S.C. § 654(a)(1), tiêu chuẩn truyền đạt nguy hại 29 C.F.R. § 1910.1200, hướng dẫn về «bộ ba độc hại» formaldehyde, toluene và DBP, và mức lương sàn 29 U.S.C. § 206. Tầng giấy phép thuộc bang: ở California là Business and Professions Code §§ 7300 trở đi, § 7316 về phạm vi hành nghề, § 7317 cấm hành nghề không phép, và 400 giờ của manicurist gắn với khử trùng, an toàn hóa chất và kiểm soát nhiễm trùng. Biên hiến định của giấy phép nhìn vào bài học 750 giờ tách rời rủi ro trong Patel v. Texas Department of Licensing and Regulation, 469 S.W.3d 69 (Tex. 2015); các phép tính 400 ÷ 40 = 10 tuần và 2 ÷ 6 ≈ 33,3 % đều có trong văn bản trên.（Bản dịch sơ bộ, chờ hiệu đính.）
+
+### हिन्दी（初译待校）
+
+कोई एकल संघीय नेल सैलून कानून नहीं है; नक्शा तीन परतों का है। उत्पाद परत संघीय है: नेल पॉलिश आदि 21 U.S.C. § 321(i) के तहत प्रसाधन हैं, FDA लेबलिंग व मिलावट देखता है, और रंग-योजकों (§ 379e) को छोड़कर पूर्व-बाज़ार स्वीकृति नहीं है। कार्यस्थल परत संघीय OSHA के पास है — सामान्य कर्तव्य धारा 29 U.S.C. § 654(a)(1), जोखिम-संचार मानक 29 C.F.R. § 1910.1200, फ़ॉर्मेल्डिहाइड, टॉलूईन व DBP के «toxic trio» पर मार्गदर्शन, और मज़दूरी की न्यूनतम सीमा 29 U.S.C. § 206। लाइसेंस परत राज्य की है: California में Business and Professions Code §§ 7300 आदि, § 7316 कार्यक्षेत्र, § 7317 बिना-लाइसेंस प्रतिबंध, और मैनीक्योरिस्ट के 400 घंटे कीटाणुशोधन, रासायनिक सुरक्षा व संक्रमण नियंत्रण से जुड़े हैं। लाइसेंस की संवैधानिक सीमा Patel v. Texas Department of Licensing and Regulation, 469 S.W.3d 69 (Tex. 2015) के 750-घंटे असंबद्ध पाठ्यक्रम वाले पाठ से देखें; हिसाब 400 ÷ 40 = 10 सप्ताह और 2 ÷ 6 ≈ 33.3 % ऊपर दिए गए हैं।（प्रारंभिक अनुवाद, समीक्षा लंबित।）
