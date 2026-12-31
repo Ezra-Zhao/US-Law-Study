@@ -59,3 +59,16 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. (初译待校)
 
 अस्वीकरण: व्यक्तिगत अध्ययन नोट्स; यह कानूनी, कर या चिकित्सा सलाह नहीं है। (初译待校)
+
+## 补译增量（2026-12-31 05:55轮）
+
+本节为本轮存量补译增量，只把原文已经讲清的核心结论再用韩语、越南语、印地语各复述一段，方便三语读者先抓住主线再回读全文，不新增任何事实。原文要点是：《监狱诉讼改革法》（PLRA）42 U.S.C. § 1997e(a) 要求囚犯先适当用尽监狱内部申诉程序；Richards 主张申诉程序因官员阻挠与威胁而对他实际不可用，而这些可用性事实与其实体报复主张的事实高度重叠；美国最高法院在 Perttu v. Richards, 605 U.S. 460 (2025) 以 5 比 4 认定，缠绕在一起的争议事实应由陪审团认定，法院走的是成文法解释路径、回避了第七修正案本身的宪法问题，纯粹不重叠的用尽问题仍可由法官处理。
+
+### 한국어 핵심 요약（初译待校）
+교도소소송개혁법(PLRA) 42 U.S.C. § 1997e(a)는 수감자가 연방 소송 전에 교도소 내부 고충 절차를 적절히 소진할 것을 요구합니다. Richards는 교도관의 방해와 위협 때문에 절차가 사실상 이용 불가능했다고 주장했고, 그 가용성 사실은 본안인 보복 주장의 사실과 크게 겹쳤습니다. 미국 연방대법원은 Perttu v. Richards, 605 U.S. 460 (2025)에서 5대 4로, 이렇게 얽힌 분쟁 사실은 배심이 정해야 한다고 판시했습니다. 다수의견은 법률 해석의 길을 택해 수정헌법 제7조 자체의 헌법 문제는 회피했고, 전혀 겹치지 않는 소진 문제는 여전히 판사가 처리할 수 있습니다.
+
+### Tiếng Việt tóm tắt cốt lõi（初译待校）
+Đạo luật Cải cách Tố tụng Nhà tù (PLRA), 42 U.S.C. § 1997e(a), yêu cầu tù nhân phải kiệt sức đúng cách thủ tục khiếu nại nội bộ trước khi kiện ra tòa liên bang. Richards cho rằng quy trình thực tế không khả dụng với ông vì cán bộ cản trở và đe dọa, và những sự kiện về tính khả dụng đó chồng lấp lớn với sự kiện của cáo buộc trả thù về nội dung. Trong Perttu v. Richards, 605 U.S. 460 (2025), Tòa án Tối cao Hoa Kỳ phán quyết 5–4 rằng các sự kiện tranh chấp bị quấn như vậy phải do bồi thẩm đoàn quyết định; đa số đi theo con đường giải thích luật và tránh câu hỏi hiến pháp của Tu chính án thứ Bảy, còn các câu hỏi kiệt sức hoàn toàn không chồng lấp vẫn có thể do thẩm phán xử lý.
+
+### हिन्दी मुख्य सारांश（初译待校）
+Prison Litigation Reform Act (PLRA), 42 U.S.C. § 1997e(a), कैदियों से अपेक्षा करता है कि वे संघीय मुकदमे से पहले जेल की आंतरिक शिकायत प्रक्रिया को उचित रूप से exhaust करें। Richards का कहना था कि अधिकारियों की बाधा और धमकियों के कारण प्रक्रिया उसके लिए वस्तुतः उपलब्ध नहीं थी, और उपलब्धता के ये तथ्य merits के प्रतिशोध दावे के तथ्यों से काफी मेल खाते थे। Perttu v. Richards, 605 U.S. 460 (2025) में अमेरिकी सर्वोच्च न्यायालय ने 5–4 से माना कि ऐसे उलझे विवादित तथ्य जूरी तय करेगी; बहुमत ने वैधानिक व्याख्या का मार्ग लिया और सातवें संशोधन के संवैधानिक प्रश्न से बचा, जबकि बिल्कुल न मेल खाने वाले exhaustion प्रश्न न्यायाधीश अब भी तय कर सकता है।
