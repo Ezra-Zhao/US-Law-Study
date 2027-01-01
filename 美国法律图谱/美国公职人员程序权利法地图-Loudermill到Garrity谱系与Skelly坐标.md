@@ -65,3 +65,21 @@ Tuyên bố: Ghi chú học tập cá nhân; không phải tư vấn pháp lý, 
 जाल के चार कोष्ठक हैं। हित-रहित कोष्ठक Roth की ओर है, उपचार केवल अनुबंध और राज्य विधि है। पदच्युति कोष्ठक Loudermill की तीन पूर्व-वस्तुओं और फिर पूर्ण सुनवाई को Mathews से तौलता है। बयान कोष्ठक में, यदि जाँच Garrity वाली दुविधा बिना प्रयोग-सुरक्षा के रखे, तो बयान आपराधिक मामले में बयानकर्ता के विरुद्ध बंद हो जाते हैं; सुरक्षा मिलने पर इनकार अनुशासन कोष्ठक में चला जाता है। अनुशासन कोष्ठक निलंबन व पदावनति को राज्य कार्मिक प्रक्रिया में लौटाता है। California के निर्देशांक तीन पंक्तियों में हैं: Skelly v. State Personnel Board, 15 Cal.3d 194 (1975), Loudermill से 10 वर्ष पहले (1985 ऋण 1975) और 2026 तक 51 वर्ष पुराना, प्रस्तावित कार्रवाई की सूचना, आरोपों व सामग्री की प्रति और परिवर्तन का अधिकार रखने वाले के समक्ष उत्तर का अवसर देता है; सरकारी संहिता की धारा 19574 के आसपास सूचना व उत्तर प्रक्रिया है, अपील राज्य कार्मिक बोर्ड सुनता है; वास्तविक मामला पहले राज्य प्रक्रिया देखता है, फिर संघीय न्यूनतम सीमा।
 
 अस्वीकरण: व्यक्तिगत अध्ययन नोट; कानूनी, कर या चिकित्सा सलाह नहीं है।（初译待校）
+
+## 补译增量（2027-01-01 10:55轮）
+
+### 中文引导
+
+本节为补译增量，只复述原文已有事实：本图谱分三层读——谱系、版图与加州坐标；解雇线与陈述线不可混。核心坐标如下列韩／越／印核心摘要。
+
+### 한국어（初译待校）
+
+핵심 요약: Cleveland Board of Education v. Loudermill, 470 U.S. 532 (1985)는 해고 전 지목 통지, 증거 설명, 변명 기회를, 해고 후에는 완전한 청문을 요구합니다. Garrity v. New Jersey, 385 U.S. 493 (1967)는 강요된 진술을 이후 형사 절차에서 진술인 본인에 대해 사용할 수 없다고 했고, Gardner v. Broderick, 392 U.S. 273 (1968)는 형사 불사용 보장이 주어진 뒤 직무 관련 질문에 답하기를 거부하면 처분할 수 있다고 했습니다. 재산 이익의 문은 Board of Regents v. Roth, 408 U.S. 564 (1972)와 Perry v. Sindermann, 408 U.S. 593 (1972)가 정했고, Mathews v. Eldridge, 424 U.S. 319 (1976)의 세 요소가 절차를 재는 저울입니다. 캘리포니아 좌표인 Skelly v. State Personnel Board, 15 Cal.3d 194 (1975)는 Loudermill보다 10년 앞섰고, 정부법전 제19574조 부근이 주 공무원의 통지와 답변 절차를 정합니다.
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: Cleveland Board of Education v. Loudermill, 470 U.S. 532 (1985), đòi hỏi trước khi sa thải phải có thông báo cáo buộc, giải thích chứng cứ và cơ hội biện bạch, còn sau sa thải phải có phiên điều trần đầy đủ. Garrity v. New Jersey, 385 U.S. 493 (1967), tuyên bố lời khai bị ép buộc không được dùng chống lại người khai trong thủ tục hình sự về sau, và Gardner v. Broderick, 392 U.S. 273 (1968), bổ sung rằng khi đã có bảo đảm không dùng trong vụ hình sự, nhân viên từ chối trả lời câu hỏi liên quan đến công vụ thì có thể bị kỷ luật. Cánh cửa lợi ích tài sản do Board of Regents v. Roth, 408 U.S. 564 (1972), và Perry v. Sindermann, 408 U.S. 593 (1972), xác định, còn ba yếu tố của Mathews v. Eldridge, 424 U.S. 319 (1976), là chiếc cân đo thủ tục. Tọa độ California là Skelly v. State Personnel Board, 15 Cal.3d 194 (1975), sớm hơn Loudermill 10 năm, và Bộ luật Chính quyền khoảng Điều 19574 quy định thủ tục thông báo và trả lời của công chức bang.
+
+### हिन्दी（初译待校）
+
+मुख्य सारांश: Cleveland Board of Education v. Loudermill, 470 U.S. 532 (1985), बर्खास्तगी से पहले आरोप-सूचना, साक्ष्य की व्याख्या और सफाई का अवसर, तथा बर्खास्तगी के बाद पूर्ण सुनवाई माँगता है। Garrity v. New Jersey, 385 U.S. 493 (1967) ने कहा कि मजबूरी में दिया बयान बाद की आपराधिक कार्यवाही में बयान देने वाले के विरुद्ध उपयोग नहीं होगा, और Gardner v. Broderick, 392 U.S. 273 (1968) ने जोड़ा कि आपराधिक अनुपयोग की गारंटी मिलने के बाद पद-संबंधी प्रश्नों का उत्तर देने से इनकार करने पर अनुशासनात्मक कार्रवाई हो सकती है। संपत्ति-हित का द्वार Board of Regents v. Roth, 408 U.S. 564 (1972) और Perry v. Sindermann, 408 U.S. 593 (1972) ने तय किया, और Mathews v. Eldridge, 424 U.S. 319 (1976) के तीन तत्व प्रक्रिया को तौलने का तराज़ू हैं। California निर्देशांक Skelly v. State Personnel Board, 15 Cal.3d 194 (1975) है, जो Loudermill से 10 वर्ष पहले का है, और Government Code की धारा 19574 के आसपास राज्य कर्मचारियों की सूचना व उत्तर प्रक्रिया है।
