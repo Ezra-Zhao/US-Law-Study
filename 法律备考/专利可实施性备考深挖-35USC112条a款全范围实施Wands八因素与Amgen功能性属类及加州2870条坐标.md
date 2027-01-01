@@ -57,3 +57,21 @@ Yêu cầu bảo hộ theo giống (genus) là nơi tính có thể thực hiệ
 来源：35 U.S.C. § 112(a)；In re Wands, 858 F.2d 731 (Fed. Cir. 1988)；Ariad Pharmaceuticals, Inc. v. Eli Lilly & Co., 598 F.3d 1336 (Fed. Cir. 2010) (en banc)；Amgen Inc. v. Sanofi, 598 U.S. 594 (2023)；O'Reilly v. Morse, 56 U.S. (15 How.) 62 (1853)；The Incandescent Lamp Patent, 159 U.S. 465 (1895)；28 U.S.C. § 1338(a)；加州《劳动法典》第 2870、2872 条；加州《民法典》第 3426 条起（CUTSA）。
 
 > 本文为个人学习笔记，不构成法律建议。/ Personal study notes only; not legal advice.
+
+---
+
+## 补译增量（2027-01-01 06:55轮）
+
+本节为存量补译：只把原文已有事实用韩语、越南语、印地语各作一段核心摘要复述，不新增事实、不改动原文任何一句。
+
+### 한국어（初译待校）
+
+제35편 제112조 (a)항은 서면 기재와 실시가능성이라는 두 개의 독립 요건을 부과하는데, 서면 기재의 독립성은 Ariad Pharmaceuticals, Inc. v. Eli Lilly & Co., 598 F.3d 1336 (Fed. Cir. 2010) 전원합의체 판결이 확인했다. 실시가능성은 출원일을 기준으로, 과도한 실험 없이 청구 전 범위를 가르쳐야 하며, 그 과도함은 In re Wands, 858 F.2d 731, 737 (Fed. Cir. 1988)의 여덟 요소로 저울질한다. Amgen Inc. v. Sanofi, 598 U.S. 594 (2023)은 만장일치로, 청구하는 만큼 가르쳐야 한다고 선언했고, 예시 항체 26개의 서열과 로드맵 및 보수적 치환이라는 두 방법은 연구 과제를 넘긴 것에 불과하다고 봤다. 옛 계보는 O'Reilly v. Morse, 56 U.S. (15 How.) 62 (1853)와 The Incandescent Lamp Patent, 159 U.S. 465 (1895)이며, 가상의 산식으로는 후보 10,000개를 주 1개씩 검증하면 10,000 ÷ 52 ≈ 192년이 걸린다. 캘리포니아 좌표로는 특허 사건의 연방 전속관할(28 U.S.C. § 1338(a)), 노동법 제2870조와 제2872조의 서면 고지, 그리고 민법 제3426조 이하의 CUTSA가 있다.
+
+### Tiếng Việt（初译待校）
+
+Điều 112(a) của Tiêu mục 35 đặt ra hai yêu cầu độc lập là mô tả bằng văn bản và tính có thể thực hiện, trong đó tính độc lập của mô tả bằng văn bản được xác nhận bởi phán quyết toàn thể Ariad Pharmaceuticals, Inc. v. Eli Lilly & Co., 598 F.3d 1336 (Fed. Cir. 2010). Tính có thể thực hiện đòi bản mô tả phải dạy toàn bộ phạm vi được yêu cầu bảo hộ mà không cần thử nghiệm quá mức, xét tại ngày nộp đơn, và mức quá mức được cân nhắc theo tám yếu tố của In re Wands, 858 F.2d 731, 737 (Fed. Cir. 1988). Amgen Inc. v. Sanofi, 598 U.S. 594 (2023), nhất trí toàn thể, tuyên bố yêu cầu bảo hộ càng rộng thì phải dạy càng nhiều, và cho rằng trình tự của 26 kháng thể mẫu cùng hai phương pháp lộ trình và thay thế bảo thủ chỉ là giao lại một đề tài nghiên cứu. Dòng án lệ cũ gồm O'Reilly v. Morse, 56 U.S. (15 How.) 62 (1853) và The Incandescent Lamp Patent, 159 U.S. 465 (1895); phép tính hư cấu cho thấy kiểm chứng 10.000 ứng viên với tốc độ một tuần một cái sẽ mất 10.000 / 52, xấp xỉ 192 năm. Tọa độ California gồm thẩm quyền liên bang độc quyền đối với vụ việc sáng chế tại 28 U.S.C. § 1338(a), Điều 2870 Bộ luật Lao động và thông báo bằng văn bản theo Điều 2872, cùng CUTSA từ Điều 3426 Bộ luật Dân sự trở đi.
+
+### हिन्दी（初译待校）
+
+शीर्षक 35 की धारा 112(a) दो स्वतंत्र आवश्यकताएँ रखती है — लिखित विवरण और साध्यता — जिनमें लिखित विवरण की स्वतंत्रता Ariad Pharmaceuticals, Inc. v. Eli Lilly & Co., 598 F.3d 1336 (Fed. Cir. 2010) के पूर्ण-पीठ निर्णय ने पुष्ट की। साध्यता माँगती है कि विनिर्देश आवेदन-तिथि पर बिना अनुचित प्रयोग के दावे के पूर्ण दायरे को सिखाए, और अनुचितता In re Wands, 858 F.2d 731, 737 (Fed. Cir. 1988) के आठ कारकों से तौली जाती है। Amgen Inc. v. Sanofi, 598 U.S. 594 (2023) ने सर्वसम्मति से कहा कि जितना अधिक दावा, उतना अधिक सिखाना होगा, और माना कि 26 उदाहरण प्रतिरक्षियों के अनुक्रम तथा रोडमैप व संरक्षणात्मक प्रतिस्थापन की दो विधियाँ केवल एक शोध-कार्य सौंपना थीं। पुरानी वंशावली में O'Reilly v. Morse, 56 U.S. (15 How.) 62 (1853) और The Incandescent Lamp Patent, 159 U.S. 465 (1895) हैं; काल्पनिक गणना में 10,000 उम्मीदवारों को सप्ताह में एक की दर से जाँचना 10,000 / 52, लगभग 192 वर्ष लेगा। कैलिफ़ोर्निया निर्देशांक में पेटेंट मामलों का संघीय अनन्य क्षेत्राधिकार (28 U.S.C. § 1338(a)), श्रम संहिता धारा 2870 और धारा 2872 की लिखित सूचना, तथा नागरिक संहिता धारा 3426 से आगे का CUTSA शामिल है।
