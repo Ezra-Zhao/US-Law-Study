@@ -55,3 +55,22 @@ Lập luận của đa số gồm hai bước. Bước một, yếu tố tâm l�
 ---
 
 *声明：本文为个人学习笔记，不构成法律建议。This article is personal study notes and does not constitute legal advice.*
+
+
+---
+
+## 补译增量（2027-01-01 05:55轮）
+
+本节为存量补译：只把原文已有事实用韩语、越南语、印地语各作一段核心摘要复述，不新增事实、不改动原文任何一句。
+
+### 한국어（初译待校）
+
+Rosemond v. United States, 572 U.S. 65 (2014)는 2014년 3월 5일 7대 2로 선고되었고, Kagan 대법관이 다수의견을, Alito 대법관이 반대의견(Thomas 합류)을 썼다. 본인은 총을 휴대하지도 쏘지도 않은 피고인에게 18 U.S.C. § 2의 방조 이론으로 § 924(c) 책임을 묻는 것이 쟁점이었고, 배심원 지시는 그가 언제 총을 알았는지를 구분하지 않았다. 다수의견은 방조자의 고의가 유죄를 좌우하는 모든 요소를 포괄해야 하며, 총기에 대한 인식은 아직 물러날 수 있을 때 얻은 사전 인식이어야 한다고 했다. 고전 정식인 Nye & Nissen, 336 U.S. 613은 1949년의 것으로, 2014 − 1949 = 65년이다. 가상 대조에서는 1월 3일에 알고 1월 9일 거래까지 9 − 3 = 6일의 숙고 기간이 사전 인식을 만든다. 캘리포니아의 People v. Beeman, 35 Cal.3d 547 (1984)도 인식과 촉진 의도라는 이중 구조를 요구한다.
+
+### Tiếng Việt（初译待校）
+
+Rosemond v. United States, 572 U.S. 65 (2014) được tuyên ngày 5 tháng 3 năm 2014 với tỷ lệ 7-2: thẩm phán Kagan viết ý kiến đa số, thẩm phán Alito viết ý kiến bất đồng với thẩm phán Thomas tham gia. Vấn đề là truy cứu trách nhiệm theo Điều 924(c) bằng lý thuyết giúp sức của 18 U.S.C. § 2 đối với bị cáo tự mình không mang súng cũng không nổ súng, trong khi hướng dẫn bồi thẩm không phân biệt anh ta biết về khẩu súng từ khi nào. Đa số cho rằng ý định của người giúp sức phải bao quát mọi yếu tố quyết định việc kết án, và sự biết về khẩu súng phải là biết trước, có được khi vẫn còn có thể rút lui. Công thức cổ điển Nye & Nissen, 336 U.S. 613 có từ năm 1949, và 2014 − 1949 = 65 năm. Trong ví dụ đối chiếu hư cấu, biết từ ngày 3 tháng 1 đến vụ giao dịch ngày 9 tháng 1 là 9 − 3 = 6 ngày suy nghĩ tạo thành biết trước. Án lệ California People v. Beeman, 35 Cal.3d 547 (1984) cũng đòi cấu trúc kép gồm biết và ý định tạo điều kiện.
+
+### हिन्दी（初译待校）
+
+Rosemond v. United States, 572 U.S. 65 (2014) का निर्णय 5 मार्च 2014 को 7-2 से हुआ: न्यायमूर्ति Kagan ने बहुमत लिखा और न्यायमूर्ति Alito ने असहमति लिखी, जिसमें न्यायमूर्ति Thomas शामिल हुए। प्रश्न यह था कि जिस आरोपी ने स्वयं न बंदूक रखी थी, न चलाई थी, उस पर 18 U.S.C. § 2 के सहायता-सिद्धांत से § 924(c) का दायित्व डाला जाए या नहीं, जबकि जूरी निर्देश ने यह भेद नहीं किया था कि उसे बंदूक की जानकारी कब हुई। बहुमत ने कहा कि सहायक का आशय दोषसिद्धि के प्रत्येक निर्णायक तत्व तक फैलना चाहिए और बंदूक की जानकारी अग्रिम जानकारी होनी चाहिए — उस समय प्राप्त, जब पीछे हटना संभव था। शास्त्रीय सूत्र Nye & Nissen, 336 U.S. 613 सन् 1949 का है, और 2014 − 1949 = 65 वर्ष होते हैं। काल्पनिक विरोधाभास में 3 जनवरी को जानकर 9 जनवरी के सौदे तक 9 − 3 = 6 दिन का विचार-समय अग्रिम जानकारी बनाता है। कैलिफ़ोर्निया का People v. Beeman, 35 Cal.3d 547 (1984) भी जानकारी और सुगमता के आशय की दोहरी संरचना माँगता है।

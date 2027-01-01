@@ -59,3 +59,22 @@ National Federation of Independent Business v. Sebelius, 567 U.S. 519 (2012), �
 पूरक विवरण (कर-निर्धारण): Roberts के नेतृत्व वाले बहुमत ने ज़ोर दिया कि § 5000A(g) IRS के प्रवर्तन साधनों को सीमित करता है — अदायगी न होने पर आपराधिक अभियोजन और ग्रहणाधिकार/ज़ब्ती उपलब्ध नहीं — इसलिए यह भार Bailey v. Drexel Furniture, 259 U.S. 20 (1922) के दंडात्मक «कर» से अलग है। कसौटी नाम नहीं, संचालन का सार है: राशि प्रायः प्रीमियम से कम, scienter आवश्यक नहीं, IRS द्वारा आयकर के साथ वसूली, और राजस्व उत्पन्न होना — सब कर की ओर झुकता है।
 
 पूरक विवरण (Medicaid दबाव): दबाव के निष्कर्ष पर 7 मत जुटे — Roberts के उस हिस्से में Breyer और Kagan शामिल हुए, और चार संयुक्त असहमत भी दबाव के निष्कर्ष से सहमत थे। संपूर्ण मौजूदा Medicaid धन (प्रायः राज्य बजट का 10% से अधिक) को बंधक बनाना South Dakota v. Dole, 483 U.S. 203 (1987) के «मृदु प्रोत्साहन» से आगे बढ़कर «सिर पर बंदूक» जैसा दबाव बन जाता है। उपाय केवल 3 मतों का मिला-जुला निष्कर्ष है: राज्य विस्तार ठुकराए तो मौजूदा धन नहीं कट सकता, और विस्तार व्यावहारिक रूप से opt-in बन जाता है।
+
+
+---
+
+## 补译增量（2027-01-01 05:55轮）
+
+本节为存量补译：只把原文已有事实用韩语、越南语、印地语各作一段核心摘要复述，不新增事实、不改动原文任何一句。
+
+### 한국어（初译待校）
+
+National Federation of Independent Business v. Sebelius, 567 U.S. 519 (2012)는 2012년 6월 28일 선고되었고, 쟁점은 26 U.S.C. § 5000A의 개인 가입 강제와 연방 빈곤선 133퍼센트까지의 메디케이드 확장이었다. 법원은 § 7421(a)의 소송금지법이 막지 않는다고 보았는데, 의회가 그 부담금을 벌금이라고 이름 붙였기 때문이며, 다만 그 이름은 헌법 판단까지 지배하지는 않는다. 상업조항으로는 강제가 기존 경제활동을 규제하는 것이 아니라 상업을 만들어 규제하는 것이라 위헌이지만, 다섯 표의 다수는 공동책임 부담금이 소득에 연동되고, 고의 요건이 없으며, § 5000A(g)가 형사 집행과 유치권을 제한하므로 기능상 세금으로 보아 유지했다. 메디케이드에서는 일곱 표가 기존 자금 전부의 철회 위협을 South Dakota v. Dole, 483 U.S. 203 (1987)의 온건한 장려를 넘는 강압이라고 보았고, 구제는 기존 자금을 끊지 못하는 것으로 한정되었다. 처벌적 세금의 옛 기준은 Bailey v. Drexel Furniture, 259 U.S. 20 (1922)이며, 후속 사건은 Texas v. California, 593 U.S. 659 (2021)이다. 캘리포니아는 2020년부터 주 차원의 개인 가입 강제를 시행하고 있다.
+
+### Tiếng Việt（初译待校）
+
+National Federation of Independent Business v. Sebelius, 567 U.S. 519 (2012) được tuyên ngày 28 tháng 6 năm 2012, với hai vấn đề là nghĩa vụ mua bảo hiểm cá nhân tại 26 U.S.C. § 5000A và việc mở rộng Medicaid đến 133 phần trăm mức nghèo liên bang. Tòa cho rằng Đạo luật Chống Lệnh Cấm tại § 7421(a) không cản đường, vì Quốc hội đã đặt tên khoản thu này là khoản phạt, dù cái tên đó không chi phối phán đoán hiến pháp. Theo Điều khoản Thương mại, nghĩa vụ này là bất hợp hiến vì nó tạo ra thương mại để điều tiết thay vì điều tiết hoạt động kinh tế sẵn có; nhưng đa số năm phiếu giữ lại nó với tư cách một khoản thuế theo chức năng, vì khoản thanh toán trách nhiệm chung gắn với thu nhập, không có yếu tố cố ý, và § 5000A(g) hạn chế truy cứu hình sự cùng quyền lưu giữ của cơ quan thuế. Về Medicaid, bảy phiếu cho rằng đe dọa rút toàn bộ ngân sách hiện có là ép buộc vượt quá mức khuyến khích nhẹ nhàng của South Dakota v. Dole, 483 U.S. 203 (1987), và biện pháp cứu chữa chỉ giới hạn ở việc không được cắt ngân sách hiện có. Chuẩn cũ về thuế mang tính trừng phạt là Bailey v. Drexel Furniture, 259 U.S. 20 (1922), và án lệ tiếp nối là Texas v. California, 593 U.S. 659 (2021). California tự áp dụng nghĩa vụ mua bảo hiểm cấp bang từ năm 2020.
+
+### हिन्दी（初译待校）
+
+National Federation of Independent Business v. Sebelius, 567 U.S. 519 (2012) का निर्णय 28 जून 2012 को हुआ; प्रश्न 26 U.S.C. § 5000A के व्यक्तिगत बीमा आदेश और संघीय गरीबी रेखा के 133 प्रतिशत तक मेडिकेड विस्तार के थे। न्यायालय ने माना कि § 7421(a) का प्रतिषेध-विरोधी अधिनियम रास्ता नहीं रोकता, क्योंकि कांग्रेस ने इस वसूली को दंड कहा था, यद्यपि वह नाम संवैधानिक निर्णय को नियंत्रित नहीं करता। वाणिज्य खंड के तहत यह आदेश असंवैधानिक था क्योंकि वह मौजूदा आर्थिक गतिविधि का विनियमन नहीं, वाणिज्य का सृजन करके उसका विनियमन था; परंतु पाँच मतों के बहुमत ने उसे कार्यात्मक कर के रूप में बचा लिया, क्योंकि साझा दायित्व भुगतान आय से जुड़ा है, उसमें आशय का तत्व नहीं है, और § 5000A(g) आपराधिक प्रवर्तन तथा ग्रहणाधिकार को सीमित करता है। मेडिकेड पर सात मतों ने माना कि समस्त मौजूदा निधि वापस लेने की धमकी South Dakota v. Dole, 483 U.S. 203 (1987) के सौम्य प्रोत्साहन से आगे का दबाव है, और उपचार केवल इतना रहा कि मौजूदा निधि नहीं काटी जा सकती। दंडात्मक कर का पुराना मानक Bailey v. Drexel Furniture, 259 U.S. 20 (1922) है और परवर्ती मामला Texas v. California, 593 U.S. 659 (2021) है। कैलिफ़ोर्निया 2020 से अपना राज्य-स्तरीय व्यक्तिगत आदेश लागू करता है।
