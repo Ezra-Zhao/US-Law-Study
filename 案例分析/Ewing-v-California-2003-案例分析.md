@@ -59,3 +59,23 @@ Kết luận: nước đi quyết định của ý kiến đa số tương đố
 声明：本文为个人学习笔记，不构成法律建议；具体案件请咨询执业律师。
 
 出处与来源：Ewing v. California, 538 U.S. 11 (2003)（Cornell LII 刊载判决与概要，No. 01-6978，2002-11-05 辩论、2003-03-05 判决）；Lockyer v. Andrade, 538 U.S. 63 (2003)；Rummel v. Estelle, 445 U.S. 263 (1980)；Solem v. Helm, 463 U.S. 277 (1983)；Harmelin v. Michigan, 501 U.S. 957 (1991)；California Penal Code § 667(e)(2)。
+
+---
+
+## 补译增量（2027-01-01 12:55轮）
+
+### 中文
+
+本节为存量补译增量，只复述原文已有事实，不引入新事实：Ewing 在假释期间偷走三根每根 399 美元的高尔夫球杆、合计 399×3＝1,197 美元，此前有四项严重或暴力重罪前科（三项入室盗窃、一项持刀抢劫）；依加州《刑法典》第 667 条 (e)(2) 款判 25 年至终身，法院拒绝 wobbler 降格与剔除前科两项裁量；最高法院 2003-03-05 以 5 比 4 维持，O'Connor 复数意见由 Rehnquist 与 Kennedy 加入，Scalia、Thomas 协同判决，Stevens、Breyer 分别异议；同伴案 Lockyer v. Andrade, 538 U.S. 63 (2003) 依 28 U.S.C. § 2254(d)(1) 再确认，25＋25＝50 年最低门不推翻；三振法 1994 年生效到判决 2003 年为 9 年。
+
+### 한국어（初译待校）
+
+이 절은 기존 글의 보충 번역 증분으로, 원래 글에 있던 사실만 다시 씁니다. Ewing은 가석방 기간에 개당 399달러인 골프채 세 자루, 합계 399×3＝1,197달러어치를 훔쳤고, 그 전에 중대하거나 폭력적인 중죄 전과 네 건(주거침입 절도 세 건, 칼을 든 강도 한 건)이 있었습니다. 캘리포니아 형법전 제667조 (e)(2)항에 따라 25년에서 종신형이 선고되었고, 법원은 경죄로 낮추는 재량과 전과를 제외하는 재량을 모두 거부했습니다. 연방대법원은 2003년 3월 5일 5대 4로 원심을 유지했고, O'Connor의 복수의견에 Rehnquist와 Kennedy가 동참했으며, Scalia와 Thomas는 판결에만 동의했고, Stevens와 Breyer는 각각 반대의견을 냈습니다. 동반 사건 Lockyer v. Andrade, 538 U.S. 63 (2003)은 28 U.S.C. § 2254(d)(1)에 따라 이를 재확인했고 25＋25＝50년의 최저 문턱은 뒤집히지 않았습니다. 삼진법이 1994년에 시행되어 판결이 난 2003년까지는 9년입니다.
+
+### Tiếng Việt（初译待校）
+
+Phần này là phần bổ sung dịch thuật cho bài cũ, chỉ nhắc lại những sự kiện đã có trong bài gốc: Ewing, trong thời gian ân xá, đã lấy trộm ba cây gậy golf mỗi cây 399 đô la, tổng cộng 399×3＝1.197 đô la, và trước đó có bốn tiền án trọng tội nghiêm trọng hoặc bạo lực (ba vụ trộm đột nhập và một vụ cướp có dao). Theo § 667(e)(2) Bộ luật Hình sự California, ông bị tuyên 25 năm đến chung thân, và tòa từ chối cả hai quyền tùy nghi hạ cấp tội danh wobbler và loại bỏ tiền án. Tòa Tối cao ngày 5 tháng 3 năm 2003 giữ nguyên với tỷ lệ 5–4; ý kiến số nhiều của O'Connor có Rehnquist và Kennedy tham gia, Scalia và Thomas chỉ đồng ý với phán quyết, Stevens và Breyer lần lượt phản đối. Vụ đi kèm Lockyer v. Andrade, 538 U.S. 63 (2003) tái khẳng định theo 28 U.S.C. § 2254(d)(1), và ngưỡng tối thiểu 25＋25＝50 năm không bị lật. Luật ba lần phạm tội có hiệu lực năm 1994, đến phán quyết năm 2003 là 9 năm.
+
+### हिन्दी（初译待校）
+
+यह खंड पुराने लेख का पूरक अनुवाद है और केवल मूल लेख के तथ्यों को ही दोहराता है: Ewing ने पैरोल के दौरान तीन गोल्फ़ क्लब, प्रत्येक 399 डॉलर, कुल 399×3＝1,197 डॉलर, चुराए थे, और उससे पहले उनके चार गंभीर या हिंसक भारी अपराध-दोष थे (तीन घर-तोड़ चोरियाँ और एक चाकू सहित डकैती)। California दंड संहिता § 667(e)(2) के तहत 25 वर्ष से आजीवन कारावास मिला, और न्यायालय ने wobbler को हल्का करने और पूर्व-दोष हटाने — दोनों विवेकाधिकार — अस्वीकार कर दिए। सर्वोच्च न्यायालय ने 5 मार्च 2003 को 5–4 से निर्णय बरकरार रखा; O'Connor के बहुल मत में Rehnquist और Kennedy शामिल हुए, Scalia और Thomas केवल निर्णय से सहमत हुए, Stevens और Breyer ने अलग-अलग असहमति दी। साथी मामला Lockyer v. Andrade, 538 U.S. 63 (2003) ने 28 U.S.C. § 2254(d)(1) के तहत इसकी पुनः पुष्टि की, और 25＋25＝50 वर्ष की न्यूनतम सीमा नहीं पलटी। तीन-स्ट्राइक कानून 1994 में लागू हुआ और 2003 के निर्णय तक 9 वर्ष हुए।

@@ -43,3 +43,23 @@ Tòa Tối cao giữ nguyên phán quyết với tỷ lệ 8–1. Thẩm phán M
 ---
 
 *声明：个人学习笔记，不构成法律建议。Disclaimer: personal study notes, not legal advice. Descargo: notas personales de estudio, no constituyen asesoría legal. 면책: 개인 학습 노트이며 법률 자문이 아닙니다. Tuyên bố: ghi chú học tập cá nhân, không phải tư vấn pháp lý. अस्वीकरण: व्यक्तिगत अध्ययन नोट्स, कानूनी सलाह नहीं।*
+
+---
+
+## 补译增量（2027-01-01 12:55轮）
+
+### 中文
+
+本节为存量补译增量，只复述原文已有事实，不引入新事实：威斯康星州法第 245.10 条（1973 年版）给负有子女抚养义务者设领结婚证前的法院许可门，Redhail 1972 年被拒；最高法院 8 比 1 维持原判、Marshall 执笔，Powell 与 Stevens 只同意结论，Rehnquist 一人异议；审查接 Loving 与 Skinner 的婚姻基本权利线，以「直接且实质干预」升档，手段贴合失败而倒下；后案 Turner v. Safley, 482 U.S. 78 (1987) 常与本案对读；加州《家庭法典》第 301 条与第 350 条起无欠付抚养费的领证门槛。
+
+### 한국어（初译待校）
+
+이 절은 기존 글의 보충 번역 증분으로, 원래 글에 있던 사실만 다시 씁니다. 위스콘신주법 제245.10조(1973년판)는 자녀 부양 의무가 있는 사람에게 결혼 허가증 발급 전에 법원 허가 문턱을 두었고, Redhail은 1972년에 거부당했습니다. 연방대법원은 8대 1로 원심을 유지했고 Marshall 대법관이 다수의견을 썼으며, Powell과 Stevens는 결론에만 동의했고 Rehnquist는 홀로 반대했습니다. 심사는 Loving과 Skinner의 결혼 기본권 계보를 이어 「직접적이고 실질적인 개입」으로 단계를 올랐고, 수단의 적합성이 실패해 법이 무너졌습니다. 후행 사건 Turner v. Safley, 482 U.S. 78 (1987)이 이 사건과 늘 대조됩니다. 캘리포니아 가정법전 제301조와 제350조 이하에는 양육비 체납에 따른 허가증 문턱이 없습니다.
+
+### Tiếng Việt（初译待校）
+
+Phần này là phần bổ sung dịch thuật cho bài cũ, chỉ nhắc lại những sự kiện đã có trong bài gốc: luật Wisconsin § 245.10 (bản 1973) đặt cửa phép của tòa trước khi cấp giấy phép kết hôn cho người có nghĩa vụ cấp dưỡng con, và Redhail bị từ chối năm 1972. Tòa Tối cao giữ nguyên phán quyết với tỷ lệ 8–1, Thẩm phán Marshall viết ý kiến đa số, Powell và Stevens chỉ đồng ý với kết quả, Rehnquist một mình phản đối. Việc kiểm tra đi theo dòng quyền cơ bản được kết hôn của Loving và Skinner, nâng tầng vì can thiệp «trực tiếp và đáng kể», và gục vì biện pháp không phù hợp mục đích. Vụ sau Turner v. Safley, 482 U.S. 78 (1987) thường được đọc đối chiếu với vụ này. Bộ luật Gia đình California § 301 và § 350 trở đi không có rào cản nợ cấp dưỡng khi cấp giấy phép.
+
+### हिन्दी（初译待校）
+
+यह खंड पुराने लेख का पूरक अनुवाद है और केवल मूल लेख के तथ्यों को ही दोहराता है: Wisconsin कानून § 245.10 (1973) बाल सहायता दायित्व वाले व्यक्ति के लिए विवाह लाइसेंस से पहले न्यायालय-अनुमति की शर्त रखता था, और Redhail को 1972 में इनकार मिला। सर्वोच्च न्यायालय ने 8–1 से निर्णय बरकरार रखा, न्यायमूर्ति Marshall ने बहुमत लिखा, Powell और Stevens केवल परिणाम से सहमत हुए और Rehnquist अकेले असहमत रहे। समीक्षा Loving और Skinner की विवाह के मौलिक अधिकार वाली परंपरा से जुड़ी, «प्रत्यक्ष और सारभूत» हस्तक्षेप के कारण स्तर ऊँचा हुआ, और साधन की उपयुक्तता विफल होने से कानून गिर गया। बाद का मामला Turner v. Safley, 482 U.S. 78 (1987) अक्सर इस मामले के साथ पढ़ा जाता है। California परिवार संहिता § 301 और § 350 आगे में सहायता-बकाये की कोई लाइसेंस-बाधा नहीं है।
