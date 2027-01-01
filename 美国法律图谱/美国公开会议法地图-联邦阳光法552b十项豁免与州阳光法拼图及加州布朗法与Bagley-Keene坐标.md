@@ -114,3 +114,21 @@ Quy tắc: California hai đường ray — cơ quan lập pháp địa phương
 声明：个人学习笔记，不构成法律建议。
 
 Disclaimer: Personal study notes, not legal advice.
+
+---
+
+## 补译增量（2026-12-31 17:55轮）
+
+本节为存量补译增量，只复述原文已有事实，不新增事实：联邦《政府阳光法》5 U.S.C. § 552b 只罩合议制联邦机构，1976 年制定、至今 50 年；第 552b(e) 条会议至少提前一周公告，第 552b(c) 条十项闭门豁免、第 552b(d) 条记录表决加首席法律官证明；州层佛罗里达州法典第 286.011 条与得克萨斯州政府法典第 551 章 72 小时并行；加州双轨为《布朗法》例会 72 小时（第 54954.2 条）、特别会议 24 小时（第 54956 条）与 Bagley-Keene 法第 11125 条至少 10 天通知。
+
+### 한국어（初译待校）
+
+연방 정부 햇빛법 5 U.S.C. § 552b는 합의제 연방 기관에만 적용되고, 1976년에 제정되어 50년이 지났습니다. § 552b(e)는 최소 1주일 전 공고를 요구하고, § 552b(c)는 10가지 비공개 사유를, § 552b(d)는 기록 표결과 수석 법무관의 증명을 정합니다. 주 층에서는 플로리다법 제286.011조와 텍사스 정부법전 제551장의 72시간이 나란히 갑니다. 캘리포니아는 이중 구조로, Brown Act의 정기 안건 72시간(제54954.2조), 특별회의 24시간(제54956조), 그리고 Bagley-Keene법 제11125조의 최소 10일 통지입니다.
+
+### Tiếng Việt（初译待校）
+
+Đạo luật Ánh Dương Liên bang, 5 U.S.C. § 552b, chỉ áp dụng cho cơ quan liên bang dạng tập thể, được ban hành năm 1976 và đã hiệu lực 50 năm. § 552b(e) yêu cầu thông báo trước ít nhất một tuần; § 552b(c) liệt kê mười căn cứ họp kín; § 552b(d) đòi biểu quyết có ghi và chứng nhận của cố vấn pháp lý trưởng. Ở tầng bang, § 286.011 của Florida và chương 551 của Bộ luật Chính quyền Texas với 72 giờ chạy song song. California hai đường ray: Brown Act với chương trình họp thường kỳ trước 72 giờ (§ 54954.2), họp đặc biệt 24 giờ (§ 54956), và Bagley-Keene § 11125 với thông báo trước ít nhất 10 ngày.
+
+### हिन्दी（初译待校）
+
+संघीय Government in the Sunshine Act, 5 U.S.C. § 552b, केवल सामूहिक संघीय एजेंसियों पर लागू होता है, 1976 में अधिनियमित हुआ और 50 वर्ष से लागू है। § 552b(e) कम से कम एक सप्ताह पहले घोषणा माँगता है; § 552b(c) बंद करने के दस आधार गिनाता है; § 552b(d) अभिलिखित मत और मुख्य विधि अधिकारी का प्रमाणन चाहता है। राज्य स्तर पर Florida का § 286.011 और Texas Government Code अध्याय 551 के 72 घंटे साथ चलते हैं। California दोहरी व्यवस्था है: Brown Act में नियमित कार्यसूची 72 घंटे (§ 54954.2), विशेष बैठक 24 घंटे (§ 54956), और Bagley-Keene § 11125 की कम से कम 10 दिन की सूचना।
