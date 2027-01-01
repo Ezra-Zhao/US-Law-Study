@@ -78,7 +78,7 @@ Ngày 28 tháng 4 năm 2009, Tòa Tối cao giữ nguyên với tỉ lệ 7–2.
 
 ### 3. Ý nghĩa thực hành
 
-Vụ án không tạo quy tắc mới mà đóng một cánh cửa: «bên kia vi phạm» không tự động bằng «quyền trọng yếu bị ảnh hưởng». Ba kỷ luật thực hành: phản đối ngay tại phiên tuyên án và yêu cầu thực hiện cụ thể hoặc hoãn để khắc phục; khi đi đường lỗi rõ ràng, xây điều kiện ba trên không gian tùy nghi thật của người tuyên án; và nhớ điều kiện bốn tùy nghi vẫn chờ ở cuối. Đọc kèm Santobello v. New York, 404 U.S. 257 (1971): Santobello lo phần cứu济 cho vi phạm đã bảo lưu, Puckett lo cánh cửa phải qua trước đối với vi phạm chưa bảo lưu. Qua cửa trước, cứu济 sau.
+Vụ án không tạo quy tắc mới mà đóng một cánh cửa: «bên kia vi phạm» không tự động bằng «quyền trọng yếu bị ảnh hưởng». Ba kỷ luật thực hành: phản đối ngay tại phiên tuyên án và yêu cầu thực hiện cụ thể hoặc hoãn để khắc phục; khi đi đường lỗi rõ ràng, xây điều kiện ba trên không gian tùy nghi thật của người tuyên án; và nhớ điều kiện bốn tùy nghi vẫn chờ ở cuối. Đọc kèm Santobello v. New York, 404 U.S. 257 (1971): Santobello lo phần khắc phục cho vi phạm đã bảo lưu, Puckett lo cánh cửa phải qua trước đối với vi phạm chưa bảo lưu. Qua cửa trước, khắc phục sau.
 
 *Ghi chú học tập cá nhân; không phải tư vấn pháp lý. Nguồn: Puckett, 556 U.S. 129 (2009); Olano, 507 U.S. 725 (1993); Santobello, 404 U.S. 257 (1971); Quy tắc 52(b). (Bản dịch sơ bộ, chờ hiệu đính.)*
 
@@ -97,3 +97,21 @@ James Puckett ने सशस्त्र बैंक डकैती सह�
 मामला नया नियम नहीं बनाता; एक द्वार बंद करता है: «दूसरे पक्ष ने उल्लंघन किया» स्वतः «सारभूत अधिकार प्रभावित हुए» नहीं होता। तीन अनुशासन: सज़ा की सुनवाई में समझौते से भिन्न पक्ष सुनते ही आपत्ति करें और विशिष्ट पालन या सुधार हेतु स्थगन माँगें; अपील में तीसरी शर्त सज़ा देने वाले के वास्तविक विवेक-क्षेत्र पर बनाएँ; और चौथी शर्त का विवेक-द्वार अंत में बचा रहता है। Santobello v. New York, 404 U.S. 257 (1971) के साथ पढ़ें: Santobello संरक्षित उल्लंघन के उपचार बताता है; Puckett असंरक्षित उल्लंघन का पहला द्वार। पहले द्वार, फिर उपचार।
 
 *व्यक्तिगत अध्ययन नोट्स; कानूनी सलाह नहीं। स्रोत: Puckett, 556 U.S. 129 (2009); Olano, 507 U.S. 725 (1993); Santobello, 404 U.S. 257 (1971); नियम 52(b)। (प्रारंभिक अनुवाद, समीक्षा लंबित)*
+
+## 补译增量（2027-01-01 01:55轮）
+
+> 本节为存量补译增量：中文引导加韩语、越南语、印地语核心摘要，只复述原文已有事实，不新增内容。
+
+中文引导：Puckett v. United States, 556 U.S. 129 (2009)，7 比 2，Scalia 执笔。政府在量刑时未按认罪协议承诺的立场发言，被告当场未异议，违约主张属没收而非弃权，只能走《联邦刑事诉讼规则》第 52(b) 条与 Olano 四格明显错误审查；第三格要求被告证明合理可能性表明履约发言会带来更轻量刑，本案因地区法院有独立理由、被告认罪后又有新犯罪行为，因果一环缺失而未过关；与 Santobello v. New York, 404 U.S. 257 (1971) 分工为先门后救济。
+
+### 한국어（초译, 교정 대기 중）
+
+Puckett v. United States, 556 U.S. 129 (2009)는 7대 2로 Scalia 대법관이 다수 의견을 썼습니다. 정부가 양형에서 유죄인정 합의가 약속한 입장에 서지 않았지만 피고가 그 자리에서 이의하지 않았으므로, 위반 주장은 포기가 아니라 몰수에 해당해 연방형사소송규칙 제52(b)조와 Olano 네 칸의 명백한 오류 심사로만 갈 수 있습니다. 셋째 칸은 정부가 약속대로 발언했더라면 더 가벼운 형을 받았을 합리적 가능성을 피고가 증명하게 하는데, 이 사건에서는 지방법원에 독립적인 이유가 있었고 피고가 인정 뒤 새 범죄행위를 저질러 인과의 고리가 끊겨 통과하지 못했습니다. Santobello v. New York, 404 U.S. 257 (1971)와의 분업은 문이 먼저, 구제는 나중이라는 순서입니다.
+
+### Tiếng Việt（bản dịch sơ bộ, chờ hiệu đính）
+
+Puckett v. United States, 556 U.S. 129 (2009) được quyết với tỷ lệ 7-2, do thẩm phán Scalia viết ý kiến đa số. Chính phủ tại phiên tuyên án đã không giữ lập trường mà thỏa thuận nhận tội đã hứa, nhưng bị cáo không phản đối ngay tại chỗ, nên khẳng định về vi phạm thuộc loại mất quyền do không nêu (forfeiture) chứ không phải từ bỏ (waiver), và chỉ có thể đi qua xem xét lỗi hiển nhiên bốn ô của Quy tắc 52(b) và Olano. Ô thứ ba đòi hỏi bị cáo chứng minh khả năng hợp lý rằng nếu chính phủ phát biểu như đã hứa thì bản án đã nhẹ hơn; trong vụ này tòa quận hạt có lý do độc lập và bị cáo lại có hành vi phạm tội mới sau khi nhận tội, nên mắt xích nhân quả bị thiếu và không qua được. Phân công với Santobello v. New York, 404 U.S. 257 (1971) là: cửa trước, khắc phục sau.
+
+### हिन्दी（प्रारंभिक अनुवाद, समीक्षा लंबित）
+
+Puckett v. United States, 556 U.S. 129 (2009) का निर्णय 7-2 से हुआ और बहुमत राय न्यायमूर्ति Scalia ने लिखी। सरकार सज़ा सुनवाई में दोष-स्वीकृति समझौते में वादा किए गए पक्ष पर नहीं खड़ी हुई, परंतु प्रतिवादी ने मौके पर आपत्ति नहीं की, इसलिए उल्लंघन का दावा परित्याग नहीं बल्कि जब्ती (forfeiture) है और केवल संघीय आपराधिक प्रक्रिया नियम 52(b) और Olano की चार-खाना स्पष्ट त्रुटि समीक्षा से जा सकता है। तीसरा खाना प्रतिवादी से यह दिखाने को कहता है कि यदि सरकार वादे अनुसार बोली होती तो हल्की सज़ा की युक्तियुक्त संभावना थी; यहाँ जिला न्यायालय के पास स्वतंत्र कारण थे और प्रतिवादी ने स्वीकृति के बाद नया अपराध किया, इसलिए कारण-श्रृंखला टूटी और खाना पार नहीं हुआ। Santobello v. New York, 404 U.S. 257 (1971) के साथ विभाजन है: पहले द्वार, फिर उपचार।
