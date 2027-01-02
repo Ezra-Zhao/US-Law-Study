@@ -31,3 +31,19 @@
 ---
 
 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。 / Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+## 补译增量（2027-01-01 17:55轮）
+
+本节为存量补译增量：只把本篇原文已有的核心事实用韩语、越南语、印地语再摘要一遍，推进六语齐套，不新增事实、不改原文。核心坐标：Seiler v. Lucasfilm, Ltd., 808 F.2d 1316 (9th Cir. 1986)，Farris 法官执笔；图画属于第 1001 条「文书」、第 1002 条要原件、事后重构件不是第 1003 条复制件、第 1004(1) 条恶意灭失关上例外之门，七天听证后简易判决被维持。
+
+### 한국어 (초译待校)
+
+Seiler v. Lucasfilm, Ltd., 808 F.2d 1316 (9th Cir. 1986), Farris 판사 작성. 예술가 Lee Seiler는 1976년과 1977년에 만든 Garthian Striders가 1980년 영화 《제국의 역습》의 Imperial Walkers에 표절되었다고 주장했지만, 저작권 등록은 영화 이후인 1981년에야 했고 저작권청에 낸 것은 원본이 아니라 기억으로 다시 그린 재구성본이었습니다. 캘리포니아 북부지구 지방법원은 7일간 증거 심리를 열고 원본이 악의로 분실·파괴되었다고 인정하여, 연방증거규칙 제1004조(1)에 따라 2차 증거를 전부 배제하고 피고 승소의 약식판결을 내렸습니다. 제9순회는 그림이 제1001조의 '문서'에 해당하고 내용 자체가 쟁점이므로 제1002조상 원본이 필요하며, 재구성본은 제1003조의 복제본이 아니고, 제1004조 네 가지 예외 중 악의 배제를 명문화한 것은 (1)항뿐이라고 보아 원심을 유지했습니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+
+Seiler v. Lucasfilm, Ltd., 808 F.2d 1316 (9th Cir. 1986), do Thẩm phán Farris viết. Họa sĩ Lee Seiler cho rằng các sinh vật Garthian Striders ông sáng tạo năm 1976 và 1977 đã bị các Imperial Walkers trong bộ phim năm 1980 The Empire Strikes Back sao chép, nhưng ông chỉ đăng ký bản quyền vào năm 1981, sau bộ phim, và những gì nộp lưu tại Cục Bản quyền là bản tái dựng vẽ lại từ trí nhớ chứ không phải bản gốc. Tòa khu vực Bắc California mở phiên điều trần về chứng cứ bảy ngày, kết luận bản gốc đã bị làm mất hoặc hủy với ác ý, và theo Quy tắc Chứng cứ Liên bang 1004(1) đã loại mọi bằng chứng thứ cấp rồi tuyên phán quyết rút gọn cho bị đơn. Tòa Khu vực 9 giữ nguyên: tranh vẽ là "văn bản" theo Quy tắc 1001, nội dung của chúng là chính vấn đề tranh chấp nên Quy tắc 1002 đòi hỏi bản gốc, bản tái dựng không phải bản sao theo Quy tắc 1003, và trong bốn lý do miễn trừ của Quy tắc 1004 chỉ khoản (1) có rào cản ác ý ghi rõ. (初译待校)
+
+### हिन्दी (初译待校)
+
+Seiler v. Lucasfilm, Ltd., 808 F.2d 1316 (9th Cir. 1986), न्यायाधीश Farris द्वारा लिखित। कलाकार Lee Seiler ने दावा किया कि 1976 और 1977 में बनाई उनकी Garthian Striders, 1980 की फ़िल्म The Empire Strikes Back के Imperial Walkers में नक़ल हुईं, परंतु कॉपीराइट पंजीकरण उन्होंने फ़िल्म के बाद 1981 में कराया और कॉपीराइट कार्यालय में जमा की गई चीज़ें मूल नहीं, याददाश्त से दोबारा बनाई पुनर्रचनाएँ थीं। उत्तरी कैलिफ़ोर्निया ज़िला न्यायालय ने सात दिन की साक्ष्य सुनवाई करके पाया कि मूल दुर्भावना से खोई या नष्ट की गईं, और संघीय साक्ष्य नियम 1004(1) के तहत सारा द्वितीयक साक्ष्य बाहर करके प्रतिवादियों के पक्ष में संक्षिप्त निर्णय दिया। नौवें सर्किट ने बरकरार रखा: चित्र नियम 1001 के तहत "लेख" हैं, उनकी सामग्री स्वयं विवाद है इसलिए नियम 1002 मूल माँगता है, पुनर्रचनाएँ नियम 1003 की प्रतिलिपियाँ नहीं हैं, और नियम 1004 की चार छूटों में केवल अनुच्छेद (1) में दुर्भावना की स्पष्ट रोक है। (初译待校)
