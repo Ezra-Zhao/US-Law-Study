@@ -1,0 +1,15 @@
+L1：CONFIRMED。《第二次侵权法重述》第314A条列举旅店主—宾客、承运人—乘客等特殊关系，第344条规定向公众开放营业场所的占有人对第三人故意伤害行为负合理注意义务。
+L2：CONFIRMED。加州民法典第1714(a)条是一般过失规则，常作为安保过失诉讼的基础。
+L3：CONFIRMED。Isaacs v. Huntington Memorial Hospital, 38 Cal.3d 112 (1985)案情、nonsuit撤销、totality of circumstances标准及证据描述与清单一致。
+L4：CONFIRMED。Ann M. v. Pacific Plaza Shopping Center, 6 Cal.4th 666 (1993)第674、678–679页的要旨与清单相符。
+L5：CONFIRMED。Sharon P.案发时间、地点、原告身份、被告Arman与Apcoa、车库尺寸与79个车位等与清单一致。
+L6：CONFIRMED。案卷事实中管理人不知袭击、银行抢劫次数、LAPD犯罪统计及照明监控问题与清单相符。
+L7：CONFIRMED。案号S063612、1999-12-16判决、Baxter执笔、5票多数、Werdegar协同兼异议、Mosk异议、撤销上诉法院并指令改判被告胜诉，引证21 Cal.4th 1181等均一致。
+L8：CONFIRMED。Delgado v. Trax Bar & Grill, 36 Cal.4th 224 (2005)及Morris v. De La Torre, 36 Cal.4th 260 (2005)的要旨与清单相符。
+L9：CONFIRMED。Castaneda v. Olsher, 41 Cal.4th 1205 (2007)再确认滑动标尺标准。
+L10：CONFIRMED。CACI第1005号、2003年新订2018年修订、法官定义务陪审团定措施、民事诉讼法典第335.1条两年时效与清单一致。
+L11：CONFIRMED。算术核验：200×225＝45,000；30×16×365＝175,200；÷6,000≈29.2；各年份差均正确。
+B1：CONFIRMED。刑法典第451、452条分款与wobbler性质、18 U.S.C. §§1855–1856刑期、健康与安全法典第13009条、公共资源法典第4423条、民事诉讼法典第338(b)条三年与第335.1条两年均与清单相符。
+B2：CONFIRMED。民法典第789.3条禁止行为与罚则（每日不超过100美元、每诉因最低250美元）、民事诉讼法典第1159条起UD程序、联邦无统一禁止法均与清单相符。
+
+总计：CONFIRMED 13 条，FLAG 0 条。
