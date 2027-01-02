@@ -1,0 +1,273 @@
+You are an independent legal fact-checker reviewing two Chinese-language US-law study articles (each with English/Spanish/Korean/Vietnamese/Hindi parallel sections) on the collateral source rule. For EACH numbered claim below, output one line: "L<n> CONFIRMED" or "L<n> FLAG — <one-sentence reason>". Check facts, numbers, statutory citations, case names/years/courts, arithmetic, and whether the non-Chinese sections are consistent with the Chinese text. Do not rewrite the articles. Claims:
+
+L1. Helfend v. Southern California Rapid Transit District is cited 2 Cal.3d 1 (1970), California Supreme Court sitting In Bank, opinion by Tobriner, Acting Chief Justice, decided Feb. 18, 1970, parallel cites 84 Cal.Rptr. 173 and 465 P.2d 61.
+L2. The Helfend accident occurred July 19, 1965, on Third Street in Los Angeles; the bus driver Mitchell was an employee of the transit district.
+L3. Helfend claimed special damages slightly over $2,700, including doctor's bills of $921, a hospital bill of $336.99, and about $45 for medicines.
+L4. Blue Cross paid about 80% of Helfend's hospital bill, and his insurance plan required refund of benefits out of any tort recovery.
+L5. The judgment was $16,400 in general and special damages; the appeal raised only two contentions (exclusion of collateral-source evidence; refusal to let defendants probe multiple collateral sources).
+L6. Helfend held the collateral source rule applies against public-entity defendants, rested partly on the policy that the plaintiff keeps the benefits of his thrift/insurance premiums, and distinguished City of Salinas v. Souza as a contract case.
+L7. Restatement (Second) of Torts section 920A(2) states the tortfeasor gets no deduction for benefits from sources independent of the tortfeasor.
+L8. Hanif v. Housing Authority, 200 Cal.App.3d 635 (1988), capped recoverable medical damages at the amount actually paid in a Medi-Cal case.
+L9. Howell v. Hamilton Meats & Provisions, Inc., 52 Cal.4th 541 (2011): billed medical charges were $189,978.63; recovery is limited to the lesser of the amount paid (or still owing) and reasonable value; the negotiated-rate write-off is not a collateral-source benefit.
+L10. California Civil Code section 3333.1 (MICRA) allows a medical-malpractice defendant to introduce evidence of collateral-source payments, allows the plaintiff to introduce the cost of procuring those benefits, and generally bars the payor from subrogation/reimbursement for amounts introduced.
+L11. California Government Code section 985 allows a public-entity defendant to move after judgment to reduce the judgment by collateral-source benefits, crediting the plaintiff's costs of obtaining the benefits and subject to statutory limits.
+L12. Corenbaum v. Lampkin, 215 Cal.App.4th 1308 (2013), extended the billed-amount restriction to future medical expenses and noneconomic damages.
+L13. Medi-Cal's lien statute is Welfare and Institutions Code section 14124.71, and California's Hospital Lien Act begins at Civil Code section 3045.1.
+L14. Arithmetic in the articles: 80,000 - 32,000 = 48,000; 2011 - 1970 = 41; 2027 - 1970 = 57. CACI No. 3903A frames past medical damages as expenses both incurred and reasonable.
+
+=== ARTICLE 1 (exam) ===
+
+# 附带来源规则备考深挖：保险已经赔了，被告能不能少赔——独立来源不抵扣的双层规则、Helfend 对公共实体适用与 Howell 已付额上限
+
+> 板块：法律备考。与案例分析板块《Helfend v. Southern California Rapid Transit District, 2 Cal.3d 1 (1970) 案例分析》同题成对立篇（2027-01-01 22:55 轮）：选题经四板块文件名＋正文关键词双查（含同义变体「附带来源／collateral source／独立来源给付」），仓内仅《医疗过失法备考核心》在 MICRA 语境旁及一句、无附带来源本体备考篇、无 Helfend／Hanif 专篇，本篇只深挖不抵扣的双层结构、成文例外与已付额上限三道窄门，不重复医疗过失通论。
+
+## 一、先答：这篇解决什么问题——规则有两层，抵扣与出示都不行
+
+### 中文
+
+这篇解决一个问题：原告受了伤，医疗费和误工损失已经有人替他付了——健康保险赔了医疗费、雇主照发了病假工资——到了向侵权人索赔时，被告能不能说「这笔钱你已经拿到了，应当从赔偿里扣掉」，或者退一步，把保险付款这件事讲给陪审团听、让陪审团自己压低裁决？附带来源规则（collateral source rule）的答案是两层都不行：实体层，来自与侵权人完全独立的来源的给付，不抵扣侵权人应付的损害赔偿；证据层，这类给付的事实一般不得出示给陪审团，因为陪审团一旦知道有人已经赔过，极易在责任与数额两头都打折。贯穿算例（教学假设）：甲被乙驾车撞伤，医院账面收费 80,000 美元，甲的健康保险按协议价实付 32,000 美元、医院核销差额 48,000 美元，另有残疾保险给付 10,000 美元。本篇的路线图：先看规则本体与独立来源要件，再看证据层的例外，然后拆两道限缩——核销差额不是附带给付（Howell 线）、成文法在医责与公共实体两处开口（第 3333.1 条与《政府法典》第 985 条），最后落加州坐标与实务清单。易错点：规则保护的是「已经实付的独立给付」，不是账面数字本身——把两层与两道限缩混成一句「保险不扣」，四道题里至少错两道。
+
+### English
+
+This note answers one question: the plaintiff is injured, and someone has already paid part of the loss — health insurance covered the medical bills, the employer kept paying sick leave. When the plaintiff sues the tortfeasor, may the defendant say "you already got that money, so deduct it from my damages," or, failing that, tell the jury about the insurance payments and let the jury quietly shade the verdict down? The collateral source rule answers no on both levels. Substantively, benefits from a source wholly independent of the tortfeasor are not deducted from the damages the tortfeasor owes. Evidentiarily, the fact of such payments is generally inadmissible before the jury, because jurors who learn that someone else has paid tend to discount both liability and amount. Running example (teaching hypothetical): A's hospital bills total 80,000 dollars billed; A's health insurer pays 32,000 dollars at its negotiated rate and the hospital writes off the 48,000-dollar difference; A also receives 10,000 dollars in disability benefits. Roadmap: the rule's core and the independence requirement; the evidentiary layer and its exceptions; two limits — the write-off is not a collateral benefit (the Howell line), and statutes open two windows, medical malpractice (Civil Code section 3333.1) and public entities (Government Code section 985); then California coordinates and a practice checklist. Pitfall: the rule protects benefits actually paid from independent sources, not face amounts on a bill — collapsing the two layers and the two limits into "insurance never counts" loses at least two of the four issues.
+
+### Español (初译待校)
+
+La regla de la fuente colateral responde en dos niveles: en lo sustantivo, los pagos de una fuente totalmente independiente del tortfeasor no se deducen de la indemnizacion; en lo probatorio, esos pagos en general no pueden mostrarse al jurado. Ejemplo continuo: factura hospitalaria de 80.000 dolares, la aseguradora paga 32.000 a precio pactado, el hospital cancela 48.000 de diferencia y hay 10.000 de prestaciones por discapacidad. Dos limites: la diferencia cancelada no es un beneficio colateral (linea Howell) y la ley abre dos ventanas, la mala praxis (Codigo Civil 3333.1) y las entidades publicas (Codigo de Gobierno 985). (初译待校)
+
+### 한국어 (初译待校)
+
+부수적 출처 규칙(collateral source rule)은 두 층위에서 답합니다. 실체층에서는 가해자와 완전히 독립된 출처의 급부를 손해배상에서 공제하지 않고, 증거층에서는 그 급부 사실을 원칙적으로 배심원에게 보여주지 않습니다. 예시: 병원 청구액 80,000달러, 건강보험이 약정가로 32,000달러를 실지급하고 병원이 48,000달러 차액을 탕감했으며, 장애급부 10,000달러가 따로 있습니다. 한계는 둘입니다. 탕감된 차액은 부수 급부가 아니고(Howell 노선), 의료과오(민법 제3333.1조)와 공공기관(정부법전 제985조)에는 성문의 예외가 있습니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+
+Quy tắc nguồn phụ (collateral source rule) trả lời ở hai tầng: về thực thể, khoản chi trả từ nguồn hoàn toàn độc lập với người gây hại không bị khấu trừ vào bồi thường; về chứng cứ, việc chi trả ấy nhìn chung không được đưa ra trước bồi thẩm đoàn. Ví dụ xuyên suốt: hóa đơn viện phí 80.000 đô la, bảo hiểm y tế trả thực tế 32.000 theo giá thỏa thuận, bệnh viện xóa 48.000 chênh lệch, và có 10.000 đô la trợ cấp tàn tật. Hai giới hạn: phần chênh lệch bị xóa không phải phúc lợi phụ (dòng Howell), và luật thành văn mở hai cửa, sai sót y khoa (Điều 3333.1 Bộ luật Dân sự) và cơ quan công (Điều 985 Bộ luật Chính phủ). (初译待校)
+
+### हिन्दी (初译待校)
+
+Collateral source rule दो स्तरों पर उत्तर देता है: सारभूत स्तर पर, tortfeasor से पूर्णतः स्वतंत्र स्रोत के भुगतान क्षतिपूर्ति से नहीं घटते; साक्ष्य स्तर पर, ऐसे भुगतान का तथ्य सामान्यतः जूरी के सामने नहीं रखा जाता। चलता उदाहरण: अस्पताल बिल 80,000 डॉलर, स्वास्थ्य बीमा समझौता-दर पर 32,000 डॉलर वास्तव में चुकाता है, अस्पताल 48,000 डॉलर का अंतर write off करता है, और 10,000 डॉलर disability लाभ अलग हैं। दो सीमाएँ: रद्द किया गया अंतर collateral लाभ नहीं है (Howell रेखा), और कानून दो खिड़कियाँ खोलता है — चिकित्सकीय कदाचार (सिविल कोड धारा 3333.1) और सार्वजनिक निकाय (Government Code धारा 985)। (初译待校)
+
+## 二、规则本体：独立来源要件与法源——钱从谁来，决定扣不扣
+
+### 中文
+
+结论先行：扣不扣，只看钱的来源与侵权人有没有关系，不看原告是否「拿了两份」。法源主干是《侵权法重述（第二版）》第 920A 条第 (2) 款：侵权人无权因原告从独立来源获得的给付而减少其应付赔偿。典型独立来源包括：原告自己投保的健康与残疾保险（保费是原告多年付出的对价）、雇主照发的病假工资与假期、政府福利、第三人的无偿赠与。反面界线同样重要：侵权人自己或其保险人支付的钱、以及侵权人出资设立的福利，不是附带来源，应当抵扣——规则只隔开「与侵权人无关的钱」。加州的定版判例是 Helfend v. Southern California Rapid Transit District, 2 Cal.3d 1 (1970)（加州最高法院，全院审理）：法院重申这条「古老规则」，并明确它对公共实体被告同样适用——被告是公交局，也不能拿原告的 Blue Cross 付款抵账。政策理由有三：其一，原告的节俭与远见（thrift）所买来的利益应归原告，不该变成侵权人的折扣；其二，许多给付附带代位或偿还安排，所谓双重受偿常被高估；其三，把保险问题逐案摊开审理会使诉讼复杂化。回到算例：残疾保险 10,000 美元来自独立来源，全额不抵扣，乙不能主张先扣这 10,000 美元再谈其余。易错点：独立来源看的是给付者与侵权人的关系，不是给付的名目——雇主若同时是侵权人本人，其照发的工资就不再是「独立」来源。
+
+### English
+
+Bottom line first: deduction turns entirely on where the money comes from and whether that source is independent of the tortfeasor — not on whether the plaintiff "got paid twice." The doctrinal spine is Restatement (Second) of Torts section 920A(2): the tortfeasor gets no reduction for benefits the plaintiff received from independent sources. Classic independent sources include the plaintiff's own health and disability insurance (bought with years of the plaintiff's own premiums), sick pay and leave the employer continues, government benefits, and gratuitous help from third parties. The reverse boundary matters just as much: money paid by the tortfeasor itself, its insurer, or a fund the tortfeasor financed is not collateral and is credited — the rule walls off only money unconnected with the wrongdoer. California's settling case is Helfend v. Southern California Rapid Transit District, 2 Cal.3d 1 (1970) (California Supreme Court, in bank): the court reaffirmed this "venerable" rule and held it applies against a public-entity defendant as well — a transit district may not credit the plaintiff's Blue Cross payments against its liability. Three policy reasons: first, the benefits of the plaintiff's thrift and foresight in buying insurance belong to the plaintiff, not as a discount to the tortfeasor; second, many benefits carry subrogation or reimbursement duties, so the feared double recovery is often overstated; third, litigating insurance case by case would complicate trials. Back to the example: the 10,000 dollars of disability benefits come from an independent source and are not deducted at all. Pitfall: independence describes the payor's relation to the tortfeasor, not the label of the payment — if the employer paying the wages is itself the tortfeasor, its payments stop being "independent."
+
+### Español (初译待校)
+
+Todo depende del origen del dinero: el Restatement (Second) of Torts, articulo 920A(2), niega al tortfeasor toda deduccion por beneficios de fuentes independientes: seguros propios del demandante, salarios de enfermedad del empleador, prestaciones publicas y ayudas gratuitas. Lo pagado por el propio tortfeasor o su aseguradora si se acredita. Helfend, 2 Cal.3d 1 (1970), reafirmo la regla y la aplico tambien contra una entidad publica: el distrito de transporte no pudo descontar los pagos de Blue Cross. La prudencia del asegurado no es un descuento para el culpable. (初译待校)
+
+### 한국어 (初译待校)
+
+공제 여부는 돈의 출처만으로 결정됩니다. 불법행위 리스테이트먼트(제2판) 제920A조 (2)항은 독립 출처의 급부에 대한 공제를 부정합니다. 본인의 건강·장애보험, 고용주가 계속 주는 병가 임금, 정부 급부, 제3자의 무상 도움이 전형적입니다. 가해자 본인이나 그 보험자가 낸 돈은 부수 출처가 아니어서 공제됩니다. Helfend, 2 Cal.3d 1 (1970)은 이 오래된 규칙을 재확인하고 공공기관 피고에게도 적용했습니다. 교통국이 원고의 Blue Cross 지급을 상계할 수 없다고 한 것입니다. 보험료를 내온 원고의 절약이 가해자의 할인이 되어서는 안 됩니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+
+Khấu trừ hay không chỉ tùy thuộc nguồn tiền: Restatement (Second) of Torts, Điều 920A(2), không cho người gây hại khấu trừ các khoản từ nguồn độc lập: bảo hiểm của chính nguyên đơn, lương nghỉ ốm do chủ lao động tiếp tục trả, trợ cấp nhà nước và giúp đỡ vô thường của bên thứ ba. Tiền do chính người gây hại hoặc hãng bảo hiểm của họ trả thì được khấu trừ. Helfend, 2 Cal.3d 1 (1970), tái khẳng định quy tắc cổ này và áp dụng cả với bị đơn là cơ quan công: cơ quan giao thông không được trừ khoản Blue Cross đã trả cho nguyên đơn. Sự tằn tiện của người mua bảo hiểm không thành món giảm giá cho kẻ có lỗi. (初译待校)
+
+### हिन्दी (初译待校)
+
+कटौती केवल धन के स्रोत पर निर्भर है: Restatement (Second) of Torts धारा 920A(2) स्वतंत्र स्रोतों के लाभों की कटौती से इनकार करता है — वादी का अपना स्वास्थ्य व disability बीमा, नियोक्ता का जारी sick pay, सरकारी लाभ और तीसरे पक्ष की निःशुल्क सहायता। स्वयं tortfeasor या उसके बीमाकर्ता का भुगतान collateral नहीं है और घटेगा। Helfend, 2 Cal.3d 1 (1970), ने इस पुराने नियम की पुष्टि की और सार्वजनिक निकाय प्रतिवादी पर भी लागू किया: परिवहन ज़िला वादी के Blue Cross भुगतानों को घटा नहीं सका। बीमा ख़रीदने वाले की दूरदर्शिता दोषी की छूट नहीं बनती। (初译待校)
+
+## 三、证据层：陪审团一般听不到，但有三处开口
+
+### 中文
+
+结论先行：实体上不抵扣之外，证据上还要把门关上——附带来源给付的事实一般不可采，被告不得借它证明赔偿应减少，法官还会用《证据法典》第 352 条的衡量把顺带提及一并挡下。理由很实际：陪审团不是精算师，听说「保险已经赔了」之后，往往既怀疑原告还要钱的正当性、又顺手压低一般损害赔偿，实体规则就会被证据后门掏空。但门不是焊死的，有三处开口：其一，给付证据若为其他合法目的而提出——例如弹劾证人、证明就医或误工的另一争点——且其证明价值不被偏见风险压倒，可以有限进入；其二，原告自己先把门打开（如主动宣称分文未得），被告可作有限回应；其三，成文例外自带出示通道，见下节第 3333.1 条。实务动作因此都在庭前：原告方提 in limine 动议请求排除一切保险与给付提及，被告方若想用，只能指明具体其他目的、逐项过第 352 条衡量。回到算例：乙的律师在开庭陈述里说一句「他的账单保险公司早就付清了」，即便实体抵扣的主张从未提出，也已踩中证据层红线，足以招致排除与训诫。易错点：证据层的争点是「能不能让陪审团知道」，与实体层「能不能扣」是两个独立战场——庭前动议只打证据层，实体抵扣要另行以法律问题提出。
+
+### English
+
+Bottom line first: beyond the substantive no-deduction rule, the evidentiary door must also stay shut — the fact of collateral payments is generally inadmissible, the defendant may not use it to argue for a reduction, and Evidence Code section 352 balancing sweeps aside passing mentions as well. The reason is practical: jurors are not actuaries. Once they hear "insurance already paid," they tend both to doubt the plaintiff's claim to more money and to trim general damages on their own, hollowing out the substantive rule through the evidence back door. But the door is not welded shut; there are three openings. First, payment evidence offered for another legitimate purpose — impeaching a witness, or proving a different disputed issue about treatment or lost time — may come in on a limited basis if its probative value is not outweighed by prejudice. Second, if the plaintiff opens the door, for instance by claiming to have received nothing, the defendant may respond within limits. Third, the statutory exceptions carry their own admission channels, as section 3333.1 does in the next section. Practice therefore happens before trial: the plaintiff moves in limine to exclude all mention of insurance and benefits; the defendant, to use any of it, must name a specific other purpose and survive section 352 item by item. Back to the example: if B's counsel says in opening that "his bills were paid long ago by insurance," the evidentiary line is crossed even if no deduction was ever formally claimed, and exclusion plus an admonition may follow. Pitfall: the evidentiary fight — may the jury hear it — and the substantive fight — may it be deducted — are two separate battlefields; an in limine motion wins only the first.
+
+### Español (初译待校)
+
+Ademas de no deducirse, el pago colateral en general no puede llegar al jurado: el Codigo de Pruebas 352 bloquea las menciones laterales, porque el jurado que sabe que el seguro pago tiende a recortar por su cuenta. Tres aperturas: uso para otro fin legitimo, como impugnar a un testigo, si su valor probatorio supera el perjuicio; apertura de la puerta por el propio demandante; y los canales de las excepciones legales, como el 3333.1. La batalla practica es previa al juicio, con mociones in limine. (初译待校)
+
+### 한국어 (初译待校)
+
+실체적 공제 금지와 별도로, 부수 급부 사실은 원칙적으로 배심원에게 닿지 않습니다. 증거법전 제352조의 형량으로 곁가지 언급도 막힙니다. 보험이 이미 냈다는 말을 들은 배심원은 스스로 배상을 깎는 경향이 있기 때문입니다. 출구는 셋입니다. 증인 탄핵 등 다른 정당한 목적에 쓰이고 증명 가치가 편견 위험을 웃돌 때, 원고 스스로 문을 열었을 때, 그리고 제3333.1조 같은 성문 예외의 자체 통로입니다. 실무 공방은 재판 전 in limine 신청에서 벌어집니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+
+Ngoài việc không khấu trừ, sự thật về khoản chi trả phụ nhìn chung không đến được bồi thẩm đoàn: Điều 352 Bộ luật Chứng cứ chặn cả những lời nhắc bên lề, vì bồi thẩm viên nghe nói bảo hiểm đã trả thường tự ý cắt giảm. Ba lối mở: dùng cho mục đích hợp pháp khác như bác bỏ nhân chứng, khi giá trị chứng minh vượt rủi ro thiên kiến; nguyên đơn tự mở cửa; và kênh riêng của các ngoại lệ luật thành văn như Điều 3333.1. Thực tiễn giao tranh diễn ra trước phiên tòa bằng kiến nghị in limine. (初译待校)
+
+### हिन्दी (初译待校)
+
+कटौती-निषेध के अलावा, collateral भुगतान का तथ्य सामान्यतः जूरी तक नहीं पहुँचता: Evidence Code धारा 352 का संतुलन पार्श्व-उल्लेखों को भी रोकता है, क्योंकि "बीमा चुका चुका है" सुनकर जूरी स्वयं राशि घटा देती है। तीन रास्ते खुले हैं: गवाह के impeachment जैसे किसी अन्य वैध उद्देश्य के लिए, जब probative value prejudice से भारी हो; जब वादी स्वयं दरवाज़ा खोले; और धारा 3333.1 जैसी वैधानिक अपवाद-व्यवस्थाओं के अपने माध्यम। व्यावहारिक लड़ाई मुक़दमे से पहले in limine प्रस्तावों में होती है। (初译待校)
+
+## 四、两道限缩：核销差额不是给付，成文法开了两扇窗
+
+### 中文
+
+结论先行：规则再硬，也有两道限缩，考试与实务最爱在此设陷阱。第一道是「已付额上限」：Hanif v. Housing Authority, 200 Cal.App.3d 635 (1988)（上诉法院）先就 Medi-Cal 案件确立，原告可赔的医疗费以实际支付额为限；Howell v. Hamilton Meats & Provisions, Inc., 52 Cal.4th 541 (2011)（加州最高法院）将其推广到私人保险——账面收费 189,978.63 美元、保险按协议价实付远低于此的案件中，法院认定医院事前同意以低价作全额清偿的那部分差额，原告从未负债、从未损失，既不是损害、也不是附带给付，附带来源规则管不着；可赔额以实付额与合理价值两者中较低者为准。回到算例：甲可赔的既往医疗费上限是实付的 32,000 美元，不是账面 80,000 美元，被核销的 48,000 美元谁也不能拿它做文章——原告不能据此多赔，被告也不能说它「已被赔过」。第二道是成文开口：《民法典》第 3333.1 条（MICRA）在医疗责任案件中允许被告提出附带来源给付证据、原告可提出其为取得给付所付成本，给付方原则上不得再代位追偿；《政府法典》第 985 条则允许公共实体被告在判决后请求按附带来源给付核减判决，并计入原告取得给付的成本、受法定上限约束——Helfend 的不抵扣是审判层规则，第 985 条是判决后通道，两者并不矛盾。易错点：Howell 限缩的是「从未成为债务的差额」，不是 Helfend 保护的「已实付的独立给付」——把 Howell 读成附带来源规则已被推翻，是本专题最常见的误读。
+
+### English
+
+Bottom line first: as hard as the rule is, it has two limits, and exams and practice both love to set traps there. The first is the paid-amount ceiling. Hanif v. Housing Authority, 200 Cal.App.3d 635 (1988) (Court of Appeal) first held, in a Medi-Cal case, that recoverable medical damages are capped at the amount actually paid. Howell v. Hamilton Meats & Provisions, Inc., 52 Cal.4th 541 (2011) (California Supreme Court) extended that to private insurance: billed charges were 189,978.63 dollars while the insurer paid far less at negotiated rates, and the court reasoned that the differential the provider had agreed in advance to accept as full payment was never a liability the plaintiff incurred and never a loss the plaintiff suffered — it is neither damages nor a collateral benefit, so the collateral source rule simply has nothing to say about it; recovery is the lesser of the amount paid and reasonable value. Back to the example: A's recoverable past medical expenses top out at the 32,000 dollars actually paid, not the 80,000 billed; the written-off 48,000 belongs to no one — the plaintiff cannot recover it, and the defendant cannot call it "already compensated." The second limit is statutory. Civil Code section 3333.1 (MICRA) lets a medical-malpractice defendant introduce collateral-source evidence, lets the plaintiff introduce the cost of procuring the benefits, and generally bars the payor from subrogating amounts so introduced. Government Code section 985 lets a public-entity defendant move after verdict to reduce the judgment by collateral benefits, crediting the plaintiff's procurement costs and subject to statutory caps — Helfend's no-deduction rule governs the trial, section 985 is a post-judgment channel, and the two do not conflict. Pitfall: Howell limits only the differential that never became a debt; it does not touch the actually-paid independent benefits Helfend protects — reading Howell as the death of the collateral source rule is this topic's most common error.
+
+### Español (初译待校)
+
+Dos limites concentran las trampas. Primero, el techo del monto pagado: Hanif, 200 Cal.App.3d 635 (1988), lo fijo para Medi-Cal, y Howell, 52 Cal.4th 541 (2011), lo extendio al seguro privado: con factura de 189.978,63 dolares, la diferencia que el proveedor acepto de antemano como pago total nunca fue deuda ni perdida del demandante, asi que no es dano ni beneficio colateral; se recupera el menor entre lo pagado y el valor razonable. En el ejemplo: techo de 32.000, no 80.000. Segundo, las ventanas legales: el 3333.1 (MICRA) admite la prueba de pagos colaterales en mala praxis, y el Codigo de Gobierno 985 permite a la entidad publica pedir tras el veredicto una reduccion con limites. (初译待校)
+
+### 한국어 (初译待校)
+
+함정은 두 한계에 모입니다. 첫째, 실지급액 상한입니다. Hanif, 200 Cal.App.3d 635 (1988)가 Medi-Cal 사건에서 세웠고, Howell, 52 Cal.4th 541 (2011)이 사보험으로 넓혔습니다. 청구액 189,978.63달러 사건에서, 의료기관이 사전에 전액 청산으로 받아들이기로 한 차액은 원고가 진 빚도 입은 손실도 아니므로 손해도 부수 급부도 아닙니다. 회수액은 실지급액과 합리적 가치 중 낮은 쪽입니다. 예시에서는 상한이 80,000이 아니라 32,000달러입니다. 둘째, 성문 예외입니다. 민법 제3333.1조(MICRA)는 의료과오에서 부수 급부 증거를 허용하고, 정부법전 제985조는 공공기관이 평결 후 상한 안에서 감액을 청구할 수 있게 합니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+
+Hai giới hạn là nơi bẫy tập trung. Thứ nhất, trần số tiền đã trả: Hanif, 200 Cal.App.3d 635 (1988), lập ra cho Medi-Cal, và Howell, 52 Cal.4th 541 (2011), mở rộng sang bảo hiểm tư nhân: với hóa đơn 189.978,63 đô la, phần chênh lệch mà nhà cung cấp đã đồng ý trước coi như thanh toán đủ thì chưa bao giờ là khoản nợ hay tổn thất của nguyên đơn, nên không phải thiệt hại cũng không phải phúc lợi phụ; mức bồi thường là số nhỏ hơn giữa số đã trả và giá trị hợp lý. Trong ví dụ: trần 32.000, không phải 80.000. Thứ hai, cửa luật thành văn: Điều 3333.1 (MICRA) cho phép đưa chứng cứ chi trả phụ trong sai sót y khoa, và Điều 985 Bộ luật Chính phủ cho cơ quan công xin giảm sau phán quyết trong giới hạn luật định. (初译待校)
+
+### हिन्दी (初译待校)
+
+दो सीमाओं में ही जाल छिपे हैं। पहली, चुकाई गई राशि की छत: Hanif, 200 Cal.App.3d 635 (1988), ने इसे Medi-Cal के लिए तय किया, और Howell, 52 Cal.4th 541 (2011), ने निजी बीमा तक बढ़ाया: 189,978.63 डॉलर के बिल वाले मामले में, जो अंतर provider ने पहले से पूर्ण भुगतान मानकर स्वीकार किया था, वह कभी वादी का ऋण या हानि था ही नहीं — न क्षति, न collateral लाभ; वसूली चुकाई राशि और उचित मूल्य में से कम तक सीमित है। उदाहरण में छत 80,000 नहीं, 32,000 डॉलर है। दूसरी, वैधानिक खिड़कियाँ: धारा 3333.1 (MICRA) चिकित्सकीय कदाचार में collateral साक्ष्य की अनुमति देती है, और Government Code धारा 985 सार्वजनिक निकाय को verdict के बाद सीमाओं के भीतर कटौती माँगने देती है। (初译待校)
+
+## 五、加州坐标与实务收口：代位通道是另一本账，四步清单过题
+
+### 中文
+
+结论先行：加州的完整坐标是「审判层不抵扣＋证据层关门＋两道限缩＋回收另走通道」四件套，缺一件都会算错账。判赔口径上，既往医疗费须同时满足「已实际负担」与「合理」两要件（CACI 第 3903A 号指示的框架），Howell 之后账面全额对既往医疗费不再相关，Corenbaum v. Lampkin, 215 Cal.App.4th 1308 (2013)（上诉法院）进一步认定账面全额对未来医疗费与非经济损害的证明同样受限。回收通道要单独记账：保险人或计划的代位与偿还请求、Medi-Cal 的法定留置（《福利与机构法典》第 14124.71 条）、医院留置法（《民法典》第 3045.1 条以下）解决的是「原告拿到赔偿后要不要把其中一部分还回去」，被告无权在审判中拿这些安排抵自己的账——通道的存在恰恰说明双重受偿多由事后清算消化，而非庭审抵扣。四步清单收口：第一步，认来源——钱与侵权人是否独立；第二步，认层——争的是实体抵扣还是证据出示；第三步，认限缩——账面与实付之间有没有核销差额、案型是否落入第 3333.1 条或第 985 条；第四步，认通道——判后留置与代位由谁、在哪一步清算。同数复盘：80,000 账面、32,000 实付、48,000 核销、10,000 残疾给付不抵扣，四数各归其位。易错点：把「原告判后须向 Medi-Cal 或保险计划偿还」误当成被告的抵扣抗辩——偿还义务保护的是给付方的回收权，从来不是侵权人的减价券。
+
+### English
+
+Bottom line first: the complete California picture is a four-piece set — no deduction at trial, the evidentiary door shut, the two limits, and recovery handled through separate channels — and dropping any piece misprices the case. On measure, past medical damages must be both actually incurred and reasonable (the frame of CACI No. 3903A); after Howell the full billed amount is no longer relevant to past medical expenses, and Corenbaum v. Lampkin, 215 Cal.App.4th 1308 (2013) (Court of Appeal) extended the restriction to the billed amount's use for future medical expenses and noneconomic damages. The recovery channels are a separate ledger: insurer and plan subrogation or reimbursement claims, Medi-Cal's statutory lien (Welfare and Institutions Code section 14124.71), and the Hospital Lien Act (Civil Code section 3045.1 et seq.) govern whether the plaintiff must hand part of a recovery back after judgment; the defendant may not borrow those arrangements as a trial offset — their existence is exactly why supposed double recovery is usually digested by post-judgment accounting rather than trial deduction. Four-step checklist: one, identify the source — is the money independent of the tortfeasor; two, identify the layer — substantive deduction or evidentiary admission; three, identify the limits — is there a billed-versus-paid write-off, and does the case fall under section 3333.1 or section 985; four, identify the channel — whose lien or subrogation claim is settled, and at what stage. Same-numbers recap: 80,000 billed, 32,000 paid, 48,000 written off, 10,000 disability benefit not deducted — each number in its place. Pitfall: the plaintiff's post-judgment duty to repay Medi-Cal or a health plan protects the payor's recovery right; it has never been the tortfeasor's discount coupon.
+
+### Español (初译待校)
+
+El cuadro californiano completo tiene cuatro piezas: sin deduccion en el juicio, puerta probatoria cerrada, los dos limites y la recuperacion por canales separados. Los gastos medicos pasados deben ser reales y razonables (CACI 3903A); tras Howell el monto facturado ya no es relevante, y Corenbaum, 215 Cal.App.4th 1308 (2013), extendio la restriccion a gastos futuros y dano no economico. La subrogacion del asegurador, el gravamen de Medi-Cal (Codigo de Bienestar e Instituciones 14124.71) y la ley de gravamenes hospitalarios (Codigo Civil 3045.1) se liquidan despues del fallo y no son un descuento del demandado. Lista de cuatro pasos: fuente, nivel, limite y canal. Cifras: 80.000 facturados, 32.000 pagados, 48.000 cancelados, 10.000 sin deducir. (初译待校)
+
+### 한국어 (初译待校)
+
+캘리포니아의 전체 그림은 네 조각입니다. 재판에서 공제 없음, 증거의 문 닫힘, 두 한계, 그리고 별도 통로로 처리되는 회수입니다. 과거 의료비는 실제로 부담했고 합리적이어야 하며(CACI 3903A), Howell 이후 청구 전액은 관련성을 잃었고 Corenbaum, 215 Cal.App.4th 1308 (2013)은 그 제한을 미래 의료비와 비경제적 손해까지 넓혔습니다. 보험자의 대위와 상환 청구, Medi-Cal의 법정 유치권(복지기관법전 제14124.71조), 병원 유치권법(민법 제3045.1조 이하)은 판결 뒤에 정산되는 다른 장부이며 피고의 상계 재료가 아닙니다. 네 단계 점검: 출처, 층위, 한계, 통로. 숫자는 청구 80,000, 실지급 32,000, 탕감 48,000, 장애급부 10,000 공제 없음으로 제자리에 둡니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+
+Bức tranh California đầy đủ gồm bốn mảnh: không khấu trừ tại phiên tòa, cửa chứng cứ đóng, hai giới hạn, và thu hồi qua kênh riêng. Chi phí y tế đã qua phải vừa thực tế phát sinh vừa hợp lý (CACI 3903A); sau Howell, toàn bộ số hóa đơn mất tính liên quan, và Corenbaum, 215 Cal.App.4th 1308 (2013), mở rộng hạn chế sang chi phí tương lai và thiệt hại phi kinh tế. Quyền thế quyền và hoàn trả của hãng bảo hiểm, quyền lưu giữ luật định của Medi-Cal (Điều 14124.71 Bộ luật Phúc lợi và Thể chế) và luật lưu giữ bệnh viện (Điều 3045.1 Bộ luật Dân sự) được thanh toán sau phán quyết, không phải món khấu trừ của bị đơn. Bốn bước kiểm tra: nguồn, tầng, giới hạn, kênh. Các con số: hóa đơn 80.000, đã trả 32.000, xóa 48.000, trợ cấp 10.000 không khấu trừ. (初译待校)
+
+### हिन्दी (初译待校)
+
+कैलिफ़ोर्निया की पूरी तस्वीर चार हिस्सों की है: मुक़दमे में कोई कटौती नहीं, साक्ष्य का दरवाज़ा बंद, दो सीमाएँ, और अलग माध्यमों से वसूली। बीते चिकित्सा ख़र्च वास्तव में उठाए गए और उचित दोनों होने चाहिए (CACI 3903A); Howell के बाद पूरा बिल-राशि अप्रासंगिक है, और Corenbaum, 215 Cal.App.4th 1308 (2013), ने यह रोक भविष्य के चिकित्सा ख़र्च और गैर-आर्थिक क्षति तक बढ़ाई। बीमाकर्ता का subrogation और प्रतिपूर्ति दावा, Medi-Cal का वैधानिक lien (Welfare and Institutions Code धारा 14124.71) और Hospital Lien Act (सिविल कोड धारा 3045.1 आगे) निर्णय के बाद निपटते हैं — वे प्रतिवादी की कटौती नहीं हैं। चार-चरण सूची: स्रोत, स्तर, सीमा, माध्यम। संख्याएँ: बिल 80,000, भुगतान 32,000, write-off 48,000, disability लाभ 10,000 बिना कटौती। (初译待校)
+
+---
+
+声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。 / Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+=== ARTICLE 2 (case) ===
+
+# Helfend v. Southern California Rapid Transit District, 2 Cal.3d 1 (1970) 案例分析
+
+> 板块：案例分析。与法律备考板块《附带来源规则备考深挖》同题成对立篇（2027-01-01 22:55 轮）：本篇只管 Helfend 一案的事实、程序与判决逻辑；双层规则的体系展开、Howell 已付额上限与第 3333.1 条／第 985 条两扇成文窗口见备考篇。
+
+## 一、事实：一场公交相撞，和一笔已经被保险付掉的医院账单
+
+### 中文
+
+先交代这篇要看清的事：本案的争点不在谁撞了谁，而在一笔已经有人付过的账单，还能不能再算进侵权赔偿——以及能不能讲给陪审团听。1965 年 7 月 19 日临近中午，Julius J. Helfend 驾车在洛杉矶市中心 Third Street 向东行驶，与被告 Southern California Rapid Transit District（南加州快速交通区，公共实体）的公交车及其雇员司机 Mitchell 发生碰撞，Helfend 受伤。他起诉主张的特别损害略逾 2,700 美元，其中包括医生账单 921 美元、医院账单 336.99 美元、药品约 45 美元。关键事实是：医院账单约百分之八十已由 Helfend 自己的 Blue Cross 医疗保险支付，他另一些医疗开支也可能有保险覆盖；而且其保险计划本身还要求从侵权回收中退还已付给付——也就是说，这笔钱在结构上并非注定由原告净得。被告交通区的诉讼目标很明确：把「保险已经付过」这一事实摆到陪审团面前，并主张赔偿应相应减少。初审法院拒绝了这一请求，禁止被告出示原告从任何附带来源受偿的证据。易错点：本案被告是公共实体，这不是细节而是争点本身——被告的核心主张正是附带来源规则不该约束政府被告。
+
+### English
+
+First, what this case is about: liability for the collision was not the fight. The fight was whether a bill someone else had already paid could still count in tort damages — and whether the jury could be told about it. Shortly before noon on July 19, 1965, Julius J. Helfend was driving east on Third Street in central Los Angeles when his car collided with a bus of the Southern California Rapid Transit District, a public entity, driven by its employee Mitchell; Helfend was injured. His claimed special damages were slightly more than 2,700 dollars, including doctor's bills of 921 dollars, a hospital bill of 336.99 dollars, and about 45 dollars for medicines. The pivotal fact: about 80 percent of the hospital bill had been paid by Helfend's own Blue Cross medical insurance, some of his other medical expenses may also have been covered, and his insurance plan itself required the refund of benefits out of any tort recovery — structurally, the money was never destined to be a pure windfall in his pocket. The District's litigation goal was plain: put "insurance already paid" before the jury and argue the award should shrink accordingly. The trial court refused, barring the defendants from showing that the plaintiff had received compensation from any collateral source. Pitfall: the defendant here is a public entity, and that is not background color — the District's core contention was precisely that the collateral source rule should not bind a government defendant.
+
+### Español (初译待校)
+
+El litigio no era por la colision, sino por una factura ya pagada por otro. El 19 de julio de 1965, cerca del mediodia, el auto de Julius J. Helfend choco en Third Street, Los Angeles, con un autobus del Southern California Rapid Transit District, entidad publica, conducido por su empleado Mitchell. Los danos especiales reclamados superaban ligeramente los 2.700 dolares: 921 de medicos, 336,99 de hospital y unos 45 de medicamentos. Alrededor del 80 por ciento de la factura hospitalaria la habia pagado el seguro medico Blue Cross del propio Helfend, cuyo plan ademas exigia devolver las prestaciones con cargo a la recuperacion en tort. El tribunal de primera instancia prohibio mostrar al jurado cualquier pago de fuente colateral. (初译待校)
+
+### 한국어 (初译待校)
+
+이 사건의 다툼은 충돌의 책임이 아니라, 이미 다른 사람이 낸 청구서를 불법행위 배상에 다시 넣을 수 있는지, 그리고 배심원에게 그 사실을 말할 수 있는지에 있습니다. 1965년 7월 19일 정오 무렵, Julius J. Helfend는 로스앤젤레스 중심부 Third Street를 동쪽으로 운전하다가 공공기관인 Southern California Rapid Transit District의 버스 및 그 직원 운전사 Mitchell과 충돌해 다쳤습니다. 청구한 특별손해는 2,700달러를 조금 넘었고, 의사 비용 921달러, 병원비 336.99달러, 약값 약 45달러가 포함됐습니다. 병원비의 약 80퍼센트는 Helfend 본인의 Blue Cross 의료보험이 냈고, 그 보험은 불법행위 회수금에서 급부를 반환하도록 요구하는 구조였습니다. 1심 법원은 부수 출처의 급부 사실을 배심원에게 보여주는 것을 금지했습니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+
+Tranh chấp của vụ này không nằm ở lỗi va chạm, mà ở chỗ một hóa đơn đã có người trả liệu còn tính vào bồi thường tort hay không, và bồi thẩm đoàn có được nghe chuyện đó hay không. Ngày 19 tháng 7 năm 1965, gần trưa, xe của Julius J. Helfend va chạm trên Third Street ở trung tâm Los Angeles với xe buýt của Southern California Rapid Transit District, một cơ quan công, do nhân viên Mitchell lái; Helfend bị thương. Thiệt hại đặc biệt được yêu cầu hơn 2.700 đô la một chút, gồm 921 đô la tiền bác sĩ, 336,99 đô la viện phí và khoảng 45 đô la tiền thuốc. Khoảng 80 phần trăm viện phí đã do bảo hiểm y tế Blue Cross của chính Helfend trả, và chương trình bảo hiểm ấy còn yêu cầu hoàn lại trợ cấp từ khoản thu hồi tort. Tòa sơ thẩm cấm đưa ra trước bồi thẩm đoàn mọi khoản chi trả từ nguồn phụ. (初译待校)
+
+### हिन्दी (初译待校)
+
+इस मामले का विवाद टक्कर के दोष पर नहीं था, बल्कि इस पर था कि जो बिल किसी और ने चुका दिया है वह tort क्षतिपूर्ति में फिर गिना जा सकता है या नहीं, और जूरी को यह बताया जा सकता है या नहीं। 19 जुलाई 1965 को दोपहर से कुछ पहले, Julius J. Helfend की कार Los Angeles के केंद्र में Third Street पर Southern California Rapid Transit District — एक सार्वजनिक निकाय — की बस से टकराई, जिसे उसका कर्मचारी Mitchell चला रहा था; Helfend घायल हुआ। माँगे गए special damages 2,700 डॉलर से कुछ अधिक थे, जिनमें डॉक्टर के 921 डॉलर, अस्पताल के 336.99 डॉलर और दवाओं के लगभग 45 डॉलर शामिल थे। अस्पताल बिल का लगभग 80 प्रतिशत Helfend के अपने Blue Cross चिकित्सा बीमा ने चुकाया था, और उस योजना में tort वसूली से लाभ लौटाने की शर्त भी थी। निचली अदालत ने collateral source के भुगतानों को जूरी के सामने रखने पर रोक लगाई। (初译待校)
+
+## 二、程序：陪审团判赔 16,400 美元，被告只带着两个证据争点上诉
+
+### 中文
+
+初审按附带来源规则办：被告不得出示附带来源付款，赔偿也不因保险付款而核减。陪审团裁决原告胜诉，洛杉矶县高等法院据此作出 16,400 美元的一般与特别损害赔偿判决。被告上诉时把战场收得很窄，只提两个争点：其一，初审法院拒绝其出示「原告部分医疗账单已由附带来源支付」的证据，构成可撤销的 prejudicial error；其二，初审法院拒绝让被告查明原告是否从不止一个附带来源就同一损害重复受偿，同样有误。换言之，被告没有纠缠事故责任，而是双管齐下：一边要把付款事实送进陪审团的耳朵，一边要为判决后的核减探路。案件上到加州最高法院全院审理（In Bank），判决由 Tobriner 代理首席法官执笔，日期为 1970 年 2 月 18 日，判词刊于 2 Cal.3d 1，并行引证为 84 Cal.Rptr. 173 与 465 P.2d 61。最高法院的结论是维持原判：初审法院遵循附带来源规则排除证据、拒绝核减，两点都做对了。程序姿态值得记牢：这是一起被告只攻证据与抵扣、原告全胜的判决，其判旨的射程也因此集中在规则本身，而不是事故事实的认定。易错点：不要把本案读成「法院判被告赔 16,400 美元」的新增判赔——16,400 美元是陪审团与初审的数字，最高法院做的事是维持并为其规则背书。
+
+### English
+
+The trial ran on the collateral source rule: no evidence of collateral payments, and no reduction of damages because insurance had paid. The jury found for the plaintiff, and the Los Angeles Superior Court entered judgment for 16,400 dollars in general and special damages. On appeal the defendants narrowed the battlefield to two contentions only: first, that the trial court committed prejudicial error in refusing to let them introduce evidence that part of the plaintiff's medical bills had been paid from a collateral source; second, that the trial court erred in denying them the chance to determine whether the plaintiff had been compensated from more than one collateral source for the same damages. In other words, the District did not relitigate the collision — it attacked on two coordinated fronts, one to get the payments into the jury's ears, the other to scout a post-judgment reduction. The California Supreme Court heard the case in bank; the opinion, by Tobriner, Acting Chief Justice, issued February 18, 1970, and is reported at 2 Cal.3d 1, with parallel citations 84 Cal.Rptr. 173 and 465 P.2d 61. The court affirmed: the trial court had properly followed the collateral source rule both in excluding the evidence and in refusing any deduction. The procedural posture is worth memorizing: this is a judgment the plaintiff won outright, with the appeal aimed solely at evidence and offset, so the holding speaks to the rule itself rather than to the accident facts. Pitfall: do not read the case as the Supreme Court newly awarding 16,400 dollars — that figure belongs to the jury and the trial court; the Supreme Court's work was to affirm it and to endorse the rule behind it.
+
+### Español (初译待校)
+
+El jurado fallo por el demandante y el tribunal superior de Los Angeles dicto sentencia de 16.400 dolares por danos generales y especiales. En apelacion, el distrito redujo su ataque a dos puntos: que excluir la prueba de los pagos colaterales fue error perjudicial, y que se le nego averiguar si el demandante habia sido compensado por mas de una fuente. La Corte Suprema de California, en pleno (In Bank), confirmo el 18 de febrero de 1970, con opinion de Tobriner, presidente en funciones, publicada en 2 Cal.3d 1: la regla de la fuente colateral se aplico correctamente en ambos frentes. (初译待校)
+
+### 한국어 (初译待校)
+
+배심원은 원고의 손을 들었고 로스앤젤레스 카운티 상급법원은 일반손해와 특별손해를 합해 16,400달러의 판결을 내렸습니다. 항소심에서 교통구는 공격을 두 쟁점으로 좁혔습니다. 부수 출처가 원고의 의료비 일부를 냈다는 증거를 배제한 것이 prejudicial error라는 점, 그리고 원고가 하나 이상의 부수 출처에서 중복 보상을 받았는지 확인할 기회를 거부한 것도 잘못이라는 점입니다. 캘리포니아 대법원은 전원합의체(In Bank)로 심리했고, Tobriner 대법원장 대행이 작성한 판결이 1970년 2월 18일에 선고되어 2 Cal.3d 1에 실렸습니다. 결론은 원심 유지로, 증거 배제와 공제 거부가 모두 옳았다는 것입니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+
+Bồi thẩm đoàn phán cho nguyên đơn, và Tòa Thượng thẩm Los Angeles tuyên 16.400 đô la gồm thiệt hại chung và đặc biệt. Khi kháng cáo, cơ quan giao thông thu hẹp tấn công vào hai điểm: việc loại trừ chứng cứ chi trả phụ là sai lầm gây thiệt hại (prejudicial error), và việc từ chối cho họ xác minh xem nguyên đơn có được bồi hoàn từ hơn một nguồn phụ hay không cũng sai. Tòa Tối cao California họp toàn thể (In Bank) đã giữ nguyên vào ngày 18 tháng 2 năm 1970, với phán quyết do Tobriner, quyền Chánh án, chấp bút, đăng tại 2 Cal.3d 1: quy tắc nguồn phụ đã được áp dụng đúng ở cả hai mặt. (初译待校)
+
+### हिन्दी (初译待校)
+
+जूरी ने वादी के पक्ष में निर्णय दिया और Los Angeles Superior Court ने सामान्य व विशेष क्षति मिलाकर 16,400 डॉलर का निर्णय दिया। अपील में ज़िले ने हमला केवल दो बिंदुओं तक सीमित रखा: collateral भुगतानों के साक्ष्य को बाहर रखना prejudicial error था, और यह जाँचने का अवसर न देना कि वादी को एक से अधिक collateral स्रोतों से मुआवज़ा मिला या नहीं, भी ग़लती थी। कैलिफ़ोर्निया सुप्रीम कोर्ट ने In Bank सुनवाई कर 18 फ़रवरी 1970 को Tobriner, कार्यवाहक मुख्य न्यायाधीश, की राय से मूल निर्णय बरक़रार रखा, जो 2 Cal.3d 1 में प्रकाशित है: collateral source rule दोनों मोर्चों पर सही लागू हुआ था। (初译待校)
+
+## 三、判旨：古老规则对公共实体同样适用，节俭的果实归买保险的人
+
+### 中文
+
+判旨分三步。第一步，规则重述：法院开宗明义——受害人从与侵权人完全独立的来源就其损害获得补偿的，该给付不从其可向侵权人索取的赔偿中扣除；这条规则在加州源远流长，法院称其体现了一个古老观念：一个人多年缴纳保费以保障自己的医疗，就应当享有这份节俭（thrift）的果实，侵权人不该坐享其受害人远见的便宜。第二步，本案的真正新意——被告是公共实体：交通区主张政府被告应有别论，法院不接受，附带来源规则在针对公共实体与公共雇员的侵权诉讼中同样适用，初审排除证据并无不当。第三步，回应「双重受偿」的批评：法院逐项检视反对理由，指出本案保险计划本身即要求从侵权回收中退还给付，双重受偿在此并不成立；即便在没有代位安排的场合，规则仍承担必要功能——医疗费用的高低本是衡量一般损害的重要标尺，允许被告引入付款证据会扰动陪审团对损害全貌的判断，规则同时还在事实上弥补了原告须以或有收费（contingent fee）支付律师费而未能全额受偿的缺口。与 Souza 案的区分也在此完成：该案是合同语境，不能拿来动摇侵权线上的老规则。易错点：Helfend 的持有不是「原告永远净得两份」——代位、偿还与后来的成文通道处理的是判后清算，法院拒绝的是让侵权人在审判中先行抵扣。
+
+### English
+
+The holding moves in three steps. First, restatement: an injured party who receives compensation for the injury from a source wholly independent of the tortfeasor does not have that payment deducted from the damages collectible from the tortfeasor. The rule was long settled in California, and the court described it as embodying the venerable concept that a person who has invested years of insurance premiums to assure medical care should receive the benefits of that thrift — the tortfeasor should not garner the benefits of the victim's providence. Second, the case's real novelty — the defendant was a public entity: the District argued a government defendant should be treated differently, and the court refused; the collateral source rule applies in tort actions against public entities and public employees, and the trial court's exclusion of the evidence was proper. Third, the answer to the double-recovery critique: the court worked through the objections and noted that this very insurance plan required refund of benefits out of any tort recovery, so no double recovery existed here at all; and even where no subrogation arrangement applies, the rule performs necessary functions — the cost of medical care is an important gauge of general damages, admitting payment evidence would disturb the jury's complex assessment of the whole loss, and the rule also partly offsets the contingent-fee share that keeps the plaintiff from being made literally whole. The court also distinguished the Souza case as a contract setting that could not unsettle the tort rule. Pitfall: Helfend does not hold that plaintiffs always net two full recoveries — subrogation, reimbursement, and later statutory channels handle post-judgment accounting; what the court rejected was letting the tortfeasor take the deduction at trial.
+
+### Español (初译待校)
+
+La sentencia avanza en tres pasos. Primero, reafirma la regla: lo recibido de una fuente totalmente independiente del tortfeasor no se deduce de la indemnizacion, y quien pago primas durante anos debe cosechar el fruto de su prudencia, no regalar un descuento al culpable. Segundo, la novedad del caso: el demandado era una entidad publica, y la corte aplico la regla tambien contra ella. Tercero, la respuesta a la critica del doble cobro: el propio plan de seguro exigia devolver las prestaciones con la recuperacion en tort, de modo que aqui no habia doble cobro, y aun sin subrogacion la regla cumple funciones necesarias, como proteger la medicion integral del dano por el jurado. (初译待校)
+
+### 한국어 (初译待校)
+
+판결은 세 단계로 나아갑니다. 첫째, 규칙의 재진술입니다. 가해자와 완전히 독립된 출처에서 받은 급부는 배상에서 공제되지 않으며, 수년간 보험료를 내온 사람은 그 절약의 열매를 누려야 하고 가해자가 피해자의 선견에서 이익을 얻어서는 안 됩니다. 둘째, 이 사건의 진짜 새로움인 공공기관 피고에도 규칙이 그대로 적용된다는 점입니다. 셋째, 이중 회수 비판에 대한 답입니다. 이 보험 자체가 불법행위 회수금에서의 급부 반환을 요구했으므로 이중 회수는 성립하지 않았고, 대위가 없는 경우에도 규칙은 배심원의 손해 평가 전체를 지키는 등의 필요한 기능을 수행합니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+
+Phán quyết đi ba bước. Thứ nhất, tuyên lại quy tắc: khoản nhận từ nguồn hoàn toàn độc lập với người gây hại không bị khấu trừ khỏi bồi thường, và người đã đóng phí bảo hiểm nhiều năm phải được hưởng thành quả của sự tằn tiện ấy, chứ không để kẻ có lỗi hưởng lợi từ sự lo xa của nạn nhân. Thứ hai, điểm mới thật của vụ án: bị đơn là cơ quan công, và tòa áp dụng quy tắc với cơ quan công như thường. Thứ ba, đáp lại chỉ trích về bồi thường hai lần: chính chương trình bảo hiểm này yêu cầu hoàn lại trợ cấp từ khoản thu hồi tort nên ở đây không có bồi thường hai lần, và ngay cả khi không có thế quyền, quy tắc vẫn làm nhiệm vụ cần thiết là bảo vệ việc bồi thẩm đoàn đánh giá toàn bộ tổn thất. (初译待校)
+
+### हिन्दी (初译待校)
+
+निर्णय तीन चरणों में बढ़ता है। पहला, नियम की पुनः पुष्टि: tortfeasor से पूर्णतः स्वतंत्र स्रोत से मिली राशि क्षतिपूर्ति से नहीं घटती, और वर्षों तक प्रीमियम भरने वाले को अपनी दूरदर्शिता का फल मिलना चाहिए — दोषी को पीड़ित की सूझबूझ का लाभ नहीं मिलना चाहिए। दूसरा, मामले की असली नवीनता: प्रतिवादी एक सार्वजनिक निकाय था, और अदालत ने नियम उस पर भी लागू किया। तीसरा, दोहरी वसूली की आलोचना का उत्तर: इसी बीमा योजना में tort वसूली से लाभ लौटाने की शर्त थी, इसलिए यहाँ दोहरी वसूली थी ही नहीं, और subrogation न हो तब भी नियम जूरी के समग्र क्षति-मूल्यांकन की रक्षा जैसे आवश्यक कार्य करता है। (初译待校)
+
+## 四、遗产：Helfend 没有被推翻，被限缩的是从未负过的账面差额
+
+### 中文
+
+本案的遗产可以分三层看。规则层：Helfend 把附带来源规则在加州钉牢为双层结构——实体不抵扣、证据不进门——并且把射程推到公共实体被告，此后半个多世纪它一直是加州侵权损害赔偿的出发点，1970 年距今已 57 年。限缩层：后来的压力没有冲垮 Helfend，而是从两侧收边——Hanif v. Housing Authority, 200 Cal.App.3d 635 (1988) 与 Howell v. Hamilton Meats & Provisions, Inc., 52 Cal.4th 541 (2011) 确立已付额上限：医疗机构事前同意以协议价作全额清偿时，被核销的差额从未成为原告的债务，不属于 Helfend 保护的「已受给付」；Howell 距 Helfend 已 41 年，其判词明确保留附带来源规则对实付额的全力适用。成文层：立法者在两处开口——医疗责任案件适用《民法典》第 3333.1 条，允许提出附带来源证据并原则上禁止给付方代位；公共实体案件则有《政府法典》第 985 条的判决后核减通道——两者都是对 Helfend 审判层规则的定向修正，而非废除。证据外溢层：Corenbaum v. Lampkin, 215 Cal.App.4th 1308 (2013) 把账面全额的相关性限制扩及未来医疗费与非经济损害，使 Howell 的逻辑在证据面落地。同数对读收口：1965 年事故、约 80% 的 Blue Cross 支付、逾 2,700 美元特别损害、16,400 美元判决、1970 年定版——五个数各就其位。易错点：引用 Helfend 时必须连同 Howell 一起读——只引前者会高估可赔医疗费，只引后者会误以为附带来源规则已死，两案合起来才是现行加州法。
+
+### English
+
+The legacy reads in three layers. The rule layer: Helfend fixed the collateral source rule in California as a two-level structure — no deduction in substance, no admission in evidence — and extended its reach to public-entity defendants; more than half a century on, 57 years after 1970, it remains the starting point of California tort damages. The limiting layer: later pressure did not overthrow Helfend but trimmed it from the side. Hanif v. Housing Authority, 200 Cal.App.3d 635 (1988), and Howell v. Hamilton Meats & Provisions, Inc., 52 Cal.4th 541 (2011), set the paid-amount ceiling: where a provider has agreed in advance to accept a negotiated rate as full payment, the written-off differential never became the plaintiff's debt and is not a "benefit received" within Helfend's protection. Howell came 41 years after Helfend, and its opinion expressly preserves the collateral source rule at full force for amounts actually paid. The statutory layer: the Legislature opened two windows — Civil Code section 3333.1 for medical-malpractice cases, admitting collateral-source evidence and generally barring payor subrogation, and Government Code section 985, a post-judgment reduction channel for public entities — both are targeted amendments of Helfend's trial-level rule, not its repeal. The evidentiary spillover: Corenbaum v. Lampkin, 215 Cal.App.4th 1308 (2013), extended the billed amount's irrelevance to future medical expenses and noneconomic damages, giving Howell's logic its evidentiary landing. Same-numbers recap: the 1965 accident, Blue Cross paying about 80 percent, special damages slightly over 2,700 dollars, the 16,400-dollar judgment, and the rule settled in 1970 — five numbers, each in its place. Pitfall: Helfend must be read together with Howell — citing only the first overstates recoverable medical damages, citing only the second invites the false conclusion that the collateral source rule is dead; the two together are current California law.
+
+### Español (初译待校)
+
+El legado tiene tres capas. Helfend fijo la regla como estructura doble —sin deduccion y sin prueba— y la extendio a las entidades publicas; 57 anos despues de 1970 sigue siendo el punto de partida. La limitacion vino por el costado: Hanif (1988) y Howell, 52 Cal.4th 541 (2011), fijaron el techo del monto pagado, porque la diferencia cancelada nunca fue deuda del demandante; Howell, 41 anos despues, preservo expresamente la regla para lo efectivamente pagado. La legislacion abrio dos ventanas: el 3333.1 para la mala praxis y el Codigo de Gobierno 985 como via posterior al fallo para entidades publicas. Cifras del caso: accidente de 1965, cerca del 80 por ciento pagado por Blue Cross, mas de 2.700 en danos especiales y sentencia de 16.400. (初译待校)
+
+### 한국어 (初译待校)
+
+유산은 세 층으로 읽힙니다. Helfend는 부수 출처 규칙을 공제 없음과 증거 배제의 이중 구조로 굳히고 공공기관 피고에게까지 넓혔으며, 1970년에서 57년이 지난 지금도 캘리포니아 불법행위 손해배상의 출발점입니다. 제한은 옆에서 왔습니다. Hanif(1988)와 Howell, 52 Cal.4th 541 (2011)이 실지급액 상한을 세웠는데, 탕감된 차액은 원고의 빚이 된 적이 없어 Helfend가 보호하는 급부가 아니기 때문입니다. Howell은 41년 뒤의 판결이면서 실지급액에 대한 규칙의 전면 적용을 명시적으로 유지했습니다. 성문 층위에서는 민법 제3333.1조가 의료과오에, 정부법전 제985조가 공공기관 사건의 판결 후 감액 통로로 각각 창을 열었습니다. 사건 숫자는 1965년 사고, Blue Cross 약 80퍼센트 지급, 특별손해 2,700달러 초과, 판결 16,400달러입니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+
+Di sản gồm ba lớp. Helfend cố định quy tắc nguồn phụ thành cấu trúc hai tầng — không khấu trừ và không đưa chứng cứ — đồng thời mở rộng tới bị đơn là cơ quan công; 57 năm sau 1970, nó vẫn là điểm khởi đầu của bồi thường tort California. Giới hạn đến từ bên sườn: Hanif (1988) và Howell, 52 Cal.4th 541 (2011), lập trần số tiền đã trả, vì phần chênh lệch bị xóa chưa bao giờ là nợ của nguyên đơn nên không thuộc khoản Helfend bảo vệ; Howell, 41 năm sau, vẫn minh thị giữ nguyên quy tắc cho số tiền đã trả thực tế. Tầng luật thành văn mở hai cửa: Điều 3333.1 cho sai sót y khoa và Điều 985 Bộ luật Chính phủ làm kênh giảm trừ sau phán quyết cho cơ quan công. Các con số của vụ: tai nạn 1965, Blue Cross trả khoảng 80 phần trăm, thiệt hại đặc biệt hơn 2.700 đô la, phán quyết 16.400 đô la. (初译待校)
+
+### हिन्दी (初译待校)
+
+विरासत तीन परतों में पढ़ी जाती है। Helfend ने collateral source rule को दोहरी संरचना — कोई कटौती नहीं, कोई साक्ष्य नहीं — के रूप में स्थिर किया और सार्वजनिक निकाय प्रतिवादियों तक बढ़ाया; 1970 के 57 वर्ष बाद भी यह कैलिफ़ोर्निया tort क्षतिपूर्ति का प्रारंभ-बिंदु है। सीमा बगल से आई: Hanif (1988) और Howell, 52 Cal.4th 541 (2011), ने चुकाई राशि की छत तय की, क्योंकि रद्द अंतर कभी वादी का ऋण बना ही नहीं, इसलिए वह Helfend द्वारा संरक्षित लाभ नहीं है; 41 वर्ष बाद आए Howell ने वास्तव में चुकाई राशि पर नियम की पूर्ण शक्ति स्पष्ट रूप से बनाए रखी। वैधानिक परत में दो खिड़कियाँ खुलीं: चिकित्सकीय कदाचार के लिए धारा 3333.1 और सार्वजनिक निकायों के लिए निर्णय-पश्चात कटौती मार्ग के रूप में Government Code धारा 985। मामले की संख्याएँ: 1965 की दुर्घटना, Blue Cross द्वारा लगभग 80 प्रतिशत भुगतान, 2,700 डॉलर से अधिक special damages और 16,400 डॉलर का निर्णय। (初译待校)
+
+---
+
+声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。 / Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+
+Output only the numbered L1-L14 verdict lines, each CONFIRMED or FLAG with a one-sentence reason for FLAG.
